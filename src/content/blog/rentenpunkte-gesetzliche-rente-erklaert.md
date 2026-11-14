@@ -2,29 +2,29 @@
 title: 'Rentenpunkte erklärt: Wie die gesetzliche Rente 2025 funktioniert'
 description: 'Was ein Rentenpunkt (Entgeltpunkt) an Monatsrente bringt, wie Rentenpunkte berechnet werden und wie viele du für eine auskömmliche gesetzliche Rente brauchst.'
 pubDate: '2026-04-09'
-updatedDate: '2026-10-28'
+updatedDate: '2026-11-14'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Altersvorsorge'
-tldr: 'Rentenpunkte (Entgeltpunkte) werden jährlich als Verhältnis Bruttolohn zu Durchschnittslohn (2025: rund 45.358 € p.a.) vergeben — Durchschnittsverdiener erhält 1,0 Punkt. Aktueller Rentenwert 2025: 39,32 € pro Punkt und Monat (West). Bei 3.000 € Brutto monatlich ergeben 40 Arbeitsjahre rund 31,7 Punkte und rund 1.247 € Bruttorente. Beitragsbemessungsgrenze 2025: 8.050 € pro Monat — Einkommen darüber bringt keine zusätzlichen Rentenansprüche. Inflation ist in den Hochrechnungen nicht berücksichtigt.'
+tldr: 'Rentenpunkte (Entgeltpunkte) werden jährlich als Verhältnis Bruttolohn zu Durchschnittslohn (2026 vorläufig: 51.944 € p.a.) vergeben — Durchschnittsverdiener erhält 1,0 Punkt. Aktueller Rentenwert seit 1. Juli 2026: 42,52 € pro Punkt und Monat. Bei 3.000 € Brutto monatlich ergeben 40 Arbeitsjahre rund 27,7 Punkte und rund 1.178 € Bruttorente. Beitragsbemessungsgrenze 2026: 8.450 € pro Monat — Einkommen darüber bringt keine zusätzlichen Rentenansprüche. Inflation ist in den Hochrechnungen nicht berücksichtigt.'
 faq:
   - question: 'Was ist ein Rentenpunkt?'
-    answer: 'Ein Rentenpunkt (offiziell Entgeltpunkt) ist die Einheit, in der Rentenansprüche gemessen werden. Wer ein Jahr lang genau den Durchschnittslohn aller Versicherten verdient, erhält 1,0 Punkte. Bei höherem Gehalt mehr als 1,0, bei niedrigerem entsprechend weniger. Der Durchschnittslohn lag 2025 bei rund 45.358 € brutto.'
+    answer: 'Ein Rentenpunkt (offiziell Entgeltpunkt) ist die Einheit, in der Rentenansprüche gemessen werden. Wer ein Jahr lang genau den Durchschnittslohn aller Versicherten verdient, erhält 1,0 Punkte. Bei höherem Gehalt mehr als 1,0, bei niedrigerem entsprechend weniger. Das vorläufige Durchschnittsentgelt 2026 liegt bei 51.944 € brutto im Jahr.'
   - question: 'Wie viel Rente bringt ein Rentenpunkt?'
-    answer: 'Der aktuelle Rentenwert 2025 beträgt 39,32 € pro Punkt und Monat (West, einheitlich seit 1. Juli 2024 nach Rentenangleichung Ost/West). Bei 31,7 Punkten ergibt das rund 1.247 € Bruttorente monatlich — vor Abzug von Kranken-/Pflegeversicherung (rund 10–12 %) und Steuern.'
+    answer: 'Der aktuelle Rentenwert beträgt seit 1. Juli 2026 42,52 € pro Punkt und Monat (bundeseinheitlich seit Juli 2023, seit der Rentenangleichung Ost/West). Bei 27,7 Punkten ergibt das rund 1.178 € Bruttorente monatlich — vor Abzug von Kranken-/Pflegeversicherung (rund 10–12 %) und Steuern.'
   - question: 'Was ist die Beitragsbemessungsgrenze?'
-    answer: 'Die Beitragsbemessungsgrenze (2025: 8.050 € pro Monat in den alten Bundesländern) ist die Obergrenze für die Beitrags- und Rentenberechnung. Einkommen darüber fließt nicht in die gesetzliche Rente ein. Gutverdiener haben dadurch eine besonders große Rentenlücke im Verhältnis zum letzten Nettogehalt.'
+    answer: 'Die Beitragsbemessungsgrenze (2026: 8.450 € pro Monat, bundeseinheitlich) ist die Obergrenze für die Beitrags- und Rentenberechnung. Einkommen darüber fließt nicht in die gesetzliche Rente ein. Gutverdiener haben dadurch eine besonders große Rentenlücke im Verhältnis zum letzten Nettogehalt.'
   - question: 'Wie sehe ich meine Rentenpunkte ein?'
     answer: 'Die Deutsche Rentenversicherung schickt ab dem 27. Lebensjahr jährlich eine Renteninformation per Post. Online kannst du dein Rentenkonto über das Portal der Deutschen Rentenversicherung einsehen (eService). Die Hochrechnung unterstellt konstante Verhältnisse — Inflation und zukünftige Rentenreformen sind nicht berücksichtigt.'
   - question: 'Reicht die gesetzliche Rente aus?'
     answer: 'Für die meisten Berufseinsteiger nein. Das Rentenniveau lag 2024 bei rund 48 % des letzten Nettos und sinkt laut Projektionen bis 2040 auf 43–45 %. Wer 2.500 € netto verdient, bekommt durchschnittlich 1.200–1.300 € Rente — eine Lücke, die durch bAV, private Vorsorge oder staatlich geförderte Produkte zu schließen ist.'
   - question: 'Wie viele Entgeltpunkte brauche ich für 1.000 € Rente?'
-    answer: 'Bei einem aktuellen Rentenwert von 39,32 € pro Punkt (Stand 2025): 1.000 € / 39,32 € = rund 25,4 Entgeltpunkte. Praktischer Bezug: Wer durchgehend Durchschnittsverdiener ist (1,0 Punkt pro Jahr), erreicht 25 Punkte nach 25 Beitragsjahren. Wer 80 % des Durchschnitts verdient, braucht rund 32 Jahre — bei 60 % entsprechend 42 Jahre. Wichtig: Diese Rechnung ist in heutigen Euro, also vor Inflation. Reale Kaufkraft in 30–40 Jahren liegt deutlich darunter. Für 2.000 € Rente werden rund 51 Punkte benötigt — das schaffen nur Vollzeitbeschäftigte mit überdurchschnittlichem Einkommen über 40+ Jahre.'
+    answer: 'Bei einem aktuellen Rentenwert von 42,52 € pro Punkt (seit 1. Juli 2026): 1.000 € / 42,52 € = rund 23,5 Entgeltpunkte. Praktischer Bezug: Wer durchgehend Durchschnittsverdiener ist (1,0 Punkt pro Jahr), erreicht das nach knapp 24 Beitragsjahren. Wer 80 % des Durchschnitts verdient, braucht rund 29 Jahre — bei 60 % entsprechend rund 39 Jahre. Wichtig: Diese Rechnung ist in heutigen Euro, also vor Inflation. Reale Kaufkraft in 30–40 Jahren liegt deutlich darunter. Für 2.000 € Rente werden rund 47 Punkte benötigt — das schaffen nur Vollzeitbeschäftigte mit überdurchschnittlichem Einkommen über 40+ Jahre.'
   - question: 'Kann ich Entgeltpunkte kaufen?'
-    answer: 'Ja, in zwei Konstellationen: 1) Ausgleichszahlung für Rentenabschläge nach § 187a SGB VI — wer früher in Rente gehen will, kann die Abschläge durch freiwillige Einzahlung in die DRV ausgleichen. Beispiel: 0,3 % Abschlag pro Monat vorzeitiger Rente, bei 36 Monaten = 10,8 % Abschlag, ausgleichbar durch Einzahlung. 2) Freiwillige Beiträge nach § 7 SGB VI für Selbstständige oder Personen ohne Pflichtversicherung — Mindestbeitrag 2025 rund 100 €/Monat, Höchstbeitrag rund 1.497 €/Monat. Die Rendite freiwilliger Einzahlungen liegt aktuell bei rund 3–4 % p.a. (DRV-Berechnung 2024) — vergleichbar mit konservativen Anlagen, aber mit Inflationsanpassung und ohne Marktrisiko. Ob das individuell sinnvoll ist, hängt von Steuersituation und Anlagealternativen ab.'
+    answer: 'Ja, in zwei Konstellationen: 1) Ausgleichszahlung für Rentenabschläge nach § 187a SGB VI — wer früher in Rente gehen will, kann die Abschläge durch freiwillige Einzahlung in die DRV ausgleichen. Beispiel: 0,3 % Abschlag pro Monat vorzeitiger Rente, bei 36 Monaten = 10,8 % Abschlag, ausgleichbar durch Einzahlung. 2) Freiwillige Beiträge nach § 7 SGB VI für Selbstständige oder Personen ohne Pflichtversicherung — Mindestbeitrag 2026 rund 112 €/Monat, Höchstbeitrag rund 1.572 €/Monat. Die Rendite freiwilliger Einzahlungen liegt aktuell bei rund 3–4 % p.a. (DRV-Berechnung 2024) — vergleichbar mit konservativen Anlagen, aber mit Inflationsanpassung und ohne Marktrisiko. Ob das individuell sinnvoll ist, hängt von Steuersituation und Anlagealternativen ab.'
 sources:
-  - title: 'Aktueller Rentenwert und Beitragsbemessungsgrenze 2025'
+  - title: 'Aktueller Rentenwert, Durchschnittsentgelt und Beitragsbemessungsgrenze 2026'
     publisher: 'Deutsche Rentenversicherung Bund'
-    year: 2025
+    year: 2026
   - title: 'Rentenversicherungsbericht 2024 (Rentenniveau-Projektion)'
     publisher: 'Bundesministerium für Arbeit und Soziales (BMAS)'
     year: 2024
@@ -40,7 +40,7 @@ Rentenpunkte (offiziell: Entgeltpunkte) sind die Einheit, in der deine Rentenans
 
 **Grundregel:** Wer in einem Jahr genau den Durchschnittslohn aller Versicherten verdient, bekommt genau 1,0 Rentenpunkt. Verdienst du mehr, bekommst du mehr als 1,0. Verdienst du weniger, bekommst du entsprechend weniger.
 
-Der Durchschnittslohn lag 2025 bei ca. 45.358 Euro brutto pro Jahr.
+Das vorläufige Durchschnittsentgelt 2026 liegt bei 51.944 Euro brutto pro Jahr.
 
 ## Wie viele Punkte sammelst du?
 
@@ -49,15 +49,15 @@ Die Formel:
 > Rentenpunkte = Dein Bruttolohn / Durchschnittslohn
 
 **Beispiel:** Du verdienst 36.000 Euro brutto (3.000 Euro/Monat).
-→ 36.000 / 45.358 = 0,79 Rentenpunkte für dieses Jahr.
+→ 36.000 / 51.944 = 0,69 Rentenpunkte für dieses Jahr.
 
-Nach 40 Arbeitsjahren mit diesem Gehalt: 40 × 0,79 = **31,7 Rentenpunkte**.
+Nach 40 Arbeitsjahren mit diesem Gehalt: 40 × 0,693 = **27,7 Rentenpunkte**.
 
 ## Was ist ein Rentenpunkt wert?
 
-Der aktuelle Rentenwert (West) beträgt 2025: **39,32 Euro pro Punkt und Monat**.
+Der aktuelle Rentenwert beträgt seit dem 1. Juli 2026 bundeseinheitlich **42,52 Euro pro Punkt und Monat**.
 
-Aus den 31,7 Punkten werden: 31,7 × 39,32 = **ca. 1.247 Euro Monatsrente** (brutto, vor Steuern und Krankenversicherungsbeitrag).
+Aus den 27,7 Punkten werden: 27,7 × 42,52 = **ca. 1.178 Euro Monatsrente** (brutto, vor Steuern und Krankenversicherungsbeitrag).
 
 Das klingt nach wenig. Und das ist es auch — vor allem weil:
 1. Der Betrag in heutigen Euro gerechnet ist, aber 40 Jahre Inflation nicht einkalkuliert. Real kaufst du damit weniger als heute.
@@ -68,7 +68,7 @@ Das klingt nach wenig. Und das ist es auch — vor allem weil:
 
 ## Die Beitragsbemessungsgrenze als Deckel
 
-Es gibt eine Obergrenze: Nur Einkommen bis zur Beitragsbemessungsgrenze (2025: 8.050 Euro/Monat) wird für die Rentenberechnung herangezogen. Wer mehr verdient, zahlt zwar höhere Beiträge — aber die Rente steigt nicht weiter.
+Es gibt eine Obergrenze: Nur Einkommen bis zur Beitragsbemessungsgrenze (2026: 8.450 Euro/Monat) wird für die Rentenberechnung herangezogen. Wer mehr verdient, zahlt zwar höhere Beiträge — aber die Rente steigt nicht weiter.
 
 Das bedeutet: Gutverdiener haben überproportional hohe Rentenlücken, weil sie ihren Lebensstandard nicht annähernd mit der gesetzlichen Rente halten können.
 

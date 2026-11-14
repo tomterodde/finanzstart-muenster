@@ -46,7 +46,7 @@ Die Werkstudentenstelle ist für Studierende mit mehr Stunden und höherem Verdi
 
 **Stundenlimit:** Höchstens 20 Stunden pro Woche während der Vorlesungszeit. In den Semesterferien sind mehr Stunden möglich, insgesamt aber an höchstens 26 Wochen im Jahr.
 
-**Sozialversicherung:** Als Werkstudent bist du in der Kranken-, Pflege- und Arbeitslosenversicherung beitragsfrei, solange du die 20-Stunden-Grenze einhältst. **Rentenversicherung fällt aber an**, mit höchstens 9,3 Prozent Eigenanteil. Liegt dein Verdienst im Übergangsbereich zwischen 603,01 und 2.000 Euro, zahlst du einen reduzierten Anteil, der mit dem Verdienst ansteigt.
+**Sozialversicherung:** Als Werkstudent bist du in der Kranken-, Pflege- und Arbeitslosenversicherung beitragsfrei, solange du die 20-Stunden-Grenze einhältst. **Rentenversicherung fällt aber an**, mit höchstens 9,3 Prozent Eigenanteil. Liegt dein Verdienst im Übergangsbereich zwischen 603,01 und 2.000 Euro, zahlst du einen reduzierten Anteil, der mit dem Verdienst ansteigt. Für die Anmeldung braucht dein Arbeitgeber deine Sozialversicherungsnummer. [Wo du sie findest und was passiert, wenn du noch keine hast, steht hier.](/blog/sozialversicherungsnummer-finden-aufbau-beantragen/)
 
 **Krankenversicherung:** Beitragsfrei heißt nicht automatisch familienversichert. Liegt dein Verdienst über 565 Euro im Monat, endet die Familienversicherung, und du versicherst dich selbst in der studentischen Krankenversicherung.
 

@@ -59,6 +59,8 @@ Wer gut verdient (über ~69.300 Euro Brutto/Jahr, 2025), kann über PKV nachdenk
 
 Aber: nicht das erste beste Produkt nehmen. ETF-Sparplan, bAV, Riester, Rürup — was sinnvoll ist, hängt von Arbeitgeber, Einkommen, Familiensituation ab. [Was der Arbeitgeberzuschuss bei der bAV bringt, erklärt dieser Artikel.](/blog/bav-lohnt-sich-arbeitgeberzuschuss/)
 
+Die Basis bleibt die gesetzliche Rente. Mit dem ersten Job laufen deine Beiträge unter deiner Sozialversicherungsnummer auf dein Rentenkonto. [Wo du die Nummer findest, wenn die Personalabteilung danach fragt, steht hier.](/blog/sozialversicherungsnummer-finden-aufbau-beantragen/)
+
 ## Zusammenfassung
 
 | Schritt | Wann |

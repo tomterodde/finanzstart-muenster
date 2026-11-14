@@ -39,7 +39,7 @@ Der Versicherungsverlauf ist die chronologische Auflistung aller rentenrechtlich
 
 Er ist damit etwas anderes als die jährliche **Renteninformation**: Die enthält eine Hochrechnung der künftigen Rente, der Verlauf dagegen die Datengrundlage dahinter. Wer die Renteninformation für zu niedrig hält, findet die Ursache fast immer im Verlauf.
 
-Du bekommst ihn automatisch im Rahmen einer [Kontenklärung](/blog/kontenklaerung-rentenversicherung-ablauf/), auf Anforderung oder über die eServices der DRV.
+Du bekommst ihn automatisch im Rahmen einer [Kontenklärung](/blog/kontenklaerung-rentenversicherung-ablauf/), auf Anforderung oder über die eServices der DRV. Für die Anforderung brauchst du deine [Versicherungsnummer](/blog/sozialversicherungsnummer-finden-aufbau-beantragen/).
 
 ## Die drei Kategorien rentenrechtlicher Zeiten
 

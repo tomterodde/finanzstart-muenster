@@ -102,7 +102,7 @@ Wie sich die erfassten Zeiten in Entgeltpunkte übersetzen, erklärt der Artikel
 
 Die Kontenklärung ist kostenlos, einmal fällig und die Voraussetzung dafür, dass jede spätere Rentenrechnung überhaupt stimmt. Der einzige wirkliche Fehler ist, sie aufzuschieben: Nicht weil eine Frist abläuft, sondern weil die Nachweise mit jedem Jahr schwerer zu beschaffen sind — und die Beweislast nach sechs Jahren bei dir liegt.
 
-Der konkrete nächste Schritt: Versicherungsnummer heraussuchen, V0100 oder die eServices aufrufen und den Antrag stellen. Die Unterlagen kannst du nachreichen — der Antrag selbst kostet zehn Minuten.
+Der konkrete nächste Schritt: [Versicherungsnummer heraussuchen](/blog/sozialversicherungsnummer-finden-aufbau-beantragen/), V0100 oder die eServices aufrufen und den Antrag stellen. Die Unterlagen kannst du nachreichen — der Antrag selbst kostet zehn Minuten.
 
 ---
 

@@ -96,7 +96,7 @@ Ein Punkt, den viele nicht wissen: Du kannst deine Krankenkasse **jederzeit mit 
 
 Als Azubi hast du oft noch die **Familienversicherung deiner Eltern**, bis du deinen ersten Ausbildungsvertrag unterschreibst. Mit Ausbildungsbeginn musst du eine eigene Kasse wählen — und das ist dein eigener Vertrag, unabhängig von den Eltern.
 
-Empfehlung: In den ersten 2–3 Wochen der Ausbildung die Wahl treffen. Dein Arbeitgeber braucht die Daten fürs erste Gehalt.
+Empfehlung: In den ersten 2–3 Wochen der Ausbildung die Wahl treffen. Dein Arbeitgeber braucht die Daten fürs erste Gehalt. Dazu gehört auch deine Sozialversicherungsnummer. [Wo sie steht und wie du sie bekommst, wenn du noch keine hast, liest du hier.](/blog/sozialversicherungsnummer-finden-aufbau-beantragen/)
 
 ## Was Azubis in Münster besonders nutzen können
 
