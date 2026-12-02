@@ -1,18 +1,18 @@
 ---
-title: 'Rentenfreibetrag 2026: Was bleibt von der Rente steuerfrei?'
-description: 'Wie hoch ist der Rentenfreibetrag bei Renteneintritt 2026? Tabelle nach Jahr, Berechnung mit Beispiel und welche Bruttorente steuerfrei bleibt.'
+title: 'Rentenfreibetrag 2027 und 2026: Was bleibt von der Rente steuerfrei?'
+description: 'Wie hoch ist der Rentenfreibetrag bei Renteneintritt 2027 oder 2026? Tabelle nach Jahr, Berechnung mit Beispiel und welche Bruttorente steuerfrei bleibt.'
 pubDate: '2026-05-26'
-updatedDate: '2026-11-08'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Altersvorsorge'
-tldr: 'Bei Renteneintritt 2026 sind 84 % der Rente steuerpflichtig, 16 % bleiben als Rentenfreibetrag lebenslang steuerfrei. Eine gesetzliche Rente bis rund 1.450 € brutto im Monat bleibt nach Grundfreibetrag (12.348 €) und Kranken- und Pflegeversicherungsbeiträgen 2026 komplett steuerfrei.'
+tldr: 'Bei Renteneintritt 2027 sind 84,5 % der Rente steuerpflichtig, 15,5 % bleiben als Rentenfreibetrag lebenslang steuerfrei (Renteneintritt 2026: 84 % und 16 %). Eine reine gesetzliche Rente bleibt 2027 bis rund 1.470 € brutto im Monat steuerfrei (2026: rund 1.450 €), wenn man Grundfreibetrag, Pauschalen und Kranken- und Pflegeversicherungsbeiträge berücksichtigt.'
 faq:
-  - question: 'Wie hoch ist der Rentenfreibetrag 2026?'
-    answer: 'Wer 2026 in Rente geht, hat einen Besteuerungsanteil von 84 %. Der Rentenfreibetrag liegt also bei 16 % der ersten vollen Jahresrente und wird als fester Eurobetrag lebenslang konserviert.'
+  - question: 'Wie hoch ist der Rentenfreibetrag 2027?'
+    answer: 'Wer 2027 in Rente geht, hat einen Besteuerungsanteil von 84,5 %. Der Rentenfreibetrag liegt also bei 15,5 % der ersten vollen Jahresrente und wird als fester Eurobetrag lebenslang konserviert. Bei Renteneintritt 2026 sind es 16 %.'
   - question: 'Bleibt der Rentenfreibetrag das ganze Leben gleich?'
     answer: 'Ja, in Euro. Der Freibetrag wird im Jahr nach dem Renteneintritt einmalig fixiert. Wenn die Rente später durch Rentenanpassungen steigt, ist der Erhöhungsbetrag voll steuerpflichtig — der ursprüngliche Freibetrag bleibt in Euro konstant.'
-  - question: 'Welche Rente ist 2026 komplett steuerfrei?'
-    answer: 'Bei einem Renteneintritt 2026 bleibt eine gesetzliche Bruttorente bis rund 1.450 € im Monat (etwa 17.400 € im Jahr) nach Abzug von Grundfreibetrag (12.348 €), Werbungskosten- und Sonderausgabenpauschale sowie Kranken- und Pflegeversicherungsbeiträgen steuerfrei. Bei höherer Rente oder zusätzlichen Einkünften fällt anteilig Einkommensteuer an.'
+  - question: 'Welche Rente ist 2027 komplett steuerfrei?'
+    answer: 'Bei einem Renteneintritt 2027 bleibt eine gesetzliche Bruttorente bis rund 1.470 € im Monat (etwa 17.640 € im Jahr) steuerfrei. Berücksichtigt sind der Grundfreibetrag 2027 von 12.564 € laut Regierungsentwurf, Werbungskosten- und Sonderausgabenpauschale sowie Kranken- und Pflegeversicherungsbeiträge. Bei Renteneintritt 2026 liegt die Grenze bei rund 1.450 €. Bei höherer Rente oder zusätzlichen Einkünften fällt anteilig Einkommensteuer an.'
   - question: 'Warum steigt der Besteuerungsanteil jedes Jahr?'
     answer: 'Mit dem Alterseinkünftegesetz 2005 wurde der Übergang zur nachgelagerten Besteuerung beschlossen: Beiträge in die Rentenversicherung werden zunehmend steuerfrei, dafür wird die spätere Rente höher besteuert. Seit dem Wachstumschancengesetz 2024 steigt der Anteil nur noch um 0,5 Prozentpunkte pro Jahr, sodass 100 % erst 2058 erreicht werden.'
   - question: 'Gilt der Rentenfreibetrag auch für die Betriebsrente und private Rente?'
@@ -29,11 +29,15 @@ sources:
   - title: 'Wachstumschancengesetz — verlangsamte Erhöhung des Besteuerungsanteils'
     publisher: 'Bundesministerium der Finanzen'
     year: 2024
+  - title: 'Entwurf eines Einkommensteuerreformgesetzes 2027 (Grundfreibetrag 2027)'
+    publisher: 'Bundesministerium der Finanzen'
+    year: 2026
+    url: 'https://www.bundesfinanzministerium.de/Content/DE/Gesetzestexte/Gesetze_Gesetzesvorhaben/Abteilungen/Abteilung_IV/21_Legislaturperiode/2026-08-18-EStReformG-2027/2-Regierungsentwurf.pdf?__blob=publicationFile&v=4'
 ---
 
 Wer als Berufseinsteiger über Altersvorsorge nachdenkt, rechnet meist mit der Bruttorente. Wichtig ist aber die Nettorente — und damit die Frage: wie viel Steuern werden auf die Rente fällig? Der Schlüssel dazu ist der Rentenfreibetrag.
 
-Seit dem Alterseinkünftegesetz 2005 wird die gesetzliche Rente schrittweise von der vor- auf die nachgelagerte Besteuerung umgestellt. Heißt: Beiträge in die Rentenkasse sind heute fast komplett steuerlich absetzbar, dafür ist die spätere Rente zu einem immer höheren Anteil steuerpflichtig. Wer 2026 in Rente geht, sieht 84 % seiner Rente als steuerpflichtiges Einkommen. Die restlichen 16 % sind der Rentenfreibetrag — und der bleibt lebenslang.
+Seit dem Alterseinkünftegesetz 2005 wird die gesetzliche Rente schrittweise von der vor- auf die nachgelagerte Besteuerung umgestellt. Heißt: Beiträge in die Rentenkasse sind heute fast komplett steuerlich absetzbar, dafür ist die spätere Rente zu einem immer höheren Anteil steuerpflichtig. Wer 2027 in Rente geht, sieht 84,5 % seiner Rente als steuerpflichtiges Einkommen. Die restlichen 15,5 % sind der Rentenfreibetrag — und der bleibt lebenslang. Beim Jahrgang 2026 waren es 84 % und 16 %.
 
 > 🧮 **Deinen persönlichen Freibetrag berechnen:** Der [Steuerrechner für Rentner](/rentensteuer-rechner/) zeigt Besteuerungsanteil, Freibetrag und Steuerlast für dein Renteneintrittsjahr.
 
@@ -41,9 +45,9 @@ Seit dem Alterseinkünftegesetz 2005 wird die gesetzliche Rente schrittweise von
 
 Der Rentenfreibetrag ist der Teil der gesetzlichen Rente, der dauerhaft steuerfrei bleibt. Er wird im Jahr nach dem Renteneintritt anhand der dann gezahlten Jahresrente als fester Eurobetrag festgeschrieben.
 
-Beispiel: Wer 2026 mit einer Bruttorente von 1.500 € im Monat (18.000 € im Jahr) in Rente geht, hat einen Rentenfreibetrag von 16 % = 2.880 €. Dieser Betrag bleibt sein ganzes Rentnerleben lang unverändert — auch wenn die Rente durch jährliche Anpassungen steigt.
+Beispiel: Wer 2027 mit einer Bruttorente von 1.500 € im Monat (18.000 € im Jahr) in Rente geht, hat einen Rentenfreibetrag von 15,5 % = 2.790 € (bei Rentenbeginn 2026: 16 % = 2.880 €). Dieser Betrag bleibt sein ganzes Rentnerleben lang unverändert — auch wenn die Rente durch jährliche Anpassungen steigt.
 
-Steigt die Rente später auf 2.000 € brutto im Monat, bleibt der Freibetrag bei 2.880 €. Der Erhöhungsbetrag von 6.000 € Jahresrente ist voll steuerpflichtig.
+Steigt die Rente später auf 2.000 € brutto im Monat, bleibt der Freibetrag bei 2.790 €. Der Erhöhungsbetrag von 6.000 € Jahresrente ist voll steuerpflichtig.
 
 ## Rentenfreibetrag-Tabelle: Wie hoch ist dein Freibetrag?
 
@@ -60,8 +64,8 @@ Der Besteuerungsanteil hängt vom Jahr des Renteneintritts ab. Seit dem Wachstum
 | 2023 | 82,5 % | 17,5 % |
 | 2024 | 83,0 % | 17,0 % |
 | 2025 | 83,5 % | 16,5 % |
-| **2026** | **84,0 %** | **16,0 %** |
-| 2027 | 84,5 % | 15,5 % |
+| 2026 | 84,0 % | 16,0 % |
+| **2027** | **84,5 %** | **15,5 %** |
 | 2028 | 85,0 % | 15,0 % |
 | 2029 | 85,5 % | 14,5 % |
 | 2030 | 86,0 % | 14,0 % |
@@ -76,28 +80,30 @@ Quelle: Tabelle in § 22 Nr. 1 Satz 3 Buchstabe a Doppelbuchstabe aa EStG. Bis 2
 
 Wer also später in Rente geht, verliert anteilig mehr an den Fiskus. Das ist kein Zufall — es ist die Logik der nachgelagerten Besteuerung: Wer mehr Jahre lang steuerfrei eingezahlt hat, zahlt im Ruhestand mehr Steuern.
 
-## Welche Bruttorente bleibt 2026 steuerfrei?
+## Welche Bruttorente bleibt 2027 und 2026 steuerfrei?
 
 Der Rentenfreibetrag allein macht eine Rente nicht steuerfrei. Es kommen weitere Abzüge dazu, die alle Rentner nutzen können:
 
-- **Grundfreibetrag** (Existenzminimum): 12.348 € pro Jahr (2026)
+- **Grundfreibetrag** (Existenzminimum): 12.564 € pro Jahr 2027 laut Regierungsentwurf des Einkommensteuerreformgesetzes 2027, 12.348 € im Jahr 2026
 - **Werbungskostenpauschale** für Renten: 102 € pro Jahr
 - **Sonderausgabenpauschale**: 36 € pro Jahr
-- **Vorsorgeaufwendungen** (Kranken- und Pflegeversicherung): 2026 rund 12,4 % der Rente (KV 8,75 % inklusive halbem Zusatzbeitrag, PV 3,6 %)
+- **Vorsorgeaufwendungen** (Kranken- und Pflegeversicherung): 2026 und 2027 rund 12,4 % der Rente (KV 8,75 % inklusive halbem Zusatzbeitrag, PV 3,6 %)
 
-Beispielrechnung für Renteneintritt 2026 mit 1.500 € Bruttorente:
+Beispielrechnung für Renteneintritt 2027 mit 1.500 € Bruttorente:
 
 | Position | Betrag |
 |---|---|
 | Jahresrente | 18.000 € |
-| − Rentenfreibetrag (16 %) | −2.880 € |
+| − Rentenfreibetrag (15,5 %) | −2.790 € |
 | − Werbungskostenpauschale | −102 € |
 | − Sonderausgabenpauschale | −36 € |
 | − Kranken- und Pflegeversicherung (rund 12,4 %) | −2.223 € |
-| **= Zu versteuerndes Einkommen** | **12.759 €** |
-| davon über dem Grundfreibetrag (12.348 €) | 411 € |
+| **= Zu versteuerndes Einkommen** | **12.849 €** |
+| davon über dem Grundfreibetrag 2027 (12.564 €) | 285 € |
 
-Auf die 411 € oberhalb des Grundfreibetrags fallen 2026 rund 59 € Einkommensteuer im Jahr an. Eine gesetzliche Bruttorente bis rund 1.450 € pro Monat bleibt 2026 komplett steuerfrei, vorausgesetzt, es gibt keine weiteren Einkünfte. Wie viel Steuer bei höheren Renten anfällt, zeigt die [Steuertabelle für Rentner 2026](/blog/rentenbesteuerung-wie-viel-steuern-auf-rente/).
+Auf die 285 € oberhalb des Grundfreibetrags fallen 2027 rund 40 € Einkommensteuer im Jahr an. Zum Vergleich der Jahrgang 2026: Freibetrag 2.880 €, zu versteuerndes Einkommen 12.759 €, 411 € über dem Grundfreibetrag von 12.348 €, rund 59 € Steuer.
+
+Eine gesetzliche Bruttorente bis rund **1.470 € pro Monat** bleibt 2027 komplett steuerfrei (2026: rund 1.450 €), vorausgesetzt, es gibt keine weiteren Einkünfte. Wie viel Steuer bei höheren Renten anfällt, zeigt die [Steuertabelle für Rentner 2027 und 2026](/blog/rentenbesteuerung-wie-viel-steuern-auf-rente/).
 
 ## Was viele übersehen: zusätzliche Einkünfte heben die Steuerlast
 
@@ -116,7 +122,7 @@ Wer mehrere Säulen kombiniert, sollte vor Renteneintritt eine Steuerprognose er
 
 Drei Schlussfolgerungen für Berufseinsteiger und Berufstätige unter 40:
 
-**1. Nicht nur auf die Bruttorente schauen.** Die nachgelagerte Besteuerung schrumpft die Nettorente messbar. Wer 2050 in Rente geht, zahlt auf 95 % seiner gesetzlichen Rente Steuern — und liegt damit fast immer im steuerpflichtigen Bereich.
+**1. Nicht nur auf die Bruttorente schauen.** Die nachgelagerte Besteuerung schrumpft die Nettorente messbar. Wer 2050 in Rente geht, zahlt auf 96 % seiner gesetzlichen Rente Steuern — und liegt damit fast immer im steuerpflichtigen Bereich.
 
 **2. Die gesetzliche Rente allein reicht nicht.** Das hat nichts mit Panikmache zu tun, sondern mit Mathematik: Eine Bruttorente von 1.350 € entspricht in der Kaufkraft heute weniger als 700 € — und schließt die Rentenlücke vieler Berufseinsteiger bei weitem nicht (mehr dazu in [Rentenlücke berechnen und schließen](/blog/rentenluecke-berechnen-schliessen/)).
 
@@ -124,9 +130,9 @@ Drei Schlussfolgerungen für Berufseinsteiger und Berufstätige unter 40:
 
 ## Fazit
 
-Wer 2026 in Rente geht, hat einen Besteuerungsanteil von 84 %. Der Rentenfreibetrag von 16 % wird im Folgejahr als fester Eurobetrag fixiert und bleibt lebenslang. Eine gesetzliche Bruttorente bis rund 1.350 € im Monat bleibt nach Abzug aller Pauschalen und Vorsorgeaufwendungen 2026 steuerfrei — alles darüber wird anteilig versteuert.
+Wer 2027 in Rente geht, hat einen Besteuerungsanteil von 84,5 %, der Jahrgang 2026 84 %. Der Rentenfreibetrag von 15,5 % bzw. 16 % wird im Folgejahr als fester Eurobetrag fixiert und bleibt lebenslang. Eine gesetzliche Bruttorente bis rund 1.470 € im Monat bleibt nach Abzug aller Pauschalen und Vorsorgeaufwendungen 2027 steuerfrei (2026: rund 1.450 €) — alles darüber wird anteilig versteuert.
 
-Für die persönliche Altersvorsorgeplanung gilt: Brutto ist nicht netto. Wer heute in den 20ern oder 30ern ist und 2055 in Rente geht, sieht eine Vollbesteuerung der gesetzlichen Rente. Das macht jede zusätzliche Säule, die in der Auszahlphase steuerlich besser gestellt ist, doppelt interessant — etwa die fondsgebundene Privatrente mit Halbeinkünfteverfahren oder die Verrentung mit Ertragsanteilsbesteuerung. Welche Kombination zu deiner Situation passt, lässt sich pauschal nicht beantworten: Ein Gespräch mit einem Finanzberater, der deine Gesamtsituation kennt, ist die einzige saubere Antwort.
+Für die persönliche Altersvorsorgeplanung gilt: Brutto ist nicht netto. Wer heute in den 20ern oder 30ern ist und um 2055 in Rente geht, versteuert fast die gesamte gesetzliche Rente (98,5 %), ab Rentenbeginn 2058 sind es 100 %. Das macht jede zusätzliche Säule, die in der Auszahlphase steuerlich besser gestellt ist, doppelt interessant — etwa die fondsgebundene Privatrente mit Halbeinkünfteverfahren oder die Verrentung mit Ertragsanteilsbesteuerung. Welche Kombination zu deiner Situation passt, lässt sich pauschal nicht beantworten: Ein Gespräch mit einem Finanzberater, der deine Gesamtsituation kennt, ist die einzige saubere Antwort.
 
 ---
 

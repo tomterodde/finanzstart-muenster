@@ -10,13 +10,13 @@ import Header from '../components/Header.astro';
 	<head>
 		<BaseHead
 			title="Steuerrechner für Rentner: Wie viel Steuer auf die Rente?"
-			description="Kostenloser Steuerrechner für Rentner: Berechne in 60 Sekunden Besteuerungsanteil, Rentenfreibetrag und deine Einkommensteuer auf die Rente — Tarif 2026."
+			description="Kostenloser Steuerrechner für Rentner: Berechne in 60 Sekunden Besteuerungsanteil, Rentenfreibetrag und deine Einkommensteuer auf die Rente — Tarif 2026 und 2027."
 		/>
 		<PageSchema
 			title="Steuerrechner für Rentner: Wie viel Steuer auf die Rente?"
-			description="Kostenloser Steuerrechner für Rentner: Berechne in 60 Sekunden Besteuerungsanteil, Rentenfreibetrag und deine Einkommensteuer auf die Rente — Tarif 2026."
+			description="Kostenloser Steuerrechner für Rentner: Berechne in 60 Sekunden Besteuerungsanteil, Rentenfreibetrag und deine Einkommensteuer auf die Rente — Tarif 2026 und 2027."
 			datePublished="2026-06-12"
-			dateModified="2026-11-08"
+			dateModified="2026-12-02"
 			isCalculator
 		/>
 	</head>
@@ -27,13 +27,28 @@ import Header from '../components/Header.astro';
 				<p class="label">Kostenlos & anonym</p>
 				<h1>Steuerrechner für Rentner</h1>
 				<p class="subtitle">
-					In 60 Sekunden erfährst du, wie viel Einkommensteuer auf deine Rente anfällt — mit Besteuerungsanteil nach Renteneintrittsjahr, Rentenfreibetrag und Steuertarif 2026.
+					In 60 Sekunden erfährst du, wie viel Einkommensteuer auf deine Rente anfällt — mit Besteuerungsanteil nach Renteneintrittsjahr, Rentenfreibetrag und Steuertarif 2026 oder 2027.
 				</p>
 			</div>
 
 			<!-- Step 1: Input -->
 			<div id="step-input" class="card">
 				<h2>Deine Angaben</h2>
+
+				<div class="field">
+					<p class="field-title">Steuerjahr</p>
+					<p class="field-hint">2027 nach dem Regierungsentwurf des Einkommensteuerreformgesetzes 2027 (Grundfreibetrag 12.564 €, Stand Dezember 2026). Für die Steuererklärung 2026 gilt der Tarif 2026.</p>
+					<div class="radio-row">
+						<label class="checkbox-label">
+							<input type="radio" name="steuerjahr" value="2027" checked />
+							2027
+						</label>
+						<label class="checkbox-label">
+							<input type="radio" name="steuerjahr" value="2026" />
+							2026
+						</label>
+					</div>
+				</div>
 
 				<div class="field">
 					<label for="eintritt-range">Jahr des Renteneintritts (auch geplant/zukünftig)</label>
@@ -107,7 +122,7 @@ import Header from '../components/Header.astro';
 				</div>
 
 				<div class="disclaimer-calc">
-					Diese Berechnung ist eine vereinfachte Schätzung nach Einkommensteuertarif 2026 (§ 32a EStG, Grundfreibetrag 12.348 €) — keine Steuerberatung. Kirchensteuer, Kapitalerträge, außergewöhnliche Belastungen und individuelle KV/PV-Beiträge sind pauschaliert bzw. nicht berücksichtigt. Verbindliche Auskünfte gibt dein Finanzamt oder ein Steuerberater.
+					Diese Berechnung ist eine vereinfachte Schätzung nach dem Einkommensteuertarif 2026 (§ 32a EStG, Grundfreibetrag 12.348 €) bzw. 2027 laut Regierungsentwurf des Einkommensteuerreformgesetzes 2027 (Grundfreibetrag 12.564 €, Stand Dezember 2026) — keine Steuerberatung. Kirchensteuer, Kapitalerträge, außergewöhnliche Belastungen und individuelle KV/PV-Beiträge sind pauschaliert bzw. nicht berücksichtigt. Verbindliche Auskünfte gibt dein Finanzamt oder ein Steuerberater.
 				</div>
 
 				<div class="cta-box">
@@ -164,7 +179,7 @@ import Header from '../components/Header.astro';
 				<h2>Häufige Fragen</h2>
 				<details>
 					<summary>Ab welcher Rente muss man Steuern zahlen?</summary>
-					<p>Steuern fallen an, sobald das zu versteuernde Einkommen über dem Grundfreibetrag liegt (2026: 12.348 € für Alleinstehende, 24.696 € bei Zusammenveranlagung). Wer 2026 in Rente geht, bleibt mit einer Bruttorente bis etwa 1.450 €/Monat ohne weitere Einkünfte steuerfrei — die genaue Grenze hängt vom Eintrittsjahr und den absetzbaren Vorsorgeaufwendungen ab.</p>
+					<p>Steuern fallen an, sobald das zu versteuernde Einkommen über dem Grundfreibetrag liegt: 2026 sind das 12.348 € für Alleinstehende und 24.696 € bei Zusammenveranlagung, 2027 laut Regierungsentwurf 12.564 € bzw. 25.128 €. Wer 2027 in Rente geht, bleibt mit einer Bruttorente bis etwa 1.470 €/Monat ohne weitere Einkünfte steuerfrei (Rentenbeginn 2026: etwa 1.450 €) — die genaue Grenze hängt vom Eintrittsjahr und den absetzbaren Vorsorgeaufwendungen ab.</p>
 				</details>
 				<details>
 					<summary>Muss ich als Rentner eine Steuererklärung abgeben?</summary>
@@ -176,7 +191,7 @@ import Header from '../components/Header.astro';
 				</details>
 				<details>
 					<summary>Was ist mit Kranken- und Pflegeversicherung?</summary>
-					<p>KV- und PV-Beiträge werden direkt von der Bruttorente abgezogen (2026 rund 12,4 %, kinderlos rund 13 %), sind aber als Vorsorgeaufwendungen absetzbar — dieser Rechner berücksichtigt das pauschal. Die Beiträge selbst sind keine Steuer: Netto von der Rente bleibt Bruttorente minus KV/PV minus Einkommensteuer.</p>
+					<p>KV- und PV-Beiträge werden direkt von der Bruttorente abgezogen (2026 und 2027 rund 12,4 %, kinderlos rund 13 %), sind aber als Vorsorgeaufwendungen absetzbar — dieser Rechner berücksichtigt das pauschal. Die Beiträge selbst sind keine Steuer: Netto von der Rente bleibt Bruttorente minus KV/PV minus Einkommensteuer.</p>
 				</details>
 
 				<p class="weitere-rechner">Weitere Rechner: <a href="/rentenluecke-rechner/">Rentenlücken-Rechner</a> · <a href="/sparplan-rechner/">Sparplan-Rechner</a></p>
@@ -232,22 +247,43 @@ import Header from '../components/Header.astro';
 		return Math.floor(0.45 * x - 19470.38);
 	}
 
+	// Einkommensteuer-Grundtarif 2027 laut Regierungsentwurf Einkommensteuerreformgesetz 2027 (§ 32a Abs. 1 EStG ab VZ 2027)
+	function est2027(zvE: number): number {
+		const x = Math.floor(zvE);
+		if (x <= 12564) return 0;
+		if (x <= 17799) {
+			const y = (x - 12564) / 10000;
+			return Math.floor((952.24 * y + 1400) * y);
+		}
+		if (x <= 70600) {
+			const z = (x - 17799) / 10000;
+			return Math.floor((170.74 * z + 2397) * z + 993.86);
+		}
+		if (x <= 249999) return Math.floor(0.42 * x - 11241.73);
+		if (x <= 279999) return Math.floor(0.45 * x - 18741.7);
+		return Math.floor(0.47 * x - 24341.68);
+	}
+
 	calcBtn.addEventListener('click', () => {
 		const eintritt = Number(eintrittRange.value);
 		const renteMonat = Number(renteRange.value);
 		const weitere = Number(weitereRange.value);
 		const splitting = splittingCheck.checked;
+		const steuerjahr = (document.querySelector('input[name="steuerjahr"]:checked') as HTMLInputElement | null)?.value ?? '2027';
+		const est = steuerjahr === '2026' ? est2026 : est2027;
 
 		const jahresrente = renteMonat * 12;
 		const anteil = besteuerungsanteil(eintritt);
 		const freibetrag = Math.round(jahresrente * (1 - anteil / 100));
 		const steuerpflichtigeRente = jahresrente - freibetrag;
 
-		// Pauschalen + Vorsorgeaufwendungen (KVdR 2026: 7,3 % + halber Ø-Zusatzbeitrag 1,45 % = 8,75 %, PV 3,6 %)
+		// Pauschalen + Vorsorgeaufwendungen (KVdR 2026/2027: 7,3 % + halber Ø-Zusatzbeitrag 1,45 % = 8,75 %, PV 3,6 %)
+		// Bei Zusammenveranlagung zählen Werbungskosten- (102 €) und Sonderausgaben-Pauschbetrag (36 €) je Partner.
 		const vorsorge = Math.round(jahresrente * 0.1235);
-		const zvE = Math.max(0, steuerpflichtigeRente + weitere - 102 - 36 - vorsorge);
+		const pauschalen = splitting ? 2 * (102 + 36) : 102 + 36;
+		const zvE = Math.max(0, steuerpflichtigeRente + weitere - pauschalen - vorsorge);
 
-		const steuer = splitting ? 2 * est2026(zvE / 2) : est2026(zvE);
+		const steuer = splitting ? 2 * est(zvE / 2) : est(zvE);
 		const quote = jahresrente > 0 ? (steuer / jahresrente) * 100 : 0;
 
 		document.getElementById('res-anteil')!.textContent = anteil.toLocaleString('de-DE') + ' %';
@@ -344,6 +380,17 @@ import Header from '../components/Header.astro';
 		cursor: pointer;
 	}
 
+	.field-title {
+		font-weight: 600;
+		margin: 0 0 0.3em;
+	}
+
+	.radio-row {
+		display: flex;
+		gap: 1.5em;
+	}
+
+	.checkbox-label input[type="radio"],
 	.checkbox-label input[type="checkbox"] {
 		accent-color: var(--accent);
 		width: 1.1em;

@@ -1,22 +1,22 @@
 ---
-title: 'Rente versteuern: Steuertabelle für Rentner 2026 — wie viel Steuern zahlst du?'
-description: 'Wie viel Steuern zahlst du auf die Rente? Steuertabelle für Rentner 2026 nach Rentenhöhe, steuerpflichtiger Anteil, KV/PV-Abzüge und Berechnung der Nettorente.'
+title: 'Rente versteuern: Steuertabelle für Rentner 2027 und 2026 — wie viel Steuern zahlst du?'
+description: 'Wie viel Steuern zahlst du auf die Rente? Steuertabelle für Rentner 2027 und 2026 nach Rentenhöhe, steuerpflichtiger Anteil, KV/PV-Abzüge und Nettorente.'
 pubDate: '2026-04-20'
-updatedDate: '2026-11-08'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Altersvorsorge'
-tldr: 'Seit dem Alterseinkünftegesetz 2005 wird die gesetzliche Rente nachgelagert besteuert (§ 22 Nr. 1 Buchst. a EStG). Der steuerpflichtige Anteil hängt vom Renteneintrittsjahr ab und wurde durch das Wachstumschancengesetz (2024) verlangsamt: 2024 = 83 %, 2025 = 83,5 %, 2026 = 84 %, 2030 = 86 %, 2040 = 91 %, ab 2058 = 100 %. Der nicht-versteuerte Anteil wird beim Renteneintritt einmalig als fester Euro-Betrag fixiert und bleibt lebenslang steuerfrei (Renten-Freibetrag § 22 Nr. 1 Satz 3 EStG). Grundfreibetrag 2026: 12.348 € Single (24.696 € bei Zusammenveranlagung). Eine reine gesetzliche Rente bis rund 1.450 €/Monat bleibt 2026 steuerfrei (Renteneintritt 2026, alleinstehend). Zusätzliche Abzüge: KV/PV-Beiträge ca. 12,4 % der Bruttorente (KV 8,75 % inkl. halbem Zusatzbeitrag, PV 3,6 %). Kirchensteuer 8 % oder 9 % der Einkommensteuer (Bayern/Baden-Württemberg 8 %, Rest 9 %). Die reale Nettorente liegt bei ca. 79–88 % der Bruttorente.'
+tldr: 'Seit 2005 wird die gesetzliche Rente nachgelagert besteuert (§ 22 Nr. 1 Buchst. a EStG). Steuerpflichtig ist ein Anteil, der vom Jahr des Rentenbeginns abhängt: 2026 sind es 84 %, 2027 84,5 %, ab 2058 100 %. Der Rest bleibt als fester Euro-Betrag lebenslang steuerfrei. Eine reine gesetzliche Rente bleibt 2027 bis rund 1.470 € brutto im Monat steuerfrei (2026: rund 1.450 €), bei Ehepaaren bis rund 2.935 €. Grundlage ist der Grundfreibetrag 2027 von 12.564 € laut Regierungsentwurf (2026: 12.348 €). Von der Bruttorente gehen außerdem rund 12,4 % für Kranken- und Pflegeversicherung ab, die Nettorente liegt bei etwa 79–88 % der Bruttorente.'
 faq:
   - question: 'Wie wird der Renten-Freibetrag berechnet?'
     answer: 'Im Jahr des erstmaligen Vollrentenbezugs wird der nicht-steuerpflichtige Anteil einmalig festgesetzt und gilt lebenslang als fester Euro-Betrag (§ 22 Nr. 1 Satz 3 EStG). Beispiel: Renteneintritt 2026 mit Bruttorente 1.500 €/Monat = 18.000 €/Jahr. Steuerpflichtiger Anteil 84 % = 15.120 €. Steuerfreier Anteil 16 % = 2.880 €/Jahr. Dieser Betrag (2.880 €) bleibt für die gesamte Rentenphase steuerfrei — auch wenn die Rente durch jährliche Anpassungen (durchschnittlich +2,4 % p.a.) auf 22.000 €/Jahr steigt, bleiben die ersten 2.880 € steuerfrei. Wichtig: Der Freibetrag wird im Jahr nach dem Renteneintritt aus dem ersten vollen Rentenjahr berechnet — bei unterjährigem Renteneintritt deshalb das Folgejahr maßgeblich. Ehepaare: jeder Partner hat eigenen Freibetrag basierend auf eigenem Rentenbeginn-Jahr. Bei späterer Mütterrente (zusätzliche Punkte aus Kindererziehung) wird der Freibetrag NICHT neu berechnet — diese Erhöhung ist voll steuerpflichtig.'
   - question: 'Wann muss ein Rentner Einkommensteuer zahlen?'
-    answer: 'Steuern fallen an, sobald das zu versteuernde Einkommen den Grundfreibetrag übersteigt (2026: 12.348 € Single, 24.696 € bei Zusammenveranlagung). Beispiel Renteneintritt 2026 mit Bruttorente 1.500 €/Monat: 18.000 € × 84 % = 15.120 € steuerpflichtige Rente. Abzüge: Werbungskostenpauschale 102 € (§ 9a EStG), Sonderausgaben-Pauschbetrag 36 €, KV/PV-Beiträge ca. 2.223 €. Zu versteuerndes Einkommen ≈ 12.759 €, also 411 € über dem Grundfreibetrag. Das ergibt rund 59 € Einkommensteuer im Jahr, Solidaritätszuschlag fällt nicht an. Achtung: Wer mehrere Einkünfte hat (gesetzliche Rente, bAV, private Rente, Miete, Kapitalerträge), liegt schnell darüber. Faustregel 2026: Eine reine gesetzliche Rente bis rund 1.450 €/Monat bleibt steuerfrei, darüber steigt die Steuer langsam an. Exakt rechnet der BMF-Steuerrechner unter bmf-steuerrechner.de.'
+    answer: 'Steuern fallen an, sobald das zu versteuernde Einkommen den Grundfreibetrag übersteigt: 2026 sind das 12.348 € (24.696 € bei Zusammenveranlagung), 2027 laut Regierungsentwurf 12.564 € (25.128 €). Beispiel Renteneintritt 2027 mit Bruttorente 1.500 €/Monat: 18.000 € × 84,5 % = 15.210 € steuerpflichtige Rente. Abzüge: Werbungskostenpauschale 102 € (§ 9a EStG), Sonderausgaben-Pauschbetrag 36 €, KV/PV-Beiträge ca. 2.223 €. Zu versteuerndes Einkommen ≈ 12.849 €, also 285 € über dem Grundfreibetrag. Das ergibt rund 40 € Einkommensteuer im Jahr (2026 mit Rentenbeginn 2026: rund 59 €). Achtung: Wer mehrere Einkünfte hat (gesetzliche Rente, bAV, private Rente, Miete, Kapitalerträge), liegt schnell darüber. Faustregel: Eine reine gesetzliche Rente bleibt 2027 bis rund 1.470 €/Monat steuerfrei, 2026 bis rund 1.450 €. Exakt rechnet der BMF-Steuerrechner unter bmf-steuerrechner.de.'
   - question: 'Wie werden private Renten und bAV besteuert?'
-    answer: 'Vier Besteuerungs-Regime für Renten je nach Produkttyp: 1) Gesetzliche Rente und Rürup-Rente: nachgelagert mit Renteneintrittsjahr-abhängigem steuerpflichtigem Anteil (Rentenbeginn 2026: 84 %). 2) Klassische private Rentenversicherung: Ertragsanteilsbesteuerung (§ 22 Nr. 1 Satz 3 Buchst. a EStG). Ertragsanteil hängt vom Rentenbeginn-Alter ab — bei 67 Jahren = 17 % der Rente steuerpflichtig, mit 60 Jahren = 22 %, mit 65 = 18 %. Bei lebenslanger Rente von 500 € → 85 € steuerpflichtig × Steuersatz. Sehr günstig im Vergleich zu nachgelagerter Besteuerung. 3) Riester-Rente: nachgelagert wie GRV mit 100 % steuerpflichtig (anders als andere private Renten — Folge der vollständigen Förderung in der Ansparphase durch Zulagen/Sonderausgaben-Abzug). 4) Betriebliche Altersvorsorge (bAV) im Auszahlungsmodell: 100 % der Rente steuerpflichtig (§ 22 Nr. 5 EStG, Versorgungs-Freibetrag § 19 Abs. 2 EStG bei Direktzusage/Unterstützungskasse), zusätzlich KV/PV-pflichtig auf die volle Rentenhöhe. Doppelter Nachteil bei bAV: voll steuerpflichtig + voll KV/PV-pflichtig — Auszahlungsphase oft schlechter als angenommen. Berechnung lohnt nur bei Arbeitgeberzuschuss ≥30 % oder hohem Steuersatz im Erwerbsleben.'
+    answer: 'Vier Besteuerungs-Regime für Renten je nach Produkttyp: 1) Gesetzliche Rente und Rürup-Rente: nachgelagert mit Renteneintrittsjahr-abhängigem steuerpflichtigem Anteil (Rentenbeginn 2026: 84 %). 2) Klassische private Rentenversicherung: Ertragsanteilsbesteuerung (§ 22 Nr. 1 Satz 3 Buchst. a EStG). Ertragsanteil hängt vom Rentenbeginn-Alter ab — bei 67 Jahren = 17 % der Rente steuerpflichtig, mit 60 Jahren = 22 %, mit 65 = 18 %. Bei lebenslanger Rente von 500 € → 85 € steuerpflichtig × Steuersatz. Sehr günstig im Vergleich zu nachgelagerter Besteuerung. 3) Riester-Rente: nachgelagert wie GRV mit 100 % steuerpflichtig (anders als andere private Renten — Folge der vollständigen Förderung in der Ansparphase durch Zulagen/Sonderausgaben-Abzug). 4) Betriebliche Altersvorsorge (bAV) im Auszahlungsmodell: 100 % der Rente steuerpflichtig (§ 22 Nr. 5 EStG, Versorgungs-Freibetrag § 19 Abs. 2 EStG bei Direktzusage/Unterstützungskasse), zusätzlich KV/PV-pflichtig oberhalb des Freibetrags. Das gehört in die Planung — dem stehen aber die Steuer- und Sozialabgabenersparnis in der Ansparphase und der Arbeitgeberzuschuss gegenüber. Ob sich die bAV in deinem Fall rechnet, hängt von Zuschuss, Steuersatz heute und im Alter ab und sollte individuell durchgerechnet werden.'
   - question: 'Was sind die KV- und PV-Beiträge auf Rente?'
-    answer: 'Krankenversicherung der Rentner (KVdR): allgemeiner Beitragssatz 14,6 % plus kassenindividueller Zusatzbeitrag (2026 im Durchschnitt 2,9 %). Bei der gesetzlichen Rente trägt die Rentenversicherung die Hälfte (§ 249a SGB V), du zahlst 7,3 % + 1,45 % = rund 8,75 %. Auf Versorgungsbezüge wie Betriebsrente oder Direktversicherung zahlst du den vollen Satz von rund 17,5 %, in der KV abzüglich eines Freibetrags von 197,75 €/Monat (2026). Pflegeversicherung: 3,6 %, Kinderlose 4,2 %, trägst du allein. Beispiel: gesetzliche Rente 1.500 € plus Betriebsrente 300 €. KV: 1.500 × 8,75 % = 131,25 € plus (300 − 197,75) × 17,5 % = 17,89 €. PV: 1.800 × 3,6 % = 64,80 €, denn in der PV gilt für Versorgungsbezüge nur eine Freigrenze, die hier überschritten ist. Zusammen rund 214 € im Monat. Privat versicherte Rentner zahlen ihre PKV-Beiträge selbst und bekommen auf Antrag einen Zuschuss der Rentenversicherung (§ 106 SGB VI).'
+    answer: 'Krankenversicherung der Rentner (KVdR): allgemeiner Beitragssatz 14,6 % plus kassenindividueller Zusatzbeitrag (2026 und 2027 im Durchschnitt 2,9 %). Bei der gesetzlichen Rente trägt die Rentenversicherung die Hälfte (§ 249a SGB V), du zahlst 7,3 % + 1,45 % = rund 8,75 %. Auf Versorgungsbezüge wie Betriebsrente oder Direktversicherung zahlst du den vollen Satz von rund 17,5 %, in der KV abzüglich eines Freibetrags von 197,75 €/Monat (2026) bzw. 206,50 € (2027). Pflegeversicherung: 3,6 %, Kinderlose 4,2 % (ab 2027 laut Kabinettsentwurf 4,5 %), trägst du allein. Beispiel: gesetzliche Rente 1.500 € plus Betriebsrente 300 €. KV: 1.500 × 8,75 % = 131,25 € plus (300 − 197,75) × 17,5 % = 17,89 €. PV: 1.800 × 3,6 % = 64,80 €, denn in der PV gilt für Versorgungsbezüge nur eine Freigrenze, die hier überschritten ist. Zusammen rund 214 € im Monat. Privat versicherte Rentner zahlen ihre PKV-Beiträge selbst und bekommen auf Antrag einen Zuschuss der Rentenversicherung (§ 106 SGB VI).'
   - question: 'Wann lohnt sich eine Steuererklärung als Rentner?'
-    answer: 'Auch wenn keine Pflicht besteht: Antragsveranlagung lohnt oft. Sechs Konstellationen, in denen sich eine freiwillige Steuererklärung typischerweise lohnt: 1) Hohe Krankheitskosten/außergewöhnliche Belastungen (§ 33 EStG): Krankenhausaufenthalte, Reha, Pflegeheimkosten ab 2.000–3.000 €/Jahr abzugsfähig, sobald sie die zumutbare Belastung übersteigen (1–7 % vom Einkommen je nach Familienstand). 2) Spenden (§ 10b EStG): bis 20 % des Gesamteinkommens absetzbar. 3) Handwerkerleistungen (§ 35a EStG): 20 % der Lohnkosten, max. 1.200 €/Jahr direkt von der Steuerschuld abzugsfähig. 4) Haushaltsnahe Dienstleistungen: 20 % der Kosten bis max. 4.000 €/Jahr direkt von der Steuer. 5) Spendenbescheinigungen für Tiergehilfen, Kirchen, Stiftungen. 6) Zu Unrecht einbehaltene Kapitalertragsteuer auf ETF/Aktien-Erträge: bei niedrigem Gesamteinkommen kann die Abgeltungssteuer (26,375 %) höher sein als der persönliche Steuersatz — Erstattung über Günstigerprüfung-Antrag möglich. Frist Antragsveranlagung: 4 Jahre rückwirkend (Steuererklärung 2022 noch bis 31.12.2026 möglich). Spezial-Steuer-Tipp für Rentner: Die "Renten-Freibetragsregelung" wird bei Verheiratet zusammen veranlagt, was oft günstiger ist als Einzelveranlagung.'
+    answer: 'Auch wenn keine Pflicht besteht: Antragsveranlagung lohnt oft. Sechs Konstellationen, in denen sich eine freiwillige Steuererklärung typischerweise lohnt: 1) Hohe Krankheitskosten/außergewöhnliche Belastungen (§ 33 EStG): Krankenhausaufenthalte, Reha, Pflegeheimkosten ab 2.000–3.000 €/Jahr abzugsfähig, sobald sie die zumutbare Belastung übersteigen (1–7 % vom Einkommen je nach Familienstand). 2) Spenden (§ 10b EStG): bis 20 % des Gesamteinkommens absetzbar. 3) Handwerkerleistungen (§ 35a EStG): 20 % der Lohnkosten, max. 1.200 €/Jahr direkt von der Steuerschuld abzugsfähig. 4) Haushaltsnahe Dienstleistungen: 20 % der Kosten bis max. 4.000 €/Jahr direkt von der Steuer. 5) Spendenbescheinigungen für Tiergehilfen, Kirchen, Stiftungen. 6) Zu Unrecht einbehaltene Kapitalertragsteuer auf ETF/Aktien-Erträge: bei niedrigem Gesamteinkommen kann die Abgeltungssteuer (26,375 %) höher sein als der persönliche Steuersatz — Erstattung über Günstigerprüfung-Antrag möglich. Frist Antragsveranlagung: 4 Jahre rückwirkend (Steuererklärung 2022 noch bis 31.12.2026, Steuererklärung 2023 bis 31.12.2027 möglich). Spezial-Steuer-Tipp für Rentner: Die "Renten-Freibetragsregelung" wird bei Verheiratet zusammen veranlagt, was oft günstiger ist als Einzelveranlagung.'
 sources:
   - title: '§ 22 Nr. 1 EStG — Sonstige Einkünfte (Renten) (gesetze-im-internet.de)'
     url: 'https://www.gesetze-im-internet.de/estg/__22.html'
@@ -24,6 +24,14 @@ sources:
     url: 'https://www.bundesfinanzministerium.de/Web/DE/Themen/Steuern/Steuerarten/Einkommensteuer/Rente_und_Pensionen/rente_und_pensionen.html'
   - title: 'Deutsche Rentenversicherung — Steuern und Abgaben auf die Rente'
     url: 'https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Steuern-und-Beitraege-fuer-Rentner/steuern-und-beitraege-fuer-rentner_node.html'
+  - title: 'Entwurf eines Einkommensteuerreformgesetzes 2027 (Regierungsentwurf, § 32a EStG ab VZ 2027)'
+    publisher: 'Bundesministerium der Finanzen'
+    year: 2026
+    url: 'https://www.bundesfinanzministerium.de/Content/DE/Gesetzestexte/Gesetze_Gesetzesvorhaben/Abteilungen/Abteilung_IV/21_Legislaturperiode/2026-08-18-EStReformG-2027/2-Regierungsentwurf.pdf?__blob=publicationFile&v=4'
+  - title: 'Zusatzbeitragssatz bleibt auch 2027 stabil'
+    publisher: 'Bundesministerium für Gesundheit'
+    year: 2026
+    url: 'https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt'
 ---
 
 Viele Menschen gehen davon aus, dass die Rente steuerfrei ist. Das war früher teilweise richtig — heute nicht mehr. Seit 2005 wird die gesetzliche Rente schrittweise vollständig besteuert. Wer das in der Altersvorsorge-Planung ignoriert, unterschätzt die tatsächliche Steuerlast im Alter.
@@ -32,9 +40,58 @@ Die wichtigste Frage zuerst: Wie viel bleibt von welcher Bruttorente netto übri
 
 > 🧮 **Direkt ausrechnen statt ablesen:** Der [kostenlose Steuerrechner für Rentner](/rentensteuer-rechner/) berechnet Besteuerungsanteil, Rentenfreibetrag und deine Einkommensteuer in 60 Sekunden.
 
+## Steuertabelle für Rentner 2027: Wie viel Steuern auf die Rente?
+
+Die folgende Tabelle zeigt für verschiedene Rentenhöhen, wie viel Einkommensteuer 2027 anfällt und was nach Steuern und Sozialabgaben netto bleibt. Gerechnet ist mit Renteneintritt 2027 (steuerpflichtiger Anteil 84,5 %) und dem Einkommensteuertarif 2027.
+
+> **Stand 2. Dezember 2026:** Der Tarif 2027 stammt aus dem Regierungsentwurf des Einkommensteuerreformgesetzes 2027 (Grundfreibetrag 12.564 €). Bundestag und Bundesrat müssen noch zustimmen, die letzte Bundesratssitzung des Jahres ist am 18. Dezember. Politisch umstritten ist vor allem die Reichensteuer — die unteren Tarifzonen, auf die es bei Renten ankommt, betrifft das nicht. Nach der Verkündung wird die Tabelle noch einmal geprüft.
+
+| Bruttorente (mtl.) | Steuerpflichtig (Jahr) | Einkommensteuer (Jahr) | KV + PV (mtl.) | ≈ Nettorente (mtl.) |
+|---|---|---|---|---|
+| 1.000 € | 10.140 € | 0 € | ~124 € | ~876 € |
+| 1.200 € | 12.168 € | 0 € | ~148 € | ~1.052 € |
+| 1.400 € | 14.196 € | 0 € | ~173 € | ~1.227 € |
+| 1.500 € | 15.210 € | ~40 € | ~185 € | ~1.311 € |
+| 1.600 € | 16.224 € | ~173 € | ~198 € | ~1.388 € |
+| 1.800 € | 18.252 € | ~482 € | ~222 € | ~1.538 € |
+| 2.000 € | 20.280 € | ~848 € | ~247 € | ~1.682 € |
+| 2.500 € | 25.350 € | ~1.906 € | ~309 € | ~2.032 € |
+| 3.000 € | 30.420 € | ~3.030 € | ~370 € | ~2.377 € |
+
+**Annahmen:** Renteneintritt 2027, Einkommensteuertarif 2027 laut Regierungsentwurf (Grundfreibetrag 12.564 €), alleinstehend, gesetzlich krankenversichert (KVdR) mit dem durchschnittlichen Zusatzbeitrag 2027 von 2,9 %, Pflegeversicherung 3,6 % (mit Kindern), keine Kirchensteuer, keine weiteren Einkünfte. Alle Werte gerundet, gerechnet nach derselben Methode wie die Tabelle 2026 weiter unten.
+
+Bis etwa **1.470 € Bruttorente** zahlt ein alleinstehender Rentner 2027 keine Einkommensteuer, Kinderlose bis rund 1.480 €. Das ist etwas mehr als 2026 (rund 1.450 €). Bei höheren Renten gleicht sich der Effekt fast aus: Der Grundfreibetrag steigt zwar um 216 €, wer 2027 in Rente geht, versteuert aber auch 84,5 % statt 84 % seiner Rente.
+
+## Steuertabelle für Rentnerehepaare 2027 (Zusammenveranlagung)
+
+Mit dem Splittingtarif verdoppelt sich der Grundfreibetrag 2027 auf **25.128 Euro**. Auch hier zählt nur die gemeinsame Rentensumme, nicht ihre Aufteilung zwischen den Partnern.
+
+| Gemeinsame Bruttorente (mtl.) | Steuerpflichtig (Jahr) | Einkommensteuer (Jahr) | KV + PV (mtl.) | ≈ Nettorente (mtl.) |
+|---|---|---|---|---|
+| 2.000 € | 20.280 € | 0 € | ~247 € | ~1.753 € |
+| 2.400 € | 24.336 € | 0 € | ~296 € | ~2.104 € |
+| 2.800 € | 28.392 € | 0 € | ~346 € | ~2.454 € |
+| 3.200 € | 32.448 € | ~346 € | ~395 € | ~2.776 € |
+| 3.600 € | 36.504 € | ~964 € | ~445 € | ~3.075 € |
+| 4.000 € | 40.560 € | ~1.696 € | ~494 € | ~3.365 € |
+| 5.000 € | 50.700 € | ~3.812 € | ~618 € | ~4.065 € |
+
+**Annahmen:** beide Partner Renteneintritt 2027 (steuerpflichtiger Anteil je 84,5 %), Zusammenveranlagung mit Tarif 2027 laut Regierungsentwurf, KVdR mit Zusatzbeitrag 2,9 %, Pflegeversicherung 3,6 %, keine Kirchensteuer, keine weiteren Einkünfte. Werte gerundet.
+
+Ein Rentnerehepaar bleibt 2027 bis rund **2.935 Euro gemeinsamer Bruttorente** steuerfrei (2026: rund 2.900 Euro).
+
+### Was sich 2027 für Rentner ändert
+
+- **Grundfreibetrag:** steigt laut Regierungsentwurf um 216 € auf 12.564 € (Ehepaare 25.128 €). Davon profitieren auch alle, die schon länger in Rente sind.
+- **Besteuerungsanteil:** Wer 2027 in Rente geht, versteuert 84,5 % der Rente, 0,5 Prozentpunkte mehr als der Jahrgang 2026.
+- **Krankenversicherung:** Der durchschnittliche Zusatzbeitrag bleibt bei 2,9 %, du zahlst also weiter rund 8,75 % auf die gesetzliche Rente. Der KV-Freibetrag auf Betriebsrenten steigt auf 206,50 € im Monat.
+- **Pflegeversicherung:** Der allgemeine Satz bleibt bei 3,6 %. Für Kinderlose soll der Zuschlag laut Kabinettsentwurf von 0,6 auf 0,9 Prozentpunkte steigen, sie zahlen dann 4,5 %.
+- **Rentenerhöhung:** Die Anpassung im Juli 2027 ist wie jede Rentenerhöhung voll steuerpflichtig, weil der Rentenfreibetrag in Euro festgeschrieben ist.
+- **Weiterarbeiten:** Wer nach der Regelaltersgrenze angestellt weiterarbeitet, kann seit 2026 über die Aktivrente bis zu 2.000 € Lohn im Monat steuerfrei verdienen. Der Lohn erhöht dann auch nicht den Steuersatz auf die Rente.
+
 ## Steuertabelle für Rentner 2026: Wie viel Steuern auf die Rente?
 
-Die folgende Tabelle zeigt für verschiedene Rentenhöhen, wie viel Einkommensteuer 2026 anfällt und was nach Steuern und Sozialabgaben netto bleibt. Gerechnet ist mit Renteneintritt 2026 (steuerpflichtiger Anteil 84 %) und dem Einkommensteuertarif 2026.
+Für die **Steuererklärung 2026**, die du 2027 abgibst, gilt noch der Tarif 2026. Die Tabelle zeigt, wie viel Einkommensteuer 2026 anfällt und was nach Steuern und Sozialabgaben netto bleibt. Gerechnet ist mit Renteneintritt 2026 (steuerpflichtiger Anteil 84 %) und dem Einkommensteuertarif 2026.
 
 | Bruttorente (mtl.) | Steuerpflichtig (Jahr) | Einkommensteuer (Jahr) | KV + PV (mtl.) | ≈ Nettorente (mtl.) |
 |---|---|---|---|---|
@@ -97,44 +154,45 @@ Wer 2005 in Rente ging, musste nur 50 % seiner Rente versteuern. Seitdem steigt 
 | 2024 | 83 % |
 | 2025 | 83,5 % |
 | 2026 | 84 % |
+| 2027 | 84,5 % |
 | 2030 | 86 % |
 | 2040 | 91 % |
 | 2050 | 96 % |
 | ab 2058 | 100 % |
 
-Wer 2026 in Rente geht, versteuert 84 % der Rente. Der restliche Anteil (16 %) bleibt dauerhaft steuerfrei — und zwar als **fester Euro-Betrag**, der im Jahr nach dem Renteneintritt fixiert wird und lebenslang gilt. Spätere Rentenerhöhungen sind voll steuerpflichtig. Die vollständige [Rentenfreibetrag-Tabelle für alle Jahrgänge von 2005 bis 2058](/blog/rentenfreibetrag-was-bleibt-steuerfrei/) zeigt, wie der Freibetrag berechnet wird und welche Bruttorente komplett steuerfrei bleibt.
+Wer 2026 in Rente geht, versteuert 84 % der Rente, wer 2027 in Rente geht, 84,5 %. Der restliche Anteil (16 % bzw. 15,5 %) bleibt dauerhaft steuerfrei — und zwar als **fester Euro-Betrag**, der im Jahr nach dem Renteneintritt fixiert wird und lebenslang gilt. Spätere Rentenerhöhungen sind voll steuerpflichtig. Die vollständige [Rentenfreibetrag-Tabelle für alle Jahrgänge von 2005 bis 2058](/blog/rentenfreibetrag-was-bleibt-steuerfrei/) zeigt, wie der Freibetrag berechnet wird und welche Bruttorente komplett steuerfrei bleibt.
 
 Maßgeblich ist das Jahr des **Rentenbeginns**, und der hängt auch am Antrag: Die Rente wird nur auf Antrag gezahlt, und wer die Drei-Monats-Frist aus § 99 SGB VI verpasst, bekommt sie erst später. Wie du den [Rentenantrag](/blog/rentenantrag-stellen-ablauf-fristen/) richtig terminierst, steht im eigenen Leitfaden.
 
 ## Ab welcher Rente musst du Steuern zahlen?
 
-Steuern fallen erst an, wenn dein **zu versteuerndes Einkommen** den Grundfreibetrag übersteigt — 2026 sind das **12.348 €** (Alleinstehende) bzw. 24.696 € (Verheiratete, Zusammenveranlagung).
+Steuern fallen erst an, wenn dein **zu versteuerndes Einkommen** den Grundfreibetrag übersteigt — 2027 sind das laut Regierungsentwurf **12.564 €** (Alleinstehende) bzw. 25.128 € (Verheiratete, Zusammenveranlagung), 2026 waren es 12.348 € bzw. 24.696 €.
 
-Entscheidend ist: Nicht die Bruttorente zählt, sondern nur der steuerpflichtige Anteil — und davon gehen noch Pauschalen und deine KV/PV-Beiträge ab. Faustregel: Reine GRV-Bezieher bis **rund 1.450 € Bruttorente im Monat** bleiben 2026 steuerfrei, ab etwa 1.500 € entsteht eine zunächst kleine Steuerlast.
+Entscheidend ist: Nicht die Bruttorente zählt, sondern nur der steuerpflichtige Anteil — und davon gehen noch Pauschalen und deine KV/PV-Beiträge ab. Faustregel: Reine GRV-Bezieher bis **rund 1.470 € Bruttorente im Monat** bleiben 2027 steuerfrei (2026: rund 1.450 €), ab etwa 1.500 € entsteht eine zunächst kleine Steuerlast.
 
 Der Haken: Sobald **weitere Einkünfte** dazukommen — Betriebsrente, private Rente, Mieteinnahmen oder Kapitalerträge — rutschst du schnell über den Grundfreibetrag, und dann wird auch die gesetzliche Rente anteilig steuerwirksam.
 
 ## Rente versteuern: So rechnest du dein zu versteuerndes Einkommen aus
 
-Am Beispiel einer Bruttorente von 1.600 €/Monat (Renteneintritt 2026, alleinstehend):
+Am Beispiel einer Bruttorente von 1.600 €/Monat (Renteneintritt 2027, alleinstehend):
 
 1. **Jahresbruttorente:** 1.600 € × 12 = 19.200 €
-2. **Steuerpflichtiger Anteil (84 %):** 16.128 €
+2. **Steuerpflichtiger Anteil (84,5 %):** 16.224 €
 3. **− Werbungskostenpauschale** (§ 9a EStG): 102 €
 4. **− Sonderausgaben-Pauschbetrag:** 36 €
 5. **− KV/PV-Beiträge** (als Vorsorgeaufwand absetzbar): ca. 2.371 €
-6. **= zu versteuerndes Einkommen:** ca. 13.619 €
+6. **= zu versteuerndes Einkommen:** ca. 13.715 €
 
-Über dem Grundfreibetrag von 12.348 € liegen davon 1.271 €. Darauf fällt im Eingangssteuersatz (ab 14 %) progressiv Einkommensteuer an, hier rund **190 € im Jahr**. Den exakten Betrag liefert der BMF-Steuerrechner.
+Über dem Grundfreibetrag 2027 von 12.564 € liegen davon 1.151 €. Darauf fällt im Eingangssteuersatz (ab 14 %) progressiv Einkommensteuer an, hier rund **173 € im Jahr** (mit Renteneintritt und Tarif 2026: rund 192 €). Den exakten Betrag liefert der BMF-Steuerrechner.
 
 ## Was von der Bruttorente noch abgeht: KV, PV und Kirchensteuer
 
 Vor der Einkommensteuer zieht die Sozialversicherung ab. Auf die gesetzliche Rente zahlst du:
 
-- **Krankenversicherung (KVdR):** die Hälfte des allgemeinen Beitragssatzes (14,6 % → 7,3 %) plus den halben Zusatzbeitrag deiner Kasse, 2026 im Durchschnitt 1,45 %. Zusammen rund **8,75 %**, die andere Hälfte trägt die Rentenversicherung (§ 249a SGB V)
-- **Pflegeversicherung:** 3,6 % (Kinderlose: 4,2 %), trägst du allein, ohne Zuschuss
+- **Krankenversicherung (KVdR):** die Hälfte des allgemeinen Beitragssatzes (14,6 % → 7,3 %) plus den halben Zusatzbeitrag deiner Kasse, 2026 und 2027 im Durchschnitt 1,45 %. Zusammen rund **8,75 %**, die andere Hälfte trägt die Rentenversicherung (§ 249a SGB V)
+- **Pflegeversicherung:** 3,6 % (Kinderlose: 4,2 %, ab 2027 laut Kabinettsentwurf 4,5 %), trägst du allein, ohne Zuschuss
 
-Zusammen rund **12,4 % der Bruttorente**, kinderlos rund 13 %. Wichtig: Auf eine **bAV-Auszahlung oder andere Versorgungsbezüge** zahlst du KV/PV nicht zur Hälfte, sondern den **vollen Satz** (14,6 % plus voller Zusatzbeitrag plus PV). In der Krankenversicherung bleibt nur ein Freibetrag von 197,75 €/Monat (2026) frei.
+Zusammen rund **12,4 % der Bruttorente**, kinderlos rund 13 %. Wichtig: Auf eine **bAV-Auszahlung oder andere Versorgungsbezüge** zahlst du KV/PV nicht zur Hälfte, sondern den **vollen Satz** (14,6 % plus voller Zusatzbeitrag plus PV). In der Krankenversicherung bleibt nur ein Freibetrag von 197,75 €/Monat (2026) bzw. 206,50 €/Monat (2027) frei.
 
 Dazu kann **Kirchensteuer** kommen: 8 % der Einkommensteuer (Bayern, Baden-Württemberg) bzw. 9 % (übrige Bundesländer) — nur auf die tatsächlich gezahlte Einkommensteuer, nicht auf die Rente selbst.
 
@@ -157,7 +215,7 @@ Wer seine Rentenlücke berechnet, sollte nie mit der Bruttorente rechnen, sonder
 
 ## Fazit
 
-Rente wird besteuert — wie viel, hängt vom Eintrittsjahr, der Rentenhöhe und vor allem von deinen weiteren Einkünften ab. Bis rund 1.450 € reine gesetzliche Rente bleibst du 2026 steuerfrei, darüber wächst die Last progressiv. Wer heute plant, sollte mit der Nettorente rechnen und die Steuerlast realistisch einkalkulieren. Welche Vorsorge-Kombination in deinem Fall steuerlich am günstigsten ist, hängt von Steuersituation, Familienstand und weiteren Einkünften ab — das lässt sich nur individuell sauber durchrechnen.
+Rente wird besteuert — wie viel, hängt vom Eintrittsjahr, der Rentenhöhe und vor allem von deinen weiteren Einkünften ab. Bis rund 1.470 € reine gesetzliche Rente bleibst du 2027 steuerfrei (2026: rund 1.450 €), darüber wächst die Last progressiv. Wer heute plant, sollte mit der Nettorente rechnen und die Steuerlast realistisch einkalkulieren. Welche Vorsorge-Kombination in deinem Fall steuerlich am günstigsten ist, hängt von Steuersituation, Familienstand und weiteren Einkünften ab — das lässt sich nur individuell sauber durchrechnen.
 
 ---
 
