@@ -2,6 +2,7 @@
 title: 'Krankengeld und Krankentagegeld: Die Lücke bei langer Krankheit'
 description: 'Was passiert finanziell, wenn du länger krank bist? Krankengeld vs. Krankentagegeld erklärt — und wann eine Absicherung sinnvoll ist.'
 pubDate: '2026-04-08'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Einkommenssicherung'
 tldr: 'Dreiphasen-Absicherung bei Krankheit in Deutschland: 1) Lohnfortzahlung durch Arbeitgeber § 3 EFZG (Entgeltfortzahlungsgesetz) 6 Wochen bei jeder neuen Erkrankung, 100 % Bruttoentgelt. 2) Gesetzliches Krankengeld § 44 SGB V ab Tag 43, 70 % Brutto / max. 90 % Netto, gedeckelt bei Beitragsbemessungsgrenze 4.462,50 €/Monat GKV 2026. Dauer max. 78 Wochen in 3 Jahren pro Erkrankung § 48 SGB V. 3) Nach Aussteuerung: Erwerbsminderungsrente § 43 SGB VI (durchschnittlich 1.025 €/Monat 2024, Wartezeit 5 Jahre erforderlich) oder ALG-I (60/67 % Netto) oder Bürgergeld. Krankengeld-Netto-Gap: 2.500 € Nettogehalt → nur 1.700-1.900 € Krankengeld netto = 25-30 % Einkommensverlust. Privates Krankentagegeld § 192 Abs. 5 VVG schließt Lücke: frei wählbarer Tagessatz (bis 90 % Nettoeinkommen nach Überversicherungsverbot § 74 VVG) + frei wählbarer Karenztag. Abgrenzung BU § 172 VVG: BU bei dauerhafter Unfähigkeit (>6 Monate voraussichtlich). Krankentagegeld bei vorübergehender AU. Beide komplementär, nicht Ersatz.'
@@ -54,10 +55,11 @@ Das Krankengeld wird für **maximal 78 Wochen** innerhalb von 3 Jahren für dies
 
 ## Phase 3: Was danach kommt
 
-Nach 78 Wochen Krankengeld endet der Anspruch. Wer dann immer noch nicht arbeiten kann, muss:
+Nach 78 Wochen Krankengeld endet der Anspruch, man spricht von der [Aussteuerung](/blog/aussteuerung-krankengeld-was-dann/). Wer dann immer noch nicht arbeiten kann, hat drei Wege:
 
+- Arbeitslosengeld über die Nahtlosigkeitsregelung (§ 145 SGB III), auch wenn das Arbeitsverhältnis formal weiterläuft — [so funktioniert die Nahtlosigkeitsregelung](/blog/nahtlosigkeitsregelung-arbeitslosengeld-krankheit/)
 - Einen Antrag auf Erwerbsminderungsrente stellen (sofern die Wartezeiten erfüllt sind — mehr dazu im [Artikel zur Erwerbsminderungsrente](/blog/erwerbsminderungsrente-was-zahlt-der-staat/))
-- Oder Bürgergeld (ehemals Hartz IV) beantragen
+- Wenn kein Anspruch auf Arbeitslosengeld besteht: Grundsicherungsgeld beantragen, das im Juli 2026 das Bürgergeld abgelöst hat
 
 Weder das eine noch das andere sichert auch nur annähernd das bisherige Einkommensniveau.
 

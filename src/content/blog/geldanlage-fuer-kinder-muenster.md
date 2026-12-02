@@ -2,7 +2,7 @@
 title: 'Geldanlage für Kinder: Was Eltern in Münster früh richtig machen können'
 description: 'Wie legt man Geld für Kinder an — Depot, Sparbuch, Bausparvertrag? Was sinnvoll ist, was Steuern spart und was man vermeiden sollte.'
 pubDate: '2026-05-22'
-updatedDate: '2026-10-28'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Vermögensaufbau'
 tldr: 'Junior-ETF-Depot auf Namen des Kindes optimal für Vermögensaufbau über 18 Jahre. Steuervorteile: Kind hat eigenen Sparerpauschbetrag 1.000 €/Jahr seit 2023 (§ 20 Abs. 9 EStG), eigenen Grundfreibetrag 12.348 € (2026, § 32a EStG), Mit NV-Bescheinigung faktische Steuerfreiheit für Kinder-Erträge bis rund 13.300 €/Jahr. Schenkungsteuerfreibetrag für Kinder pro Elternteil 400.000 € alle 10 Jahre (§ 16 ErbStG). Kindesvermögen gehört dem Kind — bei Volljährigkeit Verfügungsgewalt. Familienversicherung in der GKV nur bis 565 €/Monat Gesamteinkommen (2026, § 10 Abs. 1 Satz 1 Nr. 5 SGB V) — Kapitalerträge oberhalb des Sparerpauschbetrags zählen mit, Erträge im Depot können die Familienversicherung also gefährden. Typisches Setup: Junior-Depot auf den Namen des Kindes, monatlicher Sparplan auf einen breit gestreuten Welt-ETF, 50–100 €/Monat über 18 Jahre — welche Lösung zur Familie passt, ist individuell zu klären.'
@@ -48,7 +48,7 @@ Das effektivste Instrument für langfristige Geldanlage. Vorteile:
 Noch weiter reicht die [NV-Bescheinigung](/blog/nv-bescheinigung-beantragen/): Bleibt das gesamte Einkommen des Kindes unter dem Grundfreibetrag (2026: 12.348 Euro), setzt die Bank den Steuerabzug ganz aus — auch über den Sparerpauschbetrag hinaus. Bei höheren Erträgen solltest du aber die Familienversicherung im Blick behalten: Deren Einkommensgrenze liegt 2026 bei 565 Euro im Monat — deutlich niedriger.
 
 ### Depot auf Elternnamen
-Eltern behalten Kontrolle, Kind profitiert beim Übertrag. Nachteil: Kein separater Pauschbetrag des Kindes.
+Eltern behalten Kontrolle, Kind profitiert beim Übertrag. Nachteil: Kein separater Pauschbetrag des Kindes. [Wie der spätere Übertrag aufs Kind steuerlich sauber läuft, steht im Artikel zum Verschenken von Aktien.](/blog/aktien-verschenken-depotuebertrag-steuern/)
 
 ### Ausbildungsversicherung / Kinderpolice
 Kombination aus Versicherung und Sparplan. Fast immer ungünstiger als ETF — hohe Kosten, niedrige Flexibilität. Selten empfehlenswert.

@@ -2,6 +2,7 @@
 title: '"Reha vor Rente": Was der Grundsatz für deinen EM-Rentenantrag bedeutet'
 description: 'Warum die Rentenversicherung vor der Erwerbsminderungsrente oft erst eine Reha prüft: Rechtsgrundlage, Höhe des Übergangsgelds und was bei Ablehnung passiert.'
 pubDate: '2026-09-04'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Einkommenssicherung'
 tldr: '"Reha vor Rente" ist ein gesetzlicher Grundsatz (§ 9 SGB VI): Die Deutsche Rentenversicherung muss prüfen, ob Rehabilitationsleistungen eine drohende Erwerbsminderung abwenden können, bevor sie eine Rente zahlt. Ein Antrag auf Erwerbsminderungsrente gilt automatisch auch als Reha-Antrag (§ 116 SGB VI), wenn eine Reha Aussicht auf Erfolg hat. Während der Reha wird Übergangsgeld gezahlt — 68 % des Nettoarbeitsentgelts ohne, 75 % mit Kindern. Ist die Reha erfolglos oder von vornherein aussichtslos, prüft die Rentenversicherung im Anschluss den eigentlichen Rentenantrag.'
@@ -77,7 +78,7 @@ Wer eine EM-Rente beantragt und stattdessen einen Reha-Bescheid erhält, sollte 
 3. **Übergangsgeld sichert das Einkommen** währenddessen ab — meist besser als das gesetzliche Krankengeld
 4. **Wer die Reha verweigert, riskiert Leistungskürzungen** — die Mitwirkungspflicht ist im Sozialrecht klar geregelt
 
-Bleibt die Erwerbsfähigkeit trotz durchgeführter Reha eingeschränkt, geht die Prüfung nahtlos in die eigentliche [Erwerbsminderungsrente](/blog/erwerbsminderungsrente-was-zahlt-der-staat/) über. Wie sich die Zeit bis zur Aussteuerung aus dem Krankengeld sonst finanziell darstellt, zeigt der [Überblick zu Krankengeld und der Lücke danach](/blog/krankentagegeld-krankengeld-luecke/).
+Bleibt die Erwerbsfähigkeit trotz durchgeführter Reha eingeschränkt, geht die Prüfung nahtlos in die eigentliche [Erwerbsminderungsrente](/blog/erwerbsminderungsrente-was-zahlt-der-staat/) über. Wie sich die Zeit bis zur Aussteuerung aus dem Krankengeld sonst finanziell darstellt, zeigt der [Überblick zu Krankengeld und der Lücke danach](/blog/krankentagegeld-krankengeld-luecke/). Endet das Krankengeld, bevor über Reha oder Rente entschieden ist, sichert die [Nahtlosigkeitsregelung](/blog/nahtlosigkeitsregelung-arbeitslosengeld-krankheit/) das Arbeitslosengeld. [Was nach der Aussteuerung im Einzelnen passiert, steht hier.](/blog/aussteuerung-krankengeld-was-dann/)
 
 ## Fazit
 

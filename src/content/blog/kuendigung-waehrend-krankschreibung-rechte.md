@@ -2,6 +2,7 @@
 title: 'Kündigung während der Krankschreibung: Was Arbeitgeber dürfen'
 description: 'Darf dir dein Arbeitgeber während der Krankschreibung kündigen? Voraussetzungen der krankheitsbedingten Kündigung, Entgeltfortzahlung danach und BAG-Urteile.'
 pubDate: '2026-09-10'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Einkommenssicherung'
 tldr: 'Eine Krankschreibung schützt in Deutschland nicht generell vor Kündigung — Arbeitgeber dürfen während der Arbeitsunfähigkeit kündigen. Eine Kündigung wegen der Krankheit selbst ("personenbedingte Kündigung") ist nur wirksam, wenn negative Gesundheitsprognose, erhebliche betriebliche Beeinträchtigung und eine Interessenabwägung zulasten des Arbeitnehmers zusammentreffen (§ 1 KSchG) — und nur in Betrieben mit mehr als 10 Beschäftigten nach 6 Monaten Betriebszugehörigkeit. Die Entgeltfortzahlung läuft auch nach einer Kündigung bis zum Ende der 6-Wochen-Frist weiter. Eine Krankschreibung, die exakt die Kündigungsfrist abdeckt, kann laut BAG (Urteil vom 08.09.2021, 5 AZR 149/21) ihren Beweiswert verlieren.'
@@ -69,7 +70,7 @@ Ein Urteil des Bundesarbeitsgerichts vom 08.09.2021 (Az. 5 AZR 149/21) hat für 
 
 Wer einen Grad der Behinderung von 50 oder mehr hat, genießt zusätzlichen Schutz: Jede Kündigung braucht die vorherige Zustimmung des Integrationsamts (§ 168 SGB IX). Dieser Schutz gilt unabhängig davon, ob die Kündigung krankheitsbedingt ist — er kommt zu den allgemeinen KSchG-Regeln hinzu, ersetzt sie aber nicht. Details zu GdB-Stufen und weiteren Nachteilsausgleichen stehen im [Artikel zum Schwerbehindertenausweis](/blog/schwerbehindertenausweis-gdb-tabelle-vorteile/).
 
-Wichtig auch: Vor einer krankheitsbedingten Kündigung muss der Arbeitgeber ab 6 Wochen Fehlzeit innerhalb von 12 Monaten ein betriebliches Eingliederungsmanagement anbieten — [wie die stufenweise Wiedereingliederung als milderes Mittel funktioniert](/blog/wiedereingliederung-hamburger-modell-erklaert/), zeigt der entsprechende Artikel. Wer nach der Kündigung arbeitslos wird, findet die nächsten Schritte im [Überblick zum Arbeitslosengeld I](/blog/alg1-arbeitslosengeld-berechnung/).
+Wichtig auch: Vor einer krankheitsbedingten Kündigung muss der Arbeitgeber ab 6 Wochen Fehlzeit innerhalb von 12 Monaten ein betriebliches Eingliederungsmanagement anbieten — [wie die stufenweise Wiedereingliederung als milderes Mittel funktioniert](/blog/wiedereingliederung-hamburger-modell-erklaert/), zeigt der entsprechende Artikel. Wer nach der Kündigung arbeitslos wird, findet die nächsten Schritte im [Überblick zum Arbeitslosengeld I](/blog/alg1-arbeitslosengeld-berechnung/). Dauert die Krankheit länger, als das Krankengeld reicht, hilft der Artikel zur [Aussteuerung nach 78 Wochen](/blog/aussteuerung-krankengeld-was-dann/).
 
 ## Fazit
 

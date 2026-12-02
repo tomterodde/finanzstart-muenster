@@ -2,6 +2,7 @@
 title: 'Arbeitslosengeld beantragen: Schritt für Schritt erklärt'
 description: 'Arbeitslosengeld beantragen ohne teure Fehler: Fristen, Unterlagen und der Ablauf in vier Schritten — von der Arbeitsuchend-Meldung bis zur ersten Auszahlung.'
 pubDate: '2026-06-20'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Einkommenssicherung'
 tldr: 'Arbeitslosengeld 1 beantragst du in vier Schritten: (1) spätestens 3 Monate vor Jobende arbeitsuchend melden, (2) spätestens am ersten Tag der Arbeitslosigkeit arbeitslos melden, (3) den Leistungsantrag online oder persönlich stellen, (4) auf Bescheid und Auszahlung warten. Der teuerste Fehler ist die verspätete Arbeitsuchend-Meldung — sie kostet eine einwöchige Sperrzeit.'
@@ -78,6 +79,7 @@ Wichtig: Während des Bezugs musst du der Agentur **verfügbar** bleiben, Eigenb
 - **Zu späte Arbeitsuchend-Meldung.** Der Klassiker. Melde dich am Tag, an dem du von der Beendigung erfährst — nicht erst, wenn der Job vorbei ist.
 - **Eigenkündigung ohne wichtigen Grund.** Selbst kündigen oder einen Aufhebungsvertrag unterschreiben löst meist eine zwölfwöchige Sperrzeit aus. Kläre vorher, ob ein wichtiger Grund vorliegt.
 - **Unvollständige Unterlagen.** Jedes fehlende Dokument verlängert die Bearbeitung. Die Arbeitsbescheinigung ist der häufigste Engpass.
+- **Nach langer Krankheit zu spät gemeldet.** Endet das Krankengeld nach 78 Wochen, musst du dich rechtzeitig arbeitslos melden. [Was nach der Aussteuerung gilt](/blog/aussteuerung-krankengeld-was-dann/) und [wie die Nahtlosigkeitsregelung Arbeitslosengeld trotz Krankheit sichert](/blog/nahtlosigkeitsregelung-arbeitslosengeld-krankheit/), steht in den verlinkten Artikeln.
 - **Lücke nach Kurzarbeit oder befristetem Vertrag übersehen.** Auch hier gelten die Meldefristen — [wie Kurzarbeitergeld funktioniert und wann ALG I greift, liest du hier](/blog/kurzarbeit-kurzarbeitergeld-erklaert/).
 
 ## Sonderfälle, die den Antrag beeinflussen

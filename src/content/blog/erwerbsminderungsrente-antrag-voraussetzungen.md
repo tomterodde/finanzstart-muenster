@@ -2,6 +2,7 @@
 title: 'Erwerbsminderungsrente beantragen: Voraussetzungen, Ablauf, Fallstricke'
 description: 'Wann hat man Anspruch auf Erwerbsminderungsrente, wie läuft der Antrag ab — und was tun, wenn der Antrag abgelehnt wird?'
 pubDate: '2026-04-29'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Einkommenssicherung'
 tldr: 'Erwerbsminderungsrente nach §§ 43, 240 SGB VI: Volle EM-Rente bei weniger als 3 Stunden täglicher Arbeitsfähigkeit in irgendeinem Beruf, teilweise EM-Rente bei 3-6 Stunden. Voraussetzungen (§ 43 Abs. 1 SGB VI): allgemeine Wartezeit 5 Jahre + 3 Jahre Pflichtbeiträge in den letzten 5 Jahren vor Eintritt der Erwerbsminderung. Verweisung auf "irgendeinen" Beruf (abstrakte Verweisbarkeit) — fundamental anders als BU-Versicherung, die nur auf konkret ausgeübten Beruf abstellt. Zurechnungszeit bis zum 65. Lebensjahr (§ 59 SGB VI) erhöht die Rente fiktiv — seit 2019 stufenweise Verlängerung bis 67 J. Durchschnittliche EM-Rente 2024 laut DRV: 1.012 €/Monat (volle), 566 €/Monat (teilweise). Ablehnungsquote Erstanträge: 42 % laut DRV-Rentenversicherungsbericht 2024 — Widerspruch oft erfolgreich.'
@@ -63,7 +64,7 @@ Zusätzlich rechnet die DRV sogenannte **Zurechnungszeiten** an: Als wärst du b
 3. **DRV lässt begutachten** — oft durch eigene Gutachter. Das Ergebnis entscheidet über Bewilligung
 4. **Entscheidung:** Bewilligung, Ablehnung oder Aufforderung zu weiteren Unterlagen
 
-Bearbeitungszeit: 3–6 Monate ist typisch. In der Zwischenzeit läuft ggf. Krankengeld.
+Bearbeitungszeit: 3–6 Monate ist typisch. In der Zwischenzeit läuft ggf. Krankengeld. Endet es vorher, sichert die [Nahtlosigkeitsregelung](/blog/nahtlosigkeitsregelung-arbeitslosengeld-krankheit/) das Arbeitslosengeld, bis über die Rente entschieden ist. [Was nach der Aussteuerung gilt, steht hier.](/blog/aussteuerung-krankengeld-was-dann/)
 
 ## Was tun bei Ablehnung?
 

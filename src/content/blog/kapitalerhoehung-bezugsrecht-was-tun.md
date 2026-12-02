@@ -1,5 +1,6 @@
 ---
 title: 'Kapitalerhöhung: Was mit deinen Aktien passiert und was das Bezugsrecht wert ist'
+seoTitle: 'Kapitalerhöhung: Was mit deinen Aktien passiert'
 description: 'Kapitalerhöhung einfach erklärt: wie das Bezugsrecht funktioniert, wie du seinen Wert berechnest und was passiert, wenn du nichts tust.'
 pubDate: '2026-12-08'
 heroImage: '../../assets/blog-placeholder-3.jpg'

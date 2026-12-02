@@ -2,6 +2,7 @@
 title: 'ETF-Sparplan beim Depotübertrag: Läuft er automatisch weiter?'
 description: 'Beim Broker-Wechsel wird dein ETF-Bestand übertragen — dein Sparplan-Auftrag aber nicht automatisch. So vermeidest du eine Lücke beim Depotübertrag.'
 pubDate: '2026-09-18'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Vermögensaufbau'
 tldr: 'Ein Depotübertrag verschiebt deine bereits gekauften ETF-Anteile steuerneutral zum neuen Broker (§ 43a EStG regelt die Übermittlung der Anschaffungsdaten) — der laufende Sparplan-Auftrag selbst wird dabei aber NICHT automatisch mitübertragen. Er muss beim neuen Broker separat neu eingerichtet werden, idealerweise mit derselben ISIN, um die Anlagehistorie ohne Bruch fortzuführen. Ein Depotübertrag dauert meist 1–3 Wochen; wer den alten Sparplan zu früh kündigt, riskiert eine Lücke von ein bis mehreren Sparraten.'
@@ -32,6 +33,8 @@ Ein Depotübertrag (auch Wertpapierübertrag genannt) verschiebt deine **bereits
 Möglich macht das § 43a EStG: Die abgebende depotführende Stelle ist verpflichtet, der aufnehmenden Stelle die ursprünglichen Anschaffungsdaten und -kosten deiner Wertpapiere zu übermitteln. Der neue Broker weiß damit genau, wann und zu welchem Preis du die ETF-Anteile ursprünglich gekauft hast — wichtig für die spätere Steuerberechnung bei einem Verkauf.
 
 Auch deine Verlusttöpfe gehen nicht verloren: Überträgst du alle Wertpapiere, teilt die alte Bank der neuen auf Verlangen die noch nicht verrechneten Verluste mit. Eine [Verlustbescheinigung](/blog/verlustbescheinigung-beantragen-frist/) brauchst du nur, wenn du das alte Depot weiterführst.
+
+Das alles gilt, solange das Depot denselben Inhaber behält. Wechselt der Inhaber, etwa beim Übertrag auf Kind oder Partner, gilt der Übertrag ohne Schenkungsmeldung als Verkauf. [Was beim Verschenken von Aktien und ETFs gilt, steht hier.](/blog/aktien-verschenken-depotuebertrag-steuern/)
 
 ## Der Sparplan-Auftrag wird NICHT automatisch mitübertragen
 

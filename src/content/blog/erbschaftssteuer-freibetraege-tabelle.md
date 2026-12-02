@@ -2,6 +2,7 @@
 title: 'Erbschaftssteuer: Freibeträge, Steuerklassen und Steuersätze in der Tabelle'
 description: 'Erbschaftssteuer-Freibeträge 2026: 500.000 € für Ehepartner, 400.000 € pro Kind. Alle Steuerklassen, Steuersätze und die 10-Jahres-Regel bei Schenkungen.'
 pubDate: '2026-07-28'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Vermögensaufbau'
 tldr: 'Die Erbschaftssteuer greift erst oberhalb persönlicher Freibeträge: 500.000 € für Ehepartner, 400.000 € pro Kind und Elternteil, 200.000 € für Enkel, aber nur 20.000 € für Geschwister und Unverheiratete (§ 16 ErbStG). Der Steuersatz hängt von Steuerklasse und Betrag ab — von 7 % bis 50 %. Alle Freibeträge lassen sich per Schenkung alle 10 Jahre neu nutzen.'
@@ -47,7 +48,7 @@ Der Freibetrag hängt allein vom Verwandtschaftsverhältnis zum Erblasser ab (§
 | Geschwister, Nichten, Neffen, Schwiegerkinder | 20.000 € | II |
 | Alle übrigen — auch unverheiratete Partner | 20.000 € | III |
 
-Zwei Punkte werden oft übersehen: Der Kinderfreibetrag gilt **pro Elternteil** — von Mutter und Vater zusammen sind also 800.000 € steuerfrei möglich. Und unverheiratete Partner stehen steuerlich wie Fremde da: 20.000 € Freibetrag, Steuerklasse III.
+Zwei Punkte werden oft übersehen: Der Kinderfreibetrag gilt **pro Elternteil** — von Mutter und Vater zusammen sind also 800.000 € steuerfrei möglich. Und unverheiratete Partner stehen steuerlich wie Fremde da: 20.000 € Freibetrag, Steuerklasse III. [Wie du Aktien und ETFs verschenkst, ohne dass die Bank den Übertrag als Verkauf behandelt, steht hier.](/blog/aktien-verschenken-depotuebertrag-steuern/)
 
 Ehepartner und Kinder erhalten zusätzlich einen **Versorgungsfreibetrag**: 256.000 € für den Ehepartner, für Kinder je nach Alter 10.300 € bis 52.000 € (§ 17 ErbStG). Hausrat bleibt in Steuerklasse I bis 41.000 € steuerfrei.
 

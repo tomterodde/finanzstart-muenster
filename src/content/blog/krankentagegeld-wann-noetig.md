@@ -2,7 +2,7 @@
 title: 'Krankentagegeld: Wann du es brauchst — und wann nicht'
 description: 'Krankentagegeldversicherung: Was sie ist, wer sie braucht, was sie kostet und wo die Fallen liegen. Sie schließt die Lücke nach der 6-Wochen-Lohnfortzahlung.'
 pubDate: '2026-05-05'
-updatedDate: '2026-10-13'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Einkommenssicherung'
 tldr: 'Krankentagegeld § 192 Abs. 5 VVG schließt die Lücke zwischen Krankengeld § 44 SGB V (70 % Brutto, max. 90 % Netto, gedeckelt bei BBG GKV 4.462,50 €/Monat 2026) und Nettogehalt. Bei 2.500 € Netto: GKV-Krankengeld ca. 1.750-1.800 €/Monat = 700-750 € Lücke. Lohnfortzahlung Arbeitgeber § 3 EFZG: 6 Wochen / 100 % Brutto. Krankengeld danach max. 78 Wochen/3 Jahre § 48 SGB V. Selbstständige GKV: Krankengeld nur via Wahltarif § 53 Abs. 6 SGB V (+0,6-0,9 % Beitrag) oder ab Tag 43 ohne Wahltarif. Beitragsbeispiele: Angestellter 28J., 30 €/Tag ab Tag 43 → 15-25 €/Monat. Selbstständiger 30J., 80 €/Tag ab Tag 1 → 60-100 €/Monat. Wartezeit typisch 3-8 Monate nach Vertragsbeginn (außer Unfall). Überversicherungsverbot § 74 VVG: Tagessatz max. 90 % Nettoeinkommen. Abgrenzung BU § 172 VVG: vorübergehend (KT) vs. dauerhaft (BU) — Komplementär, nicht Ersatz.'
@@ -43,7 +43,7 @@ Wichtig zur Einordnung: Sie deckt nur *vorübergehende* Krankheit — sie ist di
 
 Nach der Lohnfortzahlung (42 Tage) springt die gesetzliche Krankenversicherung ein:
 
-**Krankengeld GKV:** 70 % des Bruttolohns, max. 90 % des Nettolohns — aber höchstens ca. 120 Euro/Tag (2025). Maximale Bezugsdauer: 78 Wochen (18 Monate) pro Erkrankung.
+**Krankengeld GKV:** 70 % des Bruttolohns, max. 90 % des Nettolohns — aber höchstens rund 135 Euro brutto pro Tag (2026). Maximale Bezugsdauer: 78 Wochen (18 Monate) pro Erkrankung. [Was danach passiert, erklärt der Artikel zur Aussteuerung.](/blog/aussteuerung-krankengeld-was-dann/)
 
 Bei einem Nettogehalt von 2.500 Euro: Krankengeld ca. 1.750–1.800 Euro/Monat. Das sind ca. 700 Euro weniger.
 
