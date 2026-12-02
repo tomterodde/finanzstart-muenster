@@ -2,7 +2,7 @@
 title: 'Was kostet ein Finanzberater? Konkrete Preise und Modelle (2026)'
 description: 'Was kostet ein guter Finanzberater wirklich? Provisions-, Honorar- und Bankberatung im Kostenvergleich, mit Beispielrechnungen über 30 Jahre.'
 pubDate: '2026-05-24'
-updatedDate: '2026-11-08'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 heroImageAlt: 'Was kostet ein Finanzberater — Preisvergleich Honorar vs. Provision'
 category: 'Vermögensaufbau'
@@ -19,7 +19,7 @@ faq:
   - question: 'Sind Beratungsgebühren steuerlich absetzbar?'
     answer: 'Differenziert nach Beratungsthema und Vergütungsmodell: 1) Honorarberatungsgebühren für Anlageberatung: NICHT als Werbungskosten absetzbar (BFH-Urteil 2017, da Abgeltungsteuer-System). Ausnahme: bei Anlagen mit dem Tarif individueller Besteuerung (z. B. Anteile an Personengesellschaften). 2) Honorarberatung für Steueroptimierung: voll als Steuerberatungskosten absetzbar nach § 9 EStG. 3) Honorarberatung im betrieblichen Kontext (Selbstständige): voll als Betriebsausgaben absetzbar nach § 4 EStG. 4) Provisionen aus Produktkosten: nicht direkt absetzbar (sind im Produkt einkalkuliert, wirken automatisch). Praktische Konsequenz: Die meisten Berufseinsteiger und Familien haben aus der Honorarberatungs-Absetzbarkeit kaum Steuervorteil — bei der typischen Anlagestrategie greift die Werbungskosten-Begrenzung. Spitzenverdiener mit gewerblichen Einkünften profitieren hingegen oft.'
   - question: 'Wie wird eine Provisionsberatung konkret vergütet?'
-    answer: 'Die Vergütungsstrukturen sind reguliert und offenzulegen: 1) Lebens- und Rentenversicherungen: Abschlussprovision marktüblich rund 2–3 % der Beitragssumme. Einen gesetzlichen Provisionsdeckel gibt es dafür nicht — das LVRG 2015 hat nur den Höchstzillmersatz (die Abschlusskosten, die der Versicherer auf den Vertrag anrechnen darf) auf 25 ‰ gesenkt. Beispiel: BU mit 70 €/Monat Beitrag = 840 €/Jahr Beitrag × 30 Jahre = 25.200 € Beitragssumme. Bei 2,5 % Provision: 630 €. Plus 5-jährige Stornohaftung nach § 49 VAG — bei früher Kündigung zahlt der Berater seine Provision anteilig zurück. 2) Investmentfonds: Abschlusscourtage 0–5 % (oft verhandelbar) plus laufende Bestandsprovision 0,2–1 % auf Fondsvolumen pro Jahr. 3) Sachversicherungen: Abschlussprovision 5–15 % der Jahresprämie, plus Bestandsprovision rund 5 % der jährlichen Beiträge. 4) Immobilienfinanzierung: Provision aus dem Darlehen 0,5–1,5 %, vom Vermittler bezahlt durch die Bank. Alle Provisionen sind in den Produktkosten kalkuliert und im Produktinformationsblatt offen ausgewiesen — Transparenz ist gesetzlich vorgeschrieben.'
+    answer: 'Die Vergütungsstrukturen sind reguliert und offenzulegen: 1) Lebens- und Rentenversicherungen: Abschlussprovision marktüblich rund 2,5–4 % der Beitragssumme, laut BaFin-Abfrage zum Neugeschäft 2018 im Schnitt 3,25 %. Einen gesetzlichen Provisionsdeckel gibt es dafür nicht — das LVRG 2015 hat nur den Höchstzillmersatz (die Abschlusskosten, die der Versicherer auf den Vertrag anrechnen darf) auf 25 ‰ gesenkt. Beispiel: BU mit 70 €/Monat Beitrag = 840 €/Jahr Beitrag × 30 Jahre = 25.200 € Beitragssumme. Bei 4 % Provision: rund 1.010 €. Plus 5-jährige Stornohaftung nach § 49 VAG — bei früher Kündigung zahlt der Berater seine Provision anteilig zurück. 2) Investmentfonds: Abschlusscourtage 0–5 % (oft verhandelbar) plus laufende Bestandsprovision 0,2–1 % auf Fondsvolumen pro Jahr. 3) Sachversicherungen: laufende Provision rund 15–25 % des Jahresbeitrags, solange der Vertrag besteht (Kfz rund 5–10 %). 4) Immobilienfinanzierung: Provision aus dem Darlehen 0,5–1,5 %, vom Vermittler bezahlt durch die Bank. Alle Provisionen sind in den Produktkosten kalkuliert und im Produktinformationsblatt offen ausgewiesen — Transparenz ist gesetzlich vorgeschrieben.'
   - question: 'Was kostet ein Vermögensberater?'
     answer: 'Das hängt davon ab, wer gemeint ist. Ein Vermögensberater, der Versicherungen und Geldanlagen vermittelt (§ 34d, § 34f GewO), wird meist über eine Provision im Produkt bezahlt, dann fallen für dich keine direkten Kosten an. Alternativ rechnet er ein Honorar ab, typischerweise 150–300 € pro Stunde. Ein Vermögensverwalter mit BaFin-Erlaubnis berechnet dagegen eine laufende Gebühr von meist 0,5–1,5 % des verwalteten Vermögens pro Jahr, bei 100.000 € also 500 bis 1.500 €.'
 sources:
@@ -32,6 +32,10 @@ sources:
   - title: 'Marktstudie Honorar- vs. Provisionsberatung'
     publisher: 'Policen Direkt / Institut für Vorsorge und Finanzplanung (IVFP)'
     year: 2024
+  - title: 'Abschlussprovisionen: Jeder Dritte erhält über 40 Promille (Ergebnisse der BaFin-Abfrage zum Neugeschäft 2018)'
+    publisher: 'cash-online'
+    year: 2019
+    url: 'https://www.cash-online.de/a/abschlussprovisionen-rund-jeder-dritte-erhaelt-ueber-40-promille-491313'
   - title: 'BFH-Urteil zur steuerlichen Absetzbarkeit Anlageberatungshonorare'
     publisher: 'Bundesfinanzhof'
     year: 2017
@@ -81,7 +85,7 @@ Für die meisten Berufseinsteiger ist eine Vermögensverwaltung noch kein Thema:
 Die Vergütung ist **in den Produkten kalkuliert** — reguliert und transparent ausgewiesen:
 
 **Lebensversicherungen:**
-- Abschlussprovision marktüblich rund **2–3 %** der Beitragssumme — einen gesetzlichen Provisionsdeckel gibt es dafür nicht
+- Abschlussprovision marktüblich rund **2,5–4 %** der Beitragssumme, im Schnitt laut BaFin-Abfrage zum Neugeschäft 2018 **3,25 %** — einen gesetzlichen Provisionsdeckel gibt es dafür nicht
 - **Höchstzillmersatz 25 ‰** (seit LV-Reform 2015) — Obergrenze der Abschlusskosten, die der Versicherer auf den Vertrag anrechnen darf
 - **Stornohaftung 5 Jahre** — bei früher Kündigung zahlt der Berater seine Provision anteilig zurück ([so funktioniert die 60-Monats-Rechnung](/blog/stornohaftung-erklaert/))
 
@@ -90,8 +94,8 @@ Die Vergütung ist **in den Produkten kalkuliert** — reguliert und transparent
 - 0,2–1,0 % laufende Bestandsprovision p.a. auf Fondsvolumen
 
 **Sachversicherungen (Haftpflicht, Hausrat etc.):**
-- 5–15 % Abschlussprovision auf Jahresprämie
-- Rund 5 % laufende Bestandsprovision
+- Laufende Provision von rund 15–25 % des Jahresbeitrags, solange der Vertrag besteht
+- Kfz-Versicherung: rund 5–10 % laufend
 
 Arbeitet der Berater als **Versicherungsmakler**, heißt dieselbe Vergütung **Courtage** — auch sie zahlt der Versicherer, nicht der Kunde. [Wie hoch die Courtage je Sparte ausfällt und warum der Begriff rechtlich zählt, steht hier.](/blog/courtage-versicherung-erklaert/)
 
@@ -105,16 +109,16 @@ Arbeitet der Berater als **Versicherungsmakler**, heißt dieselbe Vergütung **C
 
 | Position | Kalkulierte Provisionen über 30 Jahre |
 |---|---:|
-| BU (Beitragssumme 25.200 €, 2,5 % Provision) | rund 630 € |
-| bAV (Beitragssumme 36.000 €, 2,5 % Provision) | rund 900 € |
-| Riester (Beitragssumme 21.600 €, 2,5 % Provision) | rund 540 € |
-| Sachversicherungen (Haftpflicht, Hausrat, geschätzt) | rund 800 € |
+| BU (Beitragssumme 25.200 €, 4 % Provision) | rund 1.010 € |
+| bAV (Beitragssumme 36.000 €, 3,25 % Provision) | rund 1.170 € |
+| Riester (Beitragssumme 21.600 €, 3,25 % Provision) | rund 700 € |
+| Sachversicherungen (Haftpflicht + Hausrat rund 170 €/Jahr, 20 % laufend) | rund 1.020 € |
 | Bestandsprovisionen auf Fondsvermögen (durchschnittlich 0,5 % auf wachsendes Depot) | rund 4.500 € |
-| **Total kalkulierte Vergütung** | **rund 7.370 €** |
+| **Total kalkulierte Vergütung** | **rund 8.400 €** |
 
 **Direkte Kosten für den Kunden: 0 €.**
 
-Die rund 7.370 € sind in den Produktkosten kalkuliert und werden über 30 Jahre Beratungszeit verteilt — pro Jahr rund 245 €, pro Monat rund 20 €. Dafür erhält der Kunde:
+Die rund 8.400 € sind in den Produktkosten kalkuliert und werden über 30 Jahre Beratungszeit verteilt — pro Jahr rund 280 €, pro Monat rund 23 €. Dafür erhält der Kunde:
 - Vollständige Vorsorge-Beratung
 - Vertragsabschlüsse aller Bausteine
 - 30 Jahre lang jährliche Folgegespräche
@@ -183,9 +187,9 @@ Bei 200 €/Monat Sparrate über 30 Jahre und 6 % Rendite vor Kosten:
 | Position | Provisionsberatung | Honorarberatung | Bankberatung |
 |---|---:|---:|---:|
 | Direkte Kosten Kunde | **0 €** | rund 19.600 € | **0 €** |
-| Vergütung Berater (kalkuliert) | rund 7.370 € | rund 19.600 € | rund 7.000 € |
+| Vergütung Berater (kalkuliert) | rund 8.400 € | rund 19.600 € | rund 7.000 € |
 | Indirekte Kosten durch Produktwahl | gering | gering | rund 30.000–50.000 € |
-| **Gesamtkosten Lebenszeit** | **rund 7.370 €** | **rund 19.600 €** | **rund 37.000–57.000 €** |
+| **Gesamtkosten Lebenszeit** | **rund 8.400 €** | **rund 19.600 €** | **rund 37.000–57.000 €** |
 
 **Eindeutige Erkenntnis:** Bankberatung ist die teuerste Option — nicht durch direkte Kosten, sondern durch suboptimale Produktauswahl. Provisionsberatung ist die wirtschaftlichste Lösung für normale Vorsorge-Situationen.
 

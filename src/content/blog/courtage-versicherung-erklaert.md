@@ -2,17 +2,18 @@
 title: 'Courtage bei Versicherungen: Was Makler verdienen — und wer sie bezahlt'
 description: 'Courtage einfach erklärt: der Unterschied zur Provision, wie hoch die Courtage bei Versicherungen ausfällt und warum der Makler trotzdem auf deiner Seite steht.'
 pubDate: '2026-09-24'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 heroImageAlt: 'Courtage bei Versicherungen — Vergütung des Versicherungsmaklers'
 category: 'Vermögensaufbau'
-tldr: 'Courtage ist die Vergütung des Versicherungsmaklers, gezahlt vom Versicherer — nicht vom Kunden. Sie ist in den Beitrag einkalkuliert, nicht zusätzlich. Der sprachliche Unterschied zur Provision ist rechtlich relevant: Provision bekommt der Versicherungsvertreter, der für den Versicherer arbeitet. Courtage bekommt der Makler, der nach dem BGH-Sachwalterurteil von 1985 rechtlich auf der Seite des Kunden steht. Größenordnung: bei Lebens- und Rentenversicherungen typischerweise 20 bis 30 Promille der Bewertungssumme, bei Sachversicherungen 10 bis 25 Prozent des Jahresbeitrags.'
+tldr: 'Courtage ist die Vergütung des Versicherungsmaklers, gezahlt vom Versicherer — nicht vom Kunden. Sie ist in den Beitrag einkalkuliert, nicht zusätzlich. Der sprachliche Unterschied zur Provision ist rechtlich relevant: Provision bekommt der Versicherungsvertreter, der für den Versicherer arbeitet. Courtage bekommt der Makler, der nach dem BGH-Sachwalterurteil von 1985 rechtlich auf der Seite des Kunden steht. Größenordnung: bei Lebens- und Rentenversicherungen typischerweise 25 bis 40 Promille der Bewertungssumme, bei Sachversicherungen rund 15 bis 25 Prozent des Jahresbeitrags.'
 faq:
   - question: 'Was ist der Unterschied zwischen Courtage und Provision?'
     answer: 'Rechtlich steht hinter den Begriffen ein unterschiedliches Verhältnis. Der Versicherungsvertreter (§ 59 Abs. 2 VVG) ist Teil der Vertriebsorganisation eines oder mehrerer Versicherer und erhält Provision. Der Versicherungsmakler (§ 59 Abs. 3 VVG) ist vom Versicherer unabhängig, vertritt die Interessen des Kunden und erhält Courtage. Wirtschaftlich fließt in beiden Fällen Geld vom Versicherer an den Vermittler — die Pflichtenstellung gegenüber dem Kunden ist aber eine andere.'
   - question: 'Zahle ich als Kunde die Courtage zusätzlich zum Beitrag?'
     answer: 'Nein. Die Courtage ist in die Beitragskalkulation eingerechnet und wird vom Versicherer an den Makler ausgezahlt. Du bekommst keine gesonderte Rechnung. Das bedeutet allerdings nicht, dass sie kostenlos ist — sie ist Teil der Abschluss- und Vertriebskosten, die dein Vertrag trägt. Bei Lebens- und Rentenversicherungen müssen diese Kosten im Produktinformationsblatt ausgewiesen werden.'
   - question: 'Wie hoch ist die Courtage bei einer Lebensversicherung?'
-    answer: 'Üblich sind 20 bis 30 Promille der Bewertungssumme. Die Bewertungssumme ist Monatsbeitrag mal Laufzeit in Monaten, gedeckelt auf meist 35 oder 40 Jahre. Beispiel: 100 € Monatsbeitrag über 30 Jahre ergibt eine Bewertungssumme von 36.000 €; bei 25 Promille sind das 900 € Courtage. Verteilt über 30 Jahre Vertragslaufzeit entspricht das rund 2,5 % der eingezahlten Beiträge.'
+    answer: 'Üblich sind rund 25 bis 40 Promille der Bewertungssumme. Eine BaFin-Abfrage zum Neugeschäft 2018 ergab bei kapitalbildenden Verträgen im Schnitt 3,25 Prozent (32,5 Promille), rund 30 Prozent des Neugeschäfts liefen über Vermittler mit mehr als 40 Promille. Die Bewertungssumme ist Monatsbeitrag mal Laufzeit in Monaten, gedeckelt auf meist 35 oder 40 Jahre. Beispiel: 100 € Monatsbeitrag über 30 Jahre ergibt eine Bewertungssumme von 36.000 €; bei 25 Promille sind das 900 €, bei 40 Promille 1.440 € Courtage. Das entspricht 2,5 bis 4 % der über 30 Jahre eingezahlten Beiträge.'
   - question: 'Was ist eine Courtagezusage?'
     answer: 'Die schriftliche Vereinbarung zwischen Versicherer und Makler über Höhe und Bedingungen der Courtage. Sie regelt die Sätze je Sparte, die Haftungszeit bei Storno, den Stornoreserve-Einbehalt und die Abrechnungsmodalitäten. Anders als beim Versicherungsvertreter besteht zwischen Makler und Versicherer kein Handelsvertretervertrag — die Courtagezusage ist die vertragliche Grundlage der Vergütung.'
   - question: 'Steht ein Makler wirklich auf meiner Seite, wenn der Versicherer ihn bezahlt?'
@@ -29,6 +30,18 @@ sources:
     publisher: 'Bundesministerium der Justiz'
     year: 2026
     url: 'https://www.gesetze-im-internet.de/vag_2016/__49.html'
+  - title: 'Versicherungsaufsichtsgesetz (VAG) § 50 — Entgelt bei der Vermittlung substitutiver Krankenversicherungsverträge'
+    publisher: 'Bundesministerium der Justiz'
+    year: 2026
+    url: 'https://www.gesetze-im-internet.de/vag_2016/__50.html'
+  - title: 'Abschlussprovisionen: Jeder Dritte erhält über 40 Promille (Ergebnisse der BaFin-Abfrage zum Neugeschäft 2018)'
+    publisher: 'cash-online'
+    year: 2019
+    url: 'https://www.cash-online.de/a/abschlussprovisionen-rund-jeder-dritte-erhaelt-ueber-40-promille-491313'
+  - title: 'Provisionen für Versicherungsmakler in der Übersicht (09/2026)'
+    publisher: 'Vinlivt'
+    year: 2026
+    url: 'https://www.vinlivt.de/ratgeber/provisionen-fuer-versicherungsmakler'
 ---
 
 „Die Beratung kostet Sie nichts." Diesen Satz hören die meisten beim ersten Termin mit einem Versicherungsmakler. Er stimmt — und er ist trotzdem unvollständig.
@@ -56,17 +69,19 @@ Die Sätze unterscheiden sich stark nach Sparte. Zwei verschiedene Rechenlogiken
 
 | Sparte | Bezugsgröße | übliche Größenordnung |
 |---|---|---|
-| Lebens-/Rentenversicherung | Bewertungssumme | 20–30 ‰ |
-| Private Krankenversicherung | Monatsbeitrag | 6–9 Monatsbeiträge |
-| Berufsunfähigkeit | Bewertungssumme | 20–30 ‰ |
-| Sachversicherung (Hausrat, Haftpflicht) | Jahresbeitrag | 10–25 % laufend |
-| Kfz-Versicherung | Jahresbeitrag | 5–15 % laufend |
+| Lebens-/Rentenversicherung | Bewertungssumme | 25–40 ‰ einmalig |
+| Berufsunfähigkeit | Bewertungssumme | rund 40–45 ‰ einmalig |
+| Private Krankenvollversicherung | Bruttobeitragssumme (Erstbeitrag × 25 Jahre) | höchstens 3,3 % (§ 50 VAG), knapp 10 Monatsbeiträge |
+| Sachversicherung (Hausrat, Haftpflicht, Unfall, Rechtsschutz) | Jahresnettobeitrag | 15–25 % laufend |
+| Kfz-Versicherung | Jahresnettobeitrag | 5–10 % laufend |
+
+Die Spannen sind Richtwerte, der konkrete Satz hängt von Versicherer, Tarif und Vereinbarung ab. Für die Lebensversicherung gibt es Aufsichtsdaten: Laut einer BaFin-Abfrage zum Neugeschäft 2018 lag die Abschlussprovision bei kapitalbildenden Verträgen im Schnitt bei 3,25 % der Beitragssumme. Rund 30 % des Neugeschäfts liefen über Vermittler, die mehr als 4 % erhielten. Eine harte gesetzliche Obergrenze gibt es nur in der privaten Krankenvollversicherung (§ 50 VAG) und bei der Restschuldversicherung (§ 50a VAG).
 
 Die **Bewertungssumme** ist die entscheidende Größe bei langlaufenden Verträgen: Monatsbeitrag × Laufzeit in Monaten, meist gedeckelt auf 35 oder 40 Jahre.
 
-Ein Rechenbeispiel: 100 € Monatsbeitrag, 30 Jahre Laufzeit. Bewertungssumme 36.000 €. Bei 25 ‰ ergibt das **900 € Courtage** — einmalig, bei Abschluss.
+Ein Rechenbeispiel: 100 € Monatsbeitrag, 30 Jahre Laufzeit. Bewertungssumme 36.000 €. Bei 25 ‰ ergibt das **900 € Courtage**, bei 40 ‰ **1.440 €** — einmalig, bei Abschluss.
 
-Über die gesamte Laufzeit betrachtet sind das rund 2,5 % der eingezahlten 36.000 €. Eine vollständige Kostenrechnung über 30 Jahre inklusive laufender Kosten steht im Artikel [Was kostet ein Finanzberater](/blog/was-kostet-ein-finanzberater/).
+Über die gesamte Laufzeit betrachtet sind das 2,5 bis 4 % der eingezahlten 36.000 €. Eine vollständige Kostenrechnung über 30 Jahre inklusive laufender Kosten steht im Artikel [Was kostet ein Finanzberater](/blog/was-kostet-ein-finanzberater/).
 
 ## Der strukturelle Unterschied: einmalig oder laufend
 

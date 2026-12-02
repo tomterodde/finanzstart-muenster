@@ -2,19 +2,20 @@
 title: 'Stornohaftung: Warum Vermittler Provision zurückzahlen müssen (§ 49 VAG)'
 description: 'Stornohaftung einfach erklärt: warum Vermittler bei früher Kündigung Provision zurückzahlen, wie die Frist nach § 49 VAG rechnet und was die Stornoreserve ist.'
 pubDate: '2026-09-22'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 heroImageAlt: 'Stornohaftung — Rückzahlung von Abschlussprovision bei früher Kündigung'
 category: 'Karriere & Einkommen'
 tldr: 'Kündigt ein Kunde seine Lebens- oder Rentenversicherung in den ersten fünf Jahren, muss der Vermittler einen Teil der Abschlussprovision zurückzahlen. Gesetzliche Grundlage ist § 49 VAG: Die Provision gilt als gleichmäßig über 60 Monate verdient. Nach 18 Monaten Vertragslaufzeit darf der Vermittler also 18/60 behalten — die restlichen 42/60 gehen zurück an den Versicherer. Versicherer sichern das über eine Stornoreserve ab: Ein Teil der Provision wird gar nicht erst ausgezahlt, sondern über Jahre einbehalten.'
 faq:
   - question: 'Wie lange dauert die Stornohaftung?'
-    answer: 'Bei Lebens- und Rentenversicherungen fünf Jahre ab Vertragsschluss — so schreibt es § 49 VAG vor. Ist eine kürzere Beitragszahlungsdauer vereinbart, gilt diese als Bezugsgröße. In anderen Sparten gibt es keine gesetzliche Frist; dort regeln die Courtage- oder Vertriebsvereinbarungen die Haftungszeit. Marktüblich sind in der Sachversicherung 12 Monate, in der Krankenversicherung häufig 24 bis 60 Monate.'
+    answer: 'Bei Lebens- und Rentenversicherungen, bei der privaten Krankenvollversicherung und bei Restschuldversicherungen fünf Jahre ab Vertragsschluss — so schreibt es § 49 VAG vor. Ist eine kürzere Beitragszahlungsdauer vereinbart, kann diese zugrunde gelegt werden. In anderen Sparten, etwa bei Sach- oder Krankenzusatzversicherungen, gibt es keine gesetzliche Frist; dort regeln die Courtage- oder Vertriebsvereinbarungen die Haftungszeit. Marktüblich sind in der Sachversicherung 12 Monate.'
   - question: 'Wie wird die Rückforderung bei Stornohaftung berechnet?'
     answer: 'Die Abschlussprovision wird rechnerisch gleichmäßig auf 60 Monate verteilt. Verdient ist der Anteil, der auf die tatsächliche Vertragsdauer entfällt. Beispiel: 2.400 € Abschlussprovision, Kündigung nach 18 Monaten. Verdient sind 18/60, also 720 €. Zurückzuzahlen sind 1.680 €. Das ist eine zeitanteilige Verteilung, keine Strafzahlung.'
   - question: 'Was ist eine Stornoreserve?'
     answer: 'Ein Sicherheitseinbehalt des Versicherers oder Vertriebs: Ein fester Prozentsatz der Provision — häufig 10 bis 20 % — wird nicht sofort ausgezahlt, sondern auf einem Reservekonto geführt und erst nach Ablauf der Haftungszeit freigegeben. Sie deckt Rückforderungen ab, ohne dass der Vermittler Geld aus dem laufenden Einkommen nachschießen muss. Steuerlich ist die Stornoreserve ein Dauerbrenner: Der Bundesfinanzhof hat mehrfach zur Frage entschieden, wann der Provisionsanspruch zu aktivieren ist.'
   - question: 'Muss ein Vermittler auch Provision zurückzahlen, wenn der Kunde nur beitragsfrei stellt?'
-    answer: 'Ja. § 49 VAG nennt ausdrücklich drei Auslöser: Kündigung durch den Versicherungsnehmer, Beitragsfreistellung und Prämienfreistellung innerhalb der ersten fünf Jahre. Wirtschaftlich ist das folgerichtig — der Versicherer erhält die kalkulierten Beiträge nicht, aus denen die Abschlusskosten getilgt werden sollten.'
+    answer: 'Ja. § 49 VAG nennt ausdrücklich drei Auslöser innerhalb der ersten fünf Jahre: die Kündigung durch den Versicherungsnehmer, die Prämienfreistellung (umgangssprachlich Beitragsfreistellung, § 165 VVG) und in der privaten Krankenversicherung das Ruhen der Leistungen (§ 193 Abs. 6 VVG). Wirtschaftlich ist das folgerichtig — der Versicherer erhält die kalkulierten Beiträge nicht, aus denen die Abschlusskosten getilgt werden sollten.'
   - question: 'Warum gibt es die Stornohaftung überhaupt?'
     answer: 'Sie koppelt das Einkommen des Vermittlers an die Haltbarkeit des Vertrags. Ein Abschluss, der nach acht Monaten storniert wird, bringt dem Vermittler unter dem Strich nichts. Das ist der wirksamste ökonomische Hebel gegen Vertragsumdeckungen und Beratung am Bedarf vorbei — und ein Argument, das in der Debatte über Provisionsberatung oft übersehen wird.'
 sources:
@@ -37,7 +38,7 @@ sources:
 
 Ein Vermittler schließt im Januar eine Rentenversicherung ab und bekommt 2.400 € Abschlussprovision ausgezahlt. Im Juli des Folgejahres kündigt der Kunde. Ergebnis: **1.680 € gehen zurück an den Versicherer.**
 
-Das ist keine Vertragsstrafe und kein Sonderfall eines einzelnen Anbieters, sondern geltendes Aufsichtsrecht. **§ 49 VAG** verpflichtet jeden Lebensversicherer in Deutschland dazu.
+Das ist keine Vertragsstrafe und kein Sonderfall eines einzelnen Anbieters, sondern geltendes Aufsichtsrecht. **§ 49 VAG** verpflichtet jeden Lebensversicherer in Deutschland dazu, ebenso die privaten Krankenversicherer bei der Krankenvollversicherung und die Anbieter von Restschuldversicherungen.
 
 Wer über den Einstieg in die Finanzberatung nachdenkt, sollte diesen Mechanismus verstanden haben, bevor er die erste Bruttoprovisionstabelle sieht. Er ist der Grund, warum das erste Jahr in diesem Beruf wirtschaftlich anders aussieht, als die Zahlen auf dem Papier vermuten lassen.
 
@@ -45,7 +46,7 @@ Wer über den Einstieg in die Finanzberatung nachdenkt, sollte diesen Mechanismu
 
 Stornohaftung ist die Pflicht des Vermittlers, bereits erhaltene Abschlussprovision anteilig zurückzuzahlen, wenn der vermittelte Vertrag früh endet.
 
-Der Gesetzestext ist präzise: Kündigt der Versicherungsnehmer innerhalb der ersten **fünf Jahre** nach Vertragsschluss, stellt er den Vertrag beitragsfrei oder wird die Prämie freigestellt, darf der Vermittler nur den Teil der Provision behalten, der bei **gleichmäßiger Verteilung über diese fünf Jahre** bis zum Zeitpunkt der Kündigung angefallen wäre.
+Der Gesetzestext ist präzise: Kündigt der Versicherungsnehmer innerhalb der ersten **fünf Jahre** nach Vertragsschluss, stellt er den Vertrag prämienfrei (Beitragsfreistellung nach § 165 VVG) oder ruhen in der privaten Krankenversicherung die Leistungen, darf der Vermittler nur den Teil der Provision behalten, der bei **gleichmäßiger Verteilung über diese fünf Jahre** bis zum Zeitpunkt der Kündigung angefallen wäre.
 
 Ist eine kürzere Beitragszahlungsdauer vereinbart, tritt diese an die Stelle der fünf Jahre.
 

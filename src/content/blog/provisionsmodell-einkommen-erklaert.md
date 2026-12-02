@@ -2,28 +2,42 @@
 title: 'Provisionsbasiertes Einkommen: Wie es funktioniert — und wann es sich lohnt'
 description: 'Provision statt Fixgehalt — was steckt dahinter? Wie Provisionsmodelle funktionieren, welche Vor- und Nachteile sie haben und für wen sie geeignet sind.'
 pubDate: '2026-04-20'
-updatedDate: '2026-10-05'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Karriere & Einkommen'
-tldr: 'Provision ist leistungsabhängige Vergütung — kein Abschluss, kein Einkommen. Rechtlicher Rahmen für Versicherungs- und Finanzvermittlung: § 87 HGB (Provisionsanspruch), § 92 HGB (Bestandsprovisionen) und § 34d/§ 34f GewO (Erlaubnis und Registereintrag). Einen gesetzlichen Provisionsdeckel gibt es bei Lebensversicherungen nicht: Die Lebensversicherungsreform (LVRG 2015) hat den Höchstzillmersatz von 40 ‰ auf 25 ‰ gesenkt — eine Grenze für die anrechenbaren Abschlusskosten des Versicherers, nicht für die Provision. Honorarberatung als Alternative ist möglich (§ 34h GewO), aber in Deutschland Marktanteil unter 5 %. Praxis-Bandbreite Finanzberatung: Aufbauphase Jahre 1–2 Einkommensschwankung 15.000–40.000 €, ab Jahr 5 mit 150+ Bestandsverträgen 70.000–120.000 € realistisch (laut Branchen-Karrierestatistiken 2024). Bestandsprovision ist der entscheidende Hebel: passives Einkommen wächst kumulativ, geringere Volatilität als reines Neugeschäft.'
+tldr: 'Auf Provisionsbasis arbeiten heißt: Die Vergütung hängt ganz oder teilweise an Abschlüssen statt an der Arbeitszeit. Üblich sind drei Modelle: reine Provision ohne Fixlohn, Fixgehalt plus Provision und ein Garantiegehalt, das je nach Vertrag mit späteren Provisionen verrechnet wird. Für Angestellte zählt Provision zum Gehalt und ist lohnsteuer- und sozialversicherungspflichtig, der Mindestlohn gilt trotzdem; bei selbstständigen Vermittlern regeln §§ 87, 87a und 92 HGB, wann der Anspruch entsteht.'
 faq:
   - question: 'Was ist der rechtliche Rahmen für Provisionsverträge?'
-    answer: 'Zentrale Vorschriften: 1) § 87 HGB regelt den Provisionsanspruch des Handelsvertreters bei Geschäftsabschlüssen — Provision entsteht mit Vertragsausführung durch den Unternehmer, nicht mit Vermittlungsleistung. 2) § 87a HGB: Wenn Kunde nicht zahlt, entfällt der Provisionsanspruch (Stornoreserve). 3) § 92 HGB: Versicherungsvertreter haben Anspruch auf Abschluss- und Bestandsprovisionen. 4) § 34d GewO: Erlaubnispflicht für Versicherungsvermittler/-berater + Eintrag im IHK-Vermittlerregister. 5) § 34f GewO: Erlaubnis für Finanzanlagenvermittler. 6) MiFID II / FinVermV (Finanzanlagenvermittlungsverordnung): Provisionsoffenlegung gegenüber Kunden Pflicht. 7) Versicherungsvertragsgesetz (VVG): Storno-Haftung 5 Jahre für Lebensversicherungen — kündigt der Kunde innerhalb 5 Jahren, muss der Vermittler die Abschlussprovision anteilig zurückzahlen. 8) IDD (Insurance Distribution Directive 2018): EU-weite Standards für Vergütungstransparenz und Sachkunde-Nachweise (regelmäßige Weiterbildung Pflicht).'
+    answer: 'Zentrale Vorschriften: 1) § 87 HGB: Der Handelsvertreter hat Anspruch auf Provision für Geschäfte, die auf seine Tätigkeit zurückgehen. 2) § 87a HGB: Der Anspruch entsteht grundsätzlich, sobald der Unternehmer das Geschäft ausgeführt hat (Abs. 1), und entfällt, wenn feststeht, dass der Kunde nicht leistet (Abs. 2). 3) § 92 Abs. 4 HGB: Beim Versicherungsvertreter entsteht der Anspruch erst, wenn der Kunde die Prämie gezahlt hat. 4) § 34d GewO: Erlaubnispflicht für Versicherungsvermittler und -berater plus Eintrag im Vermittlerregister. 5) § 34f GewO: Erlaubnis für Finanzanlagenvermittler, mit Offenlegungspflichten für Zuwendungen nach der FinVermV. 6) § 49 VAG: Stornohaftung für Lebens-, Renten-, private Kranken- und Restschuldversicherungen — kündigt der Kunde in den ersten fünf Jahren, darf der Vermittler die Provision nur zeitanteilig behalten. 7) § 50 VAG: In der privaten Krankenvollversicherung ist die Vergütung auf 3,3 % der auf 25 Jahre hochgerechneten Beitragssumme gedeckelt. 8) IDD (seit 2018): EU-weite Standards für Vergütungstransparenz und Weiterbildungspflicht.'
   - question: 'Wie hoch sind Abschluss- und Bestandsprovisionen typisch?'
-    answer: 'Bandbreite je nach Produkt (Brutto-Provision, Vermittler/Vertrieb erhält netto je nach Karrierestufe 30–80 %): Lebensversicherung/Rentenversicherung Abschluss: marktüblich rund 2–3 % der Beitragssumme (kein gesetzlicher Deckel; das LVRG 2015 hat nur den Höchstzillmersatz von 40 ‰ auf 25 ‰ gesenkt), Bestandsprovision laufend 1–2 ‰ p.a.; bei 100 € Monatsbeitrag und 30 Jahren Laufzeit = Beitragssumme 36.000 € → bei 2,5 % Abschlussprovision 900 €. Sachversicherung (Hausrat, Haftpflicht): 50–100 % der Jahresprämie als Abschluss + 5–15 % laufend. KFZ-Versicherung: 3–8 % der Jahresprämie. Krankenvollversicherung (PKV): bis 9 Monatsbeiträge Abschluss + 2–4 % laufend. BU-Versicherung: 5–7 ‰ der Beitragssumme. Investmentfonds (§ 34f GewO): meist 5 % Ausgabeaufschlag (Front-Load) als Vermittlerprovision oder 0,5–1 % laufende Bestandsprovision aus dem TER. Honorarmodelle (Festpreis 100–300 €/Stunde) sind theoretisch möglich, in der Praxis unter 5 % Marktanteil in Deutschland.'
+    answer: 'Richtwerte, je nach Versicherer und Tarif: Lebens- und Rentenversicherung einmalig rund 25–40 ‰ der Beitragssumme, laut BaFin-Abfrage zum Neugeschäft 2018 im Schnitt 3,25 %. Bei 100 € Monatsbeitrag über 30 Jahre (36.000 € Beitragssumme) sind das 900–1.440 €. Einen gesetzlichen Deckel gibt es nicht, das LVRG 2015 hat nur den Höchstzillmersatz von 40 ‰ auf 25 ‰ gesenkt. BU: ebenfalls Promille auf die Bewertungssumme, eher am oberen Ende (rund 40–45 ‰). Private Krankenvollversicherung: höchstens 3,3 % der auf 25 Jahre hochgerechneten Beitragssumme (§ 50 VAG), knapp 10 Monatsbeiträge. Sachversicherung (Hausrat, Haftpflicht, Unfall, Rechtsschutz): laufend rund 15–25 % des Jahresbeitrags, solange der Vertrag besteht. Kfz: laufend rund 5–10 %. Investmentfonds: Ausgabeaufschlag bis 5 % und laufend 0,2–1 % p. a. auf das Fondsvolumen. Das sind Bruttosätze, der einzelne Vermittler erhält je nach Vertriebsweg und Karrierestufe einen Teil davon.'
   - question: 'Was bedeutet Storno-Haftung in der Provisionsbranche?'
-    answer: 'Bei Lebens- und Rentenversicherungen müssen Vermittler eine 5-jährige Storno-Haftung tragen (§ 49 VAG, gestaffelt seit 2008): Kündigt ein Kunde den Vertrag innerhalb der ersten 5 Jahre, wird die Abschlussprovision anteilig zurückgefordert. Aufteilung: Bei Stornierung im 1. Jahr 60 % Rückforderung, 2. Jahr 50 %, 3. Jahr 40 %, 4. Jahr 30 %, 5. Jahr 10 %. Ab Jahr 6 keine Rückforderung mehr. Praxisrelevanz: Vermittler bauen Stornoreserven von 5–15 % der Provisionseinnahmen auf (Rückstellung für künftige Stornofälle). Wichtig: Stornofälle reduzieren das Nettoeinkommen erheblich — eine Stornoquote von 10 % bedeutet bei 50.000 € Jahresbruttoprovision bis zu 5.000 € reale Einkommens-Reduktion. Beratungsqualität ist deshalb auch finanziell direkt selbst-incentiviert: Schlechte Beratung = hohe Stornoquote = niedriges Nettoeinkommen.'
+    answer: 'Nach § 49 VAG darf ein Vermittler bei Lebens-, Renten-, privaten Kranken- und Restschuldversicherungen die Abschlussprovision nur so weit behalten, wie sie bei gleichmäßiger Verteilung über die ersten fünf Jahre bis zur Kündigung verdient wäre. Ausgelöst wird das durch Kündigung, Prämienfreistellung oder in der PKV das Ruhen der Leistungen. Beispiel: Kündigung nach 12 von 60 Monaten — 48/60, also 80 % der Provision gehen zurück; nach 36 Monaten sind es noch 40 %, ab Monat 61 nichts mehr. Vertriebe halten dafür meist eine Stornoreserve ein, häufig rund 10 % der Provision. Wichtig: Stornofälle reduzieren das Nettoeinkommen erheblich — Beratungsqualität ist deshalb auch finanziell direkt selbst-incentiviert.'
+  - question: 'Zählt Provision zum Gehalt?'
+    answer: 'Für Angestellte ja. Provision ist Arbeitslohn: Sie ist lohnsteuer- und sozialversicherungspflichtig und fließt in die Entgeltfortzahlung bei Krankheit (§ 4 EFZG) und in das Urlaubsentgelt (§ 11 BUrlG) ein. Auch bei Provisionsvergütung gilt der gesetzliche Mindestlohn von 13,90 € pro Stunde (2026, ab 2027 14,60 €) — reicht die Provision in einem Monat nicht, muss der Arbeitgeber aufstocken. Für selbstständige Handelsvertreter ist Provision dagegen Betriebseinnahme, kein Gehalt, und einen Mindestlohn gibt es nicht.'
   - question: 'Wie funktioniert Bestandsaufbau und passives Einkommen?'
-    answer: 'Bestandsprovisionen sind kumulativ: Jeder Vertrag, der über die Storno-Frist hinaus bestehen bleibt, generiert dauerhaft jährliche Bestandsprovisionen — solange der Vertrag aktiv ist. Mathematisches Modell: Bei 30 Neukunden/Jahr und durchschnittlich 200 €/Jahr Bestandsprovision pro Kunde wächst der Bestand um 6.000 €/Jahr (vor Kündigungen). Bei 5 % jährlicher Kündigungsrate stabilisiert sich der Bestand bei ca. 120.000 € jährlicher Bestandsprovision (Sättigungsgrenze: Neugeschäft = Verluste). Multiplikator-Effekt: 5 Jahre konsequenter Aufbau mit 30 Neukunden/Jahr = ca. 150 aktive Verträge = 30.000 €/Jahr passive Provisionen. Plus Neugeschäft als Wachstumshebel. Realistische Branchen-Karrierestatistik: Trainee-Phase Jahre 1–2 = 20–40 Kunden, Jahre 3–4 = 80–120 Kunden, ab Jahr 5 = 150–200 Kunden. Einkommensbandbreite Jahr 5: 70.000–120.000 € brutto bei voller Bestandsausnutzung — abhängig von Produktmix und Hierarchiestufe. Der Bestand ist außerdem veräußerbar: Beim Ausstieg lassen sich Bestände an Nachfolger verkaufen, typisch zu 1,5–3-fachem Jahres-Bestandsumsatz.'
-  - question: 'Welche Versicherungen brauchen Provisionseinnehmer zwingend?'
-    answer: 'Sechs Pflicht-Bausteine bei selbstständiger Vermittler-Tätigkeit: 1) Berufshaftpflicht (Vermögensschadenhaftpflicht): Pflichtversicherung nach § 34d Abs. 5 GewO mit Mindestdeckungssumme 1,5 Mio. € pro Schaden / 2,25 Mio. € pro Jahr — kostet 300–800 €/Jahr. 2) Krankenversicherung: Bei Selbstständigkeit oft PKV (kostenpflichtig 350–700 €/Monat) oder freiwillige GKV (mind. 14,6 % von ca. 1.200 €/Monat fiktivem Einkommen, real ca. 200–800 €). 3) Krankentagegeld: zahlt Einkommensausfall ab dem festgelegten Tag (z. B. ab Tag 22 nach Krankenbeginn) bis zur dauerhaften Berufsunfähigkeit. Kosten 30–80 €/Monat für 100 € Tagegeld. 4) Berufsunfähigkeitsversicherung (BU): essentiell — kein Anspruch auf gesetzliche EM-Rente bei Selbstständigen mit weniger als 5 Pflichtbeitragsjahren (§ 43 SGB VI). Kosten 50–150 €/Monat für 1.500 € BU-Rente. 5) Altersvorsorge: Eigenverantwortlich aufzubauen — Rürup, ETF-Sparpläne, klassische LV-Verträge. 6) Optional: Rechtsschutzversicherung beruflich (50–100 €/Monat) und Haftpflicht-Police mit höherer Deckung. Gesamtbudget Risikoabsicherung selbstständig: 600–1.500 €/Monat — direkt vom Bruttoeinkommen abzuziehen für realistische Netto-Kalkulation.'
+    answer: 'Bestandsprovisionen sind kumulativ: Jeder Vertrag, der über die Storno-Frist hinaus bestehen bleibt, generiert dauerhaft jährliche Bestandsprovisionen — solange der Vertrag aktiv ist. Mathematisches Modell: Bei 30 Neukunden/Jahr und durchschnittlich 200 €/Jahr Bestandsprovision pro Kunde wächst der Bestand um 6.000 €/Jahr (vor Kündigungen). Bei 5 % jährlicher Kündigungsrate stabilisiert sich der Bestand bei ca. 120.000 € jährlicher Bestandsprovision (Sättigungsgrenze: Neugeschäft = Verluste). Multiplikator-Effekt: 5 Jahre konsequenter Aufbau mit 30 Neukunden/Jahr = ca. 150 aktive Verträge = 30.000 €/Jahr passive Provisionen. Plus Neugeschäft als Wachstumshebel. Der Bestand ist außerdem veräußerbar: Beim Ausstieg lassen sich Bestände an Nachfolger verkaufen, typisch zu 1,5–3-fachem Jahres-Bestandsumsatz.'
 sources:
-  - title: '§ 87 HGB — Provisionsanspruch des Handelsvertreters (gesetze-im-internet.de)'
-    url: 'https://www.gesetze-im-internet.de/hgb/__87.html'
-  - title: '§ 34d GewO — Versicherungsvermittler und Versicherungsberater (gesetze-im-internet.de)'
+  - title: '§§ 87, 87a, 92 HGB — Provisionsanspruch des Handelsvertreters und Versicherungsvertreters'
+    publisher: 'Bundesministerium der Justiz'
+    year: 2026
+    url: 'https://www.gesetze-im-internet.de/hgb/__87a.html'
+  - title: '§ 49 VAG — Stornohaftung'
+    publisher: 'Bundesministerium der Justiz'
+    year: 2026
+    url: 'https://www.gesetze-im-internet.de/vag_2016/__49.html'
+  - title: '§ 50 VAG — Entgelt bei der Vermittlung substitutiver Krankenversicherungsverträge'
+    publisher: 'Bundesministerium der Justiz'
+    year: 2026
+    url: 'https://www.gesetze-im-internet.de/vag_2016/__50.html'
+  - title: 'Abschlussprovisionen: Jeder Dritte erhält über 40 Promille (Ergebnisse der BaFin-Abfrage zum Neugeschäft 2018)'
+    publisher: 'cash-online'
+    year: 2019
+    url: 'https://www.cash-online.de/a/abschlussprovisionen-rund-jeder-dritte-erhaelt-ueber-40-promille-491313'
+  - title: '§ 34d GewO — Versicherungsvermittler und Versicherungsberater'
+    publisher: 'Bundesministerium der Justiz'
+    year: 2026
     url: 'https://www.gesetze-im-internet.de/gewo/__34d.html'
-  - title: 'BaFin — Lebensversicherungsreformgesetz (LVRG) und Höchstzillmersatz'
-    url: 'https://www.bafin.de/DE/Aufsicht/VersichererPensionsfonds/Lebensversicherer/lebensversicherer_node.html'
 ---
 
 "Provision" klingt nach Druck, nach unsicherem Einkommen, nach Verkäufer-Klischees. Tatsächlich ist provisionsbasiertes Einkommen eines der wenigen Einkommensmodelle, das theoretisch unbegrenzt skaliert — und das gleichzeitig direkt an die eigene Leistung koppelt. Wer es versteht, kann damit mehr verdienen als in den meisten Festgehaltspositionen.
@@ -39,6 +53,36 @@ Provision ist eine leistungsabhängige Vergütung: Du verdienst einen prozentual
 - Affiliate-Marketing: Provision pro vermitteltem Kauf
 
 Das Prinzip ist immer dasselbe: Kein Abschluss = keine Provision. Viele Abschlüsse = viel Einkommen.
+
+## Auf Provisionsbasis arbeiten: Was das bedeutet
+
+Auf Provisionsbasis arbeiten heißt, dass dein Einkommen ganz oder zum Teil davon abhängt, was du abschließt — nicht davon, wie viele Stunden du arbeitest. Die **Provisionsbasis** ist dabei die Größe, auf die der Prozentsatz angewendet wird: der Umsatz, der Kaufpreis, die Jahresprämie oder bei Versicherungen die Beitragssumme.
+
+Ob das ein Risiko oder eine Chance ist, hängt am Modell. Zwischen „reine Provision ohne Fixlohn“ und „Fixgehalt mit kleinem Bonus“ liegen Welten.
+
+## Die drei Provisionsmodelle im Überblick
+
+| Modell | So funktioniert es | Typisch für |
+|---|---|---|
+| **Reine Provision** (ohne Fixlohn) | Vergütung nur pro Abschluss, kein Grundgehalt | selbstständige Handelsvertreter, freie Finanz- und Versicherungsvermittler, Makler |
+| **Fixgehalt und Provision** | festes Grundgehalt plus prozentualer Anteil am Umsatz oder an Abschlüssen | angestellter Außendienst, Vertrieb im Handel, Bankberater mit Zielprämie |
+| **Garantiegehalt** (Garantieprovision, Fixum) | feste Mindestzahlung, die je nach Vertrag mit verdienten Provisionen verrechnet wird oder zusätzlich läuft | Einstiegsphase im Vertrieb, Übergang in die Selbstständigkeit |
+
+**Garantiegehalt — die Bedeutung im Detail:** Ein Garantiegehalt sichert dir eine Mindestzahlung, egal wie der Monat läuft. Entscheidend ist ein Satz im Vertrag: Ist es **anrechenbar**, wird es mit deinen späteren Provisionen verrechnet. Dann ist es wirtschaftlich ein Vorschuss, und ein Minus auf dem Verrechnungskonto kann zurückgefordert werden. Ist es **nicht anrechenbar**, kommt die Provision obendrauf.
+
+Für Angestellte gibt es eine harte Untergrenze: Der gesetzliche Mindestlohn (2026: 13,90 € pro Stunde, ab 2027: 14,60 €) gilt auch bei Provisionsvergütung. Für selbstständige Handelsvertreter gilt er nicht — dort ist reine Provision der Normalfall.
+
+### Beispiel: Ein Monat, drei Provisionsmodelle
+
+Angenommen, du vermittelst in einem Monat Verträge mit 30.000 € Umsatz.
+
+| Modell | Rechnung | Auszahlung |
+|---|---|---|
+| Reine Provision, 10 % | 30.000 € × 10 % | 3.000 € |
+| Fixum 2.000 € + 4 % Provision | 2.000 € + 1.200 € | 3.200 € |
+| Garantiegehalt 3.000 €, anrechenbar, 10 % Provision | Provision 3.000 € deckt die Garantie genau | 3.000 € |
+
+Im schwachen Monat mit nur 15.000 € Umsatz sieht es anders aus: Reine Provision bringt 1.500 €, das Fixum-Modell 2.600 €. Das anrechenbare Garantiegehalt zahlt zwar 3.000 € aus, auf dem Verrechnungskonto stehen aber 1.500 € Minus, die mit künftigen Provisionen ausgeglichen werden. [Wann so eine Rückforderung wirklich greift, steht im Artikel zum Provisionsvorschuss.](/blog/provisionsvorschuss-rueckzahlung-erklaert/)
 
 ## Abschlussprovision vs. Bestandsprovision
 
@@ -56,13 +100,39 @@ Die strategische Bedeutung der Bestandsprovision: Wer 5 Jahre lang Kunden gewinn
 
 Das ist das Modell, das erfahrene Finanzberater nutzen: Bestandsprovision als Fundament, Neugeschäft als Wachstumshebel. In der Praxis ist dieses Modell oft in einem [Strukturvertrieb organisiert](/blog/strukturvertrieb-was-steckt-dahinter/) — mit zusätzlichen Karrierestufen und Override-Provisionen aus dem eigenen Team. [Wie diese Superprovision rechtlich funktioniert und wo sie sich vom Schneeballsystem unterscheidet, erklärt dieser Artikel.](/blog/superprovision-differenzprovision-erklaert/)
 
+## Provisionssysteme in der Versicherungsbranche
+
+Versicherungen sind das Paradebeispiel für Provisionsmodelle, und je nach Sparte folgen sie zwei verschiedenen Logiken. Bei langlaufenden Verträgen gibt es eine hohe Einmalzahlung auf die Beitragssumme. Bei Sachversicherungen gibt es eine laufende Beteiligung am Jahresbeitrag.
+
+| Sparte | Bezugsgröße | Größenordnung |
+|---|---|---|
+| Lebens- und Rentenversicherung | Beitragssumme | 25–40 ‰ einmalig, Schnitt 3,25 % (BaFin, Neugeschäft 2018) |
+| Berufsunfähigkeit | Bewertungssumme | rund 40–45 ‰ einmalig |
+| Private Krankenvollversicherung | Beitragssumme über 25 Jahre | höchstens 3,3 % (§ 50 VAG), knapp 10 Monatsbeiträge |
+| Hausrat, Haftpflicht, Unfall, Rechtsschutz | Jahresnettobeitrag | 15–25 % laufend |
+| Kfz-Versicherung | Jahresnettobeitrag | 5–10 % laufend |
+
+Das sind Bruttosätze des Versicherers. Was beim einzelnen Vermittler ankommt, hängt vom Vertriebsweg ab: Wer in einer Vertriebsorganisation arbeitet, bekommt je nach Karrierestufe einen Anteil. Beim Makler heißt die gleiche Vergütung übrigens **Courtage** — [was hinter dem Unterschied steckt, steht hier](/blog/courtage-versicherung-erklaert/).
+
+Bei den Einmalprovisionen gilt die Stornohaftung: Kündigt der Kunde in den ersten fünf Jahren, geht die Provision zeitanteilig zurück. [Wie die 60-Monats-Rechnung nach § 49 VAG funktioniert, steht hier.](/blog/stornohaftung-erklaert/)
+
+## Zählt Provision zum Gehalt?
+
+Für Angestellte: ja, vollständig. Provision ist Arbeitslohn wie das Fixgehalt auch.
+
+- **Steuer und Sozialversicherung:** Provision ist lohnsteuer- und sozialversicherungspflichtig. Monatlich gezahlte Provision gilt als laufender Arbeitslohn, quartalsweise oder jährlich gezahlte als sonstiger Bezug. [Wie Provisionen versteuert werden und was die Märzklausel bedeutet, steht hier.](/blog/provision-versteuern-lohnsteuer-sozialversicherung/)
+- **Krankheit und Urlaub:** Provisionen fließen in die Entgeltfortzahlung (§ 4 EFZG) und in das Urlaubsentgelt (§ 11 BUrlG) ein. Wer krank ist oder Urlaub hat, fällt also nicht auf das Fixum zurück.
+- **Mindestlohn:** Provision zählt auf den Mindestlohn an. Reicht sie in einem Monat nicht, muss der Arbeitgeber aufstocken.
+
+Für Selbstständige ist Provision kein Gehalt, sondern Betriebseinnahme. Es gibt keinen Arbeitgeberanteil zur Sozialversicherung, keine Lohnfortzahlung und keinen Mindestlohn — dafür meist höhere Sätze.
+
 ## Die Nachteile — ehrlich benannt
 
-**Unregelmäßiges Einkommen in der Aufbauphase:** Wer neu anfängt, hat noch keinen Bestand. Die ersten Monate können einkommensschwach sein. Das erfordert Rücklagen und Frustrationstoleranz. Manche Vertriebe überbrücken die Anfangszeit mit Provisionsvorschüssen — Geld, das zurückgefordert werden kann, wenn der Kunde nicht zahlt. [Wann so eine Rückforderung wirklich greift, steht hier.](/blog/provisionsvorschuss-rueckzahlung-erklaert/)
+**Unregelmäßiges Einkommen in der Aufbauphase:** Wer neu anfängt, hat noch keinen Bestand. Die ersten Monate können einkommensschwach sein. Das erfordert Rücklagen und Frustrationstoleranz. Manche Vertriebe überbrücken die Anfangszeit mit Provisionsvorschüssen — Geld, das zurückgefordert werden kann, wenn der Kunde nicht zahlt.
 
 **Kein Schutz bei Krankheit oder Pause:** Provisionsbasierte Selbstständige haben keine Lohnfortzahlung. BU-Versicherung und Krankentagegeld sind deshalb besonders wichtig. [Warum das so ist, erklärt dieser Artikel.](/blog/berufsunfaehigkeitsversicherung-guide/)
 
-**Abhängigkeit vom Kundenstamm:** Wer Kunden verliert (durch Kündigungen oder schlechte Beratung), verliert Bestandsprovisionen. Kundenbindung ist direkte Einkommenssicherung. Dazu kommt die **Stornohaftung**: Kündigt ein Kunde seine Lebens- oder Rentenversicherung in den ersten fünf Jahren, geht ein Teil der Abschlussprovision zurück. [Wie die 60-Monats-Rechnung nach § 49 VAG funktioniert, steht hier.](/blog/stornohaftung-erklaert/)
+**Abhängigkeit vom Kundenstamm:** Wer Kunden verliert (durch Kündigungen oder schlechte Beratung), verliert Bestandsprovisionen. Kundenbindung ist direkte Einkommenssicherung. Dazu kommt die **Stornohaftung**: Kündigt ein Kunde seine Lebens- oder Rentenversicherung in den ersten fünf Jahren, geht ein Teil der Abschlussprovision zurück.
 
 ## Wann lohnt sich Provision gegenüber Fixgehalt?
 
@@ -78,6 +148,8 @@ Das ist das Modell, das erfahrene Finanzberater nutzen: Bestandsprovision als Fu
 - Man in der Aufbauphase keine Rücklagen hat
 - Man Verkauf / Beratung als belastend empfindet
 
+Ein Mittelweg ist Fixgehalt und Provision: weniger Risiko, aber auch weniger Hebel. Wer den Einstieg testen will, kann mit einem Garantiegehalt starten — sollte aber vorher klären, ob es anrechenbar ist.
+
 ## Das Einkommenspotenzial in Zahlen
 
 Mittelfristige Einkommensentwicklung bei konsequentem Aufbau in der provisionsbasierten Finanzberatung (keine Garantien, rein illustrativ):
@@ -90,7 +162,7 @@ Mittelfristige Einkommensentwicklung bei konsequentem Aufbau in der provisionsba
 
 Das sind keine Versprechen — sondern realistische Bandbreiten auf Basis des Modells. Wer schneller wächst, verdient früher mehr. Wer langsamer aufbaut, braucht länger.
 
-Die Spannen sind Bruttowerte. Provision ist voll steuerpflichtig, bei Angestellten zusätzlich sozialversicherungspflichtig — [wie Provisionen versteuert werden und was die Märzklausel bedeutet](/blog/provision-versteuern-lohnsteuer-sozialversicherung/).
+Die Spannen sind Bruttowerte. Provision ist voll steuerpflichtig, bei Angestellten zusätzlich sozialversicherungspflichtig.
 
 <aside class="career-cta" style="background: var(--accent-light); border: 1px solid rgba(26, 107, 60, 0.2); border-left: 4px solid var(--accent); border-radius: 10px; padding: 1.5em 1.75em; margin: 2.5em 0;">
   <p style="font-size: 0.75em; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); font-weight: 700; margin: 0 0 0.5em;">Konkret werden?</p>
@@ -105,4 +177,4 @@ Provisionsbasiertes Einkommen ist kein Glücksspiel — es ist ein Modell, das d
 
 ---
 
-*Dieser Artikel dient der allgemeinen Information. Die genannten Einkommensspannen sind illustrativ und keine Garantie.*
+*Dieser Artikel dient der allgemeinen Information. Die genannten Einkommensspannen und Provisionssätze sind illustrativ bzw. Richtwerte und keine Garantie.*

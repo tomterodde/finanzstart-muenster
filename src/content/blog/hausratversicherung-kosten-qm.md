@@ -2,11 +2,13 @@
 title: 'Hausratversicherung Kosten pro qm: Was zahlt man wirklich?'
 description: 'Wie viel kostet eine Hausratversicherung pro Quadratmeter? Realistische Preisspannen, Einflussfaktoren und wie du die Versicherungssumme berechnest.'
 pubDate: '2026-05-28'
-updatedDate: '2026-06-11'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Versicherungen'
 tldr: 'Hausratversicherungs-Prämien in Deutschland 2024 laut GDV-Statistik: Durchschnittsbeitrag 95 €/Jahr, Streuung je nach Region/Versicherungssumme 50-250 €/Jahr. Preisfaktor-Matrix: 1) Versicherungssumme (Standard 650 €/qm laut VHB 2022, Unterversicherungsverzicht-Regelung § 75 VVG). 2) Tarifzone ZÜRS (Zonierungssystem für Überschwemmung Rückstau Starkregen) + Einbruchrisikogebiet (PLZ-basiert, Stadt/Land-Differenz bis 50 %). 3) Zusatzbausteine: Fahrraddiebstahl +15-40 €, Elementar +20-80 €, Grobe Fahrlässigkeit § 81 VVG Quotelungsverzicht +10-20 €, Glasbruch +15-25 €. Münster (PLZ 48143-48167) liegt in mittlerer Einbruchzone, niedrige ZÜRS-Stufe (Aa-Gebiet). Realistisch für 60 qm Wohnung in Münster: 90-180 €/Jahr bei solider Deckung. Jahreszahlung statt monatlich spart 3-5 %, SB 150 € spart 15-20 %.'
 faq:
+  - question: 'Was kostet eine Hausratversicherung für 60 oder 90 qm?'
+    answer: 'Bei solider Deckung rund 1,50 bis 2,50 € pro m² und Jahr. Für 60 qm (39.000 € Versicherungssumme) sind das etwa 90 bis 150 € im Jahr, für 90 qm (58.500 €) etwa 135 bis 225 €. Basistarife liegen darunter, Premium-Tarife mit Fahrrad-, Elementar- und Fahrlässigkeitsschutz darüber. Die Postleitzahl verschiebt den Preis um bis zu 30 %.'
   - question: 'Wie berechnet sich die Hausrat-Versicherungssumme?'
     answer: 'Standardpauschale 650 €/qm Wohnfläche nach VHB 2022 (Verband der Sachversicherer) — bei Unterversicherungsverzicht-Klausel durch Versicherer garantiert: keine Quotelung nach § 75 VVG, auch wenn tatsächliche Werte höher. Beispielrechnung 60 qm: 650 × 60 = 39.000 € Versicherungssumme. Bei sehr gehobener Ausstattung (Designmöbel, Hi-End-Elektronik, Schmuck, Fahrrad über 3.000 €): 800-1.000 €/qm sinnvoll. Minimalvariante (WG, möbliert): 400-500 €/qm. Wichtig: Unterversicherungsverzicht durch Versicherer nur bei pauschaler 650 €/qm-Angabe — bei niedrigerer Versicherungssumme Quotelung: bei 500 €/qm vereinbart, tatsächlicher Wert 800 €/qm → Versicherer zahlt nur 500/800 = 62,5 % jedes Schadens. Wertsachenklausel § 13 VHB: Schmuck/Bargeld auf 20-30 % der Versicherungssumme begrenzt, Einzelwert-Grenzen pro Gegenstand. Für Wertsachen über 25.000 € separate Wertsachenversicherung (z. B. BavariaDirekt Schmuckpolice) sinnvoll.'
   - question: 'Warum ist die Postleitzahl so relevant für die Prämie?'
@@ -48,6 +50,35 @@ Als grobe Faustformel für deutsche Durchschnittslagen:
 
 Für die meisten Berufseinsteiger ist das mittlere Niveau die richtige Wahl — günstig genug, um monatlich kaum spürbar zu sein, aber mit sinnvoller Abdeckung. [Ob sich die Versicherung in deiner Situation überhaupt lohnt, klärt der Grundsatzartikel.](/blog/hausratversicherung-sinnvoll/)
 
+## Kosten nach Wohnungsgröße: von 40 bis 120 qm
+
+Die folgende Tabelle rechnet die Spannen von oben auf typische Wohnungsgrößen um. Die Versicherungssumme folgt der Pauschale von 650 € pro m².
+
+| Wohnfläche | Versicherungssumme (650 €/m²) | Basistarif pro Jahr | Solide Deckung pro Jahr | Premium pro Jahr |
+|---|---:|---:|---:|---:|
+| 40 qm | 26.000 € | 30–60 € | 60–100 € | 100–160 € |
+| 50 qm | 32.500 € | 40–75 € | 75–125 € | 125–200 € |
+| 55 qm | 35.750 € | 45–85 € | 85–140 € | 140–220 € |
+| 60 qm | 39.000 € | 50–90 € | 90–150 € | 150–240 € |
+| 70 qm | 45.500 € | 55–105 € | 105–175 € | 175–280 € |
+| 85 qm | 55.250 € | 70–130 € | 130–215 € | 215–340 € |
+| 90 qm | 58.500 € | 70–135 € | 135–225 € | 225–360 € |
+| 100 qm | 65.000 € | 80–150 € | 150–250 € | 250–400 € |
+| 120 qm | 78.000 € | 95–180 € | 180–300 € | 300–480 € |
+
+Zwei Einschränkungen: Die Werte sind lineare Richtwerte für eine mittlere Lage. Bei größeren Wohnungen fällt der Preis pro m² oft etwas niedriger aus, weil Grundbeitrag und Verwaltungskosten nicht mitwachsen. Und die Postleitzahl kann jede Zeile um bis zu 30 % verschieben, nach oben wie nach unten.
+
+**Beispiel 90 qm:** Eine 90-m²-Wohnung braucht 58.500 € Versicherungssumme. Mit solider Deckung landest du bei rund 135 bis 225 € im Jahr, also 11 bis 19 € im Monat.
+
+### Wie viel pro qm? Zwei Zahlen, die oft verwechselt werden
+
+Bei der Frage „wie viel pro qm“ geht es um zwei verschiedene Werte:
+
+- **Versicherungssumme pro qm:** meist 650 € pro m². Diese Summe zahlt der Versicherer höchstens aus, wenn der gesamte Hausrat zerstört ist.
+- **Beitrag pro qm:** rund 1,50 bis 2,50 € pro m² und Jahr bei solider Deckung. Das zahlst du.
+
+Die **Quadratmeter-Pauschale** hat einen praktischen Vorteil: Viele Tarife verzichten bei mindestens 650 € pro m² auf den Einwand der Unterversicherung, auch wenn dein Hausrat in Wahrheit mehr wert ist. Wer eine niedrigere Summe pro m² wählt, verliert diesen Schutz und riskiert eine anteilige Kürzung im Schadensfall.
+
 ## Die drei Preistreiber
 
 **1. Versicherungssumme**
@@ -55,6 +86,8 @@ Sie wird nach der Wohnfläche berechnet. Faustregel: 650 € pro m². Bei 60 m²
 
 **2. Risikogebiet (Postleitzahl)**
 Versicherer teilen Deutschland in Risikozonen ein — je höher die Einbruchsstatistik, desto höher die Prämie. Großstadt-Innenstädte (Berlin, Hamburg, Frankfurt) sind teurer als ländliche Regionen. Münster liegt im mittleren Bereich. Die Postleitzahl bestimmt bis zu 30 % des Endpreises.
+
+**Ist die Hausratversicherung im Erdgeschoss teurer?** Teils ja. Manche Versicherer fragen nach der Lage der Wohnung und verlangen für Erdgeschoss- oder Souterrainwohnungen einen Aufschlag oder Sicherungsauflagen wie abschließbare Fenstergriffe, weil dort häufiger eingebrochen wird. Viele neuere Tarife unterscheiden nicht mehr nach Stockwerk. Beim Vergleich lohnt es sich deshalb, gezielt auf diesen Punkt zu achten. Die Frage im Antrag immer wahrheitsgemäß beantworten, sonst ist im Schadensfall der Schutz in Gefahr.
 
 **3. Zusatzleistungen**
 - Fahrraddiebstahl: +15 bis 40 € pro Jahr
@@ -92,7 +125,7 @@ Wenn du einen Tarif suchst, bei dem du im Schadensfall nicht böse überrascht w
 - Elementarschutz — nur in Risikozonen (Postleitzahl prüfen)
 - Hotelkosten bei Unbewohnbarkeit — meistens automatisch im Mitteltarif
 
-Für eine 60-m²-Wohnung landet man damit realistisch bei 120 bis 180 € pro Jahr. Das entspricht 10 bis 15 € pro Monat — ein überschaubarer Betrag für den Schutz von 30.000 € Hausrat.
+Für eine 60-m²-Wohnung landet man damit realistisch bei 120 bis 180 € pro Jahr. Das entspricht 10 bis 15 € pro Monat — ein überschaubarer Betrag für den Schutz von 39.000 € Hausrat.
 
 ## Wie du die Versicherungssumme richtig berechnest
 

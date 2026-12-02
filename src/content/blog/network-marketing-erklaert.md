@@ -2,7 +2,7 @@
 title: 'Network Marketing: Wie das System funktioniert — und woran du dubiose Anbieter erkennst'
 description: 'Network Marketing einfach erklärt: wie MLM-Systeme funktionieren, was nach § 16 UWG legal ist und was nicht, und was regulierten Finanzvertrieb unterscheidet.'
 pubDate: '2026-06-17'
-updatedDate: '2026-07-22'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Karriere & Einkommen'
 tldr: 'Network Marketing (Multi-Level-Marketing, MLM) ist Direktvertrieb über selbstständige Partner, die Produkte verkaufen und neue Partner anwerben, an deren Umsätzen sie mitverdienen. Das Modell ist legal, solange das Einkommen primär aus echtem Produktverkauf an Endkunden stammt. Strafbar wird es als Schneeballsystem (§ 16 Abs. 2 UWG), wenn primär die Anwerbung neuer Mitglieder vergütet wird oder Einstiegszahlungen das System finanzieren. Wichtigster Unterschied zum Finanz-Strukturvertrieb: Network Marketing kennt keine Zulassungspflicht — Finanzvermittler brauchen dagegen eine staatliche Erlaubnis (§ 34d/f GewO), IHK-Sachkunde und unterliegen Dokumentationspflichten.'
@@ -26,6 +26,8 @@ sources:
   - title: 'Verbraucherzentrale — Network Marketing und Schneeballsysteme'
     publisher: 'Verbraucherzentrale'
     url: 'https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/schneeballsysteme-und-network-marketing-vorsicht-vor-unserioesen-jobangeboten-13991'
+  - title: 'Bundesgesetz gegen den unlauteren Wettbewerb (UWG, Schweiz, SR 241) Art. 3 Abs. 1 lit. r — Schneeball-, Lawinen- und Pyramidensysteme'
+    publisher: 'Schweizerische Eidgenossenschaft'
   - title: 'Bundesverband Direktvertrieb Deutschland — Verhaltensstandards'
     publisher: 'BDD'
     url: 'https://www.direktvertrieb.de/'
@@ -35,11 +37,28 @@ Network Marketing begegnet dir früher oder später — als Instagram-Nachricht 
 
 ## Was ist Network Marketing?
 
-Network Marketing — auch Multi-Level-Marketing (MLM) oder Empfehlungsmarketing — ist Direktvertrieb über selbstständige Vertriebspartner. Statt Ladengeschäft oder Werbekampagne verkauft das Unternehmen über Menschen, die Produkte im eigenen Umfeld vertreiben.
+Network Marketing — auch Networkmarketing, Netzwerk-Marketing, Multi-Level-Marketing (MLM) oder Empfehlungsmarketing — ist Direktvertrieb über selbstständige Vertriebspartner. Statt Ladengeschäft oder Werbekampagne verkauft das Unternehmen über Menschen, die Produkte im eigenen Umfeld vertreiben.
 
 Das "Multi-Level" entsteht durch die zweite Einkommensebene: Partner werben neue Partner an und erhalten Anteile an deren Umsätzen. Es entsteht eine mehrstufige Organisation — die "Downline".
 
 Typische MLM-Branchen: Kosmetik, Nahrungsergänzungsmittel, Haushaltsprodukte, Energieverträge. Die Produkte sind real, die Unternehmen teils Jahrzehnte alt und börsennotiert. Das Modell selbst ist legal.
+
+### Was sind MLM-Unternehmen?
+
+MLM-Unternehmen sind Hersteller oder Händler, die ihre Produkte nicht über den Handel, sondern ausschließlich über ein Netz selbstständiger Partner vertreiben. Bekannte Beispiele sind Amway und Herbalife, und mit LR Health & Beauty sitzt eines der großen deutschen Network-Marketing-Unternehmen in Ahlen im Münsterland. Gemeinsam ist ihnen: Die Partner sind keine Angestellten, sondern melden ein Gewerbe an, tragen ihre Kosten selbst und werden nur über Provisionen bezahlt.
+
+### Network-Marketing-Systeme: die vier gängigen Vergütungspläne
+
+Wie viel ein Partner an seiner Downline verdient, regelt der Vergütungsplan. Vier Grundformen haben sich durchgesetzt:
+
+| System | So funktioniert es | Typische Folge |
+|---|---|---|
+| **Unilevel** | Beliebig viele direkte Partner, Provision auf eine feste Zahl von Ebenen | einfach zu verstehen, Einkommen hängt an der Breite der ersten Ebene |
+| **Binär** | Jeder Partner hat genau zwei „Beine“, bezahlt wird meist nach dem schwächeren Bein | Druck, beide Seiten gleichmäßig aufzubauen |
+| **Matrix** | Feste Breite und Tiefe, z. B. 3 × 7 | Überlauf von oben füllt die eigene Struktur, wirkt oft verlockend „passiv“ |
+| **Stairstep-Breakaway** | Provisionssatz steigt mit dem Umsatz, starke Teams „brechen“ als eigene Einheit weg | ähnelt klassischen Vertriebsstufen, belohnt Führungsarbeit |
+
+Viele Pläne zahlen Provision aus der Downline nur, wenn der Partner selbst jeden Monat einen Mindestumsatz erreicht. Dieser „Aktivstatus“ ist der Punkt, an dem Eigenkäufe entstehen, die der Partner eigentlich gar nicht braucht.
 
 ## Wo die rechtliche Grenze verläuft: § 16 UWG
 
@@ -55,11 +74,34 @@ Strafbar wird das Modell als **progressive Kundenwerbung** (§ 16 Abs. 2 UWG) �
 
 Ein Schneeballsystem braucht exponentiell neue Teilnehmer, um Auszahlungen zu finanzieren — bei nur 13 Verdopplungsrunden wäre rechnerisch die gesamte deutsche Bevölkerung Mitglied. Deshalb kollabieren diese Systeme immer, und deshalb stehen sie unter Strafe.
 
+### Ist Network Marketing in der Schweiz legal?
+
+Ja, nach demselben Prinzip wie in Deutschland. Network Marketing mit echtem Produktverkauf an Endkunden ist zulässig. Schneeball-, Lawinen- und Pyramidensysteme sind nach Art. 3 Abs. 1 lit. r des Schweizer Gesetzes gegen den unlauteren Wettbewerb (UWG) verboten und können mit Geld- oder Freiheitsstrafe geahndet werden. Auch dort entscheidet die Frage, ob der Vorteil des Teilnehmers hauptsächlich aus der Anwerbung weiterer Personen stammt.
+
 ## Die ernüchternde Einkommensrealität
 
 Auch bei legalen MLM-Unternehmen gehört die Wahrheit auf den Tisch: Einkommensanalysen zeigen branchenübergreifend, dass die große Mehrheit der Partner wenig bis nichts verdient — viele machen nach Abzug von Eigenkäufen und Aufwand Verlust. Die Einkommen konzentrieren sich bei den wenigen, die früh eingestiegen sind und große aktive Teams führen.
 
 Das heißt nicht, dass niemand verdient. Es heißt: Network Marketing ist **Vertriebsarbeit mit unternehmerischem Risiko**, kein passives Einkommen per Smartphone. Der ehrliche Selbsttest: Würdest du das Produkt auch kaufen und weiterempfehlen, wenn es nichts zu verdienen gäbe? Wenn nein, verkaufst du kein Produkt — du verkaufst ein Versprechen.
+
+### Mit MLM Geld verdienen: Warum es selten passives Einkommen ist
+
+„Passives Einkommen“ ist das häufigste Versprechen im Network Marketing. Drei Mechanismen sprechen dagegen:
+
+1. **Aktivstatus:** Wer den monatlichen Mindestumsatz verfehlt, verliert in vielen Plänen den Anspruch auf die Downline-Provision. Das Einkommen ist also an laufende eigene Aktivität gebunden.
+2. **Fluktuation:** Viele Partner hören nach wenigen Monaten auf. Eine Downline muss ständig nachbesetzt werden, damit der Umsatz nicht wegbricht.
+3. **Kosten:** Eigenkäufe, Schulungen, Events und Werbematerial zahlt der Partner selbst. Entscheidend ist der Gewinn nach diesen Kosten, nicht die Provision.
+
+Wer mit MLM tatsächlich Geld verdient, macht dafür Vertriebs- und Führungsarbeit — oft viele Jahre lang. Das ist legitim, aber das Gegenteil von passiv.
+
+### Network Marketing im Internet: Was erlaubt ist
+
+Heute läuft Network Marketing vor allem über Instagram, TikTok und WhatsApp-Gruppen. Dafür gelten die gleichen Regeln wie für jedes Gewerbe, plus zwei Online-Pflichten:
+
+- **Werbung kennzeichnen:** Wer Produkte zeigt, an denen er verdient, muss den kommerziellen Zweck deutlich machen (§ 5a Abs. 4 UWG). Ein unauffälliges Hashtag am Ende reicht nicht.
+- **Impressum:** Ein geschäftlich genutzter Social-Media-Account braucht eine Anbieterkennzeichnung nach § 5 DDG.
+
+Vorsicht bei Anwerbung per Direktnachricht an Fremde: Das ist nicht nur lästig, sondern ein Warnsignal für Systeme, bei denen das Anwerben mehr zählt als der Verkauf.
 
 ## Network Marketing vs. Finanz-Strukturvertrieb: der Regulierungs-Unterschied
 

@@ -2,13 +2,15 @@
 title: 'Private Equity Gehalt: Was Analyst, Associate und Partner verdienen'
 description: 'Private Equity Gehalt in Deutschland: Spannen vom Praktikum bis zum Partner, wie Bonus und Carried Interest funktionieren und warum London anders zahlt.'
 pubDate: '2026-06-22'
-updatedDate: '2026-07-06'
+updatedDate: '2026-12-02'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Private Equity'
 tldr: 'Das Private-Equity-Gehalt steigt steil mit der Stufe: Einsteiger (Analyst/Associate) kommen in Deutschland inklusive Bonus auf grob 100.000 bis 250.000 €, Senior-Stufen (VP/Principal) auf 250.000 bis 400.000 € plus erste Carry-Beteiligung. Der eigentliche Vermögenshebel ist nicht das Grundgehalt, sondern der Carried Interest auf Partnerebene — dort entstehen die sieben- bis achtstelligen Summen. Die Zahlen sind Marktspannen und variieren stark nach Fondsgröße und Standort.'
 faq:
   - question: 'Was verdient man als Einsteiger in Private Equity?'
     answer: 'Ein Pre-MBA-Analyst oder Associate kommt in Deutschland inklusive Bonus realistisch auf rund 100.000 bis 250.000 € im Jahr — das Grundgehalt liegt grob bei 70.000 bis 130.000 €, dazu ein leistungsabhängiger Bonus von 50 bis 100 % des Grundgehalts. Die genaue Höhe hängt stark von der Fondsgröße ab.'
+  - question: 'Was verdient ein Associate in Private Equity?'
+    answer: 'Ein Associate kommt in Deutschland inklusive Bonus auf rund 150.000 bis 250.000 € im Jahr, bei einem Grundgehalt von grob 90.000 bis 130.000 €. Carried Interest gibt es auf dieser Stufe meist noch nicht, die erste Carry-Zusage folgt in der Regel mit der Beförderung zum Vice President.'
   - question: 'Was ist Carried Interest und warum ist er so wichtig?'
     answer: 'Carried Interest ist die Gewinnbeteiligung am Fonds — üblicherweise 20 % der erzielten Überrendite. Erst ab der VP-/Principal- und vor allem ab der Partner-Ebene wird Carry relevant. Genau hier entstehen die sehr hohen Einkommen, weil ein erfolgreicher Fonds über Jahre ausgezahlt wird.'
   - question: 'Verdient man in London mehr als in Deutschland?'
@@ -50,6 +52,30 @@ Die folgenden Spannen sind Marktschätzungen für Deutschland (Gesamtvergütung 
 **Analyst und Associate** sind die Einstiegsstufen, meist besetzt mit Leuten aus dem Investment Banking oder Top-Beratungen. Hier wird hart gearbeitet, das Gehalt ist hoch, aber Carry gibt es in der Regel noch nicht.
 
 **Ab VP/Principal** beginnt die Carry-Beteiligung — und damit der Übergang vom Angestellten zum Mitunternehmer. **Auf Partnerebene** schließlich kommt das eigentliche Vermögen aus dem Carried Interest eines erfolgreichen Fonds, der sich über Jahre auszahlt.
+
+### Gehalt als Private-Equity-Associate
+
+Als Associate kommst du in Deutschland inklusive Bonus auf rund 150.000 bis 250.000 € im Jahr. Das Grundgehalt liegt dabei grob zwischen 90.000 und 130.000 €, der Rest ist Bonus. Associates sind meist Mitte bis Ende 20 und kommen nach zwei bis drei Jahren Investment Banking oder Top-Beratung in den Fonds. Sie bauen die Bewertungsmodelle, koordinieren die Due Diligence und begleiten die Portfoliounternehmen.
+
+Der Sprung vom Associate zum VP ist der erste echte Filter: Wer ihn schafft, bekommt in der Regel die erste Carry-Zusage.
+
+### Analyst-Gehalt in Private Equity (Analyst Salary)
+
+Analyst ist die Einstiegsstufe direkt nach dem Studium, die viele Fonds aber gar nicht besetzen. Wo es sie gibt, liegt die Gesamtvergütung bei rund 100.000 bis 150.000 €, das Grundgehalt grob bei 70.000 bis 90.000 €. In englischsprachigen Gehaltsportalen läuft das als „Analyst Private Equity Salary“. Die Werte dort beziehen sich oft auf London oder New York und liegen entsprechend höher.
+
+### Was verdient ein Private-Equity-Manager?
+
+„Manager“ ist in Private Equity kein fester Titel. Gemeint ist meist der **Investment Manager**, eine bei deutschen Mid-Market-Fonds verbreitete Bezeichnung. Sie entspricht je nach Haus dem Associate bis Vice President. Entsprechend breit ist die Spanne: rund 150.000 bis 400.000 € Gesamtvergütung, ab der Senior-Stufe mit erster Carry-Beteiligung.
+
+## Gehalt bei großen Fonds wie Advent, EQT oder KKR
+
+Global agierende Häuser wie Advent International oder EQT haben eigene Büros in Deutschland. Dort liegen die Gehälter tendenziell am oberen Ende der oben genannten Spannen und rücken näher an das Londoner Niveau heran. Firmenspezifische Gehaltsdaten veröffentlichen diese Fonds allerdings nicht. Zahlen, die online kursieren, stammen aus anonymen Selbstauskünften mit kleinen Fallzahlen und sind entsprechend unsicher.
+
+Wichtiger als der Name des Fonds ist für das Einkommen langfristig die Frage, ob und ab wann du am Carry beteiligt wirst.
+
+### Nicht verwechseln: Equity Capital Markets (ECM)
+
+Wer nach „Equity Capital Markets Gehalt“ sucht, landet oft bei Private-Equity-Zahlen. ECM ist aber kein Fonds, sondern eine Abteilung im Investment Banking, die Börsengänge und Kapitalerhöhungen begleitet. Die Vergütung folgt deshalb den Bankstufen, nicht der PE-Logik, und Carried Interest gibt es dort nicht. [Was Investment Banker beim Einstieg verdienen, steht hier.](/blog/investment-banking-einstieg-gehalt/)
 
 ## Woher die hohen Zahlen kommen: Carried Interest
 
