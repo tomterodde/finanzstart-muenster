@@ -27,6 +27,16 @@
       "permanent": true
     },
     {
+      "source": "/termin",
+      "destination": "https://outlook.office.com/bookwithme/user/f7d184a8790c451390cda05ae8b3fb18@tecis.de/meetingtype/cdie9Hia-EulszcibmFVfQ2?bookingcode=d1927a5d-5856-470c-894c-a255316c0f36&anonymous&ismsaljsauthenabled&ep=mlink",
+      "permanent": false
+    },
+    {
+      "source": "/termin/",
+      "destination": "https://outlook.office.com/bookwithme/user/f7d184a8790c451390cda05ae8b3fb18@tecis.de/meetingtype/cdie9Hia-EulszcibmFVfQ2?bookingcode=d1927a5d-5856-470c-894c-a255316c0f36&anonymous&ismsaljsauthenabled&ep=mlink",
+      "permanent": false
+    },
+    {
       "source": "/Blog",
       "destination": "/blog/",
       "permanent": true
