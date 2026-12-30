@@ -1,117 +1,121 @@
 ---
-title: 'Riester-Rente: Lohnt sie sich 2025 noch?'
-description: 'Lohnt sich die Riester-Rente noch? Zulagen, Steuervorteil, Garantien und Beispielrechnungen: wann sich Riester lohnt und worauf es beim Vertrag ankommt.'
+title: 'Riester-Rente: Lohnt sie sich 2027 noch?'
+description: 'Neue Riester-Verträge gibt es ab 2027 nicht mehr. Wann sich dein bestehender Vertrag weiter lohnt: alte und neue Zulagen im Vergleich, mit Rechenbeispielen.'
 pubDate: '2026-04-08'
-updatedDate: '2026-09-22'
+updatedDate: '2026-12-30'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Altersvorsorge'
-tldr: 'Die Riester-Rente lohnt sich für die meisten sozialversicherungspflichtig Beschäftigten — am stärksten für Familien (300 € Kinderzulage pro Kind ab Geburt 2008) und Gutverdiener (Sonderausgabenabzug bis 2.100 €/Jahr mit Günstigerprüfung). Dazu kommen strukturelle Vorteile, die reine Rendite-Vergleiche übersehen: 100 % Beitragsgarantie, Pfändungs- und Bürgergeld-Schutz in der Ansparphase und eine lebenslange Rente. Entscheidend ist die Produktqualität: Zwischen gutem und schlechtem Riester-Vertrag liegen über die Laufzeit fünfstellige Beträge — die Auszahlung ist voll steuerpflichtig und das Kapital bis zur Rente gebunden.'
+tldr: 'Ein bestehender Riester-Vertrag lohnt sich 2027 für viele weiter: Zulagen, Steuervorteil, 100 % Beitragsgarantie und lebenslange Rente bleiben erhalten. Besonders stark ist die alte Förderung für Eltern mit kleinem Einkommen, denen 60 € Eigenbeitrag im Jahr für die vollen Zulagen reichen. Bei mittleren Einkommen sind die neuen Zulagen oft höher. Du kannst sie ab 2027 auch im alten Vertrag bekommen, ohne ihn zu wechseln, aber nicht mehr zurück. Neue Verträge nach dem bisherigen Modell sind nur bis zum 31. Dezember 2026 möglich.'
 faq:
-  - question: 'Wie hoch sind die Riester-Zulagen 2025?'
-    answer: 'Die Grundzulage beträgt 175 € pro Jahr, die Kinderzulage 300 € pro Kind (ab Geburt 2008) bzw. 185 € für früher geborene Kinder. Wer unter 25 einen Vertrag abschließt, erhält einmalig 200 € Berufseinsteigerbonus.'
-  - question: 'Wie viel muss ich einzahlen, um die volle Förderung zu bekommen?'
-    answer: 'Mindestens 4 % deines Vorjahres-Bruttoeinkommens (abzüglich der erhaltenen Zulagen), höchstens jedoch 2.100 € pro Jahr. Wer weniger einzahlt, bekommt die Zulagen anteilig gekürzt.'
-  - question: 'Wann lohnt sich Riester?'
-    answer: 'Riester lohnt sich umso mehr, je höher Zulagen- und Steuerquote ausfallen: bei Familien (Kinderzulagen), Gutverdienern (Sonderausgabenabzug mit Günstigerprüfung) und Geringverdienern mit Kindern (maximale Förderquote bei kleinem Eigenbeitrag). Auch für kinderlose Durchschnittsverdiener kann Riester als Garantie-Baustein sinnvoll sein — hier entscheiden Produktkosten und Vertragsqualität über das Ergebnis. Die Förderquote sollte individuell gerechnet werden, idealerweise im Beratungsgespräch.'
-  - question: 'Für wen lohnt sich Riester nicht?'
-    answer: 'Genauer hinschauen sollten kinderlose Singles mit mittlerem Einkommen (geringste Förderquote — hier entscheidet die Produktqualität) und alle, die das Kapital vor dem Rentenalter brauchen könnten: Riester ist bis zur Rente gebunden, vorzeitige Entnahme kostet die gesamte Förderung. Nicht förderberechtigt sind zudem die meisten Selbstständigen ohne Rentenversicherungspflicht — für sie ist die Basisrente (Rürup) der geförderte Weg. Ein flexibler ETF-Sparplan ist in diesen Fällen eine sinnvolle Ergänzung, ersetzt aber keine garantierte lebenslange Rente.'
+  - question: 'Lohnt sich die Riester-Rente 2027 noch?'
+    answer: 'Für bestehende Verträge oft ja, vor allem bei guten Zusagen (Garantiezins, Rentenfaktor), moderaten Kosten oder wenn du mit Kindern und kleinem Einkommen nur 60 € im Jahr einzahlen musst. Bei teuren Verträgen ohne wertvolle Zusagen solltest du Umstellung und Wechsel prüfen. Neu abschließen kannst du nach dem bisherigen Riester-Modell nur bis zum 31. Dezember 2026.'
+  - question: 'Wie hoch sind die Riester-Zulagen für bestehende Verträge?'
+    answer: 'Die Grundzulage beträgt 175 € im Jahr, die Kinderzulage 300 € je Kind (ab 2008 geboren) oder 185 € für früher geborene Kinder. Das gilt auch nach 2026, solange du bei der alten Förderung bleibst.'
+  - question: 'Wie viel muss ich für die volle Zulage einzahlen?'
+    answer: 'In der alten Förderung 4 % deines Vorjahresbruttos minus Zulagen, mindestens 60 € und zusammen mit den Zulagen höchstens 2.100 € im Jahr. Zahlst du weniger ein, werden die Zulagen anteilig gekürzt.'
+  - question: 'Kann ich die neue Förderung bekommen, ohne den Vertrag zu wechseln?'
+    answer: 'Ja. Ab Januar 2027 kannst du gegenüber deinem Anbieter erklären, dass du die neue Förderung möchtest. Vertrag und Zusagen bleiben bestehen. Eine Frist gibt es nicht, der Schritt ist aber endgültig und gilt für alle deine Riester-Verträge. Zahle im Umstellungsjahr mindestens 120 € ein, sonst gibt es keine Zulage.'
   - question: 'Wie wird die Riester-Rente im Alter besteuert?'
-    answer: 'Die Auszahlungen (Rente und Einmalkapital) sind voll steuerpflichtig nach dem persönlichen Einkommensteuersatz. Bis zu 30 % des Kapitals können einmalig entnommen werden, der Rest wird als lebenslange Rente gezahlt.'
-  - question: 'Was passiert mit meinem Riester, wenn ich Grundsicherung beziehe?'
-    answer: 'Riester-Auszahlungen werden auf die Grundsicherung im Alter angerechnet. Wer im Alter auf Grundsicherung angewiesen sein wird, profitiert im Zweifel nicht von seiner privaten Riester-Vorsorge — ein wichtiger Prüfpunkt bei Geringverdienern.'
+    answer: 'Rente und Einmalauszahlung aus gefördertem Kapital sind voll steuerpflichtig, mit deinem persönlichen Steuersatz im Alter. Zu Rentenbeginn kannst du dir bis zu 30 % des Kapitals auf einmal auszahlen lassen, der Rest fließt als lebenslange Rente.'
+  - question: 'Wird die Riester-Rente auf die Grundsicherung im Alter angerechnet?'
+    answer: 'Nur zum Teil. 100 € im Monat bleiben anrechnungsfrei, dazu 30 % des Betrags darüber, bis zu einer Obergrenze (§ 82 Abs. 4 SGB XII). Von 150 € Riester-Rente bleiben dir so 115 € zusätzlich zur Grundsicherung.'
 sources:
-  - title: '§ 10a EStG (Zusätzliche Altersvorsorge)'
+  - title: 'Reform der privaten Altersvorsorge'
+    url: 'https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072'
+    publisher: 'Bundesregierung'
+    year: 2026
+  - title: 'Riester-Vertrag behalten, umstellen oder wechseln?'
+    url: 'https://www.verbraucherzentrale.de/wissen/geld-versicherungen/altersvorsorge/riestervertrag-behalten-umstellen-oder-wechseln-126894'
+    publisher: 'Verbraucherzentrale'
+    year: 2026
+  - title: 'Einkommensteuergesetz, §§ 10a und 79 bis 99'
+    url: 'https://www.gesetze-im-internet.de/estg/'
     publisher: 'Bundesministerium der Justiz'
-    year: 2025
-  - title: '§§ 79–99 EStG (Altersvorsorgezulage)'
+  - title: '§ 82 SGB XII (Freibetrag für zusätzliche Altersvorsorge)'
+    url: 'https://www.gesetze-im-internet.de/sgb_12/__82.html'
     publisher: 'Bundesministerium der Justiz'
-    year: 2025
-  - title: 'Statistik Riester-Verträge'
-    publisher: 'Bundesministerium für Arbeit und Soziales (BMAS)'
-    year: 2024
 ---
 
-Die Riester-Rente hat ein Imageproblem. Kaum ein Finanzprodukt wird so kontrovers diskutiert — auf der einen Seite staatliche Förderung und Steuervorteile, auf der anderen Seite hohe Kosten und komplizierte Verträge.
+Seit Jahren zahlst du in deinen Riester-Vertrag ein, und jetzt kommt 2027 eine neue Förderung mit höheren Zulagen. Lohnt sich der alte Vertrag noch, oder verschenkst du Geld?
 
-Was stimmt? Und für wen lohnt sich Riester 2025 noch?
+Neue Verträge nach dem bisherigen Riester-Modell sind nur bis zum 31. Dezember 2026 möglich. Danach gibt es das [Altersvorsorgedepot](/blog/altersvorsorgedepot-2027-neue-foerderung/) oder Garantieprodukte. Dein bestehender Vertrag läuft aber mit der bisherigen Förderung weiter.
 
-## Was ist die Riester-Rente?
+Ob das für dich gut ist, hängt an drei Dingen: deinen Zulagen, den Zusagen im Vertrag und den Kosten.
 
-Die Riester-Rente ist eine staatlich geförderte private Altersvorsorge für sozialversicherungspflichtige Arbeitnehmer. Sie wurde 2002 eingeführt, um die sinkende gesetzliche Rente durch private Vorsorge zu ergänzen.
+## Alte und neue Förderung im Überblick
 
-Das Grundprinzip: Du zahlst in einen Riester-Vertrag ein, der Staat gibt Zulagen obendrauf — und du kannst die Beiträge zusätzlich als Sonderausgaben von der Steuer absetzen.
+| | Bisherige Riester-Förderung | Neue Förderung ab 2027 |
+|---|---|---|
+| Grundzulage | 175 € fest | 50 % auf die ersten 360 €, 25 % auf weitere Beiträge bis 1.800 €, höchstens 540 € |
+| Kinderzulage | 300 € je Kind (185 € bei Geburt vor 2008) | bis 300 € je Kind |
+| Voller Anspruch auf die Kinderzulage | 4 % vom Vorjahresbrutto minus Zulagen, mindestens 60 € im Jahr | ab 25 € im Monat |
 
-## Die Förderung im Überblick
+In der bisherigen Förderung kannst du Beiträge und Zulagen bis 2.100 € im Jahr als Sonderausgaben absetzen. Das Finanzamt prüft automatisch, ob die Steuerersparnis höher ist als die Zulagen, und erstattet die Differenz.
 
-**Grundzulage:** 175 € pro Jahr, wenn du mindestens 4% deines Vorjahres-Bruttoeinkommens einzahlst (abzüglich der Zulagen selbst).
+## Lohnt sich die alte Förderung noch? Vier Beispiele
 
-**Kinderzulage:** 300 € pro Jahr für jedes ab 2008 geborene Kind, 185 € für früher geborene Kinder.
+Verglichen werden nur die Zulagen, bei gleichem Eigenbeitrag und ohne Steuervorteil. Die Kinder sind ab 2008 geboren.
 
-**Berufseinsteiger-Bonus:** Wer unter 25 Jahren einen Riester-Vertrag abschließt, bekommt einmalig 200 € extra.
+| Situation (Vorjahresbrutto) | Eigenbeitrag im Jahr | Zulagen alt | Zulagen neu |
+|---|---|---|---|
+| Zwei Kinder, 20.000 € | 60 € | **775 €** | 0 € |
+| Zwei Kinder, 45.000 € | 1.025 € | 775 € | **rund 946 €** |
+| Ein Kind, 30.000 € | 725 € | 475 € | **rund 571 €** |
+| Ohne Kinder, 35.000 € | 1.225 € | 175 € | **rund 396 €** |
 
-**Steuerlicher Abzug:** Beiträge + Zulagen bis 2.100 € jährlich als Sonderausgaben absetzbar. Das Finanzamt prüft automatisch, ob die Steuerersparnis höher ist als die Zulagen — und zahlt die Differenz zurück (sog. Günstigerprüfung).
+**Eltern mit kleinem Einkommen** fahren mit der alten Förderung am besten, wenn sie wenig einzahlen können. Für 60 € im Jahr gibt es 775 €. In der neuen Förderung bekämen sie unter 120 € Einzahlung gar keine Zulage. Mit 300 € Eigenbeitrag wären es dort 750 €.
 
-## Für wen lohnt sich Riester?
+**Mittlere Einkommen** bekommen in der neuen Förderung meist höhere Zulagen, ohne Kinder ist der Abstand am größten.
 
-Riester funktioniert am besten in bestimmten Konstellationen:
+**Bei hohem Steuersatz** zählt weniger die Zulage als der Steuervorteil. 2.100 € Sonderausgaben bringen bei 42 % Grenzsteuersatz 882 € Entlastung, die Zulage ist darin schon enthalten. Hier gehört die Steuer in beiden Varianten in die Rechnung.
 
-**Familien mit Kindern**
-Wer zwei oder mehr Kinder hat, bekommt allein durch Kinderzulagen 600 € oder mehr pro Jahr. In Kombination mit dem Steuereffekt kann Riester hier sehr attraktiv sein — selbst wenn der Vertrag an sich nicht günstig ist.
+## Höhere Zulagen, ohne den Vertrag zu wechseln
 
-**Geringverdiener mit Kindern**
-Da Geringverdiener wenig einzahlen müssen, um die Förderquote zu maximieren, ist das Verhältnis von Eigenleistung zu Förderung besonders günstig. Beispiel mit zwei Kindern (ab 2008 geboren): Wer 60 € im Monat einzahlt, bekommt 175 € Grundzulage + 600 € Kinderzulagen = **775 € Zulagen auf 720 € Eigenbeitrag** — über 100 % Förderquote im Jahr.
+Höhere neue Zulagen heißen nicht, dass du deinen Vertrag aufgeben musst. Ab Januar 2027 kannst du die Förderung **im bestehenden Vertrag umstellen**. Dafür genügt eine Erklärung an den Anbieter, der Vertrag und seine Zusagen bleiben.
 
-**Berufseinsteiger unter 25**
-Der einmalige Berufseinsteiger-Bonus von 200 € plus voller Grundzulage macht den frühen Einstieg attraktiv — und wer früh startet, sichert sich die aktuellen Vertragsbedingungen ([warum das gerade jetzt relevant ist, steht hier](/blog/riester-jetzt-noch-abschliessen-vertragsschutz/)).
+Zwei Punkte solltest du vorher kennen:
 
-**Gutverdiener mit hohem Grenzsteuersatz**
-Wer in der Steuerklasse mit 42% oder höher ist, profitiert stärker vom Sonderausgabenabzug. Die Steuerersparnis auf 2.100 € Beiträge ist dann deutlich höher als die Grundzulage allein.
+- **Es gibt kein Zurück.** Die alte Förderung endet für alle deine Riester-Verträge. Dasselbe passiert, wenn du zusätzlich einen neuen geförderten Vertrag abschließt. [Was den Bestandsschutz beendet und was nicht, steht hier.](/blog/riester-jetzt-noch-abschliessen-vertragsschutz/)
+- **Es gibt keine Frist.** Du kannst dich bis zum Rentenbeginn entscheiden. Die Umstellung gilt ab dem Jahr, in dem deine Erklärung eingeht.
 
-## Was reine Rendite-Vergleiche übersehen
+## Was reine Zulagen-Vergleiche übersehen
 
-Die übliche Kritik an Riester rechnet Förderung gegen Produktkosten — und vergisst dabei drei strukturelle Eigenschaften, die kein ETF-Sparplan bietet:
+Dein Vertrag besteht nicht nur aus Förderung. Drei Eigenschaften bietet ein normaler ETF-Sparplan nicht:
 
-- **100 % Beitragsgarantie:** Zu Rentenbeginn sind mindestens alle Einzahlungen plus Zulagen vorhanden — gesetzlich garantiert. Das macht Riester zum Sicherheits-Baustein im Vorsorge-Mix. Bei fondsgebundenen Riester-Tarifen sichern Versicherer diese Garantie oft über einen dynamischen Wertsicherungsmechanismus ab — [wie das bei iCPPI funktioniert, erklären wir hier](/blog/icppi-einfach-erklaert/).
-- **Pfändungs- und Bürgergeld-Schutz:** Riester-Guthaben ist in der Ansparphase vor Pfändung geschützt und wird beim Bürgergeld nicht als Vermögen angerechnet — relevant für jeden, der sich später selbstständig macht oder berufliche Risiken trägt.
-- **Lebenslange Rente:** Das Kapital wird verrentet und kann nicht „aufgebraucht" sein, egal wie alt du wirst. Ein Entnahmeplan aus dem Depot trägt dieses Langlebigkeitsrisiko selbst.
+- **100 % Beitragsgarantie:** Zu Rentenbeginn sind mindestens deine Einzahlungen und die Zulagen da. Fondsgebundene Tarife sichern das oft über ein Wertsicherungsverfahren ab, [zum Beispiel iCPPI](/blog/icppi-einfach-erklaert/).
+- **Schutz in der Ansparphase:** Gefördertes Riester-Guthaben ist vor Pfändung geschützt und zählt bei der Grundsicherung für Arbeitsuchende (Bürgergeld) nicht als verwertbares Vermögen.
+- **Lebenslange Rente:** Das Geld kann nicht ausgehen, egal wie alt du wirst. Bei einem Entnahmeplan trägst du dieses Risiko selbst.
 
-Transparenz an dieser Stelle: Ich bespare selbst einen Riester-Vertrag mit vollen Zulagen — als einen Baustein neben fondsgebundener Privatrente und gesetzlicher Rente, nicht als Alleinlösung.
+Dazu kommen die Zusagen aus deinem Vertrag. Ein hoher Garantiezins oder Rentenfaktor kann mehr wert sein als ein paar Hundert Euro Zulage im Jahr, und beides verlierst du bei einem Wechsel.
 
-## Wo du genau hinschauen solltest
+## Wann du genauer hinschauen solltest
 
-**Kinderlose Singles mit mittlerem Einkommen:** Hier ist die Förderquote am niedrigsten (nur 175 € Grundzulage). Riester kann sich trotzdem rechnen — aber nur mit einem kostengünstigen Vertrag. Förderquote individuell ausrechnen lassen.
+**Dein Vertrag ist teuer und hat keine wertvollen Zusagen.** Zwischen einem guten und einem schlechten Vertrag können über die Laufzeit fünfstellige Beträge liegen. Dann lohnt sich der Blick auf einen Wechsel, die Kriterien stehen hier: [Weiterlaufen lassen oder wechseln?](/blog/riester-bestandsvertrag-altersvorsorgedepot-wechseln/)
 
-**Wer Flexibilität braucht:** Riester-Kapital ist bis auf wenige Ausnahmen bis zum Rentenalter gebunden; vorzeitige Entnahme bedeutet Rückzahlung aller Förderungen. Ein [ETF-Sparplan](/blog/etf-sparplan-einsteiger-muenster/) ist als flexible **Ergänzung** dazu sinnvoll — er ersetzt aber weder Garantie noch lebenslange Verrentung.
+**Du bist inzwischen selbstständig.** Die alte Förderung setzt meist eine Pflichtversicherung in der gesetzlichen Rente voraus. Die neue Förderung steht auch Selbstständigen offen.
 
-**Produktqualität:** Die Kosten von Riester-Verträgen (Abschluss-, Verwaltungsgebühren) unterscheiden sich erheblich — zwischen gutem und schlechtem Vertrag liegen über die Laufzeit fünfstellige Beträge. Fondsgebundene Riester-Varianten verbinden Förderung mit Kapitalmarkt-Renditechancen; die Tarifwahl gehört in eine Beratung.
+**Du brauchst das Geld vielleicht früher.** Riester-Kapital ist bis auf wenige Ausnahmen bis zur Rente gebunden, bei einer Kündigung zahlst du die Förderung zurück. Ein [ETF-Sparplan](/blog/etf-sparplan-einsteiger-muenster/) ist dafür eine sinnvolle Ergänzung, ersetzt aber weder Garantie noch lebenslange Rente.
 
-## Was passiert im Alter mit dem Riester-Kapital?
+**Du rechnest im Alter mit wenig Rente.** Riester lohnt sich auch dann eher, als viele denken: Bei der Grundsicherung im Alter bleiben 100 € im Monat anrechnungsfrei, dazu 30 % des Betrags darüber, bis zu einer Obergrenze.
 
-Das angesparte Kapital wird im Rentenalter als monatliche Rente ausgezahlt — mindestens 30% können auf einen Schlag entnommen werden. Wichtig: Die Auszahlungen sind **voll steuerpflichtig**. Wer im Alter wenig Einkommen hat, zahlt wenig Steuern — wer viel anderes Einkommen hat, entsprechend mehr.
+## Was im Alter ausgezahlt wird
 
-Außerdem: Riester-Renten werden auf die Grundsicherung angerechnet. Wer im Alter auf Grundsicherung angewiesen sein könnte, profitiert möglicherweise gar nicht von seiner Riester-Rente.
-
-## Vertiefung
-
-- [Riester jetzt noch abschließen? Vertragsbestandsschutz vor der Reform](/blog/riester-jetzt-noch-abschliessen-vertragsschutz/) — warum das Zeitfenster relevant ist.
-- [Welche Altersvorsorge lohnt sich 2026 wirklich?](/blog/beste-altersvorsorge-vergleich-2026/) — Riester im direkten Vergleich mit ETF, bAV und Rürup.
-- [Die 3 Säulen der Altersvorsorge erklärt](/blog/drei-saeulen-altersvorsorge-erklaert/) — Wie sich Riester ins Gesamtsystem einordnet (Schicht 2 im Schichten-Modell).
-- [Staatliche Förderung der Altersvorsorge im Überblick](/blog/staatliche-foerderung-altersvorsorge-ueberblick/) — alle Zulagen und Steuervorteile auf einen Blick.
-- [Wie viel pro Monat für Altersvorsorge sparen?](/blog/wie-viel-monatlich-altersvorsorge-sparen/) — Konkrete Sparraten inkl. Riester-Optimierung für Familien.
-- [Altersvorsorgedepot: Was der 1-%-Kostendeckel bedeutet](/blog/altersvorsorgedepot-kosten-standardprodukt/) — der Kostenvergleich zu Riester-Bestandsverträgen (1,5–3 % p.a.) im Detail.
+Zu Rentenbeginn kannst du dir **bis zu 30 %** des Kapitals auf einmal auszahlen lassen. Der Rest fließt als lebenslange Rente. Beides ist voll steuerpflichtig, weil Beiträge und Zulagen vorher gefördert wurden. Im Alter ist der Steuersatz allerdings meist niedriger als im Berufsleben.
 
 ## Fazit
 
-Riester ist kein Allheilmittel — aber auch kein schlechtes Produkt per se. Es kommt auf die Situation an:
+Riester lohnt sich 2027 weiter, wenn dein Vertrag gute Zusagen und moderate Kosten hat oder du mit Kindern und kleinem Einkommen nur den Mindestbeitrag zahlst. Sind die neuen Zulagen für dich höher, ist die Umstellung im bestehenden Vertrag oft der erste Weg, den du prüfen solltest, noch vor einem Wechsel.
 
-- **Familien mit Kindern:** Riester sorgfältig prüfen, oft attraktiv.
-- **Singles ohne Kinder:** Förderquote genau ausrechnen, Kosten vergleichen.
-- **Alle:** Produktqualität und Kosten entscheiden fast so viel wie die Förderung selbst.
+Dein nächster Schritt: Rechne 4 % deines Vorjahresbruttos minus Zulagen aus und vergleiche das Ergebnis mit deinem heutigen Beitrag. Dann siehst du, ob du die volle Zulage überhaupt bekommst. Ob alte oder neue Förderung besser passt, hängt auch von Steuersatz und Vertrag ab. Weil die Entscheidung endgültig ist, gehört sie in eine Beratung mit deinen konkreten Zahlen.
 
-Wer die Grundlagen der [Rentenlücke](/blog/rentenlücke-berufseinsteiger-münster/) verstanden hat, kann Riester als einen möglichen Baustein — nicht als die einzige Lösung — einordnen.
+## Vertiefung
 
-Ob Riester für dich konkret Sinn ergibt, hängt maßgeblich von Einkommen, Familienstand, Steuerklasse und dem gewählten Produkt ab. Die Unterschiede zwischen einem guten und einem schlechten Riester-Vertrag können über die Laufzeit fünfstellige Beträge ausmachen. Lass dich beraten — das ist hier keine Floskel, sondern wirklich sinnvoll.
+- [Welche Altersvorsorge lohnt sich 2026 wirklich?](/blog/beste-altersvorsorge-vergleich-2026/): Riester im Vergleich mit ETF, bAV und Rürup
+- [Die 3 Säulen der Altersvorsorge erklärt](/blog/drei-saeulen-altersvorsorge-erklaert/): wo Riester im Gesamtsystem steht
+- [Staatliche Förderung der Altersvorsorge im Überblick](/blog/staatliche-foerderung-altersvorsorge-ueberblick/): alle Zulagen und Steuervorteile
+- [Altersvorsorgedepot: Was der 1-%-Kostendeckel bedeutet](/blog/altersvorsorgedepot-kosten-standardprodukt/): der Kostenvergleich zu bestehenden Riester-Verträgen
+- [Rentenlücke für Berufseinsteiger](/blog/rentenlücke-berufseinsteiger-münster/): warum du überhaupt privat vorsorgst
 
 ---
 
-*Dieser Artikel dient der allgemeinen Finanzbildung und stellt keine individuelle Anlage- oder Finanzberatung dar. Für eine persönliche Beratung wende dich an einen zugelassenen Finanzberater.*
+*Dieser Artikel dient der allgemeinen Finanzbildung und stellt keine individuelle Anlage-, Steuer- oder Finanzberatung dar. Stand: 30. Dezember 2026, Angaben ohne Gewähr. Für eine persönliche Beratung wende dich an einen zugelassenen Finanzberater.*

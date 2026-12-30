@@ -1,98 +1,98 @@
 ---
-title: 'Riester jetzt noch abschließen: Warum das in bestimmten Fällen sinnvoll ist'
-description: 'Ab 2027 gibt es keinen Riester mehr für Neuverträge. Warum es für manche trotzdem Sinn macht, jetzt noch einen abzuschließen — Stichwort Vertragsbestandsschutz.'
+title: 'Riester-Bestandsschutz: Was für Verträge bis Ende 2026 gilt'
+description: 'Riester-Verträge bis Ende 2026 behalten ihre alte Förderung. Was der Bestandsschutz umfasst, wodurch er endgültig endet und was du jetzt prüfen solltest.'
 pubDate: '2026-04-16'
-updatedDate: '2026-08-25'
+updatedDate: '2026-12-30'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Altersvorsorge'
-tldr: 'Bis 31.12.2026 abgeschlossene Riester-Verträge genießen Vertragsbestandsschutz: Die alten Förderregeln (§§ 10a, 79–99 EStG) gelten dauerhaft weiter, auch nach Einführung des neuen Altersvorsorgedepots ab 2027. Sinnvoll insbesondere für Familien mit Kindern (Kinderzulage 300 € pro Kind), Geringverdiener und Beamte. Maximaler Sonderausgabenabzug 2.100 €/Jahr, Grundzulage 175 €. Achtung: Lebenslange Verrentungspflicht, hohe Kosten bei klassischen Verträgen, eingeschränkte Vererbbarkeit.'
+tldr: 'Riester-Verträge, die bis zum 31. Dezember 2026 abgeschlossen wurden, laufen mit der bisherigen Förderung weiter: 175 € Grundzulage, bis zu 300 € je Kind, Sonderausgabenabzug bis 2.100 € und die zugesagten Garantien. Du musst dafür nichts tun, und es gibt keine Frist. Der Schutz der alten Förderung endet aber endgültig für alle deine Riester-Verträge, sobald du ab 2027 einen neuen geförderten Altersvorsorgevertrag abschließt oder die Förderung im alten Vertrag umstellst. Kläre deshalb zuerst, was dein bestehender Vertrag wert ist, und unterschreibe erst danach etwas Neues.'
 faq:
-  - question: 'Was bedeutet Vertragsbestandsschutz konkret?'
-    answer: 'Riester-Verträge, die vor dem 1. Januar 2027 abgeschlossen werden, laufen nach den bisherigen gesetzlichen Bedingungen weiter — auch wenn das neue Altersvorsorgedepot ab 2027 für Neuverträge gilt. Das umfasst die Beibehaltung der Zulagen (§ 84 ff. EStG), Sonderausgabenabzug (§ 10a EStG), 100-%-Beitragsgarantie sowie die nachgelagerte Besteuerung in der Auszahlungsphase. Wer 2026 einen Vertrag abschließt, kann bis zum Renteneintritt mit den alten Regeln rechnen.'
-  - question: 'Für wen ist ein Riester-Abschluss in 2026 noch sinnvoll?'
-    answer: 'Insbesondere für drei Gruppen: (1) Familien mit Kindern — die Kinderzulage von 300 € pro Kind (geboren ab 2008, 185 € für ältere) macht die Eigenbeiträge oft fast komplett aus den staatlichen Zuschüssen finanzierbar, (2) Geringverdiener mit niedrigem Steuersatz aber hohem Zulagenanspruch, (3) Beamte und Pflichtversicherte mit Sockelbetrag von 60 €. Für Gutverdiener ohne Kinder ist Rürup oder ETF-Sparplan meist effizienter.'
-  - question: 'Wie hoch ist die staatliche Förderung?'
-    answer: 'Grundzulage 175 €/Jahr (§ 84 EStG), Kinderzulage 300 €/Jahr pro Kind (Geburt ab 2008) bzw. 185 € (Geburt vor 2008, § 85 EStG), Berufseinsteigerbonus 200 € einmalig (unter 25 Jahren). Maximaler Sonderausgabenabzug 2.100 €/Jahr (§ 10a EStG). Voraussetzung: Mindesteigenbeitrag von 4 % des sozialversicherungspflichtigen Vorjahreseinkommens (mindestens 60 €) abzüglich der Zulagen.'
-  - question: 'Welche Nachteile hat Riester gegenüber dem neuen Altersvorsorgedepot?'
-    answer: 'Höhere Kosten (klassische Verträge oft 2-4 % Effektivkosten, Banksparpläne kaum noch verfügbar), 100-%-Beitragsgarantie zwingt zu sicherheitsorientierter Anlage mit niedriger Rendite, lebenslange Verrentungspflicht (Rückkauf nur mit Förderrückzahlung), max. 30 % Kapitalauszahlung zu Rentenbeginn, eingeschränkte Vererbbarkeit. Das neue Altersvorsorgedepot ab 2027 bietet freie ETF-Wahl, höhere Zulagen und mehr Flexibilität — das pAV-Reformgesetz ist seit 8.5.2026 final verabschiedet.'
-  - question: 'Was passiert, wenn ich Riester später kündige?'
-    answer: 'Bei einer schädlichen Verwendung (vorzeitige Kündigung, Auszahlung außerhalb der Rentenphase) müssen alle erhaltenen Zulagen und Steuervorteile zurückgezahlt werden (§ 93 EStG). Außerdem fallen Stornogebühren des Anbieters an. Bei klassischen Versicherungs-Riester-Verträgen bleibt nach Stornoabzügen oft nur ein Bruchteil der eingezahlten Beiträge übrig. Beitragsfreistellung ist die schonendere Alternative — der Vertrag ruht, die bisherigen Zulagen bleiben erhalten.'
+  - question: 'Kann ich jetzt noch einen Riester-Vertrag abschließen?'
+    answer: 'Nach dem bisherigen Riester-Modell nur bis zum 31. Dezember 2026. Wer kurz vor dem Jahreswechsel unterschrieben hat, sollte sich das Abschlussdatum vom Anbieter schriftlich bestätigen lassen. Ab dem 1. Januar 2027 gibt es für neue Verträge das Altersvorsorgedepot ohne Garantie oder Garantieprodukte, die 80 % oder 100 % der Beiträge absichern.'
+  - question: 'Was bedeutet Bestandsschutz bei Riester?'
+    answer: 'Dein Vertrag läuft nach den bisherigen Regeln weiter, bis die Rente beginnt. Du bekommst weiter Grund- und Kinderzulage, kannst Beiträge und Zulagen bis 2.100 € im Jahr als Sonderausgaben geltend machen und behältst die Zusagen aus dem Vertrag, zum Beispiel Beitragsgarantie, Garantiezins oder Rentenfaktor. Du kannst auch nach 2026 weiter einzahlen.'
+  - question: 'Kann ich meinen Riester-Vertrag behalten und zusätzlich ein Altersvorsorgedepot eröffnen?'
+    answer: 'Ja, der alte Vertrag bleibt bestehen. Mit dem neuen geförderten Vertrag endet aber die alte Förderung für alle deine Riester-Verträge, und es gelten die neuen Zulagen. Das lässt sich nicht rückgängig machen. Rechne deshalb vorher aus, welche Förderung für dich höher ist.'
+  - question: 'Muss ich bis zu einem bestimmten Datum etwas entscheiden?'
+    answer: 'Nein. Wer nichts tut, behält die bisherige Förderung. Die Umstellung auf die neue Förderung ist ab Januar 2027 möglich und an keine Frist gebunden. Du kannst sie bis zum Rentenbeginn erklären, sie gilt dann ab dem Jahr, in dem die Erklärung beim Anbieter eingeht.'
+  - question: 'Was passiert, wenn ich meinen Riester-Vertrag kündige?'
+    answer: 'Bei einer Kündigung mit Auszahlung zahlst du alle Zulagen und Steuervorteile zurück (§ 93 EStG), dazu können Kosten des Anbieters kommen. Schonender ist es, den Vertrag beitragsfrei zu stellen: Er ruht, die bisherigen Zulagen bleiben erhalten, neue kommen in dieser Zeit nicht dazu.'
 sources:
-  - title: 'Bundesministerium der Finanzen (BMF) — Riester-Rente'
-    url: 'https://www.bundesfinanzministerium.de/Web/DE/Themen/Steuern/Steuerarten/Lohnsteuer/Riester-Rente/riester-rente.html'
-  - title: 'Deutsche Rentenversicherung — Riester-Rente'
-    url: 'https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Riester-Rente/riester-rente.html'
-  - title: 'Stiftung Warentest — Riester aktuell'
-    url: 'https://www.test.de/thema/riester-rente/'
+  - title: 'Reform der privaten Altersvorsorge'
+    url: 'https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072'
+    publisher: 'Bundesregierung'
+    year: 2026
+  - title: 'Riester-Vertrag behalten, umstellen oder wechseln?'
+    url: 'https://www.verbraucherzentrale.de/wissen/geld-versicherungen/altersvorsorge/riestervertrag-behalten-umstellen-oder-wechseln-126894'
+    publisher: 'Verbraucherzentrale'
+    year: 2026
+  - title: 'Einkommensteuergesetz, §§ 10a und 79 bis 99'
+    url: 'https://www.gesetze-im-internet.de/estg/'
+    publisher: 'Bundesministerium der Justiz'
 ---
 
-Das neue Altersvorsorgedepot kommt 2027 und ist in vielen Punkten attraktiver als Riester. Trotzdem gibt es eine spezifische Gruppe, für die es sinnvoll sein kann, **jetzt noch einen Riester-Vertrag abzuschließen** — bevor das Fenster Ende 2026 schließt. Das Stichwort: Vertragsbestandsschutz.
+Du hast einen Riester-Vertrag, und überall liest du vom neuen Altersvorsorgedepot. Schnell entsteht der Eindruck, der alte Vertrag sei damit erledigt. Das stimmt nicht: Für Verträge, die bis Ende 2026 abgeschlossen wurden, gilt Bestandsschutz.
 
-Dieser Artikel richtet sich an alle, die noch **keinen** Riester-Vertrag haben und einen Neuabschluss erwägen. Wer bereits einen laufenden Riester-Vertrag bespart und sich fragt, ob ein Wechsel ins neue Altersvorsorgedepot sinnvoll ist, findet die Entscheidungskriterien dafür [in diesem separaten Artikel](/blog/riester-bestandsvertrag-altersvorsorgedepot-wechseln/).
+Dieser Schutz hat allerdings eine Bedingung, die leicht untergeht. **Wer ab 2027 einen neuen geförderten Vertrag abschließt, verliert die alte Förderung für alle seine Riester-Verträge, und zwar endgültig.** Hier liest du, was genau geschützt ist, was den Schutz beendet und was du vor der nächsten Unterschrift klären solltest.
 
-## Was ist Vertragsbestandsschutz?
+## Was der Bestandsschutz umfasst
 
-Riester-Verträge, die vor dem 1. Januar 2027 abgeschlossen werden, laufen nach den **alten Bedingungen weiter** — auch wenn das neue System in Kraft tritt. Das bedeutet:
+Neue Verträge nach dem bisherigen Riester-Modell sind nur bis zum 31. Dezember 2026 möglich. Alles, was bis dahin abgeschlossen wurde, läuft weiter. Niemand kündigt deinen Vertrag und niemand wandelt ihn automatisch um.
 
-- Die bisherigen Förderregeln gelten für den gesamten Vertrag
-- Garantierter Beitragserhalt (100 % der Einzahlungen + Zulagen zum Rentenbeginn) bleibt erhalten
-- Bestehende Tarifkonditionen (z. B. garantierter Rentenfaktor bei Rentenversicherungen) bleiben gültig
-- Der Vertrag kann auch nach 2027 weiterbespart werden
+Das bleibt dir bis zum Rentenbeginn erhalten:
 
-Die neuen Produkte ersetzen Riester nur für **Neuverträge** ab 2027. Bestehende Verträge werden nicht zwangsweise umgestellt.
+- **Zulagen:** 175 € Grundzulage im Jahr, dazu 300 € je Kind (185 €, wenn es vor 2008 geboren ist). Die Kinderzulage gibt es pro Kind einmal, nicht für jeden Elternteil.
+- **Eigenbeitrag nach alter Rechnung:** 4 % deines Vorjahresbruttos minus Zulagen, mindestens 60 € im Jahr.
+- **Steuervorteil:** Beiträge und Zulagen zählen bis 2.100 € im Jahr als Sonderausgaben. Das Finanzamt prüft, ob das mehr bringt als die Zulagen.
+- **Zusagen aus dem Vertrag:** Beitragsgarantie, Garantiezins und ein garantierter Rentenfaktor bleiben gültig. Der Anbieter ist daran gebunden.
 
-## Warum kann ein Riester-Abschluss jetzt noch sinnvoll sein?
+Du kannst auch nach 2026 weiter einzahlen, den Beitrag anpassen und die Zulagen wie gewohnt beantragen.
 
-### 1. Familien mit mehreren Kindern: Kinderzulage sichern
+## Was die alte Förderung beendet
 
-Die bisherige Riester-Kinderzulage beträgt **300 Euro pro Kind** (für ab 2008 geborene Kinder). Das neue System bietet ebenfalls 300 Euro — aber die Bedingungen, unter denen sie ausgezahlt wird, könnten sich durch die Bundesratslesung noch verändern.
+Die folgenden Schritte solltest du nur bewusst gehen, denn ein Zurück gibt es nicht:
 
-Für Familien mit zwei oder drei Kindern, die noch viele Förderjahreder Kinderzulage vor sich haben: Ein Riester-Vertrag jetzt sichert die bekannten Bedingungen für die gesamte Laufzeit.
-
-**Beispiel:** Familie mit 2 Kindern (6 und 9 Jahre), beide Elternteile riesterberechtigt:
-- Kinderzulagen bis 25: 16 + 13 Jahre × 300 Euro = ca. **8.700 Euro** gesamte Kinderzulage (je Elternteil)
-- Mindesteigenbeitrag bei niedrigem Einkommen: oft unter 100 Euro/Monat
-
-Die Kinderzulage macht bei niedrigem Eigenanteil einen erheblichen Teil der Gesamtanlage aus.
-
-### 2. Garantieprodukt als Fundament im Altersvorsorge-Mix
-
-Das neue Altersvorsorgedepot ist ohne Beitragsgarantie. Wer im Rentenalter auf eine garantierte Grundrente angewiesen ist — nicht auf Depotvermögen, das im schlechtesten Fall kurz vor Renteneintritt einbricht — kann einen bestehenden Riester-Vertrag als sichere Basis behalten.
-
-**Mischstrategie:** Riester (garantierter Sockel) + neues Altersvorsorgedepot (renditestark, flexibel) = zwei Standbeine mit unterschiedlichem Risikoprofil.
-
-### 3. Günstige Produktkondition sichern — besonders bei Rentenversicherungen
-
-Manche Riester-Rentenversicherungen bieten einen **garantierten Rentenfaktor**: Ein fester Betrag je 10.000 Euro angespartem Kapital, der als monatliche Rente ausgezahlt wird. Diese Faktoren werden mit steigendem Alter und sinkenden Zinsen schlechter.
-
-Wer heute jung ist und einen Riester-Rentenversicherungsvertrag mit gutem Rentenfaktor abschließt, sichert sich diese Konditionen für Jahrzehnte — unabhängig davon, wie sich der Markt entwickelt.
-
-## Für wen lohnt sich ein Riester-Abschluss jetzt **nicht**
-
-**Singles ohne Kinder mit mittlerem Einkommen:** Die Grundzulage von 175 Euro ist niedrig. Eigenbeitrag von 4 % des Vorjahresbruttos (z. B. 1.400 Euro/Jahr bei 35.000 Euro Brutto). Förderwirkung gering — das neue System mit 50 % Förderung auf die ersten 360 Euro ist hier 2027 klar attraktiver.
-
-**Wer auf volle Flexibilität setzt:** Riester bleibt unflexibel (kein freier Kapitalzugriff, eingeschränkte Kapitalauszahlung). Das neue Depot wird flexibler sein.
-
-**Wer unsicher ist, ob er riesterberechtigt bleibt:** Selbstständige ohne Rentenversicherungspflicht sind grundsätzlich nicht riesterberechtigt. [Das neue Altersvorsorgedepot öffnet die Förderung für alle.](/blog/altersvorsorgedepot-2027-neue-foerderung/)
-
-## Das konkrete Zeitfenster
-
-Der Gesetzgeber hat klar kommuniziert: **Ab 1. Januar 2027 keine Neuverträge nach altem Riester-Modell mehr.** Das bedeutet: Wer von Vertragsbestandsschutz profitieren will, hat noch bis Ende 2026 Zeit.
-
-Das klingt nach viel — ist es aber nicht. Gute Riester-Beratung (inkl. Produktvergleich und Auswahl des richtigen Anbieters) braucht Zeit. Wer im Herbst 2026 anfängt, steht unter Zeitdruck.
-
-## Fazit: Wann Riester jetzt noch Sinn macht
-
-| Situation | Riester jetzt sinnvoll? |
+| Schritt ab 2027 | Folge für die alte Förderung |
 |---|---|
-| Familien mit 2+ jungen Kindern | **Ja** — Kinderzulagen über viele Jahre |
-| Geringverdiener mit Kindern | **Ja** — Förderwirkung sehr hoch |
-| Single, mittleres Einkommen, keine Kinder | **Nein** — auf neues Depot 2027 warten |
-| Wer garantierten Rentenfaktor sichern will | **Ggf. ja** — Produktanalyse nötig |
-| Selbstständige | **Nein** — warten auf neues System |
+| Neuer geförderter Vertrag (Depot oder Garantieprodukt) | Endet für alle deine Riester-Verträge |
+| Guthaben in einen neuen geförderten Vertrag übertragen | Endet für alle deine Riester-Verträge |
+| Förderung im alten Vertrag per Erklärung umstellen | Endet, der Vertrag und seine Zusagen bleiben |
+| Vertrag kündigen und auszahlen lassen | Zulagen und Steuervorteile gehen zurück |
 
-Die Entscheidung hängt stark von der individuellen Situation ab — Einkommen, Familienstand, Anzahl der Kinder, Risikobereitschaft, vorhandene Altersvorsorge. Ein Beratungsgespräch, das die konkrete Förderwirkung durchrechnet, ist hier sinnvoller als eine pauschale Empfehlung.
+Damit ist auch eine Idee vom Tisch, die naheliegt: im alten Vertrag die alte Förderung mitnehmen und im neuen Depot zusätzlich die neue. Beide Verträge nebeneinander sind möglich, aber dann gilt für beide die neue Förderung.
+
+**Unschädlich** sind dagegen Bausteine ohne Zulagenförderung oder mit eigenen Regeln: ein normaler ETF-Sparplan, eine private Rentenversicherung, die [betriebliche Altersvorsorge](/blog/betriebliche-altersvorsorge-erklaert/) oder die Basisrente. Du kannst sie mit deinem Riester-Vertrag kombinieren, ohne den Bestandsschutz anzutasten.
+
+## Für wen der Bestandsschutz besonders wertvoll ist
+
+**Eltern mit kleinem Einkommen.** Mit zwei Kindern (ab 2008 geboren) reichen bis rund 20.800 € Vorjahresbrutto 60 € Eigenbeitrag im Jahr, um 775 € Zulagen zu bekommen. In der neuen Förderung brauchst du für die volle Kinderzulage 25 € im Monat, also 300 € im Jahr.
+
+**Verträge mit guten Zusagen.** Klassische Rentenversicherungen aus den Jahren bis 2011 rechnen mit einem Garantiezins von 2,25 % oder mehr. Für Abschlüsse aus 2025 und 2026 sind es höchstens 1,0 %. Auch ein hoher garantierter Rentenfaktor lässt sich heute oft nicht mehr nachkaufen.
+
+**Wer kurz vor der Rente steht.** Die Beitragsgarantie wirkt zum Rentenbeginn. Je näher er rückt, desto mehr zählt, dass Einzahlungen und Zulagen sicher da sind.
+
+Weniger Gewicht hat der Schutz, wenn du keine Kinder hast, ein mittleres Einkommen beziehst und dein Vertrag teuer ist. Dann fällt die neue Zulage meist höher aus. Mit 35.000 € brutto und 1.225 € Eigenbeitrag sind es rund 396 € statt 175 €. Die Rechnung für weitere Fälle steht im Artikel [Lohnt sich die Riester-Rente 2027 noch?](/blog/riester-rente-lohnt-sich/)
+
+Höhere Zulagen sind aber kein Grund, einen guten Vertrag aufzugeben. Du kannst die neue Förderung auch **im alten Vertrag** bekommen: Eine Erklärung an den Anbieter genügt, Garantiezins und Rentenfaktor bleiben.
+
+## Was du jetzt tun solltest
+
+1. **Unterlagen heraussuchen.** Du brauchst den Versicherungsschein oder Depotvertrag und die letzte Jahresmitteilung.
+2. **Zusagen notieren.** Garantiezins, garantierter Rentenfaktor und garantiertes Kapital zum Rentenbeginn. Fehlt eine Angabe, frag den Anbieter schriftlich.
+3. **Kosten prüfen.** In der Jahresmitteilung stehen die Kosten des letzten Jahres. Setze sie ins Verhältnis zu Beitrag und Guthaben.
+4. **Eigenbeitrag nachrechnen.** Nach einer Gehaltserhöhung reicht der alte Beitrag oft nicht mehr für die volle Zulage.
+5. **Erst danach über Neues entscheiden.** Unterschreibe keinen geförderten Vertrag, bevor die Punkte 1 bis 4 geklärt sind.
+
+Eile ist dabei nicht nötig. Die Umstellung ist an keine Frist gebunden und bis zum Rentenbeginn möglich. Kommst du zu dem Schluss, dass ein Wechsel infrage kommt, findest du Kosten und Kriterien hier: [Riester weiterlaufen lassen oder ins Altersvorsorgedepot wechseln?](/blog/riester-bestandsvertrag-altersvorsorgedepot-wechseln/)
+
+Ob die alte oder die neue Förderung für dich mehr bringt, hängt an Einkommen, Kindern, Steuersatz und den Zusagen in deinem Vertrag. Weil die Entscheidung endgültig ist, lohnt es sich, sie in einer Beratung mit deinen Zahlen durchzurechnen.
+
+## Fazit
+
+Dein Riester-Vertrag von vor 2027 ist kein Auslaufmodell, das du loswerden musst. Er behält Förderung und Garantien, solange du nichts änderst. Riskant ist vor allem der schnelle Abschluss eines neuen geförderten Vertrags, ohne den alten geprüft zu haben.
+
+Dein nächster Schritt: Nimm die letzte Jahresmitteilung zur Hand und schreib Garantiezins, Rentenfaktor und Kosten heraus. Mit diesen drei Angaben lässt sich dein Vertrag bewerten.
 
 ---
 
-*Dieser Artikel basiert auf dem final verabschiedeten pAV-Reformgesetz (Bundestag 27. März 2026, Bundesrat 8. Mai 2026). Angaben ohne Gewähr. Für eine persönliche Beratung wende dich an einen zugelassenen Finanzberater.*
+*Dieser Artikel dient der allgemeinen Finanzbildung und stellt keine individuelle Anlage-, Steuer- oder Finanzberatung dar. Stand: 30. Dezember 2026, Angaben ohne Gewähr. Für eine persönliche Beratung wende dich an einen zugelassenen Finanzberater.*

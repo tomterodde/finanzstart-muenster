@@ -115,7 +115,7 @@ Damit steht auch die Wechseloption für bestehende Riester-Verträge fest — si
 
 1. **Warten** bis 2027 und dann direkt ins neue System einsteigen
 2. **Bestehenden Riester-Vertrag weiterführen** — der läuft unverändert weiter
-3. **Riester jetzt noch abschließen** — [warum das in bestimmten Konstellationen sinnvoll sein kann, erklärt der nächste Artikel](/blog/riester-jetzt-noch-abschliessen-vertragsschutz/)
+3. **Riester nach altem Modell abschließen** — nur bis zum 31. Dezember 2026 möglich. [Was der Bestandsschutz umfasst und wodurch er endet](/blog/riester-jetzt-noch-abschliessen-vertragsschutz/)
 
 **Zwei Sonderfälle im Detail:**
 - **Selbstständige:** Bisher von Riester ausgeschlossen — [wie sich das mit dem Altersvorsorgedepot ändert](/blog/altersvorsorgedepot-selbststaendige/)
