@@ -2,7 +2,7 @@
 title: 'Rentenlücke berechnen: Formel, Tabelle & kostenloser Rechner (2026)'
 description: 'Rentenlücke berechnen in 4 Schritten: Formel, Beispieltabelle nach Bruttogehalt und kostenloser Rechner. So weißt du schnell, wie viel du vorsorgen musst.'
 pubDate: '2026-04-30'
-updatedDate: '2026-10-28'
+updatedDate: '2026-12-30'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Altersvorsorge'
 tldr: 'Rentenlücke = Nettobedarf im Alter (70–80 % des heutigen Nettos) minus gesetzliche Nettorente. Bei 3.500 € Brutto / 2.300 € Netto heute liegt die typische Lücke bei rund 850 €/Monat — das entspricht ca. 255.000 € Kapitalbedarf (4 %-Entnahme) oder 230–270 € Sparrate pro Monat bei 7 % Rendite über 35 Jahre. Den kostenlosen Rechner findest du unter /rentenluecke-rechner.'
@@ -22,7 +22,7 @@ faq:
   - question: 'Welcher Rentenwert gilt für die Berechnung?'
     answer: 'Der aktuelle Rentenwert beträgt seit dem 1. Juli 2025 40,79 € pro Entgeltpunkt (bundesweit). Er wird jährlich zum 1. Juli angepasst und ist die Grundlage, um Entgeltpunkte in Bruttorente umzurechnen. Formel: Entgeltpunkte × aktueller Rentenwert = monatliche Bruttorente.'
   - question: 'Welche Abzüge gehen von der Bruttorente ab?'
-    answer: 'Rentner zahlen Beiträge zur gesetzlichen Krankenversicherung (rund 8,1 % inkl. Zusatzbeitrag) und Pflegeversicherung (rund 3,4 %, Kinderlose mehr) — zusammen ca. 11,5 %. Hinzu kommt die Einkommensteuer auf den steuerpflichtigen Rentenanteil. Faustregel: Nettorente ≈ 74–80 % der Bruttorente.'
+    answer: 'Rentner zahlen Beiträge zur gesetzlichen Krankenversicherung (rund 8,75 % inkl. halbem Zusatzbeitrag) und Pflegeversicherung (3,6 %, Kinderlose ab 2027 4,5 %) — zusammen rund 12,4 %, kinderlos rund 13,3 %. Hinzu kommt die Einkommensteuer auf den steuerpflichtigen Rentenanteil. Faustregel: Nettorente ≈ 74–80 % der Bruttorente.'
   - question: 'Kann ich die Rentenlücke noch mit 45 oder 50 schließen?'
     answer: 'Ja, aber mit höherem Aufwand. Bei 20 Jahren Ansparzeit und 7 % Rendite brauchst du rund 660 € monatlich für 340.000 € Kapital — fast dreimal so viel wie ein 25-Jähriger. Wer spät startet, sollte staatliche Förderung (Rürup, bAV) und Einmalzahlungen aus Bonus oder Erbschaft maximal nutzen.'
   - question: 'Was ist eine realistische Entnahmerate im Ruhestand?'
@@ -111,8 +111,8 @@ Mit einem Durchschnittsgehalt von 45.000 € brutto und 42 Beitragsjahren landes
 
 Von der Bruttorente gehen ab:
 
-- **Krankenversicherung (KV):** ca. 7,3 % + Zusatzbeitrag ca. 1,7 % = **ca. 8,1 %** (Hälfte trägt die DRV, Hälfte der Rentner — Endbetrag für Rentner: ca. 8,1 %)
-- **Pflegeversicherung (PV):** **ca. 3,4 %** (Kinderlose: 3,7 %)
+- **Krankenversicherung (KV):** 7,3 % + halber durchschnittlicher Zusatzbeitrag 1,45 % = **rund 8,75 %** (die andere Hälfte trägt die DRV)
+- **Pflegeversicherung (PV):** **3,6 %** (Kinderlose: 4,5 % ab 2027), trägst du allein
 - **Einkommensteuer:** auf den steuerpflichtigen Anteil — bei Renteneintritt 2058 100 % steuerpflichtig (für heutige Renteneinsteiger weniger).
 
 **Faustregel:** Nettorente ≈ **74–80 % der Bruttorente**.
