@@ -48,7 +48,7 @@ Als Angestellter hast du Zugang zu Förderwegen, die Selbstständigen verschloss
 
 Der Unterschied ist grundlegend: Riester bringt Zulagen, die bAV einen Arbeitgeberanteil — beides zusätzliches Geld von außen. Rürup bietet „nur" den Steuervorteil. Deshalb gilt für die meisten Angestellten die Reihenfolge: erst die geförderten Bausteine ausschöpfen, dann Rürup prüfen. [Wie die drei Schichten der Altersvorsorge zusammenspielen, erklärt dieser Überblick](/blog/drei-saeulen-altersvorsorge-erklaert/).
 
-> **Riester ab 2027:** Neue Verträge nach dem bisherigen Riester-Modell sind nur bis zum 31. Dezember 2026 möglich. Danach treten geförderte Nachfolger an ihre Stelle: das [Altersvorsorgedepot](/blog/altersvorsorgedepot-2027-neue-foerderung/) ohne Garantie oder ein Garantieprodukt, das 80 % oder 100 % deiner Beiträge absichert. Hast du schon einen Riester-Vertrag, läuft er mit der bisherigen Förderung weiter. [Weiterlaufen lassen oder wechseln? →](/blog/riester-bestandsvertrag-altersvorsorgedepot-wechseln/)
+> **Riester ab 2027:** Neue Verträge nach dem bisherigen Riester-Modell sind nur bis zum 31. Dezember 2026 möglich. Danach treten geförderte Nachfolger an ihre Stelle: das [Altersvorsorgedepot](/blog/altersvorsorgedepot-2027-neue-foerderung/) ohne Garantie oder ein Garantieprodukt, das 80 % oder 100 % deiner Beiträge absichert. Hast du schon einen Riester-Vertrag, läuft er mit der bisherigen Förderung weiter, solange du keinen neuen geförderten Vertrag abschließt: Damit endet die alte Förderung [endgültig für alle deine Riester-Verträge](/blog/riester-jetzt-noch-abschliessen-vertragsschutz/). [Weiterlaufen lassen oder wechseln? →](/blog/riester-bestandsvertrag-altersvorsorgedepot-wechseln/)
 
 ## Wann sich Rürup für Angestellte lohnt
 

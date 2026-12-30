@@ -99,7 +99,7 @@ Hier sammeln sich alle Vorsorgeformen, die du selbst organisierst. Sechs zentral
 | **Immobilie (selbstgenutzt)** | Schuldenfreiheit im Alter | Klumpenrisiko, Standort-abhängig |
 | **Aktien-Direktanlage** | Höchstes Renditepotenzial | Höchstes Risiko |
 
-> **Riester ab 2027:** Neue Verträge nach dem bisherigen Riester-Modell sind nur bis zum 31. Dezember 2026 möglich. Danach treten geförderte Nachfolger an ihre Stelle: das [Altersvorsorgedepot](/blog/altersvorsorgedepot-2027-neue-foerderung/) ohne Garantie oder ein Garantieprodukt, das 80 % oder 100 % deiner Beiträge absichert. Hast du schon einen Riester-Vertrag, läuft er mit der bisherigen Förderung weiter. [Weiterlaufen lassen oder wechseln? →](/blog/riester-bestandsvertrag-altersvorsorgedepot-wechseln/)
+> **Riester ab 2027:** Neue Verträge nach dem bisherigen Riester-Modell sind nur bis zum 31. Dezember 2026 möglich. Danach treten geförderte Nachfolger an ihre Stelle: das [Altersvorsorgedepot](/blog/altersvorsorgedepot-2027-neue-foerderung/) ohne Garantie oder ein Garantieprodukt, das 80 % oder 100 % deiner Beiträge absichert. Hast du schon einen Riester-Vertrag, läuft er mit der bisherigen Förderung weiter, solange du keinen neuen geförderten Vertrag abschließt: Damit endet die alte Förderung [endgültig für alle deine Riester-Verträge](/blog/riester-jetzt-noch-abschliessen-vertragsschutz/). [Weiterlaufen lassen oder wechseln? →](/blog/riester-bestandsvertrag-altersvorsorgedepot-wechseln/)
 
 [Welche Mischung sich für dich lohnt — Vergleich aller Optionen — steht hier.](/blog/beste-altersvorsorge-vergleich-2026/)
 
