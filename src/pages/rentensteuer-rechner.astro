@@ -16,7 +16,7 @@ import Header from '../components/Header.astro';
 			title="Steuerrechner für Rentner: Wie viel Steuer auf die Rente?"
 			description="Kostenloser Steuerrechner für Rentner: Berechne in 60 Sekunden Besteuerungsanteil, Rentenfreibetrag und deine Einkommensteuer auf die Rente — Tarif 2026 und 2027."
 			datePublished="2026-06-12"
-			dateModified="2026-12-02"
+			dateModified="2026-12-30"
 			isCalculator
 		/>
 	</head>
@@ -27,7 +27,7 @@ import Header from '../components/Header.astro';
 				<p class="label">Kostenlos & anonym</p>
 				<h1>Steuerrechner für Rentner</h1>
 				<p class="subtitle">
-					In 60 Sekunden erfährst du, wie viel Einkommensteuer auf deine Rente anfällt — mit Besteuerungsanteil nach Renteneintrittsjahr, Rentenfreibetrag und Steuertarif 2026 oder 2027.
+					In 60 Sekunden erfährst du, wie viel Einkommensteuer auf deine Rente anfällt — mit Besteuerungsanteil nach Renteneintrittsjahr, Rentenfreibetrag und dem Steuertarif, der 2026 und vorerst auch 2027 gilt.
 				</p>
 			</div>
 
@@ -36,16 +36,16 @@ import Header from '../components/Header.astro';
 				<h2>Deine Angaben</h2>
 
 				<div class="field">
-					<p class="field-title">Steuerjahr</p>
-					<p class="field-hint">2027 nach dem Regierungsentwurf des Einkommensteuerreformgesetzes 2027 (Grundfreibetrag 12.564 €, Stand Dezember 2026). Für die Steuererklärung 2026 gilt der Tarif 2026.</p>
+					<p class="field-title">Steuertarif</p>
+					<p class="field-hint">Der Tarif 2026 (Grundfreibetrag 12.348 €) gilt vorerst auch 2027. Die geplante Steuerreform mit 12.564 € Grundfreibetrag ist noch nicht beschlossen (Stand 30. Dezember 2026), kann aber rückwirkend zum 1. Januar 2027 kommen.</p>
 					<div class="radio-row">
 						<label class="checkbox-label">
-							<input type="radio" name="steuerjahr" value="2027" checked />
-							2027
+							<input type="radio" name="steuertarif" value="geltend" checked />
+							2026 und 2027 (geltendes Recht)
 						</label>
 						<label class="checkbox-label">
-							<input type="radio" name="steuerjahr" value="2026" />
-							2026
+							<input type="radio" name="steuertarif" value="reform" />
+							Geplante Reform 2027 (Entwurf)
 						</label>
 					</div>
 				</div>
@@ -122,7 +122,7 @@ import Header from '../components/Header.astro';
 				</div>
 
 				<div class="disclaimer-calc">
-					Diese Berechnung ist eine vereinfachte Schätzung nach dem Einkommensteuertarif 2026 (§ 32a EStG, Grundfreibetrag 12.348 €) bzw. 2027 laut Regierungsentwurf des Einkommensteuerreformgesetzes 2027 (Grundfreibetrag 12.564 €, Stand Dezember 2026) — keine Steuerberatung. Kirchensteuer, Kapitalerträge, außergewöhnliche Belastungen und individuelle KV/PV-Beiträge sind pauschaliert bzw. nicht berücksichtigt. Verbindliche Auskünfte gibt dein Finanzamt oder ein Steuerberater.
+					Diese Berechnung ist eine vereinfachte Schätzung nach dem geltenden Einkommensteuertarif (§ 32a EStG, Grundfreibetrag 12.348 €) oder, falls ausgewählt, nach dem Regierungsentwurf des Einkommensteuerreformgesetzes 2027 (Grundfreibetrag 12.564 €, noch nicht beschlossen, Stand 30. Dezember 2026) — keine Steuerberatung. Kirchensteuer, Kapitalerträge, außergewöhnliche Belastungen und individuelle KV/PV-Beiträge sind pauschaliert bzw. nicht berücksichtigt. Verbindliche Auskünfte gibt dein Finanzamt oder ein Steuerberater.
 				</div>
 
 				<div class="cta-box">
@@ -179,7 +179,7 @@ import Header from '../components/Header.astro';
 				<h2>Häufige Fragen</h2>
 				<details>
 					<summary>Ab welcher Rente muss man Steuern zahlen?</summary>
-					<p>Steuern fallen an, sobald das zu versteuernde Einkommen über dem Grundfreibetrag liegt: 2026 sind das 12.348 € für Alleinstehende und 24.696 € bei Zusammenveranlagung, 2027 laut Regierungsentwurf 12.564 € bzw. 25.128 €. Wer 2027 in Rente geht, bleibt mit einer Bruttorente bis etwa 1.470 €/Monat ohne weitere Einkünfte steuerfrei (Rentenbeginn 2026: etwa 1.450 €) — die genaue Grenze hängt vom Eintrittsjahr und den absetzbaren Vorsorgeaufwendungen ab.</p>
+					<p>Steuern fallen an, sobald das zu versteuernde Einkommen über dem Grundfreibetrag liegt: 2026 und vorerst auch 2027 sind das 12.348 € für Alleinstehende und 24.696 € bei Zusammenveranlagung. Die geplante Erhöhung auf 12.564 € bzw. 25.128 € ist noch nicht beschlossen. Wer 2027 in Rente geht, bleibt mit einer Bruttorente bis etwa 1.440 €/Monat ohne weitere Einkünfte steuerfrei (Rentenbeginn 2026: etwa 1.450 €) — die genaue Grenze hängt vom Eintrittsjahr und den absetzbaren Vorsorgeaufwendungen ab.</p>
 				</details>
 				<details>
 					<summary>Muss ich als Rentner eine Steuererklärung abgeben?</summary>
@@ -231,8 +231,8 @@ import Header from '../components/Header.astro';
 		return 100;
 	}
 
-	// Einkommensteuer-Grundtarif 2026 (§ 32a Abs. 1 EStG, Fassung ab VZ 2026)
-	function est2026(zvE: number): number {
+	// Geltender Einkommensteuer-Grundtarif (§ 32a Abs. 1 EStG, Fassung ab VZ 2026, gilt ohne Reform auch 2027)
+	function estGeltend(zvE: number): number {
 		const x = Math.floor(zvE);
 		if (x <= 12348) return 0;
 		if (x <= 17799) {
@@ -247,8 +247,8 @@ import Header from '../components/Header.astro';
 		return Math.floor(0.45 * x - 19470.38);
 	}
 
-	// Einkommensteuer-Grundtarif 2027 laut Regierungsentwurf Einkommensteuerreformgesetz 2027 (§ 32a Abs. 1 EStG ab VZ 2027)
-	function est2027(zvE: number): number {
+	// Geplanter Grundtarif 2027 laut Regierungsentwurf Einkommensteuerreformgesetz 2027, Stand 30.12.2026 nicht beschlossen
+	function estReform(zvE: number): number {
 		const x = Math.floor(zvE);
 		if (x <= 12564) return 0;
 		if (x <= 17799) {
@@ -269,8 +269,8 @@ import Header from '../components/Header.astro';
 		const renteMonat = Number(renteRange.value);
 		const weitere = Number(weitereRange.value);
 		const splitting = splittingCheck.checked;
-		const steuerjahr = (document.querySelector('input[name="steuerjahr"]:checked') as HTMLInputElement | null)?.value ?? '2027';
-		const est = steuerjahr === '2026' ? est2026 : est2027;
+		const tarif = (document.querySelector('input[name="steuertarif"]:checked') as HTMLInputElement | null)?.value ?? 'geltend';
+		const est = tarif === 'reform' ? estReform : estGeltend;
 
 		const jahresrente = renteMonat * 12;
 		const anteil = besteuerungsanteil(eintritt);
