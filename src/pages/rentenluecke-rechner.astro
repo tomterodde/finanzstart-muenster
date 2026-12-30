@@ -16,7 +16,7 @@ import Header from '../components/Header.astro';
 			title="Rentenlücken-Rechner — Wie groß ist deine Lücke?"
 			description="Berechne in 60 Sekunden, wie groß deine persönliche Rentenlücke ist — und wie viel du monatlich sparen müsstest, um sie zu schließen."
 			datePublished="2026-04-15"
-			dateModified="2026-06-12"
+			dateModified="2026-12-30"
 			isCalculator
 		/>
 	</head>
@@ -71,7 +71,7 @@ import Header from '../components/Header.astro';
 					<div class="result-box">
 						<p class="result-label">Erwartete gesetzliche Rente (netto)</p>
 						<p class="result-value" id="res-rente">–</p>
-						<p class="result-note">Hochrechnung bei heutigem Einkommen bis 67</p>
+						<p class="result-note">42 Beitragsjahre mit heutigem Einkommen, nach Steuern und Krankenversicherung, in heutigen Euro</p>
 					</div>
 					<div class="result-box">
 						<p class="result-label">Dein Zielbedarf im Alter</p>
@@ -96,7 +96,7 @@ import Header from '../components/Header.astro';
 				</div>
 
 				<div class="disclaimer-calc">
-					Diese Berechnung ist eine vereinfachte Schätzung — keine individuelle Finanzberatung. Faktoren wie Rentenwertentwicklung, Inflation, bAV und Steueroptimierung sind nicht vollständig berücksichtigt.
+					Gerechnet mit den Werten für 2027: Durchschnittsentgelt 53.452 €, Rentenwert 42,52 €, Beitragsbemessungsgrenze 106.200 €, Kranken- und Pflegeversicherung 12,35 % (Kinderlose 13,25 %) und dem geltenden Steuertarif für Alleinstehende. Diese Berechnung ist eine vereinfachte Schätzung — keine individuelle Finanzberatung. Faktoren wie Rentenwertentwicklung, Inflation, bAV und Steueroptimierung sind nicht vollständig berücksichtigt.
 				</div>
 
 				<div class="cta-box">
@@ -163,6 +163,36 @@ import Header from '../components/Header.astro';
 		return n.toLocaleString('de-DE');
 	}
 
+	// Rechengrößen 2027, jährlich zum 1. Januar prüfen (Rentenwert zum 1. Juli)
+	const RECHENJAHR = 2027;
+	const DURCHSCHNITTSENTGELT = 53452; // vorläufiges Durchschnittsentgelt 2027, € pro Jahr
+	const BBG_RENTE = 106200; // Beitragsbemessungsgrenze Rentenversicherung 2027, € pro Jahr
+	const RENTENWERT = 42.52; // € pro Entgeltpunkt und MONAT, seit 1. Juli 2026
+	const RENTENALTER = 67;
+	const BEITRAGSJAHRE = RENTENALTER - 25;
+	const KV_PV = 0.1235; // KVdR 7,3 % + halber Ø-Zusatzbeitrag 1,45 % + PV 3,6 % (mit Kindern)
+	const PAUSCHALEN = 102 + 36; // Werbungskosten- und Sonderausgaben-Pauschbetrag
+
+	// Besteuerungsanteil nach § 22 EStG in %: +0,5 Punkte pro Jahr, 100 % ab 2058
+	function besteuerungsanteil(jahr: number): number {
+		return Math.min(100, 82 + 0.5 * (jahr - 2022));
+	}
+
+	// Geltender Grundtarif § 32a EStG, identisch mit estGeltend in rentensteuer-rechner.astro
+	function est(zvE: number): number {
+		const x = Math.floor(zvE);
+		if (x <= 12348) return 0;
+		if (x <= 17799) {
+			const y = (x - 12348) / 10000;
+			return Math.floor((914.51 * y + 1400) * y);
+		}
+		if (x <= 69878) {
+			const z = (x - 17799) / 10000;
+			return Math.floor((173.1 * z + 2397) * z + 1034.87);
+		}
+		return Math.floor(0.42 * x - 11135.63);
+	}
+
 	alterRange.addEventListener('input', () => { alterVal.textContent = alterRange.value; });
 	gehaltRange.addEventListener('input', () => { gehaltVal.textContent = fmt(Number(gehaltRange.value)); });
 	bedarfRange.addEventListener('input', () => { bedarfVal.textContent = fmt(Number(bedarfRange.value)); });
@@ -173,14 +203,13 @@ import Header from '../components/Header.astro';
 		const bedarf = Number(bedarfRange.value);
 
 		// Gesetzliche Rente schätzen
-		const durchschnittslohn = 45358; // BBG-Bezugsgröße 2025
-		const rentenwert = 39.32; // aktueller Rentenwert 2025
-		const arbeitsjahreGesamt = Math.max(5, 67 - 25); // 42 Jahre Gesamtarbeitszeit
-		const jahreEntgeltpunkte = brutto / durchschnittslohn;
-		const gesamtPunkte = jahreEntgeltpunkte * arbeitsjahreGesamt;
-		const bruttoRente = gesamtPunkte * rentenwert;
-		// Abzüge als Rentner: KV+PV ~18%, Steuer vereinfacht ~8%
-		const nettoRente = Math.round(bruttoRente * 0.74 / 12);
+		const punkteProJahr = Math.min(brutto, BBG_RENTE) / DURCHSCHNITTSENTGELT;
+		const bruttoRente = punkteProJahr * BEITRAGSJAHRE * RENTENWERT; // bereits pro Monat
+		// Abzüge als Rentner: Kranken-/Pflegeversicherung und Einkommensteuer
+		const jahresrente = bruttoRente * 12;
+		const anteil = besteuerungsanteil(RECHENJAHR + RENTENALTER - alter);
+		const zvE = Math.max(0, jahresrente * (anteil / 100) - PAUSCHALEN - jahresrente * KV_PV);
+		const nettoRente = Math.round(bruttoRente * (1 - KV_PV) - est(zvE) / 12);
 
 		// Rentenlücke
 		const luecke = Math.max(0, bedarf - nettoRente);
@@ -189,7 +218,7 @@ import Header from '../components/Header.astro';
 		const kapital = Math.round((luecke * 12) / 0.04);
 
 		// Monatliche Sparrate berechnen (PMT)
-		const jahreBisRente = Math.max(1, 67 - alter);
+		const jahreBisRente = Math.max(1, RENTENALTER - alter);
 		const r = 0.07 / 12; // 7% p.a. monatlich
 		const n = jahreBisRente * 12;
 		const sparrate = kapital > 0
