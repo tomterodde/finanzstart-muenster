@@ -28,6 +28,10 @@ faq:
   - question: 'Was ist eine realistische Entnahmerate im Ruhestand?'
     answer: 'Die klassische Trinity-Studie nennt 4 % bei 30-jährigem Entnahmehorizont. Für deutsche Verhältnisse mit höherer Lebenserwartung und niedrigeren Realrenditen empfehlen viele Berater 3,0–3,5 %. Konservative Faustregel: 25× bis 33× Jahresbedarf als Zielkapital.'
 sources:
+  - title: 'Fragen und Antworten: Private Altersvorsorge reformiert'
+    url: 'https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072'
+    publisher: 'Bundesregierung'
+    year: 2026
   - title: 'Renteninformation und Rentenauskunft'
     publisher: 'Deutsche Rentenversicherung Bund'
     year: 2025
@@ -190,6 +194,8 @@ Verbindet **Renditechance aus Fonds** mit **lebenslanger Rentengarantie**, garan
 
 ### 2. Riester-Rente
 Sehr stark unterschätzt. Vorteile: **Grund- und Kinderzulagen** (175 € bzw. 300 € pro Kind ab Geburtsjahr 2008), **Sonderausgaben-Abzug bis 2.100 €/Jahr**, **100 % Beitragsgarantie**, **Pfändungsschutz**, **Hartz-IV-Schutz**. Für nahezu alle sozialversicherungspflichtig Beschäftigten ein lohnender Baustein — Ausnahmen sind individuell zu prüfen. [Was Riester heute leistet →](/blog/riester-jetzt-noch-abschliessen-vertragsschutz/)
+
+> **Riester ab 2027:** Neue Verträge nach dem bisherigen Riester-Modell sind nur bis zum 31. Dezember 2026 möglich. Danach treten geförderte Nachfolger an ihre Stelle: das [Altersvorsorgedepot](/blog/altersvorsorgedepot-2027-neue-foerderung/) ohne Garantie oder ein Garantieprodukt, das 80 % oder 100 % deiner Beiträge absichert. Hast du schon einen Riester-Vertrag, läuft er mit der bisherigen Förderung weiter. [Weiterlaufen lassen oder wechseln? →](/blog/riester-bestandsvertrag-altersvorsorgedepot-wechseln/)
 
 ### 3. Betriebliche Altersvorsorge (bAV)
 Steuer- und sozialversicherungsfrei in der Ansparphase. Lohnt sich besonders bei **adäquatem Arbeitgeberzuschuss**. [Lohnt sich die bAV mit Arbeitgeberzuschuss? →](/blog/bav-lohnt-sich-arbeitgeberzuschuss/) · [Wann lohnt sich die bAV NICHT? →](/blog/bav-nachteile-fuer-wen-lohnt-es-nicht/)

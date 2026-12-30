@@ -2,19 +2,24 @@
 title: 'Rürup für Angestellte: Wann sich die Basisrente lohnt'
 description: 'Lohnt sich Rürup für Angestellte? Warum Riester und bAV meist zuerst kommen, in welcher Nische die Basisrente sinnvoll ist — und welche Nachteile sie hat.'
 pubDate: '2026-06-26'
+updatedDate: '2026-12-30'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Altersvorsorge'
-tldr: 'Auch Angestellte können eine Rürup-Rente (Basisrente) abschließen — der erste Schritt ist sie aber selten. Riester (Zulagen) und die betriebliche Altersvorsorge (Arbeitgeberzuschuss) bieten Vorteile, die Rürup fehlen. Für Angestellte lohnt Rürup vor allem bei hohem Einkommen nahe dem Spitzensteuersatz, wenn die anderen geförderten Wege ausgeschöpft sind: hohe Absetzbarkeit (2025 bis 29.344 € für Singles), lebenslange Rente und Pfändungsschutz. Die Kehrseite: keine Kapitalauszahlung, kaum Flexibilität, eingeschränkte Vererbbarkeit.'
+tldr: 'Auch Angestellte können eine Rürup-Rente (Basisrente) abschließen — der erste Schritt ist sie aber selten. Riester (Zulagen, Neuverträge nur bis 31.12.2026) und die betriebliche Altersvorsorge (Arbeitgeberzuschuss) bieten Vorteile, die Rürup fehlen. Für Angestellte lohnt Rürup vor allem bei hohem Einkommen nahe dem Spitzensteuersatz, wenn die anderen geförderten Wege ausgeschöpft sind: hohe Absetzbarkeit (2025 bis 29.344 € für Singles), lebenslange Rente und Pfändungsschutz. Die Kehrseite: keine Kapitalauszahlung, kaum Flexibilität, eingeschränkte Vererbbarkeit.'
 faq:
   - question: 'Können Angestellte eine Rürup-Rente abschließen?'
     answer: 'Ja. Die Rürup- oder Basisrente steht jedem offen, nicht nur Selbstständigen. Für Angestellte ist sie aber meist nicht der erste Baustein, weil Riester und die betriebliche Altersvorsorge zusätzliche Förderungen bieten, die Rürup nicht hat.'
   - question: 'Lohnt sich Rürup für normale Angestellte?'
-    answer: 'Für die meisten Angestellten kommen Riester (wegen der Zulagen) und die bAV (wegen des Arbeitgeberzuschusses) zuerst. Rürup wird vor allem dann interessant, wenn diese Wege ausgeschöpft sind und ein hohes, gut versteuertes Einkommen vorliegt — dann wirkt der Steuervorteil am stärksten.'
+    answer: 'Für die meisten Angestellten kommen Riester (wegen der Zulagen, Neuverträge nur bis 31.12.2026) und die bAV (wegen des Arbeitgeberzuschusses) zuerst. Rürup wird vor allem dann interessant, wenn diese Wege ausgeschöpft sind und ein hohes, gut versteuertes Einkommen vorliegt — dann wirkt der Steuervorteil am stärksten.'
   - question: 'Wie viel kann man bei Rürup von der Steuer absetzen?'
     answer: '2025 sind Rürup-Beiträge bis 29.344 € für Singles und bis 58.688 € für gemeinsam veranlagte Paare als Sonderausgaben absetzbar (§ 10 Abs. 1 Nr. 2 EStG), seit 2023 zu 100 %. Bei einem Grenzsteuersatz von 42 % spart jeder eingezahlte Euro rund 0,42 € Steuern.'
   - question: 'Kann ich mir die Rürup-Rente auszahlen lassen?'
     answer: 'Nein. Rürup leistet ausschließlich eine lebenslange monatliche Rente ab Rentenbeginn — eine Kapitalauszahlung ist gesetzlich ausgeschlossen. Das Guthaben ist außerdem nicht frei vererbbar; eine Hinterbliebenenabsicherung muss als Zusatzbaustein vereinbart werden.'
 sources:
+  - title: 'Fragen und Antworten: Private Altersvorsorge reformiert'
+    url: 'https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072'
+    publisher: 'Bundesregierung'
+    year: 2026
   - title: 'Einkommensteuergesetz § 10 Abs. 1 Nr. 2 — Sonderausgaben Altersvorsorge'
     publisher: 'Bundesministerium der Justiz (gesetze-im-internet.de)'
     url: 'https://www.gesetze-im-internet.de/estg/__10.html'
@@ -42,6 +47,8 @@ Als Angestellter hast du Zugang zu Förderwegen, die Selbstständigen verschloss
 - **Betriebliche Altersvorsorge (bAV):** Hier zahlt dein Arbeitgeber mit — ein gesetzlicher Zuschuss von mindestens 15 % ist faktisch garantierte Rendite. [Warum die bAV vor allem mit gutem Arbeitgeberzuschuss attraktiv ist, liest du hier](/blog/bav-lohnt-sich-arbeitgeberzuschuss/).
 
 Der Unterschied ist grundlegend: Riester bringt Zulagen, die bAV einen Arbeitgeberanteil — beides zusätzliches Geld von außen. Rürup bietet „nur" den Steuervorteil. Deshalb gilt für die meisten Angestellten die Reihenfolge: erst die geförderten Bausteine ausschöpfen, dann Rürup prüfen. [Wie die drei Schichten der Altersvorsorge zusammenspielen, erklärt dieser Überblick](/blog/drei-saeulen-altersvorsorge-erklaert/).
+
+> **Riester ab 2027:** Neue Verträge nach dem bisherigen Riester-Modell sind nur bis zum 31. Dezember 2026 möglich. Danach treten geförderte Nachfolger an ihre Stelle: das [Altersvorsorgedepot](/blog/altersvorsorgedepot-2027-neue-foerderung/) ohne Garantie oder ein Garantieprodukt, das 80 % oder 100 % deiner Beiträge absichert. Hast du schon einen Riester-Vertrag, läuft er mit der bisherigen Förderung weiter. [Weiterlaufen lassen oder wechseln? →](/blog/riester-bestandsvertrag-altersvorsorgedepot-wechseln/)
 
 ## Wann sich Rürup für Angestellte lohnt
 

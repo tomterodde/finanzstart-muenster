@@ -2,11 +2,11 @@
 title: 'Die 3 Säulen der Altersvorsorge: Was Berufstätige 2026 wissen müssen'
 description: 'Was sind die 3 Säulen der Altersvorsorge in Deutschland? Gesetzliche Rente, betriebliche und private Vorsorge — plus Unterschied zum Schichten-Modell.'
 pubDate: '2026-05-15'
-updatedDate: '2026-06-11'
+updatedDate: '2026-12-30'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 heroImageAlt: 'Drei Säulen der Altersvorsorge — Modell und Erklärung'
 category: 'Altersvorsorge'
-tldr: 'Das deutsche Altersvorsorgesystem ruht auf drei Säulen: Säule 1 ist die gesetzliche Rente (Pflicht für alle Angestellten, 18,6 % Beitragssatz vom Brutto, hälftig vom Arbeitgeber), Säule 2 die betriebliche Altersvorsorge (bAV) über den Arbeitgeber (Pflichtangebot seit 2002, Arbeitgeberzuschuss seit 2019), Säule 3 die private Altersvorsorge (ETF, Rentenversicherung, Riester, Rürup, Immobilie). Das Bundesfinanzministerium nutzt zusätzlich das 3-Schichten-Modell: Schicht 1 Basisvorsorge (gesetzliche Rente + Rürup), Schicht 2 Zusatzvorsorge (Riester + bAV), Schicht 3 Kapitalanlage (private Rentenversicherung, ETF, Immobilie). Schichten und Säulen meinen nicht dasselbe — die Schichten ordnen nach steuerlicher Behandlung, die Säulen nach Träger.'
+tldr: 'Das deutsche Altersvorsorgesystem ruht auf drei Säulen: Säule 1 ist die gesetzliche Rente (Pflicht für alle Angestellten, 18,6 % Beitragssatz vom Brutto, hälftig vom Arbeitgeber), Säule 2 die betriebliche Altersvorsorge (bAV) über den Arbeitgeber (Pflichtangebot seit 2002, Arbeitgeberzuschuss seit 2019), Säule 3 die private Altersvorsorge (ETF, Rentenversicherung, Riester, Rürup, Immobilie). Riester-Neuverträge nur bis 31.12.2026, danach folgen Altersvorsorgedepot und Garantieprodukte. Das Bundesfinanzministerium nutzt zusätzlich das 3-Schichten-Modell: Schicht 1 Basisvorsorge (gesetzliche Rente + Rürup), Schicht 2 Zusatzvorsorge (Riester + bAV), Schicht 3 Kapitalanlage (private Rentenversicherung, ETF, Immobilie). Schichten und Säulen meinen nicht dasselbe — die Schichten ordnen nach steuerlicher Behandlung, die Säulen nach Träger.'
 faq:
   - question: 'Was sind die 3 Säulen der Altersvorsorge?'
     answer: 'Die deutsche Altersvorsorge ruht auf drei Säulen: Säule 1 — gesetzliche Rentenversicherung als Pflichtsystem für Angestellte (18,6 % Beitragssatz auf das Brutto bis zur Beitragsbemessungsgrenze 8.050 €/Monat 2025, paritätisch). Säule 2 — betriebliche Altersvorsorge (bAV) über den Arbeitgeber, seit 2002 Anspruch auf Entgeltumwandlung, seit 2019 verpflichtender Arbeitgeberzuschuss von 15 % bei neuen Verträgen. Säule 3 — private Altersvorsorge: ETF-Sparpläne, Rentenversicherungen, Riester (für Angestellte), Rürup (für Selbstständige), Immobilien. Wichtig: Säule 1 reicht für die meisten nicht, Säule 2 nur mit Arbeitgeberzuschuss attraktiv, Säule 3 ist meist die Hauptsäule der Vermögensbildung.'
@@ -21,10 +21,14 @@ faq:
   - question: 'Wie werden die 3 Schichten der Altersvorsorge besteuert?'
     answer: 'Schicht 1 (gesetzliche Rente, Rürup): Beiträge in der Ansparphase absetzbar (2025: bis 26.528 €/Jahr für Alleinstehende), Auszahlung nachgelagert steuerpflichtig — der Besteuerungsanteil steigt für Neurentner schrittweise auf 100 % (Jahr 2058). Schicht 2 (Riester, bAV): Förderung in der Ansparphase (Zulagen/Sonderausgabenabzug bzw. steuer- und SV-freie Entgeltumwandlung), Auszahlung voll steuerpflichtig; bei der bAV fallen zusätzlich KV/PV-Beiträge an (mit Freibetrag in der GKV). Schicht 3 (private Rentenversicherung, ETF): Beiträge aus dem Netto, dafür privilegierte Auszahlung — Halbeinkünfteverfahren bei fondsgebundenen Policen (ab Alter 62 und 12 Jahren Laufzeit), Ertragsanteilbesteuerung bei Verrentung, Abgeltungsteuer mit 30 % Teilfreistellung bei Aktien-ETF.'
   - question: 'Kann ich Riester und betriebliche Altersvorsorge gleichzeitig nutzen?'
-    answer: 'Ja — Riester und bAV (z. B. Direktversicherung) sind getrennte Fördertöpfe innerhalb von Schicht 2 und voll kombinierbar. Die Riester-Förderung (Zulagen + Sonderausgabenabzug bis 2.100 €/Jahr) ist unabhängig vom bAV-Rahmen (steuerfreie Entgeltumwandlung bis 8 % der BBG, SV-frei bis 4 %). Wer beide Töpfe nutzt, maximiert die staatliche Förderung — ob das sinnvoll ist, hängt von Arbeitgeberzuschuss, Familienstand und Liquidität ab.'
+    answer: 'Ja — Riester und bAV (z. B. Direktversicherung) sind getrennte Fördertöpfe innerhalb von Schicht 2 und voll kombinierbar. Die Riester-Förderung (Zulagen + Sonderausgabenabzug bis 2.100 €/Jahr) ist unabhängig vom bAV-Rahmen (steuerfreie Entgeltumwandlung bis 8 % der BBG, SV-frei bis 4 %). Wer beide Töpfe nutzt, maximiert die staatliche Förderung — ob das sinnvoll ist, hängt von Arbeitgeberzuschuss, Familienstand und Liquidität ab. Neue Riester-Verträge sind nur bis 31.12.2026 möglich, bestehende laufen mit der bisherigen Förderung weiter.'
   - question: 'Welche Optionen gibt es in Säule 3 (private Altersvorsorge)?'
-    answer: 'Sechs zentrale Bausteine: 1) ETF-Sparplan — historisch 6-8 % Rendite p.a. real, voll vererbbar, flexibel, aber keine Steuerförderung in Einzahlphase. 2) Private Rentenversicherung — lebenslange Rente, Halbeinkünfteverfahren bei Auszahlung nach 12 Jahren, aber höhere Kosten. 3) Riester-Rente — staatliche Zulagen plus Steuervorteil, attraktiv bei Familien und niedrigeren Einkommen, kritisch bei kinderlosen Gutverdienern. 4) Rürup-Rente — für Selbstständige der einzige steuerlich geförderte Weg, aber nicht vererbbar (außer Hinterbliebenenrente). 5) Immobilien — selbstgenutzt als Schuldenfreiheit im Alter, vermietet als Cashflow-Quelle. 6) Aktien-Direktanlage — höchstes Renditepotenzial, aber Risiko. Die optimale Mischung hängt von Steuerlage, Lebenssituation und Risikobereitschaft ab.'
+    answer: 'Sechs zentrale Bausteine: 1) ETF-Sparplan — historisch 6-8 % Rendite p.a. real, voll vererbbar, flexibel, aber keine Steuerförderung in Einzahlphase. 2) Private Rentenversicherung — lebenslange Rente, Halbeinkünfteverfahren bei Auszahlung nach 12 Jahren, aber höhere Kosten. 3) Riester-Rente (Neuverträge nur bis 31.12.2026) — staatliche Zulagen plus Steuervorteil, attraktiv bei Familien und niedrigeren Einkommen, kritisch bei kinderlosen Gutverdienern. 4) Rürup-Rente — für Selbstständige der einzige steuerlich geförderte Weg, aber nicht vererbbar (außer Hinterbliebenenrente). 5) Immobilien — selbstgenutzt als Schuldenfreiheit im Alter, vermietet als Cashflow-Quelle. 6) Aktien-Direktanlage — höchstes Renditepotenzial, aber Risiko. Die optimale Mischung hängt von Steuerlage, Lebenssituation und Risikobereitschaft ab.'
 sources:
+  - title: 'Fragen und Antworten: Private Altersvorsorge reformiert'
+    url: 'https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072'
+    publisher: 'Bundesregierung'
+    year: 2026
   - title: 'Drei-Schichten-Modell der Altersvorsorge'
     publisher: 'Bundesministerium der Finanzen (BMF)'
     year: 2024
@@ -90,10 +94,12 @@ Hier sammeln sich alle Vorsorgeformen, die du selbst organisierst. Sechs zentral
 |---|---|---|
 | **ETF-Sparplan** | Hohe Rendite (~7 % p.a. real), flexibel, voll vererbbar | Keine Steuerförderung Einzahlphase |
 | **Private Rentenversicherung** | Lebenslange Rente, Halbeinkünfte nach 12 Jahren | Höhere Kosten |
-| **Riester-Rente** | Staatliche Zulagen + Steuervorteil | Bürokratisch, kritisch bei kinderlosen Gutverdienern |
+| **Riester-Rente** (Neuverträge nur bis 31.12.2026) | Staatliche Zulagen + Steuervorteil | Bürokratisch, kritisch bei kinderlosen Gutverdienern |
 | **Rürup-Rente** | Steuervorteil bis 26.528 € (2025) | Nicht vererbbar (nur Hinterbliebenenrente) |
 | **Immobilie (selbstgenutzt)** | Schuldenfreiheit im Alter | Klumpenrisiko, Standort-abhängig |
 | **Aktien-Direktanlage** | Höchstes Renditepotenzial | Höchstes Risiko |
+
+> **Riester ab 2027:** Neue Verträge nach dem bisherigen Riester-Modell sind nur bis zum 31. Dezember 2026 möglich. Danach treten geförderte Nachfolger an ihre Stelle: das [Altersvorsorgedepot](/blog/altersvorsorgedepot-2027-neue-foerderung/) ohne Garantie oder ein Garantieprodukt, das 80 % oder 100 % deiner Beiträge absichert. Hast du schon einen Riester-Vertrag, läuft er mit der bisherigen Förderung weiter. [Weiterlaufen lassen oder wechseln? →](/blog/riester-bestandsvertrag-altersvorsorgedepot-wechseln/)
 
 [Welche Mischung sich für dich lohnt — Vergleich aller Optionen — steht hier.](/blog/beste-altersvorsorge-vergleich-2026/)
 
