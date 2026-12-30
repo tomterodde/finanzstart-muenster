@@ -61,7 +61,7 @@ Die folgenden Schritte solltest du nur bewusst gehen, denn ein Zurück gibt es n
 
 Damit ist auch eine Idee vom Tisch, die naheliegt: im alten Vertrag die alte Förderung mitnehmen und im neuen Depot zusätzlich die neue. Beide Verträge nebeneinander sind möglich, aber dann gilt für beide die neue Förderung.
 
-**Unschädlich** sind dagegen Bausteine ohne Zulagenförderung oder mit eigenen Regeln: ein normaler ETF-Sparplan, eine private Rentenversicherung, die [betriebliche Altersvorsorge](/blog/betriebliche-altersvorsorge-erklaert/) oder die Basisrente. Du kannst sie mit deinem Riester-Vertrag kombinieren, ohne den Bestandsschutz anzutasten.
+**Unschädlich** sind dagegen Bausteine ohne Zulagenförderung oder mit eigenen Regeln: ein normaler ETF-Sparplan, eine private Rentenversicherung, die [betriebliche Altersvorsorge](/blog/betriebliche-altersvorsorge-erklaert/) per Entgeltumwandlung (ohne Riester-Zulagen) oder die Basisrente. Du kannst sie mit deinem Riester-Vertrag kombinieren, ohne den Bestandsschutz anzutasten.
 
 ## Für wen der Bestandsschutz besonders wertvoll ist
 
