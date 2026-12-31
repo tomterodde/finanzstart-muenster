@@ -197,7 +197,7 @@ import Header from '../components/Header.astro';
 					</div>
 
 					<div class="disclaimer-calc">
-						Vereinfachte Modellrechnung nach dem pAV-Reformgesetz (Start 1.1.2027) und den Riester-Regeln nach §§ 10a, 79 ff. EStG — keine Anlage- oder Steuerberatung. Zulagen werden jährlich am Jahresende gutgeschrieben, Kosten als konstanter Prozentsatz auf das Kapital gerechnet, der Steuervorteil nach Günstigerprüfung mit dem Einkommensteuertarif 2025 geschätzt. Gehalts-, Beitrags- und Steuersatzänderungen sowie Inflation sind nicht berücksichtigt. Die spätere Besteuerung der Auszahlung ist in beiden Pfaden nachgelagert und hier nicht abgezogen.
+						Vereinfachte Modellrechnung nach dem pAV-Reformgesetz (Start 1.1.2027) und den Riester-Regeln nach §§ 10a, 79 ff. EStG — keine Anlage- oder Steuerberatung. Zulagen werden jährlich am Jahresende gutgeschrieben, Kosten als konstanter Prozentsatz auf das Kapital gerechnet, der Steuervorteil nach Günstigerprüfung mit dem Einkommensteuertarif 2026 geschätzt, der vorerst auch 2027 gilt. Gehalts-, Beitrags- und Steuersatzänderungen sowie Inflation sind nicht berücksichtigt. Die spätere Besteuerung der Auszahlung ist in beiden Pfaden nachgelagert und hier nicht abgezogen.
 					</div>
 
 					<button id="b-reset" class="btn-ghost">← Neu berechnen</button>
@@ -327,7 +327,7 @@ import Header from '../components/Header.astro';
 					</div>
 
 					<div class="disclaimer-calc">
-						Vereinfachte Modellrechnung nach dem pAV-Reformgesetz (Start 1.1.2027) — keine Anlage- oder Steuerberatung. Grundzulage 50 Cent je Euro bis 360 € Eigenbeitrag, 25 Cent je Euro für weitere 1.440 € (maximal 540 €), Kinderzulage bis 300 € je Kind, Berufseinsteigerbonus 200 € einmalig bei Abschluss vor dem 25. Geburtstag. Sonderausgabenabzug bis 1.800 € zuzüglich Zulageanspruch mit Günstigerprüfung, geschätzt nach Einkommensteuertarif 2025. Ohne Inflation, Gehalts- und Beitragsdynamik.
+						Vereinfachte Modellrechnung nach dem pAV-Reformgesetz (Start 1.1.2027) — keine Anlage- oder Steuerberatung. Grundzulage 50 Cent je Euro bis 360 € Eigenbeitrag, 25 Cent je Euro für weitere 1.440 € (maximal 540 €), Kinderzulage bis 300 € je Kind, Berufseinsteigerbonus 200 € einmalig bei Abschluss vor dem 25. Geburtstag. Sonderausgabenabzug bis 1.800 € zuzüglich Zulageanspruch mit Günstigerprüfung, geschätzt nach dem Einkommensteuertarif 2026, der vorerst auch 2027 gilt. Ohne Inflation, Gehalts- und Beitragsdynamik.
 					</div>
 
 					<button id="n-reset" class="btn-ghost">← Neu berechnen</button>
@@ -443,20 +443,21 @@ import Header from '../components/Header.astro';
 		return n.toLocaleString('de-DE', { minimumFractionDigits: d, maximumFractionDigits: d });
 	}
 
-	// Einkommensteuer-Grundtarif 2025 (§ 32a EStG)
+	// Geltender Einkommensteuer-Grundtarif (§ 32a Abs. 1 EStG, Fassung ab VZ 2026, gilt ohne Reform auch 2027),
+	// identisch mit estGeltend in rentensteuer-rechner.astro
 	function est(zvE: number): number {
 		const x = Math.floor(Math.max(0, zvE));
-		if (x <= 12096) return 0;
-		if (x <= 17443) {
-			const y = (x - 12096) / 10000;
-			return Math.floor((932.3 * y + 1400) * y);
+		if (x <= 12348) return 0;
+		if (x <= 17799) {
+			const y = (x - 12348) / 10000;
+			return Math.floor((914.51 * y + 1400) * y);
 		}
-		if (x <= 68480) {
-			const z = (x - 17443) / 10000;
-			return Math.floor((176.64 * z + 2397) * z + 1015.13);
+		if (x <= 69878) {
+			const z = (x - 17799) / 10000;
+			return Math.floor((173.1 * z + 2397) * z + 1034.87);
 		}
-		if (x <= 277825) return Math.floor(0.42 * x - 10911.92);
-		return Math.floor(0.45 * x - 19246.67);
+		if (x <= 277825) return Math.floor(0.42 * x - 11135.63);
+		return Math.floor(0.45 * x - 19470.38);
 	}
 
 	// Grobe Näherung des zu versteuernden Einkommens aus dem Bruttojahreslohn
