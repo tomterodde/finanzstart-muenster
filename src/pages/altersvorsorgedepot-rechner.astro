@@ -78,15 +78,6 @@ import Header from '../components/Header.astro';
 					</div>
 
 					<div class="field">
-						<label for="b-jahre">Bisherige Vertragsjahre</label>
-						<p class="field-hint">Ab 5 Jahren ist der Wechsel gebührenfrei, darunter fallen bis zu 300 € an</p>
-						<div class="input-row">
-							<input type="range" id="b-jahre" min="0" max="25" value="6" />
-							<span class="input-display"><span id="b-jahre-val">6</span> Jahre</span>
-						</div>
-					</div>
-
-					<div class="field">
 						<label for="b-kinder">Kindergeldberechtigte Kinder</label>
 						<p class="field-hint">Kinderzulage: 300 € pro Kind und Jahr in beiden Systemen</p>
 						<div class="input-row">
@@ -405,7 +396,7 @@ import Header from '../components/Header.astro';
 				</details>
 				<details>
 					<summary>Was kostet der Wechsel ins Altersvorsorgedepot?</summary>
-					<p>Die Gebühren sind gesetzlich gedeckelt: Der aufnehmende Anbieter darf maximal 150 Euro verlangen, der abgebende Riester-Anbieter bei unter fünf Vertragsjahren ebenfalls maximal 150 Euro. Ab fünf Vertragsjahren ist der Wechsel beim abgebenden Anbieter kostenlos. Die Übertragung ist förderunschädlich — anders als eine Kündigung, bei der alle Zulagen und Steuervorteile zurückzuzahlen sind (§ 93 EStG).</p>
+					<p>Die Gebühren sind gesetzlich gedeckelt: Der neue Anbieter darf einmalig höchstens 150 Euro verlangen. Der bisherige Anbieter darf bei Riester-Verträgen bis Ende 2026 je nach Vertragsbedingungen ebenfalls bis zu 150 Euro berechnen, auch nach mehr als fünf Vertragsjahren. Kostenlos nach fünf Jahren ist der Wechsel nur bei Verträgen, die ab 2027 abgeschlossen werden. Der Rechner setzt den Höchstbetrag von 300 Euro an. Die Übertragung ist förderunschädlich — anders als eine Kündigung, bei der alle Zulagen und Steuervorteile zurückzuzahlen sind (§ 93 EStG).</p>
 				</details>
 				<details>
 					<summary>Warum rechnet der Rechner für Riester mit einer niedrigeren Rendite?</summary>
@@ -443,6 +434,7 @@ import Header from '../components/Header.astro';
 	const ALT_SA_HOECHST = 2100;
 	const ALT_MINDEST_QUOTE = 0.04;
 	const ALT_SOCKEL = 60;
+	const WECHSELKOSTEN_MAX = 300; // je bis zu 150 € beim bisherigen und beim neuen Anbieter, bei Altverträgen unabhängig von der Vertragsdauer
 
 	function fmt(n: number) {
 		return Math.round(n).toLocaleString('de-DE');
@@ -578,7 +570,6 @@ import Header from '../components/Header.astro';
 	const bBrutto = bind('b-brutto', 'b-brutto-val', asInt);
 	const bBeitrag = bind('b-beitrag', 'b-beitrag-val', asInt);
 	const bKapital = bind('b-kapital', 'b-kapital-val', asInt);
-	const bJahre = bind('b-jahre', 'b-jahre-val', asInt);
 	const bKinder = bind('b-kinder', 'b-kinder-val', asInt);
 	const bKinderjahre = bind('b-kinderjahre', 'b-kinderjahre-val', asInt);
 	const bRendR = bind('b-rend-r', 'b-rend-r-val', as1);
@@ -596,12 +587,11 @@ import Header from '../components/Header.astro';
 		const brutto = Number(bBrutto.value);
 		const beitrag = Number(bBeitrag.value) * 12;
 		const kapital = Number(bKapital.value);
-		const vertragsjahre = Number(bJahre.value);
 		const kinder = Number(bKinder.value);
 		const kinderjahre = kinder > 0 ? Number(bKinderjahre.value) : 0;
 		const jahre = Math.max(1, RENTENALTER - alter);
 
-		const gebuehr = vertragsjahre >= 5 ? 0 : 300;
+		const gebuehr = Math.min(kapital, WECHSELKOSTEN_MAX);
 
 		// Pfad 1: Riester behalten
 		const zulAlt = (j: number) => zulageAlt(beitrag, j <= kinderjahre ? kinder : 0, brutto);
@@ -621,7 +611,7 @@ import Header from '../components/Header.astro';
 		// Pfad 2: Wechsel ins Altersvorsorgedepot
 		const zulNeu = (j: number) => zulageNeu(beitrag, j <= kinderjahre ? kinder : 0);
 		const pfadD = simuliere({
-			startkapital: Math.max(0, kapital - gebuehr),
+			startkapital: kapital - gebuehr,
 			jahre,
 			beitrag,
 			rendite: Number(bRendD.value),
@@ -663,9 +653,8 @@ import Header from '../components/Header.astro';
 			: `Der Bestandsvertrag liegt unter diesen Annahmen um ${fmt(Math.abs(diff))} € vorn.` + stvHinweis;
 
 		document.getElementById('b-gebuehr')!.textContent = fmt(gebuehr) + ' €';
-		document.getElementById('b-gebuehr-note')!.textContent = gebuehr === 0
-			? 'Ab 5 Vertragsjahren ist der Wechsel beim abgebenden Anbieter kostenlos'
-			: 'Unter 5 Vertragsjahren: bis zu 150 € abgebender + 150 € aufnehmender Anbieter';
+		document.getElementById('b-gebuehr-note')!.textContent =
+			'Höchstbetrag: bis zu 150 € beim bisherigen und 150 € beim neuen Anbieter';
 
 		document.getElementById('b-breakeven')!.textContent =
 			breakeven === -1 ? 'nicht erreicht' : breakeven === 0 ? 'sofort' : `nach ${breakeven + 1} Jahren`;
