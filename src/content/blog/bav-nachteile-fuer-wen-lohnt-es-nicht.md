@@ -2,21 +2,22 @@
 title: 'bAV Nachteile: Für wen lohnt sich die betriebliche Altersvorsorge nicht?'
 description: 'Nachteile der betrieblichen Altersvorsorge: Doppelverbeitragung, weniger Rentenpunkte, wenig Flexibilität. Wann sich die bAV nicht lohnt.'
 pubDate: '2026-05-15'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 heroImageAlt: 'Nachteile der betrieblichen Altersvorsorge — wann sie sich nicht lohnt'
 category: 'Altersvorsorge'
-tldr: 'Die bAV hat sechs zentrale Nachteile, die viele unterschätzen: 1) Doppelverbeitragung — in der Auszahlphase greift voller KV/PV-Beitrag (rund 18,8 % 2025), während die Steuer- und SV-Ersparnis in der Einzahlphase oft kleiner ist. 2) Geringere gesetzliche Rentenpunkte durch Entgeltumwandlung. 3) Geringerer Arbeitslosengeld-Anspruch (basis = pauschaliertes Brutto vor Umwandlung). 4) Inflexibilität bei Jobwechsel. 5) Geringere Witwen-/Hinterbliebenenrente bei vorzeitigem Tod. 6) Kapitalbindung bis Renteneintritt. Kritisch zu prüfen: bei kleinem Arbeitgeberzuschuss (nur Pflichtmindestgrenze 15 %), niedrigem aktuellen Steuersatz, geplanter Selbstständigkeit oder häufigem Jobwechsel. Statt der bAV können in diesen Fällen andere Bausteine wie Riester, eine fondsgebundene Privatrente (Flex) oder ein ETF-Sparplan sinnvoller sein — welche Kombination konkret passt, ist eine Beratungsfrage.'
+tldr: 'Die bAV hat sechs zentrale Nachteile, die viele unterschätzen: 1) Doppelverbeitragung — in der Auszahlphase zahlst du den vollen KV/PV-Beitrag allein (2027 rund 21,1 %, KV erst ab einem Freibetrag von 206,50 € im Monat), während die Steuer- und SV-Ersparnis in der Einzahlphase oft kleiner ist. 2) Geringere gesetzliche Rentenpunkte durch Entgeltumwandlung. 3) Geringerer Arbeitslosengeld-Anspruch (basis = pauschaliertes Brutto vor Umwandlung). 4) Inflexibilität bei Jobwechsel. 5) Geringere Witwen-/Hinterbliebenenrente bei vorzeitigem Tod. 6) Kapitalbindung bis Renteneintritt. Kritisch zu prüfen: bei kleinem Arbeitgeberzuschuss (nur Pflichtmindestgrenze 15 %), niedrigem aktuellen Steuersatz, geplanter Selbstständigkeit oder häufigem Jobwechsel. Statt der bAV können in diesen Fällen andere Bausteine wie Riester, eine fondsgebundene Privatrente (Flex) oder ein ETF-Sparplan sinnvoller sein — welche Kombination konkret passt, ist eine Beratungsfrage.'
 faq:
   - question: 'Welche Nachteile hat die betriebliche Altersvorsorge?'
-    answer: 'Sechs zentrale Nachteile: 1) Doppelverbeitragung in der Auszahlphase — gesetzlich Krankenversicherte zahlen den vollen KV/PV-Beitrag (rund 18,8 % 2025) auf die bAV-Auszahlung, während in der Einzahlphase nur ein Teil der SV gespart wurde. 2) Geringere gesetzliche Rentenpunkte — Entgeltumwandlung reduziert das Brutto, das in die DRV einfließt. 3) Geringerer Arbeitslosengeld-Anspruch und niedrigeres Krankengeld. 4) Schwere Mitnahme bei Jobwechsel — neue Arbeitgeber müssen den alten Vertrag oft beitragsfrei stellen. 5) Geringere Hinterbliebenenrente bei vorzeitigem Tod (oft nur Beitragsrückerstattung). 6) Kapitalbindung bis Renteneintritt — keine vorzeitige Auszahlung möglich. Bei kleinem Arbeitgeberzuschuss überwiegen die Nachteile oft die Vorteile.'
+    answer: 'Sechs zentrale Nachteile: 1) Doppelverbeitragung in der Auszahlphase — gesetzlich Krankenversicherte zahlen den vollen KV/PV-Beitrag (2027 rund 21,1 %, KV erst über 206,50 € im Monat) auf die bAV-Auszahlung, während in der Einzahlphase nur ein Teil der SV gespart wurde. 2) Geringere gesetzliche Rentenpunkte — Entgeltumwandlung reduziert das Brutto, das in die DRV einfließt. 3) Geringerer Arbeitslosengeld-Anspruch und niedrigeres Krankengeld. 4) Schwere Mitnahme bei Jobwechsel — neue Arbeitgeber müssen den alten Vertrag oft beitragsfrei stellen. 5) Geringere Hinterbliebenenrente bei vorzeitigem Tod (oft nur Beitragsrückerstattung). 6) Kapitalbindung bis Renteneintritt — keine vorzeitige Auszahlung möglich. Bei kleinem Arbeitgeberzuschuss überwiegen die Nachteile oft die Vorteile.'
   - question: 'Warum lohnt sich eine betriebliche Altersvorsorge nicht?'
-    answer: 'Hauptgründe: 1) Doppelverbeitragung frisst oft den Steuervorteil auf — wer in der Einzahlphase 25 % Steuern und 10 % SV spart und in der Auszahlphase 15 % Steuern und 18,8 % KV/PV zahlt, hat netto kaum Vorteil. 2) Hohe Vertragskosten — Direktversicherungen haben oft 1,5–2,5 % laufende Verwaltungskosten plus Abschlusskosten in den ersten 5 Jahren. 3) Geringe Rendite des Garantieprodukts — typisch 1,5–2,5 % p.a. nominal, was real (nach Inflation) oft unter Null liegt. 4) Verlust gesetzlicher Rentenpunkte ohne adäquaten Ausgleich. 5) Beim Jobwechsel werden Verträge oft beitragsfrei gestellt — was die Rendite weiter reduziert. Bei einem Arbeitgeberzuschuss von nur 15 % (Pflichtminimum) ohne weitere Beimischung ist das Ergebnis oft schwächer als ein simpler ETF-Sparplan über dieselbe Laufzeit.'
+    answer: 'Hauptgründe: 1) Doppelverbeitragung frisst einen Teil des Vorteils auf — wer in der Einzahlphase rund 24 % Steuern und 21 % Sozialabgaben spart, zahlt später Steuern und bis zu 21,1 % KV/PV auf die Auszahlung und bekommt weniger gesetzliche Rente. 2) Hohe Vertragskosten — Direktversicherungen haben oft 1,5–2,5 % laufende Verwaltungskosten plus Abschlusskosten in den ersten 5 Jahren. 3) Geringe Rendite des Garantieprodukts — typisch 1,5–2,5 % p.a. nominal, was real (nach Inflation) oft unter Null liegt. 4) Verlust gesetzlicher Rentenpunkte ohne adäquaten Ausgleich. 5) Beim Jobwechsel werden Verträge oft beitragsfrei gestellt — was die Rendite weiter reduziert. Bei einem Arbeitgeberzuschuss von nur 15 % (Pflichtminimum) ohne weitere Beimischung ist das Ergebnis oft schwächer als ein simpler ETF-Sparplan über dieselbe Laufzeit.'
   - question: 'Was ist die Doppelverbeitragung bei der bAV?'
-    answer: 'Doppelverbeitragung bedeutet, dass auf bAV-Auszahlungen in der Rentenphase volle Sozialversicherungsbeiträge (KV/PV) anfallen — während die Steuer- und SV-Ersparnis in der Einzahlphase nur partiell war. Konkret: Wer als Rentner gesetzlich krankenversichert ist (Pflichtversicherung in der KVdR oder freiwillige Versicherung), zahlt rund 18,8 % auf die monatliche bAV-Rente — bei einer 500-€-bAV-Rente sind das rund 94 € monatlich. Auf 20 Jahre Rentenbezug summiert sich das auf rund 22.500 €. Hintergrund: Eine Reform 2004 (GMG) hat die bAV-Auszahlung der vollen Beitragspflicht unterworfen, ohne dass die Einzahlphase entsprechend stärker entlastet wurde. Seit 2020 gibt es einen Freibetrag von 176,75 € pro Monat (2025), darüber hinaus volle Verbeitragung.'
+    answer: 'Doppelverbeitragung bedeutet, dass auf bAV-Auszahlungen in der Rentenphase volle Sozialversicherungsbeiträge (KV/PV) anfallen — während die Steuer- und SV-Ersparnis in der Einzahlphase nur partiell war. Konkret: Wer als Rentner gesetzlich krankenversichert ist (Pflichtversicherung in der KVdR oder freiwillige Versicherung), zahlt 2027 17,5 % Krankenversicherung (inklusive durchschnittlichem Zusatzbeitrag) und 3,6 % Pflegeversicherung (kinderlos 4,5 %) allein. Bei einer bAV-Rente von 500 € sind das für Pflichtversicherte rund 69 € monatlich, auf 20 Jahre rund 16.600 €. Hintergrund: Eine Reform 2004 (GMG) hat die bAV-Auszahlung der vollen Beitragspflicht unterworfen, ohne dass die Einzahlphase entsprechend stärker entlastet wurde. Seit 2020 gibt es für Pflichtversicherte einen Freibetrag in der Krankenversicherung (2027: 206,50 € pro Monat). In der Pflegeversicherung ist er nur eine Freigrenze: Liegt die Rente darüber, zählt sie ganz.'
   - question: 'Für wen lohnt sich die betriebliche Altersvorsorge nicht?'
     answer: 'Sechs Profile, bei denen die bAV kritisch zu prüfen ist: 1) Bei nur Pflicht-Mindestzuschuss von 15 % — der Zuschuss-Hebel fehlt, andere Bausteine (Riester, Flex) können attraktiver sein. 2) Niedrigem aktuellen Steuersatz (unter 25 %) — der Steuervorteil in der Einzahlphase ist klein. 3) Geplanter Selbstständigkeit — als Selbstständiger entfällt Pflichtversicherung, Vertrag muss beitragsfrei gestellt werden. 4) Häufigem Jobwechsel — alte Verträge werden oft eingefroren, Verwaltungskosten kumulieren. 5) Vertragsprodukten mit sehr niedrigem Garantiezins ohne Fondsbeteiligung. 6) Hohem absehbaren Steuersatz im Rentenalter (Vermietungen, Kapitalerträge, Selbstständigkeit). In diesen Konstellationen können Riester, eine fondsgebundene Privatrente oder ein ETF-Sparplan sinnvollere Alternativen sein — welche Kombination passt, gehört in die Beratung.'
   - question: 'Welche Nachteile hat die Entgeltumwandlung der bAV?'
-    answer: 'Drei spezifische Nachteile der Entgeltumwandlung: 1) Reduzierung der gesetzlichen Rentenpunkte — wer 4 % vom Brutto umwandelt, sammelt entsprechend weniger Rentenpunkte. Bei 50.000 € Brutto und 200 € monatlicher Umwandlung verlierst du über 30 Jahre rund 1,6 RP — entspricht rund 63 € weniger gesetzliche Bruttorente monatlich. 2) Reduktion des Arbeitslosengeldes — ALG I wird nach pauschaliertem Netto berechnet, das durch Entgeltumwandlung sinkt. Bei längerer Arbeitslosigkeit kann das relevant werden. 3) Reduktion des Krankengeldes — bei längerer Krankheit ist das laufende Brutto Bemessungsgrundlage. Diese drei Effekte sind oft nicht in der bAV-Beratung transparent kommuniziert. Bei jungem Alter (unter 30) ist der Effekt klein, bei mittlerem Alter (40–55) kann er die SV-Ersparnis wieder auffressen.'
+    answer: 'Drei spezifische Nachteile der Entgeltumwandlung: 1) Reduzierung der gesetzlichen Rentenpunkte — wer 4 % vom Brutto umwandelt, sammelt entsprechend weniger Rentenpunkte. Bei 50.000 € Brutto und 200 € monatlicher Umwandlung verlierst du über 30 Jahre rund 1,35 Rentenpunkte — das sind rund 57 € weniger gesetzliche Bruttorente im Monat (Werte 2027). 2) Reduktion des Arbeitslosengeldes — ALG I wird nach pauschaliertem Netto berechnet, das durch Entgeltumwandlung sinkt. Bei längerer Arbeitslosigkeit kann das relevant werden. 3) Reduktion des Krankengeldes — bei längerer Krankheit ist das laufende Brutto Bemessungsgrundlage. Diese drei Effekte sind oft nicht in der bAV-Beratung transparent kommuniziert. Bei jungem Alter (unter 30) ist der Effekt klein, bei mittlerem Alter (40–55) kann er die SV-Ersparnis wieder auffressen.'
   - question: 'Wann lohnt sich betriebliche Altersvorsorge nicht?'
     answer: 'Konstellationen, in denen die bAV kritisch zu prüfen ist: 1) Arbeitgeberzuschuss bleibt bei Pflicht-Mindestgrenze 15 % — der Zuschuss-Hebel fehlt, um Doppelverbeitragung und Rentenpunkt-Verlust auszugleichen. 2) Aktueller Bruttosteuersatz unter 25 % — der Steuervorteil in der Einzahlphase ist klein. 3) Vertragsprodukt mit sehr niedrigem Garantiezins ohne Fondskomponente. 4) Weniger als 15 Jahre bis zum Renteneintritt — Verwaltungskosten amortisieren sich schlechter. 5) Der Vertrag wird als alleinige Altersvorsorgelösung dargestellt, ohne dass die übrigen Bausteine (Riester, Flex, ggf. Rürup, ETF) gleichberechtigt geprüft wurden. In diesen Fällen lohnt eine Neubewertung der gesamten Säulen-Struktur — welche Kombination konkret sinnvoll ist, ist Beratungssache.'
 sources:
@@ -42,15 +43,16 @@ Dieser Artikel macht das ehrlich, was viele Vermittlerprovisionen-getriebene Ber
 
 ### 1. Doppelverbeitragung in der Auszahlphase
 
-Das größte und meistunterschätzte Problem. Reform 2004 hat die bAV-Auszahlung der vollen **Sozialversicherungspflicht** unterworfen — auf jede bAV-Rente fallen Krankenversicherung (rund 16 %) und Pflegeversicherung (rund 3,4 %) an, gesamt rund **18,8 %** (Stand 2025).
+Das größte und meistunterschätzte Problem. Seit der Reform 2004 fallen auf bAV-Renten volle Beiträge zur Kranken- und Pflegeversicherung an, und du zahlst sie allein: 2027 sind das **17,5 % Krankenversicherung** (inklusive durchschnittlichem Zusatzbeitrag von 2,9 %) und **3,6 % Pflegeversicherung**, zusammen **21,1 %**. Kinderlose zahlen 4,5 % für die Pflege.
 
-**Konkretes Beispiel:** Eine bAV-Auszahlung von 500 € monatlich bedeutet:
-- KV/PV-Abzug: rund 94 € monatlich
-- Über 20 Jahre Rentenbezug: rund **22.500 € weniger Auszahlung**
+**Freibetrag für Pflichtversicherte:** In der Krankenversicherung bleiben 2027 die ersten **206,50 € im Monat** beitragsfrei. In der Pflegeversicherung ist das nur eine Freigrenze: Liegt deine bAV-Rente darüber, zählt sie ganz. Wer im Alter freiwillig gesetzlich versichert ist, bekommt den Freibetrag nicht.
 
-Hintergrund: Während der Einzahlphase wird zwar Sozialversicherung gespart — aber **nur partiell** (oben gedeckelt durch die Beitragsbemessungsgrenze). In der Auszahlphase greift hingegen voller Beitragssatz ohne Deckel. Die Asymmetrie wirkt zugunsten der Sozialkassen, zulasten des Sparers.
+**Konkretes Beispiel:** Eine bAV-Rente von 500 € im Monat, pflichtversichert, mit Kind:
+- Krankenversicherung: 17,5 % auf 293,50 € = rund 51 €
+- Pflegeversicherung: 3,6 % auf 500 € = 18 €
+- Zusammen rund **69 € im Monat**, über 20 Jahre rund **16.600 €**
 
-**Seit 2020 Erleichterung:** Freibetrag von 176,75 € pro Monat (2025). Darunter keine Beiträge, darüber volle Beitragspflicht. Bei höheren bAV-Renten löst der Freibetrag das Problem nur teilweise.
+Hintergrund: In der Einzahlphase sparst du Sozialabgaben nur auf deinen Arbeitnehmeranteil. In der Auszahlphase trägst du den Beitrag allein, ohne Zuschuss von Arbeitgeber oder Rentenversicherung.
 
 ### 2. Reduzierung der gesetzlichen Rentenpunkte
 
@@ -58,9 +60,9 @@ Die bAV-Entgeltumwandlung **reduziert das Brutto**, das in die gesetzliche Rente
 
 **Beispielrechnung:** 50.000 € Bruttogehalt, 200 € monatliche bAV-Umwandlung über 30 Jahre.
 - Brutto reduziert auf 47.600 €
-- Verlust an Rentenpunkten: rund **1,6 RP über 30 Jahre**
-- Verlust gesetzliche Bruttorente: rund **63 € monatlich** (1,6 RP × 39,32 €/Punkt)
-- Auf 20 Jahre Rentenbezug: rund **15.100 € entgangene gesetzliche Rente**
+- Verlust an Rentenpunkten: rund **1,35 Punkte über 30 Jahre** (Durchschnittsentgelt 2027: 53.452 €)
+- Verlust gesetzliche Bruttorente: rund **57 € monatlich** (1,35 × 42,52 € je Punkt)
+- Auf 20 Jahre Rentenbezug: rund **13.700 € entgangene gesetzliche Rente**
 
 [Wie Rentenpunkte konkret berechnet werden, steht hier.](/blog/rentenpunkte-gesetzliche-rente-erklaert/)
 
@@ -68,7 +70,7 @@ Die bAV-Entgeltumwandlung **reduziert das Brutto**, das in die gesetzliche Rente
 
 **ALG I** wird nach dem pauschalierten Netto berechnet — nicht nach dem ursprünglichen Bruttogehalt. Die Entgeltumwandlung reduziert dieses Netto.
 
-**Beispiel:** 50.000 € Brutto - 200 € bAV = 49.760 € steuerpflichtiges Brutto. ALG-I-Berechnungsbasis sinkt entsprechend. Bei längerer Arbeitslosigkeit oder Krankheit über 6 Wochen (Krankengeld) wird das schnell relevant — typisch **30–80 € weniger** monatliche Sozialleistung.
+**Beispiel:** 50.000 € Brutto minus 200 € bAV im Monat = 47.600 € steuerpflichtiges Brutto. ALG-I-Berechnungsbasis sinkt entsprechend. Bei längerer Arbeitslosigkeit oder Krankheit über 6 Wochen (Krankengeld) wird das schnell relevant — typisch **30–80 € weniger** monatliche Sozialleistung.
 
 ### 4. Inflexibilität bei Jobwechsel
 
@@ -92,7 +94,7 @@ Bei vorzeitigem Tod des Versicherten zahlt die bAV oft **nur eine Beitragsrücke
 
 ### 6. Kapitalbindung bis Renteneintritt
 
-bAV ist **nicht liquide**. Vorzeitige Auszahlung ist nur in engen Ausnahmefällen möglich (kleinste Verträge unter 35,17 € Rente/Monat 2025) — sonst Bindung bis frühestens 62. Lebensjahr (oft erst 67).
+bAV ist **nicht liquide**. Vorzeitige Auszahlung ist nur in engen Ausnahmefällen möglich (kleinste Anwartschaften bis 61,95 € Monatsrente, Wert 2027) — sonst Bindung bis frühestens 62. Lebensjahr (oft erst 67).
 
 **Konkrete Konsequenz:** Wer mit 45 plötzlich Liquidität braucht (Hauskauf, Selbstständigkeit, größere Anschaffung), kann nicht auf das bAV-Vermögen zugreifen. ETF-Vermögen wäre dagegen täglich verfügbar.
 
@@ -102,19 +104,23 @@ bAV ist **nicht liquide**. Vorzeitige Auszahlung ist nur in engen Ausnahmefälle
 
 **Beispiel:** 25 Jahre alt, 42 Jahre bis Renteneintritt.
 
-| Vergleich (200 €/Monat) | bAV (Garantiezins 2,5 %) | ETF-Sparplan (7 % real) |
-|---|---:|---:|
-| Eingezahltes Kapital | 100.800 € | 100.800 € |
-| Wertentwicklung | rund 161.000 € | rund 425.000 € |
-| **Effektive Rendite p.a.** | 2,2 % | 6,8 % |
+| 200 €/Monat, vor Inflation | Klassische bAV, garantiert (höchstens 1,0 %) | Klassische bAV, angenommen (2,5 %) | ETF-Sparplan, angenommen (6,8 % nach Kosten) |
+|---|---:|---:|---:|
+| Eingezahltes Kapital | 100.800 € | 100.800 € | 100.800 € |
+| Endkapital | rund 125.000 € | rund 177.000 € | rund 543.000 € |
+| Sicherheit | garantiert | nicht garantiert | nicht garantiert, Kursverluste möglich |
 
-**Trotz Steuervorteil und Arbeitgeberzuschuss** kommt der ETF-Sparplan über 42 Jahre meist auf höheres Endvermögen, weil der Renditeunterschied massiv ist.
+Über 42 Jahre macht der Renditeunterschied viel aus. Der Vergleich ist aber vereinfacht:
+
+- **Dein Nettoaufwand ist in der bAV kleiner.** 200 € Beitrag kosten dich bei 30.000 bis 60.000 € Brutto nur rund 105 bis 115 € netto, dazu kommt der Arbeitgeberzuschuss.
+- **Im Alter gehen Abgaben ab.** Bei der bAV sind es Steuern und KV/PV, beim ETF die Abgeltungsteuer auf die Gewinne.
+- **Es gibt mehr als klassische Tarife.** Fondsgebundene bAV-Verträge haben höhere Renditechancen, dafür weniger Garantie. Eine lebenslange Rente bietet nur die bAV.
 
 ### Profil 2: Niedriger aktueller Steuersatz
 
-Wer bei 30.000 € Brutto verdient (Steuersatz rund 14–18 %), spart pro 100 € bAV-Beitrag rund **15–20 €** Steuer und **20 €** SV. **Gesamt rund 35–40 € Ersparnis bei 100 € Einzahlung.**
+Wer 30.000 € Brutto verdient, spart 2027 pro 100 € bAV-Beitrag rund **20 €** Steuern und **21 €** Sozialabgaben, zusammen rund **41 €**. Bei 60.000 € Brutto sind es rund 48 €.
 
-In der Auszahlphase (mit voller KV/PV-Pflicht und Steuerlast bei rund 12–18 %) zahlt der Rentner aber **rund 30–35 € auf jede 100 € Auszahlung** zurück. **Netto-Effekt: nahe Null.**
+In der Auszahlphase gehen davon wieder Steuern und bis zu 21,1 % KV/PV ab, und die gesetzliche Rente fällt kleiner aus. Je niedriger dein Steuersatz heute ist, desto weniger bleibt vom Vorteil übrig. Dann entscheidet der **Arbeitgeberzuschuss**, ob sich die bAV lohnt.
 
 ### Profil 3: Geplante Selbstständigkeit
 
@@ -155,13 +161,13 @@ Bei den meisten Nicht-Lohn-Profilen ist ein **globaler ETF-Sparplan** die einfac
 
 | Faktor | bAV (typisch) | ETF-Sparplan |
 |---|---|---|
-| Rendite p.a. (real) | 1,5–2,5 % | 6–7 % |
+| Rendite p.a. vor Inflation (Annahme) | 1,5–2,5 % (klassisch) | 6–7 % |
 | Liquidität | Bis Renteneintritt gebunden | Täglich verfügbar |
 | Vererbbarkeit | Eingeschränkt | Voll |
 | Kostenstruktur | 1,5–2,5 % p.a. | 0,07–0,30 % p.a. |
 | Steuervorteil Einzahlung | Ja | Nein |
 | Steuerpflicht Auszahlung | Voll | Teilfreistellung 30 % |
-| Verbeitragung Auszahlung | Voll KV/PV | Keine SV |
+| KV/PV auf die Auszahlung | Voller Satz, KV mit Freibetrag | Keine (für Pflichtversicherte) |
 
 [Vollständiger Vergleich aller Altersvorsorge-Optionen steht hier.](/blog/beste-altersvorsorge-vergleich-2026/)
 

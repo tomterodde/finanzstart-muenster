@@ -2,7 +2,7 @@
 title: 'Welche Altersvorsorge lohnt sich 2026 wirklich? Großer Vergleich'
 description: 'Welche Altersvorsorge ist die beste? Die 6 Optionen 2026 im Vergleich: gesetzliche Rente, bAV, Riester, Rürup, ETF und Privatrente, mit Empfehlung je Profil.'
 pubDate: '2026-05-15'
-updatedDate: '2026-12-30'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 heroImageAlt: 'Welche Altersvorsorge lohnt sich wirklich — Vergleich 2026'
 category: 'Altersvorsorge'
@@ -84,11 +84,16 @@ Dieser Artikel macht den nüchternen Vergleich aller 6 zentralen Bausteine 2026 
 
 [Vollständige Analyse der bAV-Nachteile steht hier.](/blog/bav-nachteile-fuer-wen-lohnt-es-nicht/)
 
-**Renditerechnung 200 €/Monat über 30 Jahre:**
-- Eingezahltes Kapital: 72.000 €
-- Plus Arbeitgeberzuschuss 30 %: +21.600 €
-- Plus 2,5 % Garantiezins: rund **128.000 €** Auszahlungswert
-- Minus 18,8 % KV/PV in Auszahlphase: rund **104.000 €** netto
+**Beispielrechnung: 200 €/Monat über 30 Jahre, klassischer Tarif (Werte 2027, vor Inflation)**
+
+| | Garantiert (höchstens 1,0 %) | Angenommen (2,5 %) |
+|---|---:|---:|
+| Eigene Beiträge | 72.000 € | 72.000 € |
+| Arbeitgeberzuschuss (30 %) | 21.600 € | 21.600 € |
+| Kapital zu Rentenbeginn | rund 109.000 € | rund 139.000 € |
+| Nach KV/PV | rund 90.000 € | rund 114.000 € |
+
+KV/PV sind bei einer Auszahlung auf einmal gerechnet: Der Betrag wird auf 120 Monate verteilt, davon gehen 17,5 % Krankenversicherung über dem Freibetrag von 206,50 € im Monat und 3,6 % Pflegeversicherung ab (kinderlos 4,5 %). Die Einkommensteuer kommt noch dazu. Dafür kosten dich 200 € Beitrag heute nur rund 105 bis 115 € netto. Fondsgebundene Tarife haben höhere Renditechancen bei weniger Garantie.
 
 ### 3. Riester-Rente
 
