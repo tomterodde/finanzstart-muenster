@@ -59,7 +59,7 @@ Was zählt zu den Werbungskosten?
 - Fortbildungen und Kurse
 
 **Umzugskosten**
-Wer für den Job von einer anderen Stadt nach Münster gezogen ist — zum Beispiel nach dem Studium an der WWU oder der FH — kann den beruflich veranlassten Umzug steuerlich geltend machen. Das umfasst Transportkosten, doppelte Miete in der Übergangsphase und mehr.
+Wer für den Job von einer anderen Stadt nach Münster gezogen ist — zum Beispiel nach dem Studium an der Uni oder der FH — kann den beruflich veranlassten Umzug steuerlich geltend machen. Das umfasst Transportkosten, doppelte Miete in der Übergangsphase und mehr.
 
 **Studienkosten als Verlustvorträge**
 Wer nach dem Erststudium direkt in den Beruf einsteigt, kann Studienkosten (Semesterbeiträge, Lernmaterialien, Fahrten) als Werbungskosten geltend machen — wenn sie in einem zweiten Studium oder einer Fortbildung angefallen sind. Bei einem klassischen Erststudium gibt es hier Einschränkungen, aber es lohnt sich, das zu prüfen.
@@ -95,8 +95,8 @@ Wer verpflichtet ist, die Erklärung abzugeben, hat bis zum **31. Juli des Folge
 ## Verwandte Münster-Themen
 
 - [Nebenjob und Freelance in Münster: Steuern verstehen](/blog/steuern-muenster-nebenjob-freelancer/)
-- [Erste Steuererklärung als WWU-Student](/blog/erste-steuererklarung-wwu-muenster/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Erste Steuererklärung als Student der Uni Münster](/blog/erste-steuererklarung-wwu-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit
 

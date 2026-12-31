@@ -5,7 +5,7 @@ pubDate: '2026-05-06'
 updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Vermögensaufbau'
-tldr: 'Münster hat viele WWU-Studierende und Absolventen mit Nebenjobs. Steuerlich relevant: Minijob bis 633 €/Monat (2027) ist pauschal versteuert (Arbeitgeber zahlt 30 %), in eigener Steuererklärung meist nicht anzugeben. Freelancing/Selbstständigkeit: Pflicht zur Anmeldung beim Finanzamt (steuerlicher Erfassungsbogen via ELSTER innerhalb eines Monats), Gewerbeanmeldung bei gewerblicher Tätigkeit (§ 14 GewO). Kleinunternehmerregelung (§ 19 UStG) bis 25.000 € Vorjahresumsatz und 100.000 € im laufenden Jahr (Werte ab 2025). Sozialversicherungspflicht bei Hauptberuf-Tätigkeit ab gewisser Stundenzahl. Faustregel: 30 % des Nebenverdienstes für Steuern zurücklegen.'
+tldr: 'Münster hat viele Studierende und Absolventen mit Nebenjobs. Steuerlich relevant: Minijob bis 633 €/Monat (2027) ist pauschal versteuert (Arbeitgeber zahlt 30 %), in eigener Steuererklärung meist nicht anzugeben. Freelancing/Selbstständigkeit: Pflicht zur Anmeldung beim Finanzamt (steuerlicher Erfassungsbogen via ELSTER innerhalb eines Monats), Gewerbeanmeldung bei gewerblicher Tätigkeit (§ 14 GewO). Kleinunternehmerregelung (§ 19 UStG) bis 25.000 € Vorjahresumsatz und 100.000 € im laufenden Jahr (Werte ab 2025). Sozialversicherungspflicht bei Hauptberuf-Tätigkeit ab gewisser Stundenzahl. Faustregel: 30 % des Nebenverdienstes für Steuern zurücklegen.'
 faq:
   - question: 'Wie hoch ist die Minijob-Grenze 2027?'
     answer: '633 €/Monat (Wert 2027, gekoppelt an den Mindestlohn von 14,60 €/h). Vom Arbeitgeber pauschal versteuert mit 2 % (Lohnsteuer) plus Sozialabgaben — der Minijobber zahlt nur den Rentenbeitrag von 3,6 %, kann sich aber befreien lassen. In der eigenen Einkommensteuererklärung muss ein pauschal versteuerter Minijob nicht angegeben werden, weil die Steuer bereits abgegolten ist.'
@@ -26,7 +26,7 @@ sources:
     url: 'https://www.minijob-zentrale.de/'
 ---
 
-Münster hat eine lebhafte Freelancer- und Gig-Szene — viele WWU-Absolventen starten nebenberuflich als Tutoren, Designer, Berater oder IT-Dienstleister, während sie fest angestellt sind. Was steuerlich dabei gilt, wird oft unterschätzt. Ein Überblick.
+Münster hat eine lebhafte Freelancer- und Gig-Szene — viele Absolventen der Uni Münster starten nebenberuflich als Tutoren, Designer, Berater oder IT-Dienstleister, während sie fest angestellt sind. Was steuerlich dabei gilt, wird oft unterschätzt. Ein Überblick.
 
 ## Minijob: Die einfachste Form
 
@@ -73,7 +73,7 @@ Wer will, kann freiwillige Rentenversicherungsbeiträge zahlen — das macht bes
 
 - [Steuererklärung für Berufseinsteiger in Münster](/blog/steuererklaerung-berufseinsteiger-muenster/)
 - [Werkstudent, Minijob & Steuern in Münster](/blog/werkstudent-minijob-steuern-muenster/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit
 

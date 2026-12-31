@@ -29,7 +29,7 @@ sources:
     year: 2024
 ---
 
-Münster ist eine der lebenswertesten Städte Deutschlands — das sagen nicht nur die Rankings, sondern auch die vielen Menschen, die nach Studium oder Ausbildung einfach bleiben. Fahrradstadt, Promenade, WWU, FH, gute Infrastruktur, vergleichsweise moderate Mieten gegenüber München oder Hamburg.
+Münster ist eine der lebenswertesten Städte Deutschlands — das sagen nicht nur die Rankings, sondern auch die vielen Menschen, die nach Studium oder Ausbildung einfach bleiben. Fahrradstadt, Promenade, Uni, FH, gute Infrastruktur, vergleichsweise moderate Mieten gegenüber München oder Hamburg.
 
 Aber auch hier gilt: Der Berufsstart ist finanziell eine kritische Phase. Erstes richtiges Gehalt, vielleicht erste eigene Wohnung, plötzlich Steuererklärung, Versicherungen, Altersvorsorge. Und überall lauern die gleichen Fehler.
 
@@ -102,7 +102,7 @@ Für alle unter 25 kommt ab 2027 ein ganz konkreter Anlass dazu: Beim neuen Alte
 
 - [Gehaltsverhandlung beim Berufseinstieg: Was in Münster realistisch ist](/blog/gehaltsverhandlung-berufseinstieg-muenster/)
 - [Berufsstart in Münster: Gehaltsspannen und Marktwert](/blog/berufsstart-muenster-gehalt-verhandlung/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit
 

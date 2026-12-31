@@ -83,7 +83,7 @@ Nachteil: Eingeschränkte Privatsphäre, Koordinationsaufwand, nicht immer langf
 - [Mieten oder Kaufen in Münster: Was rechnet sich wirklich?](/blog/mieten-oder-kaufen-muenster/)
 - [Grunderwerbsteuer nach Bundesland: NRW-Tabelle mit den Kaufnebenkosten](/blog/grunderwerbsteuer-tabelle-bundeslaender/)
 - [Netto-Gehalt vs. Lebenshaltungskosten in Münster](/blog/netto-gehalt-lebenshaltungskosten-muenster/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit
 

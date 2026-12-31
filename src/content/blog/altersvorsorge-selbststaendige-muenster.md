@@ -29,7 +29,7 @@ sources:
     year: 2023
 ---
 
-Münster hat eine wachsende Selbstständigenszene: Freelancer aus der WWU, IT-Dienstleister im Technologiezentrum, Berater, Kreative, Side-Business-Betreiber neben dem Hauptjob. Was viele verbindet: Altersvorsorge ist Eigenverantwortung — niemand zieht automatisch Beiträge ab.
+Münster hat eine wachsende Selbstständigenszene: Freelancer von der Uni Münster, IT-Dienstleister im Technologiezentrum, Berater, Kreative, Side-Business-Betreiber neben dem Hauptjob. Was viele verbindet: Altersvorsorge ist Eigenverantwortung — niemand zieht automatisch Beiträge ab.
 
 ## Das Risiko: Selbstständige im Alter
 
@@ -77,7 +77,7 @@ Bei 4.000 Euro monatlichem Nettoeinkommen: 800 Euro/Monat in Altersvorsorge. Üb
 
 - [Altersvorsorge für IT-Berufe in Münster](/blog/muenster-it-jobs-altersvorsorge/)
 - [Soziales Engagement und Ehrenamt: Auswirkung auf die Rente](/blog/muenster-soziales-ehrenamt-rente/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit
 

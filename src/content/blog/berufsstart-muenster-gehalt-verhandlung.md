@@ -81,7 +81,7 @@ Außerdem: Wer mehr verdient, kann mehr in bAV, ETF oder private Altersvorsorge 
 
 - [Gehaltsverhandlung beim Berufseinstieg in Münster — Schritt-für-Schritt](/blog/gehaltsverhandlung-berufseinstieg-muenster/)
 - [Die 7 häufigsten Finanzfehler beim Berufsstart in Münster](/blog/finanzfehler-berufsstart-muenster/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit
 

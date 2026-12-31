@@ -11,7 +11,7 @@ faq:
   - question: 'Wie viel verdient man als Einsteiger in Private Equity?'
     answer: 'Investment-Banking-Analysten in Frankfurt, München oder London verdienen im ersten Jahr in Deutschland rund 70.000–90.000 € Grundgehalt plus Bonus von 30–70 % — also rund 90.000–150.000 € total compensation, in London mehr. Wer nach 2–3 Jahren in eine PE-Firma wechselt (Associate-Level), startet bei 90.000–130.000 € Grundgehalt plus Bonus von 50–100 %. Top-Häuser wie Permira, EQT oder KKR zahlen am oberen Ende — bis 250.000 € Total-Compensation für Associates möglich. Carried Interest kommt typischerweise erst auf Vice-President- oder Principal-Level dazu.'
   - question: 'Welche Universität braucht man für PE-Recruiting?'
-    answer: 'Top-PE-Firmen rekrutieren stark aus Target-Schools — in Deutschland WHU Vallendar, Mannheim, Frankfurt School, Bocconi, LSE, Oxford, INSEAD. WWU Münster zählt nicht zum klassischen Target-Pool, aber Münsteraner kommen mit starkem Lebenslauf rein: Top-Noten (Schnitt 1,3 oder besser), Praktika bei Big-4 (Deal Advisory), Investment Banking Spring Weeks, M&A-Boutiquen und idealerweise einem Auslandssemester an einer Target-Uni. Alternative Wege: Strategy Consulting bei MBB (McKinsey, BCG, Bain) → PE.'
+    answer: 'Top-PE-Firmen rekrutieren stark aus Target-Schools — in Deutschland WHU Vallendar, Mannheim, Frankfurt School, Bocconi, LSE, Oxford, INSEAD. Die Uni Münster zählt nicht zum klassischen Target-Pool, aber Münsteraner kommen mit starkem Lebenslauf rein: Top-Noten (Schnitt 1,3 oder besser), Praktika bei Big-4 (Deal Advisory), Investment Banking Spring Weeks, M&A-Boutiquen und idealerweise einem Auslandssemester an einer Target-Uni. Alternative Wege: Strategy Consulting bei MBB (McKinsey, BCG, Bain) → PE.'
   - question: 'Wie funktioniert PE-Recruiting?'
     answer: 'Anders als bei normalen Jobs läuft PE-Recruiting "On-Cycle" — also extrem früh und kompetitiv. IB-Analysten werden 12–18 Monate vor dem geplanten Wechsel von Headhuntern wie SG Partners oder Henkel Search Partners angesprochen. Ablauf: Headhunter-Interview → Case-Study (LBO-Modell in Excel binnen 2–3 Stunden) → Gespräche mit PE-Senioren → Modeling-Test → Final Round. Die ganze Prozedur dauert oft nur 2–3 Wochen, manchmal an einem Wochenende. Deutsche PE-Firmen rekrutieren tendenziell etwas später und individueller als anglo-amerikanische.'
   - question: 'Gibt es PE-Karrieren ohne Investment-Banking-Hintergrund?'
@@ -49,7 +49,7 @@ Was diesen Weg so brutal macht: 80–100-Stunden-Wochen im IB, On-Cycle-Recruiti
 
 ## Wo Münsteraner anstehen
 
-Die WWU Münster ist eine starke Uni — aber kein klassisches PE-Target. PE-Firmen rekrutieren in **konzentrierten Pools**: WHU, Frankfurt School, LSE, Bocconi. Für Münsteraner bedeutet das:
+Die Universität Münster ist eine starke Uni — aber kein klassisches PE-Target. PE-Firmen rekrutieren in **konzentrierten Pools**: WHU, Frankfurt School, LSE, Bocconi. Für Münsteraner bedeutet das:
 
 **Das musst du extra machen, um aufzuholen:**
 - **Notenschnitt unter 1,7**, idealerweise 1,3, in finanzrelevanten Fächern.

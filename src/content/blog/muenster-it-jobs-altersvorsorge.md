@@ -29,7 +29,7 @@ sources:
     year: 2024
 ---
 
-Münster hat eine wachsende IT-Szene: Softwareunternehmen, IT-Dienstleister, Startups rund um den Technologiepark und die Verbindung zur WWU. Wer als Entwickler, DevOps-Engineer oder IT-Berater in Münster arbeitet, verdient oft gut — und hat trotzdem häufig Lücken bei der Altersvorsorge.
+Münster hat eine wachsende IT-Szene: Softwareunternehmen, IT-Dienstleister, Startups rund um den Technologiepark und die Verbindung zur Uni Münster. Wer als Entwickler, DevOps-Engineer oder IT-Berater in Münster arbeitet, verdient oft gut — und hat trotzdem häufig Lücken bei der Altersvorsorge.
 
 ## Warum IT-Fachkräfte eine besondere Ausgangslage haben
 
@@ -75,7 +75,7 @@ Neu ab 2027: Das [Altersvorsorgedepot](/blog/altersvorsorgedepot-muenster/) steh
 
 - [Altersvorsorge für Selbstständige in Münster](/blog/altersvorsorge-selbststaendige-muenster/)
 - [Soziales Engagement und Ehrenamt: Auswirkung auf die Rente](/blog/muenster-soziales-ehrenamt-rente/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit
 

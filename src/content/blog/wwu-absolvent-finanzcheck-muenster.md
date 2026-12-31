@@ -1,11 +1,11 @@
 ---
-title: 'WWU-Absolvent: Dein Finanzcheck zum Berufsstart in Münster'
-description: 'Frisch von der WWU Münster und jetzt berufstätig? Diese 7 Finanzentscheidungen solltest du im ersten Jahr treffen — bevor es zu spät ist.'
+title: 'Absolvent der Uni Münster: Dein Finanzcheck zum Berufsstart'
+description: 'Frisch von der Uni Münster und jetzt berufstätig? Diese 7 Finanzentscheidungen solltest du im ersten Jahr treffen — bevor es zu spät ist.'
 pubDate: '2026-04-08'
 updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Vermögensaufbau'
-tldr: 'Sieben Finanzweichen für WWU-Absolventen im ersten Berufsjahr in Münster: (1) Notgroschen 3 Monatsausgaben auf Tagesgeldkonto (Dezember 2026: im Schnitt 2,24 % Zins, Spitze rund 4 %), (2) Privathaftpflicht (5–10 €/Monat, 10–15 Mio. € Versicherungssumme), (3) Berufsunfähigkeitsversicherung sofort beim ersten Job — Beiträge steigen jährlich mit Alter und Risiko, (4) ETF-Sparplan mit MSCI World oder FTSE All-World ab 50–100 €/Monat, (5) bAV nur mit Arbeitgeberzuschuss von mindestens 20 %, (6) Krankenversicherung gesetzlich oder privat — privat geht als Angestellter erst über 84.150 € Jahresgehalt (2027) und lohnt meist nur ohne geplante Familie, (7) erste Steuererklärung mit Werbungskosten Berufsstart absetzen.'
+tldr: 'Sieben Finanzweichen für Absolventen der Uni Münster im ersten Berufsjahr: (1) Notgroschen 3 Monatsausgaben auf Tagesgeldkonto (Dezember 2026: im Schnitt 2,24 % Zins, Spitze rund 4 %), (2) Privathaftpflicht (5–10 €/Monat, 10–15 Mio. € Versicherungssumme), (3) Berufsunfähigkeitsversicherung sofort beim ersten Job — Beiträge steigen jährlich mit Alter und Risiko, (4) ETF-Sparplan mit MSCI World oder FTSE All-World ab 50–100 €/Monat, (5) bAV nur mit Arbeitgeberzuschuss von mindestens 20 %, (6) Krankenversicherung gesetzlich oder privat — privat geht als Angestellter erst über 84.150 € Jahresgehalt (2027) und lohnt meist nur ohne geplante Familie, (7) erste Steuererklärung mit Werbungskosten Berufsstart absetzen.'
 faq:
   - question: 'Welche Versicherungen brauche ich als Berufseinsteiger sofort?'
     answer: 'Pflicht-Trio: Privathaftpflicht (5–10 €/Monat, 10–15 Mio. € Versicherungssumme), Berufsunfähigkeit (sofort abschließen — Gesundheitsprüfung wird mit Alter schwieriger und teurer), Krankenversicherung (gesetzlich oder privat). Optional je nach Lebenslage: Hausrat (ab eigener Wohnung), Risikolebensversicherung (bei Familie/Kredit), Rechtsschutz. Klar verzichtbar: Glasbruch, Handyversicherung, Brillenversicherung.'
@@ -26,7 +26,7 @@ sources:
     url: 'https://www.test.de/thema/berufseinsteiger/'
 ---
 
-Du hast deinen Abschluss an der WWU. Vielleicht fängst du gerade deinen ersten Job an, ziehst in eine eigene Wohnung oder überlegst, ob du in Münster bleibst. Finanziell gesehen ist das ein Neustart — und dieser Neustart entscheidet über die nächsten Jahrzehnte mehr als jede einzelne Gehaltserhöhung danach.
+Du hast deinen Abschluss an der Universität Münster (früher WWU). Vielleicht fängst du gerade deinen ersten Job an, ziehst in eine eigene Wohnung oder überlegst, ob du in Münster bleibst. Finanziell gesehen ist das ein Neustart — und dieser Neustart entscheidet über die nächsten Jahrzehnte mehr als jede einzelne Gehaltserhöhung danach.
 
 Das klingt dramatisch. Ist es aber nicht — wenn du jetzt die richtigen sieben Weichenstellungen vornimmst.
 
@@ -91,9 +91,9 @@ Dieser Artikel ist der Einstieg. Für vertiefende Themen rund um Finanzen in Mü
 - [Die 7 häufigsten Finanzfehler beim Berufsstart in Münster](/blog/finanzfehler-berufsstart-muenster/)
 - [Netzwerk aufbauen für die Karriere in Münster](/blog/netzwerk-aufbauen-karriere-muenster/)
 
-### Studium & Werkstudent (WWU-Phase)
+### Studium & Werkstudent
 
-- [Erste Steuererklärung als WWU-Student](/blog/erste-steuererklarung-wwu-muenster/)
+- [Erste Steuererklärung als Student der Uni Münster](/blog/erste-steuererklarung-wwu-muenster/)
 - [Werkstudent, Minijob & Steuern in Münster](/blog/werkstudent-minijob-steuern-muenster/)
 - [Krankenkasse als Azubi in Münster](/blog/krankenkasse-azubi-muenster/)
 

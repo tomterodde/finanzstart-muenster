@@ -92,7 +92,7 @@ Das ist kein Argument gegen Kaufen — es ist ein Argument gegen das pauschale V
 
 - [Wohnkosten und Nebenkosten in Münster im Überblick](/blog/wohnen-muenster-kosten-nebenkosten/)
 - [Netto-Gehalt vs. Lebenshaltungskosten in Münster](/blog/netto-gehalt-lebenshaltungskosten-muenster/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit: Keine universelle Antwort
 

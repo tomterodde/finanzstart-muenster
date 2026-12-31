@@ -134,7 +134,7 @@ Wichtig: Provisionen sind **kein** Red Flag — sie sind in Deutschland die übl
 
 - [ETF-Sparplan für Einsteiger in Münster](/blog/etf-sparplan-einsteiger-muenster/)
 - [Private Equity in Münster: Mittelstand und Karrierewege](/blog/private-equity-muenster/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit
 

@@ -29,7 +29,7 @@ sources:
     year: 2024
 ---
 
-Du hast gerade deinen ersten Job angefangen – vielleicht nach dem Studium an der WWU, vielleicht nach einer Ausbildung. Die Rente ist das Letzte, worüber du nachdenken willst. Verständlich.
+Du hast gerade deinen ersten Job angefangen – vielleicht nach dem Studium an der Uni Münster, vielleicht nach einer Ausbildung. Die Rente ist das Letzte, worüber du nachdenken willst. Verständlich.
 
 Aber hier ist das Problem: **Wer mit 25 anfängt, hat einen riesigen Vorteil gegenüber dem, der mit 35 anfängt.** Und wer gar nicht anfängt, hat ein Problem.
 
@@ -64,7 +64,7 @@ Selbst wenn die Rentenzahlung nominal gleich bleibt – in 40 Jahren kann man da
 
 Münster ist eine junge Stadt – viele Studenten, viele Berufseinsteiger, vergleichsweise moderate Lebenshaltungskosten gegenüber München oder Hamburg. Das ist ein Vorteil.
 
-Trotzdem gilt: Wer nach dem Studium an der WWU oder der FH Münster seinen ersten Job antritt, startet in den meisten Fällen **ohne private Altersvorsorge bei null**.
+Trotzdem gilt: Wer nach dem Studium an der Uni oder der FH Münster seinen ersten Job antritt, startet in den meisten Fällen **ohne private Altersvorsorge bei null**.
 
 Das ist kein Vorwurf – so ist das System. Aber es ist ein Startpunkt.
 

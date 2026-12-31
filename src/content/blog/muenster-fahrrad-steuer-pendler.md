@@ -74,7 +74,7 @@ Für Münsteraner, deren Arbeitgeber das anbietet: Unbedingt nutzen.
 
 - [Steuererklärung für Berufseinsteiger in Münster](/blog/steuererklaerung-berufseinsteiger-muenster/)
 - [Wohnkosten und Nebenkosten in Münster](/blog/wohnen-muenster-kosten-nebenkosten/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit
 

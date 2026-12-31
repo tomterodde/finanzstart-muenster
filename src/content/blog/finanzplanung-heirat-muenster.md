@@ -85,7 +85,7 @@ Auch steuerlich macht die Heirat einen erheblichen Unterschied: Der [Erbschaftst
 
 - [Geldanlage für Kinder in Münster](/blog/geldanlage-fuer-kinder-muenster/)
 - [ETF-Sparplan für Einsteiger in Münster](/blog/etf-sparplan-einsteiger-muenster/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit
 

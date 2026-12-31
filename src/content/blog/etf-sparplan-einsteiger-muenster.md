@@ -112,7 +112,7 @@ Was danach übrig bleibt, kannst du in einen ETF-Sparplan stecken — auch wenn 
 
 - [Girokonten Münster im Vergleich 2025](/blog/girokonten-muenster-vergleich-2025/)
 - [Finanzberatung in Münster: Worauf du achten solltest](/blog/finanzberatung-muenster-worauf-achten/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit
 

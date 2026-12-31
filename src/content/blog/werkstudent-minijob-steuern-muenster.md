@@ -84,9 +84,9 @@ Bei niedrigem Jahreseinkommen lohnt sich die Steuererklärung fast immer. [Wie d
 
 ## Verwandte Münster-Themen
 
-- [Erste Steuererklärung als WWU-Student](/blog/erste-steuererklarung-wwu-muenster/)
+- [Erste Steuererklärung als Student der Uni Münster](/blog/erste-steuererklarung-wwu-muenster/)
 - [Krankenkasse als Azubi in Münster — was du wissen musst](/blog/krankenkasse-azubi-muenster/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit
 

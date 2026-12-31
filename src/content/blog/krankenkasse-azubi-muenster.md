@@ -112,8 +112,8 @@ Empfehlung: In den ersten 2–3 Wochen der Ausbildung die Wahl treffen. Dein Arb
 ## Verwandte Münster-Themen
 
 - [Werkstudent, Minijob & Steuern in Münster](/blog/werkstudent-minijob-steuern-muenster/)
-- [Erste Steuererklärung als WWU-Student](/blog/erste-steuererklarung-wwu-muenster/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Erste Steuererklärung als Student der Uni Münster](/blog/erste-steuererklarung-wwu-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit
 

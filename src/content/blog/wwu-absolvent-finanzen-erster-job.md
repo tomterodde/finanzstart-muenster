@@ -1,11 +1,11 @@
 ---
-title: 'Nach dem WWU-Studium: Die 5 wichtigsten Finanzentscheidungen im ersten Job'
+title: 'Nach dem Studium in Münster: Die 5 wichtigsten Finanzentscheidungen im ersten Job'
 description: 'Frisch fertig an der Universität Münster (früher WWU) — was jetzt finanziell ansteht, welche Fehler teuer werden und wo man anfangen sollte.'
 pubDate: '2026-05-12'
 updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Vermögensaufbau'
-tldr: 'Fünf Entscheidungen prägen die Finanzen nach dem WWU-Abschluss: (1) Gehaltsverhandlung — Spielraum durchschnittlich 5–10 %, Region Münster bei BWL/Informatik 42–55k Brutto-Einstieg, Jura 55–75k bei Großkanzlei, (2) Privathaftpflicht und Berufsunfähigkeitsversicherung sofort — je jünger und gesünder, desto günstiger und einfacher die Annahme, (3) Notgroschen 3 Monatsausgaben (rund 5.000–8.000 €) auf Tagesgeld, (4) ETF-Sparplan mit MSCI World oder FTSE All-World ab 100 €/Monat — Cost-Average und Zinseszins über 30+ Jahre, (5) erste Steuererklärung mit Berufsstartkosten (Werbungskosten Umzug, Pendlerpauschale 0,38 € pro km, Bewerbungskosten).'
+tldr: 'Fünf Entscheidungen prägen die Finanzen nach dem Abschluss an der Uni Münster: (1) Gehaltsverhandlung — Spielraum durchschnittlich 5–10 %, Region Münster bei BWL/Informatik 42–55k Brutto-Einstieg, Jura 55–75k bei Großkanzlei, (2) Privathaftpflicht und Berufsunfähigkeitsversicherung sofort — je jünger und gesünder, desto günstiger und einfacher die Annahme, (3) Notgroschen 3 Monatsausgaben (rund 5.000–8.000 €) auf Tagesgeld, (4) ETF-Sparplan mit MSCI World oder FTSE All-World ab 100 €/Monat — Cost-Average und Zinseszins über 30+ Jahre, (5) erste Steuererklärung mit Berufsstartkosten (Werbungskosten Umzug, Pendlerpauschale 0,38 € pro km, Bewerbungskosten).'
 faq:
   - question: 'Wie verhandle ich beim Berufseinstieg ein höheres Gehalt?'
     answer: 'Vor dem Bewerbungsgespräch Marktwert recherchieren (Stepstone, Glassdoor, Kununu, Bundesagentur Entgeltatlas). Rahmen statt Punktzahl nennen ("zwischen 50 und 55k"), Begründung: nicht "ich brauche das", sondern "Marktwert plus mein Profil". Verhandelbar sind oft nicht nur Grundgehalt, sondern auch: 13. Gehalt, variable Anteile, Urlaubstage (28 statt 25), Weiterbildungsbudget, Homeoffice-Tage, Job-Ticket, Dienstwagen oder Bahncard. Spielraum bei Berufseinstieg: 5–10 %.'
@@ -26,11 +26,11 @@ sources:
     url: 'https://www.destatis.de/DE/Themen/Arbeit/Verdienste/_inhalt.html'
 ---
 
-Du hast an der WWU Münster studiert — Jura, BWL, Informatik, Medizin, Sozialwissenschaften, egal. Jetzt fängt der erste richtige Job an. Plötzlich kommt Geld rein statt raus. Und plötzlich stehen Entscheidungen an, die für die nächsten Jahrzehnte zählen. Die meisten macht man intuitiv falsch.
+Du hast an der Universität Münster (früher WWU) studiert — Jura, BWL, Informatik, Medizin, Sozialwissenschaften, egal. Jetzt fängt der erste richtige Job an. Plötzlich kommt Geld rein statt raus. Und plötzlich stehen Entscheidungen an, die für die nächsten Jahrzehnte zählen. Die meisten macht man intuitiv falsch.
 
 ## 1. Gehalt verhandeln — nicht nur annehmen
 
-Das erste Angebot ist selten das beste. WWU-Absolventen in Münster haben oft keine Gehaltsreferenz, weil das Studium keine vermittelt. Das führt dazu, dass viele das erste Angebot kommentarlos annehmen.
+Das erste Angebot ist selten das beste. Absolventen der Uni Münster haben oft keine Gehaltsreferenz, weil das Studium keine vermittelt. Das führt dazu, dass viele das erste Angebot kommentarlos annehmen.
 
 Wer 300 Euro brutto mehr pro Monat verhandelt, hat über 30 Jahre Karriere (mit regelmäßigen Steigerungen auf dieser Basis) potenziell 100.000+ Euro mehr verdient. Das rechtfertigt ein unangenehmes Gespräch. [Wie Gehaltsverhandlung in Münster funktioniert, erklärt dieser Artikel.](/blog/berufsstart-muenster-gehalt-verhandlung/)
 
@@ -42,7 +42,7 @@ Zuerst braucht es einen **Liquiditätspuffer von 3 Monatsausgaben** auf einem Ta
 
 ## 3. Steuererklärung nicht vergessen
 
-WWU-Absolventen, die im Laufe des Jahres anfangen, zahlen im ersten Jahr fast immer zu viel Lohnsteuer — weil das Finanzamt ein volles Jahresgehalt annimmt. Die Erstattung ist oft 600–1.200 Euro, teils mehr.
+Absolventen, die im Laufe des Jahres anfangen, zahlen im ersten Jahr fast immer zu viel Lohnsteuer — weil das Finanzamt ein volles Jahresgehalt annimmt. Die Erstattung ist oft 600–1.200 Euro, teils mehr.
 
 Wer ein Masterstudium hatte: rückwirkende Verlustvorträge aus Studienkosten sind möglich und lohnend. [Die erste Steuererklärung nach dem Studium erklärt dieser Artikel.](/blog/erste-steuererklarung-wwu-muenster/)
 

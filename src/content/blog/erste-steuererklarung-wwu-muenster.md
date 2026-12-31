@@ -1,5 +1,6 @@
 ---
-title: 'Erste Steuererklärung nach dem Studium: Was WWU-Absolventen in Münster wissen müssen'
+title: 'Erste Steuererklärung nach dem Studium: Was Absolventen in Münster wissen müssen'
+seoTitle: 'Erste Steuererklärung nach dem Studium: Was WWU-Absolventen in Münster wissen müssen'
 description: 'Erste Steuererklärung als Berufseinsteiger nach dem Studium in Münster — was rückwirkend absetzbar ist, welche Fristen gelten und wie viel man zurückbekommt.'
 pubDate: '2026-05-09'
 updatedDate: '2026-12-31'
@@ -29,7 +30,7 @@ sources:
     year: 2024
 ---
 
-Du hast gerade das Studium an der WWU abgeschlossen und deinen ersten Job angefangen. Die erste Steuererklärung steht an. Die gute Nachricht: Als Berufseinsteiger ist die Erstattung oft überraschend hoch — weil das Finanzamt im ersten Berufsjahr zu viel Lohnsteuer einbehalten hat.
+Du hast gerade das Studium an der Universität Münster (früher WWU) abgeschlossen und deinen ersten Job angefangen. Die erste Steuererklärung steht an. Die gute Nachricht: Als Berufseinsteiger ist die Erstattung oft überraschend hoch — weil das Finanzamt im ersten Berufsjahr zu viel Lohnsteuer einbehalten hat.
 
 ## Warum Berufseinsteiger oft viel zurückbekommen
 
@@ -45,7 +46,7 @@ Die zu viel gezahlte Lohnsteuer kommt über die Steuererklärung zurück. Bei ei
 
 **Verlustvorträge:** Wenn du im Studium mehr Kosten als Einnahmen hattest (Masterstudium, Promotion), kannst du Verlustvorträge beantragen. Diese werden ins erste Berufsjahr vorgetragen und mindern dort die Steuerlast.
 
-Das ist komplex — aber für viele WWU-Masterabsolventen relevant. Steuerberater oder Lohnsteuerhilfevereine (z. B. in Münster) können prüfen, ob das greift.
+Das ist komplex — aber für viele Masterabsolventen der Uni Münster relevant. Steuerberater oder Lohnsteuerhilfevereine (z. B. in Münster) können prüfen, ob das greift.
 
 ## Was ist im ersten Berufsjahr absetzbar?
 
@@ -75,11 +76,11 @@ Münsters Finanzämter: Finanzamt Münster-Innenstadt (für Stadtmitte, Südvier
 
 - [Werkstudent, Minijob & Steuern in Münster](/blog/werkstudent-minijob-steuern-muenster/)
 - [Steuererklärung für Berufseinsteiger in Münster](/blog/steuererklaerung-berufseinsteiger-muenster/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit
 
-Die erste Steuererklärung nach dem Studium ist für die meisten WWU-Absolventen ein lohnendes Investment von 2–3 Stunden Zeit. Die Erstattung ist im ersten Jahr oft am höchsten — durch den Einstieg mitten im Jahr und mögliche Studienkostenverlustvorträge. Wer das ignoriert, verschenkt oft mehrere Hundert bis über tausend Euro.
+Die erste Steuererklärung nach dem Studium ist für die meisten Absolventen der Uni Münster ein lohnendes Investment von 2–3 Stunden Zeit. Die Erstattung ist im ersten Jahr oft am höchsten — durch den Einstieg mitten im Jahr und mögliche Studienkostenverlustvorträge. Wer das ignoriert, verschenkt oft mehrere Hundert bis über tausend Euro.
 
 ---
 

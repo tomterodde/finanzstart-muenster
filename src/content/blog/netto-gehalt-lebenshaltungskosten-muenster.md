@@ -102,7 +102,7 @@ Gehaltsverhandlungen, Weiterbildung und Jobwechsel nach 2–3 Jahren sind finanz
 
 - [Wohnkosten und Nebenkosten in Münster im Überblick](/blog/wohnen-muenster-kosten-nebenkosten/)
 - [Mieten oder Kaufen in Münster: Was rechnet sich?](/blog/mieten-oder-kaufen-muenster/)
-- [WWU-Absolvent: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
+- [Absolvent der Uni Münster: Vollständiger Finanzcheck zum Berufsstart](/blog/wwu-absolvent-finanzcheck-muenster/)
 
 ## Fazit
 
