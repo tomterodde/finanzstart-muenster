@@ -11,8 +11,8 @@ faq:
     answer: 'Ein neues staatlich gefördertes Wertpapierdepot für die private Altersvorsorge, das ab 1.1.2027 die Riester-Rente für Neuverträge ersetzt. Das pAV-Reformgesetz ist seit der Bundesrats-Zustimmung am 8.5.2026 endgültig beschlossen (nach dem Bundestagsbeschluss vom 27.3.2026). Anders als Riester: keine Pflicht zur Beitragsgarantie — volle Aktienquote über breit gestreute ETFs möglich. Staatliche Zulage wird gestaffelt gezahlt (bis 540 €/Jahr Grundzulage + 300 €/Kind + einmalig 200 € Berufseinsteigerbonus unter 25). Öffnung für Selbstständige. Kosten auf 1 % p.a. beim Standardprodukt gedeckelt — inspiriert vom schwedischen PPM-System.'
   - question: 'Wie viel Zulage bekomme ich beim Altersvorsorgedepot?'
     answer: 'Gestaffeltes Zulagenmodell: Für die ersten 360 € Eigenbeitrag zahlt der Staat 50 Cent pro Euro = 180 €. Für die nächsten 1.440 € (bis 1.800 € Jahresbeitrag) zahlt der Staat 25 Cent pro Euro = 360 €. Maximale Grundzulage: 540 €/Jahr. Kinderzulage: 300 € pro kindergeldberechtigtem Kind, bereits ab 25 € Monatsbeitrag. Bei 2 Kindern: 540 + 600 = 1.140 € Zulage/Jahr — Förderquote 63 % auf 1.800 € Eigenbeitrag. Wer vor dem 25. Geburtstag abschließt, bekommt zusätzlich einmalig 200 € Berufseinsteigerbonus. Auszahlung der Zulagen direkt in das Depot vom Staat.'
-  - question: 'Sollte ich jetzt noch einen Riester-Vertrag abschließen?'
-    answer: 'In den meisten Fällen nein, aber mit Ausnahmen: Bestehende Riester-Verträge laufen unverändert weiter — Zulagen, Steuervorteile, Kapital bleiben erhalten. Neue Riester-Abschlüsse bis Ende 2026 sind theoretisch noch möglich, aber meist nicht sinnvoll wegen niedriger Rendite durch Beitragsgarantie (2025: Garantiezins 0,25 %). Ausnahmen: sehr konservative Anleger, die Garantie brauchen; Selbstständige gar nicht förderberechtigt bei Riester. Wer heute sparen will: ETF-Sparplan ohne Förderung, 2027 dann Umstieg ins Altersvorsorgedepot.'
+  - question: 'Kann ich ab 2027 noch einen Riester-Vertrag abschließen?'
+    answer: 'Nein. Neue Verträge nach dem bisherigen Riester-Modell gibt es ab dem 1. Januar 2027 nicht mehr. An ihre Stelle treten das Altersvorsorgedepot ohne Garantie und Garantieprodukte, die 80 % oder 100 % der Beiträge absichern. Bestehende Riester-Verträge laufen mit der bisherigen Förderung weiter, solange du nicht in die neue Förderung wechselst oder einen neuen geförderten Vertrag abschließt.'
   - question: 'Können Selbstständige das Altersvorsorgedepot nutzen?'
     answer: 'Ja, das ist eine der wichtigsten Neuerungen. Riester war für Selbstständige faktisch geschlossen — nur mittelbar förderberechtigt über einen riesterfähigen Ehepartner. Das Altersvorsorgedepot öffnet staatliche Zulagen-Förderung erstmals auch für Selbstständige, Freiberufler und Gewerbetreibende, unabhängig von Pflichtversicherung in der GRV. Damit wird das Altersvorsorgedepot ein universelles Instrument — neben der weiter bestehenden Rürup-Rente mit Sonderausgabenabzug (§ 10 EStG) für Hochverdiener.'
   - question: 'Was passiert mit bestehenden Riester-Verträgen?'
@@ -114,8 +114,7 @@ Damit steht auch die Wechseloption für bestehende Riester-Verträge fest — si
 **Start: 1. Januar 2027.** Bis dahin gibt es noch keine neuen Verträge. Wer jetzt handelt, hat folgende Optionen:
 
 1. **Warten** bis 2027 und dann direkt ins neue System einsteigen
-2. **Bestehenden Riester-Vertrag weiterführen** — der läuft unverändert weiter
-3. **Riester nach altem Modell abschließen** — nur bis zum 31. Dezember 2026 möglich. [Was der Bestandsschutz umfasst und wodurch er endet](/blog/riester-jetzt-noch-abschliessen-vertragsschutz/)
+2. **Bestehenden Riester-Vertrag weiterführen** — der läuft unverändert weiter. [Was der Bestandsschutz umfasst und wodurch er endet](/blog/riester-jetzt-noch-abschliessen-vertragsschutz/)
 
 **Zwei Sonderfälle im Detail:**
 - **Selbstständige:** Bisher von Riester ausgeschlossen — [wie sich das mit dem Altersvorsorgedepot ändert](/blog/altersvorsorgedepot-selbststaendige/)
