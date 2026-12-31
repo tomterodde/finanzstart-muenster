@@ -2,17 +2,17 @@
 title: 'Systematisches vs. unsystematisches Risiko: Was du wirklich beeinflussen kannst'
 description: 'Systematisches und unsystematisches Risiko einfach erklärt: Was beide Risikoarten unterscheidet und wie du als Anleger damit umgehst.'
 pubDate: '2026-05-24'
-updatedDate: '2026-09-22'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Vermögensaufbau'
-tldr: 'Aktienrisiko teilt sich in zwei Komponenten: (1) Systematisches Risiko (Marktrisiko) — entsteht aus Konjunktur, Zinsen, Inflation, geopolitischen Krisen und kann nicht wegdiversifiziert werden. Wird mit dem Beta-Faktor (CAPM) gemessen. (2) Unsystematisches Risiko (titelspezifisches Risiko) — entsteht aus einzelnen Unternehmen (Vorstandswechsel, Produktflop, Bilanzskandal) und sinkt durch Diversifikation gegen null. Schon ab 20–30 zufälligen Aktien ist das unsystematische Risiko weitgehend eliminiert. Bei einem Welt-ETF mit 1.500+ Titeln (MSCI World) bleibt nur noch das systematische Marktrisiko — und genau für dieses bekommt der Anleger die Risikoprämie.'
+tldr: 'Aktienrisiko teilt sich in zwei Komponenten: (1) Systematisches Risiko (Marktrisiko) — entsteht aus Konjunktur, Zinsen, Inflation, geopolitischen Krisen und kann nicht wegdiversifiziert werden. Wird mit dem Beta-Faktor (CAPM) gemessen. (2) Unsystematisches Risiko (titelspezifisches Risiko) — entsteht aus einzelnen Unternehmen (Vorstandswechsel, Produktflop, Bilanzskandal) und sinkt durch Diversifikation gegen null. Schon ab 20–30 zufälligen Aktien ist das unsystematische Risiko weitgehend eliminiert. Bei einem Welt-ETF mit rund 1.300 Titeln (MSCI World) bleibt nur noch das systematische Marktrisiko — und genau für dieses bekommt der Anleger die Risikoprämie.'
 faq:
   - question: 'Was ist systematisches Risiko?'
     answer: 'Systematisches Risiko (auch Marktrisiko) betrifft den gesamten Markt und kann nicht durch Diversifikation eliminiert werden. Treiber: Zinsentscheidungen der Notenbanken, Konjunkturzyklen, Inflation, geopolitische Krisen, regulatorische Änderungen. Beispiel: Die Corona-Krise 2020 ließ alle Aktienmärkte gleichzeitig 30 % fallen — kein Aktien-Portfolio konnte sich entziehen. Im CAPM-Modell wird systematisches Risiko mit dem Beta-Faktor gemessen: Beta = 1 entspricht Marktrisiko, Beta > 1 überdurchschnittlich, Beta < 1 unterdurchschnittlich.'
   - question: 'Was ist unsystematisches Risiko?'
     answer: 'Unsystematisches Risiko (titelspezifisches oder idiosynkratisches Risiko) betrifft einzelne Unternehmen oder Branchen — Vorstandswechsel, Produktflop, Bilanzskandal, Lieferantenpleite, Streiks, Patentablauf. Beispiel Wirecard 2020: Aktie verlor 99 % wegen Bilanzbetrug — alle anderen DAX-Werte blieben unbeeinflusst. Dieses Risiko verschwindet durch Diversifikation, weil sich Einzelfälle gegenseitig ausgleichen.'
   - question: 'Wie viele Aktien brauche ich für gute Diversifikation?'
-    answer: 'Klassische Studien (Evans/Archer 1968, Statman 1987) zeigen: Mit 15–20 zufällig gewählten Aktien werden bereits rund 80 % des unsystematischen Risikos eliminiert, mit 30 etwa 95 %. Wichtig: Die Aktien müssen über Branchen, Länder, Größenklassen verteilt sein — 20 deutsche Bankaktien diversifizieren wenig. Ein MSCI-World-ETF mit 1.500+ Aktien aus 23 Industrieländern ist praktisch komplett von unsystematischem Risiko befreit.'
+    answer: 'Klassische Studien (Evans/Archer 1968, Statman 1987) zeigen: Mit 15–20 zufällig gewählten Aktien werden bereits rund 80 % des unsystematischen Risikos eliminiert, mit 30 etwa 95 %. Wichtig: Die Aktien müssen über Branchen, Länder, Größenklassen verteilt sein — 20 deutsche Bankaktien diversifizieren wenig. Ein MSCI-World-ETF mit rund 1.300 Aktien aus 23 Industrieländern ist praktisch komplett von unsystematischem Risiko befreit.'
   - question: 'Werde ich für unsystematisches Risiko entlohnt?'
     answer: 'Nein — und das ist die wichtigste Erkenntnis. Im CAPM-Modell zeigen sich Renditeprämien nur für nicht-diversifizierbares Risiko. Wer Einzelaktien hält und damit unsystematisches Risiko trägt, bekommt dafür keine zusätzliche erwartete Rendite — er trägt einfach mehr Risiko bei gleicher erwarteter Rendite. Ökonomisch rational ist daher nur breite Diversifikation. Aktive Stockpicker übernehmen unsystematisches Risiko bewusst, weil sie überdurchschnittliche Renditen erwarten — empirisch gelingt das nur einer Minderheit.'
   - question: 'Was bedeutet das für die Anlagestrategie?'
@@ -62,7 +62,7 @@ Die zentrale Aussage der modernen Portfoliotheorie: Der Markt belohnt dich nur f
 
 Konkret heißt das: Wer 3 Einzelaktien hält, trägt massives unsystematisches Risiko — ohne dafür eine höhere erwartete Rendite zu bekommen. Das ist kein schlaues Investment, das ist eine Wette.
 
-Wer dagegen 1.500 Aktien über einen weltweiten [ETF](/blog/etf-sparplan-einsteiger-muenster/) hält, hat das unsystematische Risiko praktisch auf null reduziert. Übrig bleibt das Marktrisiko — und für das gibt es langfristig die Aktienrendite.
+Wer dagegen über 1.000 Aktien über einen weltweiten [ETF](/blog/etf-sparplan-einsteiger-muenster/) hält, hat das unsystematische Risiko praktisch auf null reduziert. Übrig bleibt das Marktrisiko — und für das gibt es langfristig die Aktienrendite.
 
 ## Die Begriffe im Überblick: Synonyme, die dasselbe meinen
 
@@ -127,7 +127,7 @@ Eine einzelne vermietete Wohnung bündelt titelspezifische Risiken, die kein Mar
 
 Systematisch — und damit nicht wegdiversifizierbar — sind dagegen das Zinsniveau, die allgemeine Preisentwicklung am Wohnungsmarkt und regulatorische Eingriffe wie Mietendeckel oder Sanierungspflichten.
 
-Der Unterschied zur Aktienanlage ist die Stückelung: Wer 10.000 Euro in einen Welt-ETF legt, hält 1.500 Titel. Wer 300.000 Euro in eine Wohnung legt, hält **einen** Titel. Deshalb ist die erste eigene [Kapitalanlage-Immobilie](/blog/immobilie-als-kapitalanlage/) fast immer ein Klumpenrisiko — unabhängig davon, wie gut das Objekt ist.
+Der Unterschied zur Aktienanlage ist die Stückelung: Wer 10.000 Euro in einen Welt-ETF legt, hält rund 1.300 Titel. Wer 300.000 Euro in eine Wohnung legt, hält **einen** Titel. Deshalb ist die erste eigene [Kapitalanlage-Immobilie](/blog/immobilie-als-kapitalanlage/) fast immer ein Klumpenrisiko — unabhängig davon, wie gut das Objekt ist.
 
 ## Wie viele Aktien braucht man, um unsystematisches Risiko loszuwerden?
 
@@ -137,7 +137,7 @@ Studien zeigen eine klare Kurve:
 - **Ab 50 Aktien** näherst du dich dem reinen Marktrisiko
 - **Ab 200 Aktien** ist unsystematisches Risiko praktisch verschwunden
 
-Ein einziger MSCI-World-ETF hält über 1.500 Aktien aus 23 Industrieländern. Ein FTSE All-World noch mehr inklusive Schwellenländer. Mit einem Produkt bist du an der Effizienzgrenze.
+Ein einziger MSCI-World-ETF hält rund 1.300 Aktien aus 23 Industrieländern. Ein FTSE All-World noch mehr inklusive Schwellenländer. Mit einem Produkt bist du an der Effizienzgrenze.
 
 ## Ein praktisches Beispiel
 
@@ -145,7 +145,7 @@ Stell dir zwei Portfolios vor, beide mit 10.000 Euro:
 
 **Portfolio A:** 10.000 Euro in einer einzigen Aktie. Erwartete jährliche Rendite: 7 %. Erwartete Schwankung: 40 %. Im schlechtesten Jahr: minus 50 % oder mehr möglich.
 
-**Portfolio B:** 10.000 Euro in einem Welt-ETF mit 1.500 Aktien. Erwartete jährliche Rendite: 7 %. Erwartete Schwankung: 18 %. Im schlechtesten Jahr: minus 30 % (wie 2008 oder 2020).
+**Portfolio B:** 10.000 Euro in einem Welt-ETF mit rund 1.300 Aktien. Erwartete jährliche Rendite: 7 %. Erwartete Schwankung: 18 %. Im schlechtesten Jahr: minus 30 bis 40 % (wie 2008).
 
 Gleiche erwartete Rendite — aber weniger als die Hälfte der Schwankung. Das ist der Wert von Diversifikation in Zahlen.
 

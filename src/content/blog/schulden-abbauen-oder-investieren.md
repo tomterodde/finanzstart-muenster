@@ -2,14 +2,15 @@
 title: 'Schulden abbauen oder investieren: Was ist klüger?'
 description: 'Soll ich erst Schulden abbauen oder gleichzeitig investieren? Die Antwort hängt vom Zinssatz ab — ein klarer Entscheidungsrahmen.'
 pubDate: '2026-04-24'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Vermögensaufbau'
-tldr: 'Die Entscheidung Schulden tilgen vs. investieren entscheidet der Zinsvergleich: Schuldzins höher als erwartete Anlagerendite → tilgen. Historische Weltaktien-Rendite liegt bei rund 7 % p.a. Dispokredite (10–15 %) und Kreditkartenschulden (15–20 %) immer zuerst tilgen — das ist garantierte Rendite, die kein ETF bietet. BAföG-Darlehen (0–1,77 %) und KfW-Studienkredite können parallel zum Sparplan laufen. Vorher immer mindestens einen Mini-Notgroschen von einem Monatsgehalt aufbauen.'
+tldr: 'Die Entscheidung Schulden tilgen vs. investieren entscheidet der Zinsvergleich: Schuldzins höher als erwartete Anlagerendite → tilgen. Historische Weltaktien-Rendite liegt bei rund 7 % p.a. Dispokredite (10–15 %) und Kreditkartenschulden (15–20 %) immer zuerst tilgen — das ist garantierte Rendite, die kein ETF bietet. Zinsfreie BAföG-Darlehen können parallel zum Sparplan laufen, KfW-Studienkredite (über 5 %) solltest du eher zuerst tilgen. Vorher immer mindestens einen Mini-Notgroschen von einem Monatsgehalt aufbauen.'
 faq:
   - question: 'Soll ich erst Schulden tilgen oder investieren?'
     answer: 'Entscheidend ist der Zinssatz. Schuldzins höher als die erwartete Anlagerendite (Faustregel 7 % bei Welt-ETF) → zuerst tilgen. Schuldzins deutlich niedriger → paralleles Investieren sinnvoll. Hochverzinste Schulden (Dispo, Kreditkarte) immer zuerst tilgen, weil kein ETF dauerhaft 10–15 % p.a. liefert.'
-  - question: 'Wie hoch sind typische Schuldzinsen 2025?'
-    answer: 'Dispositionskredit: 10–15 % effektiv, Kreditkarten-Revolving: 15–20 %, Ratenkredite für Konsumenten: 5–12 %, KfW-Studienkredit: rund 5,8 %, BAföG-Darlehen für Neufälle: 0 % (zinsfrei), ältere BAföG-Darlehen teils 1,77 %. Aktuelle Werte veröffentlicht die Deutsche Bundesbank in den Zinsstatistiken.'
+  - question: 'Wie hoch sind typische Schuldzinsen?'
+    answer: 'Dispositionskredit: 10–15 % effektiv, Kreditkarten-Revolving: 15–20 %, Ratenkredite für Konsumenten: 5–12 %, KfW-Studienkredit: rund 6,4 % effektiv (variabel, Stand Oktober 2026), BAföG-Staatsdarlehen: 0 % (zinsfrei, § 18 Abs. 2 BAföG). Aktuelle Werte veröffentlicht die Deutsche Bundesbank in den Zinsstatistiken.'
   - question: 'Lohnt es sich, niedrigverzinste Schulden parallel zum Sparplan laufen zu lassen?'
     answer: 'Ja, bei BAföG (0 %) und vergleichbaren Darlehen mit Zins deutlich unter 4 % ist paralleles Investieren mathematisch vorteilhaft. Dazu kommt der psychologische Effekt: frühzeitige Spargewohnheiten und genutzte Zinseszins-Jahre sind langfristig sehr wertvoll.'
   - question: 'Was kommt vor der Schuldentilgung — der Notgroschen?'
@@ -45,9 +46,8 @@ Ein ETF-Sparplan auf den MSCI World hat historisch ca. 7 % p.a. Rendite erzielt.
 | Dispositionskredit | 10–15 % | Sofort tilgen |
 | Kreditkarte (Revolving) | 15–20 % | Sofort tilgen |
 | Ratenkredit (Konsumenten) | 5–12 % | Meistens tilgen |
-| KfW-Studentenkredit | ca. 5,8 % | Tilgen leicht besser |
+| KfW-Studienkredit | ca. 6,4 % | Tilgen leicht besser |
 | BAföG-Darlehen | 0 % | Parallel investieren ok |
-| Bafög (aktuell verzinst) | 1,77 % | Parallel investieren klar besser |
 
 Wer 12 % Dispo zahlt und gleichzeitig in einen ETF investiert, verliert systematisch Geld — weil kein ETF dauerhaft 12 % p.a. liefert.
 

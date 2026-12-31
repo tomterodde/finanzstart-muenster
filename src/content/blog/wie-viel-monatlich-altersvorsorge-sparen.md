@@ -1,25 +1,25 @@
 ---
-title: 'Wie viel pro Monat für Altersvorsorge sparen? (Tabelle 2026)'
+title: 'Wie viel pro Monat für Altersvorsorge sparen? (Tabelle 2027)'
 description: 'Wie viel solltest du monatlich für die Altersvorsorge sparen? Konkrete Zahlen für 2.500 € bis 6.000 € Bruttogehalt und die Aufteilung auf bAV, ETF und Co.'
 pubDate: '2026-05-15'
-updatedDate: '2026-12-30'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 heroImageAlt: 'Wie viel pro Monat in Altersvorsorge sparen — Tabelle und Berechnung'
 category: 'Altersvorsorge'
-tldr: 'Faustregel der Bundesbank und Verbraucherzentralen: 10–15 % des Bruttoeinkommens für Altersvorsorge — zusätzlich zu den 18,6 % Pflichtbeitrag zur gesetzlichen Rente, der schon abgeführt wird. Bei 3.500 € Brutto sind das 350–525 € monatlich, bei 5.000 € Brutto 500–750 €. Verteilung typisch: 30 % bAV mit Arbeitgeberzuschuss, 50–60 % ETF-Sparplan, 10–20 % Sicherheit (Tagesgeld, evtl. Riester, Neuverträge nur bis 31.12.2026). Wer mit 25 anfängt, kommt mit 200 € monatlich auf rund 425.000 € Endkapital bei 7 % Rendite über 42 Jahre — wer mit 35 anfängt, braucht für dasselbe Ziel 410 € monatlich.'
+tldr: 'Faustregel der Bundesbank und Verbraucherzentralen: 10–15 % des Bruttoeinkommens für Altersvorsorge — zusätzlich zu den 18,6 % Pflichtbeitrag zur gesetzlichen Rente, der schon abgeführt wird. Bei 3.500 € Brutto sind das 350–525 € monatlich, bei 5.000 € Brutto 500–750 €. Verteilung typisch: 30 % bAV mit Arbeitgeberzuschuss, 50–60 % ETF-Sparplan, 10–20 % Sicherheit (Tagesgeld, evtl. Riester, Neuverträge nur bis 31.12.2026). Wer mit 25 anfängt, braucht für 425.000 € Endkapital bei 7 % Rendite über 42 Jahre rund 155 € monatlich — wer mit 35 anfängt, braucht für dasselbe Ziel rund 320 €.'
 faq:
   - question: 'Wie viel pro Monat für Altersvorsorge sparen?'
     answer: 'Faustregel: 10–15 % des Bruttoeinkommens für private und betriebliche Altersvorsorge — zusätzlich zu den 9,3 % Eigenanteil an der gesetzlichen Rentenversicherung, der ohnehin vom Brutto abgeht. Bei 3.500 € Brutto entspricht das 350–525 € pro Monat, bei 5.000 € Brutto 500–750 €. Wichtig: Der Wert ist eine Richtgröße, keine Einheitslösung. Bei knappem Einkommen sind 5–8 % realistisch zum Start, bei höheren Einkommen können auch 20 % sinnvoll sein. Entscheidend ist der frühe Start — wer mit 25 anfängt, profitiert maximal vom Zinseszins, wer mit 35 anfängt, braucht doppelt so hohe Beiträge für dasselbe Ziel.'
   - question: 'Wie viel pro Monat für private Altersvorsorge bei 3.500 € Brutto?'
-    answer: 'Empfehlung 350–525 € insgesamt für private und betriebliche Vorsorge. Aufteilung typisch: 100–150 € bAV (mit Arbeitgeberzuschuss attraktiv), 200–300 € ETF-Sparplan, 50–100 € Tagesgeld als Notgroschen-Aufstockung. Wer Familie hat und Kinder, kann zusätzlich 100–150 € Riester sinnvoll einsetzen (staatliche Zulagen plus Steuervorteil, Neuverträge nur bis 31.12.2026). Pure ETF-Lösung ohne bAV nur sinnvoll, wenn der Arbeitgeber keinen oder nur den Pflichtzuschuss leistet — sonst lohnt sich ein bAV-Anteil immer. Hinweis: Vor jedem Sparplan-Aufbau erst Notgroschen von 3 Monatsausgaben aufbauen, dann wichtige Versicherungen abschließen, dann erst regelmäßig sparen.'
+    answer: 'Empfehlung 350–525 € insgesamt für private und betriebliche Vorsorge. Aufteilung typisch: 100–150 € bAV (mit Arbeitgeberzuschuss attraktiv), 200–300 € ETF-Sparplan, 50–100 € Tagesgeld als Notgroschen-Aufstockung. Wer Kinder hat, kann zusätzlich 100–150 € in die geförderte private Vorsorge stecken: in einen bestehenden Riester-Vertrag oder seit 2027 in ein Altersvorsorgedepot oder Garantieprodukt. Pure ETF-Lösung ohne bAV nur sinnvoll, wenn der Arbeitgeber keinen oder nur den Pflichtzuschuss leistet — sonst lohnt sich ein bAV-Anteil immer. Hinweis: Vor jedem Sparplan-Aufbau erst Notgroschen von 3 Monatsausgaben aufbauen, dann wichtige Versicherungen abschließen, dann erst regelmäßig sparen.'
   - question: 'Wie viel kostet eine Altersvorsorge im Monat?'
-    answer: 'Falsche Frage — Altersvorsorge "kostet" nichts, sie ist Vermögensaufbau. Der Beitrag landet in deinem Portfolio, nicht in den Taschen Dritter. Aber als praktische Antwort: Ein ETF-Sparplan ist bei modernen Brokern (Trade Republic, Scalable Capital, Comdirect) ab 1 € monatlich kostenlos in der Ausführung — die Gesamtkostenquote (TER) der ETFs liegt bei 0,07–0,30 % p.a. Eine private Rentenversicherung hat oft Abschlusskosten (5 % der Beitragssumme über 5 Jahre) plus laufende Verwaltungskosten von 1–2 % p.a. — deshalb sind ETFs für die meisten kostenmäßig deutlich attraktiver. Bei bAV variieren die Kosten je nach Tarif (Direktversicherung typisch 1,5–2,5 % p.a.).'
+    answer: 'Falsche Frage — Altersvorsorge "kostet" nichts, sie ist Vermögensaufbau. Der Beitrag landet in deinem Portfolio, nicht in den Taschen Dritter. Aber als praktische Antwort: Ein ETF-Sparplan ist bei modernen Brokern (Trade Republic, Scalable Capital, Comdirect) ab 1 € monatlich kostenlos in der Ausführung — die Gesamtkostenquote (TER) der ETFs liegt bei 0,07–0,30 % p.a. Eine private Rentenversicherung hat zusätzlich Abschluss- und Verwaltungskosten, bietet dafür aber Bausteine wie eine lebenslange Rente und je nach Tarif Garantien. Ein ETF-Sparplan ist deshalb eine Ergänzung, kein gleichwertiger Ersatz. Bei bAV variieren die Kosten je nach Tarif (Direktversicherung typisch 1,5–2,5 % p.a.).'
   - question: 'Wie viel sollte man im Monat für Altersvorsorge sparen — als Prozent vom Netto?'
-    answer: 'Wenn die Faustregel auf das Netto bezogen wird: 15–20 % vom Netto-Einkommen für die gesamte Altersvorsorge (privat + betrieblich, zusätzlich zur gesetzlichen Rente). Bei 2.500 € netto: 375–500 €. Bei 3.500 € netto: 525–700 €. Wichtig: Die Sparquote sollte mit dem Einkommen wachsen — wer 4.000 € netto verdient, sollte nicht 15 % sparen, sondern eher 20–25 %, weil die absolute Versorgungslücke bei Spitzenverdienern größer ist (Beitragsbemessungsgrenze 8.050 €/Monat 2025 deckelt die gesetzliche Rente). Faustregel 10 % gilt für unterstes Drittel, 15 % für Mittelfeld, 20-25 % für oberes Drittel der Einkommensskala.'
+    answer: 'Wenn die Faustregel auf das Netto bezogen wird: 15–20 % vom Netto-Einkommen für die gesamte Altersvorsorge (privat + betrieblich, zusätzlich zur gesetzlichen Rente). Bei 2.500 € netto: 375–500 €. Bei 3.500 € netto: 525–700 €. Wichtig: Die Sparquote sollte mit dem Einkommen wachsen — wer 4.000 € netto verdient, sollte nicht 15 % sparen, sondern eher 20–25 %, weil die absolute Versorgungslücke bei Spitzenverdienern größer ist (Beitragsbemessungsgrenze 8.850 €/Monat 2027 deckelt die gesetzliche Rente). Faustregel 10 % gilt für unterstes Drittel, 15 % für Mittelfeld, 20-25 % für oberes Drittel der Einkommensskala.'
   - question: 'Wie viel mehr muss ich sparen, wenn ich erst mit 35 statt mit 25 anfange?'
-    answer: 'Ungefähr das Doppelte. Beispielrechnung mit 7 % Rendite (historischer ETF-Durchschnitt): Wer mit 25 anfängt und 200 €/Monat einzahlt, hat mit 67 rund 425.000 € Endkapital. Wer mit 35 anfängt und auf dasselbe Ziel kommen will, muss 410 €/Monat einzahlen — also mehr als das Doppelte. Wer erst mit 45 startet, braucht rund 880 €/Monat. Der Grund: Der Zinseszins wirkt exponentiell. Die ersten 10 Jahre Beitrag sind die wichtigsten — sie verdoppeln und vervierfachen sich noch über 30+ Jahre. Wer mit 25 anstatt 35 anfängt, hat nicht 10 Jahre mehr — sondern den Faktor 2 mehr Endkapital bei gleicher Einzahlung.'
+    answer: 'Ungefähr das Doppelte. Beispielrechnung mit 7 % Rendite (historischer ETF-Durchschnitt): Wer mit 25 anfängt, erreicht mit rund 155 €/Monat bis 67 etwa 425.000 € Endkapital. Wer mit 35 anfängt und auf dasselbe Ziel kommen will, muss rund 320 €/Monat einzahlen — also etwa das Doppelte. Wer erst mit 45 startet, braucht rund 725 €/Monat. Der Grund: Der Zinseszins wirkt exponentiell. Die ersten 10 Jahre Beitrag sind die wichtigsten — sie verdoppeln und vervierfachen sich noch über 30+ Jahre. Wer mit 25 anstatt 35 anfängt, hat nicht 10 Jahre mehr — sondern den Faktor 2 mehr Endkapital bei gleicher Einzahlung.'
   - question: 'Welche Aufteilung der monatlichen Sparrate ist sinnvoll?'
-    answer: 'Eine bewährte 3-Topf-Strategie für Berufseinsteiger: 1) bAV mit Arbeitgeberzuschuss (~30 % der Sparrate) — wenn der Zuschuss mindestens 15 % über die Pflicht hinausgeht. Bei 100 € Eigenbeitrag plus 30 % Zuschuss landen 130 € im Vertrag. 2) ETF-Sparplan (~50–60 % der Sparrate) — global diversifiziert (MSCI World oder FTSE All-World) bei einem Neobroker. Maximale Flexibilität, hohe Renditeperspektive. 3) Sicherheits-Topf (~10–20 %) — Tagesgeld als Notgroschen-Aufstockung, optional Riester bei Familien (Neuverträge nur bis 31.12.2026). Bei höheren Einkommen kann zusätzlich Rürup sinnvoll sein für Steueroptimierung. Die optimale Aufteilung hängt von Steuersatz, Lebenssituation und Arbeitgeber-Konditionen ab.'
+    answer: 'Eine bewährte 3-Topf-Strategie für Berufseinsteiger: 1) bAV mit Arbeitgeberzuschuss (~30 % der Sparrate) — wenn der Zuschuss mindestens 15 % über die Pflicht hinausgeht. Bei 100 € Eigenbeitrag plus 30 % Zuschuss landen 130 € im Vertrag. 2) ETF-Sparplan (~50–60 % der Sparrate) — global diversifiziert (MSCI World oder FTSE All-World) bei einem Neobroker. Maximale Flexibilität, hohe Renditeperspektive. 3) Sicherheits-Topf (~10–20 %) — Tagesgeld als Notgroschen-Aufstockung, optional die geförderte Vorsorge bei Familien (bestehender Riester-Vertrag oder neue Förderung ab 2027). Bei höheren Einkommen kann zusätzlich Rürup sinnvoll sein für Steueroptimierung. Die optimale Aufteilung hängt von Steuersatz, Lebenssituation und Arbeitgeber-Konditionen ab.'
 sources:
   - title: 'Fragen und Antworten: Private Altersvorsorge reformiert'
     url: 'https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072'
@@ -28,9 +28,9 @@ sources:
   - title: 'Faustregel Altersvorsorge — 10–15 % des Bruttoeinkommens'
     publisher: 'Verbraucherzentrale Bundesverband (vzbv)'
     year: 2024
-  - title: 'Rentenversicherungsbericht 2024 — Versorgungsniveau-Projektionen'
+  - title: 'Rentenversicherungsbericht 2026 — Versorgungsniveau-Projektionen'
     publisher: 'Bundesministerium für Arbeit und Soziales (BMAS)'
-    year: 2024
+    year: 2026
   - title: 'Renditedatenbank MSCI World 1970–2024'
     publisher: 'MSCI Inc.'
     year: 2024
@@ -62,9 +62,9 @@ Die **Verbraucherzentrale**, die **Deutsche Bundesbank** und die meisten unabhä
 
 Die Zahl ergibt sich aus zwei Realitäten:
 
-**1. Versorgungslücke der gesetzlichen Rente:** Das Rentenniveau liegt aktuell bei rund 48 % des letzten Nettos und sinkt bis 2040 laut Bundes-Rentenversicherungsbericht 2024 auf 43–45 %. Wer im Alter 75–80 % seines aktiven Nettos halten will (üblicher Wunsch), hat eine Lücke von rund 30–35 %.
+**1. Versorgungslücke der gesetzlichen Rente:** Das Rentenniveau (Standardrente im Verhältnis zum Durchschnittsentgelt) ist bis 2031 bei 48 % gesichert und sinkt laut Rentenversicherungsbericht 2026 bis 2040 auf 46,4 %. Wer im Alter 75–80 % seines aktiven Nettos halten will (üblicher Wunsch), hat eine Lücke von rund 30–35 %.
 
-**2. Renditeperspektive privater Vorsorge:** Mit 6–7 % p.a. realer Rendite (historischer Durchschnitt globaler Aktien-ETF, MSCI World 1970–2024) lässt sich die Lücke schließen — wenn der monatliche Sparbetrag stimmt. Bei 7 % Rendite und 40 Beitragsjahren reichen 10–12 % Sparquote, um die Lücke etwa zu schließen.
+**2. Renditeperspektive privater Vorsorge:** Mit 6–7 % p.a. Rendite vor Inflation (historischer Durchschnitt globaler Aktien-ETF, MSCI World 1970–2024) lässt sich die Lücke schließen — wenn der monatliche Sparbetrag stimmt. Bei 7 % Rendite und 40 Beitragsjahren reichen 10–12 % Sparquote, um die Lücke etwa zu schließen.
 
 ## Tabelle: Endkapital nach 40 Jahren bei verschiedenen Sparraten
 
@@ -82,18 +82,18 @@ Annahme: 7 % Rendite p.a. (historischer ETF-Durchschnitt), 40 Beitragsjahre, mon
 
 ## Der Späteinsteiger-Effekt: Was passiert bei verzögertem Start?
 
-Beispielrechnung für ein **Endkapital-Ziel von 425.000 €** (entspricht etwa 1.700 € zusätzliche Monatsrente bei 4 % Entnahmerate):
+Beispielrechnung für ein **Endkapital-Ziel von 425.000 €** (entspricht etwa 1.400 € zusätzliche Monatsrente bei 4 % Entnahmerate):
 
 | Startalter | Beitragsjahre bis 67 | Erforderliche monatliche Sparrate | Eingezahltes Kapital |
 |---:|---:|---:|---:|
-| 25 | 42 | 200 € | 100.800 € |
-| 30 | 37 | 290 € | 128.760 € |
-| 35 | 32 | 410 € | 157.440 € |
-| 40 | 27 | 600 € | 194.400 € |
-| 45 | 22 | 880 € | 232.320 € |
-| 50 | 17 | 1.380 € | 281.520 € |
+| 25 | 42 | 155 € | 78.120 € |
+| 30 | 37 | 220 € | 97.680 € |
+| 35 | 32 | 320 € | 122.880 € |
+| 40 | 27 | 475 € | 153.900 € |
+| 45 | 22 | 725 € | 191.400 € |
+| 50 | 17 | 1.150 € | 234.600 € |
 
-**Klare Konsequenz:** Wer 5 Jahre länger wartet, muss rund 40–50 % höhere Beiträge zahlen. Wer 10 Jahre länger wartet, mehr als das Doppelte. **Frühstart ist der wichtigste Hebel — wichtiger als die Wahl des Anlageprodukts.**
+**Klare Konsequenz:** Wer 5 Jahre länger wartet, muss rund 45–60 % höhere Beiträge zahlen. Wer 10 Jahre länger wartet, mehr als das Doppelte. **Frühstart ist der wichtigste Hebel — wichtiger als die Wahl des Anlageprodukts.**
 
 [Wie der Zinseszins-Effekt im Detail wirkt, erklärt dieser Artikel.](/blog/zinseszins-erklaert-berufseinsteiger/)
 
@@ -117,7 +117,7 @@ Eine bewährte Aufteilung der monatlichen Sparrate für Berufstätige unter 40:
 
 ### Topf 2: ETF-Sparplan (~50–60 % der Sparrate)
 
-**Vorteile:** Hohe Renditeperspektive (~7 % real), volle Flexibilität, voll vererbbar, niedrige Kosten (TER 0,07–0,30 %).
+**Vorteile:** Hohe Renditeperspektive (historisch rund 4–5 % pro Jahr nach Inflation, ohne Garantie), volle Flexibilität, voll vererbbar, niedrige Kosten (TER 0,07–0,30 %).
 
 **Standardlösung:** Globaler Aktien-ETF auf MSCI World oder FTSE All-World. Bei größeren Beträgen Beimischung von Schwellenländer-ETF oder Anleihen-ETF zur Diversifikation.
 
@@ -125,13 +125,13 @@ Eine bewährte Aufteilung der monatlichen Sparrate für Berufstätige unter 40:
 
 ### Topf 3: Sicherheit + Steueroptimierung (~10–20 %)
 
-**Tagesgeld als Notgroschen-Aufstockung:** Erste Priorität sollte ein Notgroschen von 3 Monatsausgaben sein. Erst danach langfristige Vorsorge sinnvoll. Tagesgeld 2025: 2,5–3,5 % Zins.
+**Tagesgeld als Notgroschen-Aufstockung:** Erste Priorität sollte ein Notgroschen von 3 Monatsausgaben sein. Erst danach langfristige Vorsorge sinnvoll. Tagesgeld (Dezember 2026): im Schnitt 2,24 %, in der Spitze rund 4 %.
 
-**Optional Riester (für Familien mit Kindern):** Staatliche Zulagen (175 € Grundzulage + 300 € pro Kind ab Geburt 2008) plus Steuervorteil können bei niedrigeren Einkommen attraktiv sein. Bei kinderlosen Gutverdienern oft nicht lohnenswert. [Was Riester wirklich bringt, erklärt dieser Artikel.](/blog/riester-rente-lohnt-sich/) [Vollständige Übersicht aller staatlichen Förderwege steht hier.](/blog/staatliche-foerderung-altersvorsorge-ueberblick/)
+**Bestehender Riester-Vertrag (für Familien mit Kindern):** Staatliche Zulagen (175 € Grundzulage + 300 € pro Kind ab Geburt 2008) plus Steuervorteil können bei niedrigeren Einkommen attraktiv sein. Bei kinderlosen Gutverdienern oft nicht lohnenswert. [Was Riester wirklich bringt, erklärt dieser Artikel.](/blog/riester-rente-lohnt-sich/) [Vollständige Übersicht aller staatlichen Förderwege steht hier.](/blog/staatliche-foerderung-altersvorsorge-ueberblick/)
 
 > **Riester ab 2027:** Neue Verträge nach dem bisherigen Riester-Modell sind nur bis zum 31. Dezember 2026 möglich. Danach treten geförderte Nachfolger an ihre Stelle: das [Altersvorsorgedepot](/blog/altersvorsorgedepot-2027-neue-foerderung/) ohne Garantie oder ein Garantieprodukt, das 80 % oder 100 % deiner Beiträge absichert. Hast du schon einen Riester-Vertrag, läuft er mit der bisherigen Förderung weiter, solange du keinen neuen geförderten Vertrag abschließt: Damit endet die alte Förderung [endgültig für alle deine Riester-Verträge](/blog/riester-jetzt-noch-abschliessen-vertragsschutz/). [Weiterlaufen lassen oder wechseln? →](/blog/riester-bestandsvertrag-altersvorsorgedepot-wechseln/)
 
-**Optional Rürup (für Selbstständige):** Höchstbetrag-Sonderausgabe 26.528 € (2025), in der Praxis zur Steueroptimierung bei Selbstständigen oder Spitzenverdienern. [Rürup-Details für Selbstständige stehen hier.](/blog/ruerup-rente-selbststaendige/)
+**Optional Rürup (für Selbstständige):** Höchstbetrag-Sonderausgabe 32.308 € (2027), in der Praxis zur Steueroptimierung bei Selbstständigen oder Spitzenverdienern. [Rürup-Details für Selbstständige stehen hier.](/blog/ruerup-rente-selbststaendige/)
 
 ## Konkrete Beispielrechnungen
 
@@ -143,9 +143,9 @@ Eine bewährte Aufteilung der monatlichen Sparrate für Berufstätige unter 40:
 - Tagesgeld + Sicherheit (~15 %): 80 €
 
 **Endkapital nach 39 Jahren bei 7 % Rendite:**
-- ETF-Sparplan (300 € × 39 Jahre × 7 %): rund **705.000 €**
-- bAV (208 € × 39 Jahre × 5 %): rund **310.000 €**
-- Plus gesetzliche Rente bei 50 Rentenpunkten: rund 1.966 € Bruttorente
+- ETF-Sparplan (300 € × 39 Jahre × 7 %): rund **670.000 €**
+- bAV (208 € × 39 Jahre × 5 %): rund **285.000 €**
+- Plus gesetzliche Rente bei 50 Rentenpunkten: rund 2.126 € Bruttorente
 
 **Erwartetes Gesamteinkommen im Alter:** 4.500–5.500 € brutto/Monat (in heutigen Euro)
 
@@ -154,7 +154,7 @@ Eine bewährte Aufteilung der monatlichen Sparrate für Berufstätige unter 40:
 Selbstständige zahlen nicht zwangsweise in die gesetzliche Rente. Ohne freiwillige Beiträge entsteht keine Säule 1 — die volle Sparrate muss privat erfolgen.
 
 - Sparrate-Empfehlung: 18–20 % vom Gewinn = **900–1.000 €/Monat**
-- Rürup-Rente (~40 %, steueroptimiert): 400 € → Steuerersparsnis bei 35 % Grenzsteuersatz: rund 110 €
+- Rürup-Rente (~40 %, steueroptimiert): 400 € → Steuerersparnis bei 35 % Grenzsteuersatz: rund 140 €
 - ETF-Sparplan (~50 %): 500 €
 - Tagesgeld (~10 %): 100 €
 
@@ -167,10 +167,10 @@ Selbstständige zahlen nicht zwangsweise in die gesetzliche Rente. Ohne freiwill
 - Sparrate-Empfehlung: 12 % kombiniert = **1.115 €/Monat**
 - bAV beider (~25 %): 280 €
 - ETF-Sparplan (~50 %): 560 €
-- Riester für Mutter mit Kind (Zulagenoptimierung, Neuverträge nur bis 31.12.2026): 175 €
+- Altersvorsorgedepot oder Garantieprodukt für die Mutter mit Kind (neue Förderung): 175 €
 - Tagesgeld (~10 %): 100 €
 
-**Riester-Sondereffekt:** Staatliche Zulage 175 € Grundzulage + 300 € Kinderzulage = 475 € pro Jahr bei rund 2.000 € Eigenbeitrag — effektive Zulagenrendite rund 24 % auf den Eigenbeitrag.
+**Fördereffekt:** Staatliche Zulage 540 € Grundzulage + 300 € Kinderzulage = 840 € pro Jahr bei 2.100 € Eigenbeitrag — das sind 40 % auf den Eigenbeitrag.
 
 ## Was tun, wenn die Sparrate nicht reichbar ist?
 

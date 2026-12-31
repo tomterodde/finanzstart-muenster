@@ -2,22 +2,22 @@
 title: 'Was kostet ein Finanzberater? Konkrete Preise und Modelle (2026)'
 description: 'Was kostet ein guter Finanzberater wirklich? Provisions-, Honorar- und Bankberatung im Kostenvergleich, mit Beispielrechnungen über 30 Jahre.'
 pubDate: '2026-05-24'
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 heroImageAlt: 'Was kostet ein Finanzberater — Preisvergleich Honorar vs. Provision'
 category: 'Vermögensaufbau'
-tldr: 'Drei Vergütungsmodelle mit fundamental unterschiedlichen Kosten: 1) Provisionsberatung (§ 34d/34f GewO): Direkte Kosten für den Kunden 0 € — weder für Erstgespräch, Analyse, Folgebetreuung noch für den Leistungsfall. Vergütung ist in den Produkten kalkuliert (transparent im Produktinformationsblatt), Höchstzillmersatz seit der LV-Reform 2015 auf 25 ‰ abgesenkt. 2) Honorarberatung (§ 34h GewO): 150–300 €/Stunde, 1.500–3.000 € für einen Finanzplan. Folgegespräche kostenpflichtig. 3) Bankberatung: Kostenlos für den Kunden, aber eingeschränkter Marktzugang (nur hauseigene Produkte). Über 30 Jahre Beratungslaufzeit ergibt sich für Provisionsberatung rund 6.000–8.000 € kalkulierte Vergütung aus Produkten (kein direkter Cash-Out), für Honorarberatung rund 15.000–25.000 € direkt aus dem Nettoeinkommen. Honorarberatung rechnet sich erst ab rund 250.000 € liquidem Vermögen.'
+tldr: 'Drei Vergütungsmodelle mit fundamental unterschiedlichen Kosten: 1) Provisionsberatung (§ 34d/34f GewO): Direkte Kosten für den Kunden 0 € — weder für Erstgespräch, Analyse, Folgebetreuung noch für den Leistungsfall. Vergütung ist in den Produkten kalkuliert (transparent im Produktinformationsblatt), Höchstzillmersatz seit der LV-Reform 2015 auf 25 ‰ abgesenkt. 2) Honorarberatung (§ 34h GewO): 150–300 €/Stunde, 1.500–3.000 € für einen Finanzplan. Folgegespräche kostenpflichtig. 3) Bankberatung: Kostenlos für den Kunden, aber eingeschränkter Marktzugang (nur hauseigene Produkte). Über 30 Jahre Beratungslaufzeit ergibt sich für Provisionsberatung rund 11.000 € kalkulierte Vergütung aus Produkten (kein direkter Cash-Out), für Honorarberatung rund 15.000–25.000 € direkt aus dem Nettoeinkommen. Honorarberatung rechnet sich erst ab rund 250.000 € liquidem Vermögen.'
 faq:
   - question: 'Was kostet ein guter Finanzberater im Monat?'
-    answer: 'Bei Provisionsberatung: 0 € direkt im Monat. Die Vergütung ist in den Produktkosten kalkuliert — bei einer BU mit 70 €/Monat Beitrag und einer bAV mit 100 €/Monat Beitrag entstehen rund 5–15 € monatliche Provisionsanteile in den Produkten, die der Berater erhält. Der Kunde zahlt aber keinen Cent zusätzlich. Bei Honorarberatung: keine monatlichen Kosten direkt, dafür einmalige Honorare bei jedem Gespräch — Erstplan 1.500–3.000 €, Folgegespräche 200–500 €. Bei Bankberatung: 0 € direkt, dafür eingeschränkter Marktzugang. Vergleich auf Lebenszeit (30 Jahre): Provisionsberatung kostet den Kunden netto rund 200–270 € pro Jahr über die Produktkosten, Honorarberatung mit jährlichen Anpassungsgesprächen rund 700–900 € pro Jahr direkt aus dem Netto.'
+    answer: 'Bei Provisionsberatung: 0 € direkt im Monat. Die Vergütung ist in den Produktkosten kalkuliert — bei einer BU mit 70 €/Monat Beitrag und einer bAV mit 100 €/Monat Beitrag entstehen rund 5–15 € monatliche Provisionsanteile in den Produkten, die der Berater erhält. Der Kunde zahlt aber keinen Cent zusätzlich. Bei Honorarberatung: keine monatlichen Kosten direkt, dafür einmalige Honorare bei jedem Gespräch — Erstplan 1.500–3.000 €, Folgegespräche 200–500 €. Bei Bankberatung: 0 € direkt, dafür eingeschränkter Marktzugang. Vergleich auf Lebenszeit (30 Jahre): Provisionsberatung kostet den Kunden netto rund 370 € pro Jahr über die Produktkosten, Honorarberatung mit jährlichen Anpassungsgesprächen rund 650 € pro Jahr direkt aus dem Netto.'
   - question: 'Wie viel kostet eine Finanzberatung bei der Bank?'
     answer: 'Bankberatung ist für den Kunden direkt kostenlos — Bank-Angestellte werden über interne Vertriebsziele und Produktmargen finanziert. Aber: strukturell eingeschränkter Marktzugang. Bankberater empfehlen überwiegend hauseigene Produkte, weil das ihre Gehaltskomponenten und Boni mitbestimmt. Folge: Kein objektiver Marktvergleich, oft suboptimale Produkte. Beispiel: Die Hausbank empfiehlt einen hauseigenen aktiv gemanagten Fonds (TER 1,5 %) statt eines kostengünstigeren ETFs (TER 0,2 %). Über 30 Jahre Anlagezeit entstehen so leicht 5-stellige Renditeverluste — durch die Produktwahl, nicht die direkten Beratungskosten. Sinnvoll bei: einfachen Standardprodukten (Girokonto, Tagesgeld). Weniger sinnvoll bei: BU, Altersvorsorge-Mix, komplexen Investmentstrategien — hier ist ein freier Vermittler mit Marktauswahl meist die bessere Wahl.'
   - question: 'Was kostet eine Honorarberatung?'
-    answer: 'Konkrete Preise 2026 (Honorar-Finanz-Anlagenberater § 34h GewO): Stundensatz 150–300 € (netto), je nach Standort und Spezialisierung. Pauschalpreise: Erstgespräch oft kostenlos (60–90 Min Kennenlernen), vollständiger Finanzplan 1.500–3.000 €, Folgegespräch zur Anpassung 200–500 €. Spezialberatung (Erbschaftsplanung, Steueroptimierung) 500–2.500 € pro Beratungseinheit. Über 30 Jahre normale Vorsorge-Beratung mit jährlichen Anpassungsgesprächen: rund 17.000–25.000 € direkt aus dem Nettoeinkommen. Marktanbieter: Quirin Bank (Honorarbank-Tochter), Honorarfinanz AG, Bundesverband der Honorarberater (BVH) hat Mitglieder-Suche. Wichtig: Honorarberater darf keine Provisionen behalten — eingenommene Produktprovisionen müssen an den Kunden erstattet werden. Praktisch nutzen aber nur rund 1,5 % der deutschen Privathaushalte dieses Modell.'
+    answer: 'Konkrete Preise 2026 (Honorar-Finanz-Anlagenberater § 34h GewO): Stundensatz 150–300 € (netto), je nach Standort und Spezialisierung. Pauschalpreise: Erstgespräch oft kostenlos (60–90 Min Kennenlernen), vollständiger Finanzplan 1.500–3.000 €, Folgegespräch zur Anpassung 200–500 €. Spezialberatung (Erbschaftsplanung, Steueroptimierung) 500–2.500 € pro Beratungseinheit. Über 30 Jahre normale Vorsorge-Beratung mit jährlichen Anpassungsgesprächen: rund 17.000–25.000 € direkt aus dem Nettoeinkommen. Marktanbieter: Quirin Bank (Honorarbank-Tochter), Honorarfinanz AG, Bundesverband der Honorarberater (BVH) hat Mitglieder-Suche. Wichtig: Honorarberater darf keine Provisionen behalten — eingenommene Produktprovisionen müssen an den Kunden erstattet werden. Praktisch nutzen nur wenige Privathaushalte dieses Modell.'
   - question: 'Wie viel kostet ein Finanzberater bei 100.000 Euro Anlage?'
     answer: 'Bei einer Einmalanlage von 100.000 € entstehen folgende kalkulierte Kosten: 1) Provisionsberatung bei klassischer Fondsanlage (offene Fonds): Ausgabeaufschlag rund 5 % = 5.000 € (oft verhandelbar oder über Rabatte ermäßigt) plus laufende Bestandsprovision 0,3–0,8 % p.a. auf Fondsvermögen = 300–800 €/Jahr. 2) Honorarberatung Pauschalplan: 2.500–4.000 € für Erstplan plus laufende Honorar-Verträge möglich (0,5–1,5 % p.a. auf das Vermögen) = 500–1.500 €/Jahr. 3) ETF-Direktanlage über Neobroker ohne Beratung: TER 0,1–0,3 % = 100–300 €/Jahr Produktkosten, keine Beratungskosten. Wirtschaftlicher Vergleich: Bei Standard-Vorsorge sind Provisions- und ETF-Selbstanlage kostenmäßig ähnlich, Honorarberatung deutlich teurer. Bei komplexer Strategie kann Honorarberatung den Mehrwert rechtfertigen — sonst meist nicht.'
   - question: 'Sind Beratungsgebühren steuerlich absetzbar?'
-    answer: 'Differenziert nach Beratungsthema und Vergütungsmodell: 1) Honorarberatungsgebühren für Anlageberatung: NICHT als Werbungskosten absetzbar (BFH-Urteil 2017, da Abgeltungsteuer-System). Ausnahme: bei Anlagen mit dem Tarif individueller Besteuerung (z. B. Anteile an Personengesellschaften). 2) Honorarberatung für Steueroptimierung: voll als Steuerberatungskosten absetzbar nach § 9 EStG. 3) Honorarberatung im betrieblichen Kontext (Selbstständige): voll als Betriebsausgaben absetzbar nach § 4 EStG. 4) Provisionen aus Produktkosten: nicht direkt absetzbar (sind im Produkt einkalkuliert, wirken automatisch). Praktische Konsequenz: Die meisten Berufseinsteiger und Familien haben aus der Honorarberatungs-Absetzbarkeit kaum Steuervorteil — bei der typischen Anlagestrategie greift die Werbungskosten-Begrenzung. Spitzenverdiener mit gewerblichen Einkünften profitieren hingegen oft.'
+    answer: 'Differenziert nach Beratungsthema und Vergütungsmodell: 1) Honorarberatungsgebühren für Anlageberatung: NICHT als Werbungskosten absetzbar (BFH-Urteil 2017, da Abgeltungsteuer-System). Ausnahme: bei Anlagen mit dem Tarif individueller Besteuerung (z. B. Anteile an Personengesellschaften). 2) Kosten für Steuerberatung: nur abziehbar, soweit sie Einkünfte betreffen (etwa Lohn oder Vermietung), der private Teil und Kapitaleinkünfte nicht. 3) Honorarberatung im betrieblichen Kontext (Selbstständige): voll als Betriebsausgaben absetzbar nach § 4 EStG. 4) Provisionen aus Produktkosten: nicht direkt absetzbar (sind im Produkt einkalkuliert, wirken automatisch). Praktische Konsequenz: Die meisten Berufseinsteiger und Familien haben aus der Honorarberatungs-Absetzbarkeit kaum Steuervorteil — bei der typischen Anlagestrategie greift die Werbungskosten-Begrenzung. Spitzenverdiener mit gewerblichen Einkünften profitieren hingegen oft.'
   - question: 'Wie wird eine Provisionsberatung konkret vergütet?'
     answer: 'Die Vergütungsstrukturen sind reguliert und offenzulegen: 1) Lebens- und Rentenversicherungen: Abschlussprovision marktüblich rund 2,5–4 % der Beitragssumme, laut BaFin-Abfrage zum Neugeschäft 2018 im Schnitt 3,25 %. Einen gesetzlichen Provisionsdeckel gibt es dafür nicht — das LVRG 2015 hat nur den Höchstzillmersatz (die Abschlusskosten, die der Versicherer auf den Vertrag anrechnen darf) auf 25 ‰ gesenkt. Beispiel: BU mit 70 €/Monat Beitrag = 840 €/Jahr Beitrag × 30 Jahre = 25.200 € Beitragssumme. Bei 4 % Provision: rund 1.010 €. Plus 5-jährige Stornohaftung nach § 49 VAG — bei früher Kündigung zahlt der Berater seine Provision anteilig zurück. 2) Investmentfonds: Abschlusscourtage 0–5 % (oft verhandelbar) plus laufende Bestandsprovision 0,2–1 % auf Fondsvolumen pro Jahr. 3) Sachversicherungen: laufende Provision rund 15–25 % des Jahresbeitrags, solange der Vertrag besteht (Kfz rund 5–10 %). 4) Immobilienfinanzierung: Provision aus dem Darlehen 0,5–1,5 %, vom Vermittler bezahlt durch die Bank. Alle Provisionen sind in den Produktkosten kalkuliert und im Produktinformationsblatt offen ausgewiesen — Transparenz ist gesetzlich vorgeschrieben.'
   - question: 'Was kostet ein Vermögensberater?'
@@ -104,21 +104,21 @@ Arbeitet der Berater als **Versicherungsmakler**, heißt dieselbe Vergütung **C
 **Profil:** 27 Jahre, 2.500 € netto, normale Vorsorge:
 - BU 70 €/Monat
 - bAV 100 €/Monat
-- Riester 60 €/Monat
+- Private Rentenversicherung 60 €/Monat
 - ETF-Sparplan 150 €/Monat über Provisions-Vermittler
 
 | Position | Kalkulierte Provisionen über 30 Jahre |
 |---|---:|
 | BU (Beitragssumme 25.200 €, 4 % Provision) | rund 1.010 € |
 | bAV (Beitragssumme 36.000 €, 3,25 % Provision) | rund 1.170 € |
-| Riester (Beitragssumme 21.600 €, 3,25 % Provision) | rund 700 € |
+| Private Rentenversicherung (Beitragssumme 21.600 €, 3,25 % Provision) | rund 700 € |
 | Sachversicherungen (Haftpflicht + Hausrat rund 170 €/Jahr, 20 % laufend) | rund 1.020 € |
-| Bestandsprovisionen auf Fondsvermögen (durchschnittlich 0,5 % auf wachsendes Depot) | rund 4.500 € |
-| **Total kalkulierte Vergütung** | **rund 8.400 €** |
+| Bestandsprovisionen auf Fondsvermögen (0,5 % im Jahr auf ein wachsendes Depot, 150 €/Monat, 5 % Wertentwicklung) | rund 7.100 € |
+| **Total kalkulierte Vergütung** | **rund 11.000 €** |
 
 **Direkte Kosten für den Kunden: 0 €.**
 
-Die rund 8.400 € sind in den Produktkosten kalkuliert und werden über 30 Jahre Beratungszeit verteilt — pro Jahr rund 280 €, pro Monat rund 23 €. Dafür erhält der Kunde:
+Die rund 11.000 € sind in den Produktkosten kalkuliert und werden über 30 Jahre Beratungszeit verteilt — pro Jahr rund 370 €, pro Monat rund 31 €. Dafür erhält der Kunde:
 - Vollständige Vorsorge-Beratung
 - Vertragsabschlüsse aller Bausteine
 - 30 Jahre lang jährliche Folgegespräche
@@ -171,9 +171,9 @@ Bank-Angestellte werden über **Vertriebsziele** ihrer Bank vergütet. Folge: Em
 - Differenz: 1,3 % pro Jahr
 
 Bei 200 €/Monat Sparrate über 30 Jahre und 6 % Rendite vor Kosten:
-- Endkapital mit ETF (0,2 % TER): rund 198.000 €
-- Endkapital mit Hausfonds (1,5 % TER): rund 162.000 €
-- **Renditeverlust: rund 36.000 € über 30 Jahre**
+- Endkapital mit ETF (0,2 % TER): rund 193.000 €
+- Endkapital mit Hausfonds (1,5 % TER): rund 152.000 €
+- **Renditeverlust: rund 41.000 € über 30 Jahre**
 
 **Beispiel 2: Bankprodukt statt unabhängiger BU**
 - Hausbank-BU mit eingeschränkten Bedingungen, ohne Verzicht auf abstrakte Verweisung: 90 €/Monat
@@ -187,9 +187,9 @@ Bei 200 €/Monat Sparrate über 30 Jahre und 6 % Rendite vor Kosten:
 | Position | Provisionsberatung | Honorarberatung | Bankberatung |
 |---|---:|---:|---:|
 | Direkte Kosten Kunde | **0 €** | rund 19.600 € | **0 €** |
-| Vergütung Berater (kalkuliert) | rund 8.400 € | rund 19.600 € | rund 7.000 € |
+| Vergütung Berater (kalkuliert) | rund 11.000 € | rund 19.600 € | rund 7.000 € |
 | Indirekte Kosten durch Produktwahl | gering | gering | rund 30.000–50.000 € |
-| **Gesamtkosten Lebenszeit** | **rund 8.400 €** | **rund 19.600 €** | **rund 37.000–57.000 €** |
+| **Gesamtkosten Lebenszeit** | **rund 11.000 €** | **rund 19.600 €** | **rund 37.000–57.000 €** |
 
 **Eindeutige Erkenntnis:** Bankberatung ist die teuerste Option — nicht durch direkte Kosten, sondern durch suboptimale Produktauswahl. Provisionsberatung ist die wirtschaftlichste Lösung für normale Vorsorge-Situationen.
 
@@ -229,7 +229,7 @@ Bei 200 €/Monat Sparrate über 30 Jahre und 6 % Rendite vor Kosten:
 
 ### Sind Provisionen am Kunden vorbei?
 
-**Nein.** Seit § 70 WpHG müssen alle Zuwendungen offen gelegt werden, im Produktinformationsblatt sind alle Kosten transparent ausgewiesen. Plus: der gesetzlich abgesenkte Höchstzillmersatz (25 ‰ bei Lebensversicherungen) und die fünfjährige Stornohaftung nach § 49 VAG.
+**Nein.** Finanzanlagenvermittler müssen Zuwendungen offenlegen (§ 17 FinVermV), bei Lebens- und BU-Versicherungen stehen die einkalkulierten Abschlusskosten in Euro in den Vertragsinformationen (§ 2 VVG-InfoV). Plus: der gesetzlich abgesenkte Höchstzillmersatz (25 ‰ bei Lebensversicherungen) und die fünfjährige Stornohaftung nach § 49 VAG.
 
 ### Kann man Provisionen verhandeln?
 
@@ -240,7 +240,7 @@ Bei 200 €/Monat Sparrate über 30 Jahre und 6 % Rendite vor Kosten:
 | Beratungsthema | Absetzbar? |
 |---|---|
 | Reine Anlageberatung (Aktien, Fonds, Tagesgeld) | Nein (BFH 2017) |
-| Steueroptimierungsberatung | Ja (Steuerberatungskosten § 9 EStG) |
+| Steuerberatung | Nur soweit sie Einkünfte wie Lohn oder Vermietung betrifft, privater Teil nicht |
 | Beratung für Selbstständige im betrieblichen Kontext | Ja (Betriebsausgaben § 4 EStG) |
 | Provisionen aus Produktkosten | Nicht direkt, aber automatisch in Produktrendite reflektiert |
 
@@ -254,7 +254,7 @@ Bei 200 €/Monat Sparrate über 30 Jahre und 6 % Rendite vor Kosten:
 
 **Bankberatung:** Profitiert von Cross-Selling hauseigener Produkte. Anreiz zur objektiven Beratung gering.
 
-**Welches Modell hat das beste Anreizsystem für den Kunden?** Die Marktdaten antworten klar: 98,5 % der Privathaushalte nutzen Provisionsberatung (Policen Direkt / IVFP 2024). Diese Zahl wäre anders, wenn Honorarberatung wirtschaftlich überlegen wäre.
+**Welches Modell hat das beste Anreizsystem für den Kunden?** Die Marktdaten sind deutlich: Nur rund 1,5 % der Privathaushalte nutzen Honorarberatung (Policen Direkt / IVFP 2024). Diese Zahl wäre anders, wenn Honorarberatung wirtschaftlich überlegen wäre.
 
 [Detaillierter Vergleich Honorar- vs. Provisionsberatung mit Marktdaten steht hier.](/blog/honorarberatung-vs-provisionsberatung-vergleich/)
 
@@ -268,7 +268,7 @@ Bei 200 €/Monat Sparrate über 30 Jahre und 6 % Rendite vor Kosten:
 
 3. **Vergleichsangebot einholen:** Bei größeren Verträgen (BU, bAV) zwei bis drei Berater parallel anfragen — der Bedingungsvergleich entscheidet mehr als die Beratungskosten.
 
-[Wie man einen guten Finanzberater erkennt — Checkliste für seriöse Berater.](/blog/wie-finde-ich-einen-guten-finanzberater/) [Wie man die GewO-Zulassung kostenlos im BaFin-Vermittlerregister prüft.](/blog/bafin-vermittlerregister-pruefen-leitfaden/)
+[Wie man einen guten Finanzberater erkennt — Checkliste für seriöse Berater.](/blog/wie-finde-ich-einen-guten-finanzberater/) [Wie man die GewO-Zulassung kostenlos im Vermittlerregister prüft.](/blog/bafin-vermittlerregister-pruefen-leitfaden/)
 
 ## Fazit
 
@@ -276,7 +276,7 @@ Ein Finanzberater kostet — je nach Modell — zwischen **0 € direkt** (Provi
 
 **Drei nüchterne Erkenntnisse:**
 
-1. **Provisionsberatung ist für die meisten der wirtschaftlichste Weg.** 7.000 € kalkulierte Vergütung über 30 Jahre vs. 19.600 € Honorar oder 37.000–57.000 € Bank-Folgekosten.
+1. **Provisionsberatung ist für die meisten der wirtschaftlichste Weg.** 11.000 € kalkulierte Vergütung über 30 Jahre vs. 19.600 € Honorar oder 37.000–57.000 € Bank-Folgekosten.
 
 2. **Honorarberatung lohnt erst ab Spitzenvermögen.** Bei rund 250.000 € liquidem Vermögen wird die Pauschale Honorarstruktur konkurrenzfähig zu Produkt-Provisionen.
 

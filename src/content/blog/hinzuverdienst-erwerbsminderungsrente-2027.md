@@ -27,7 +27,7 @@ sources:
   - title: 'Sozialversicherungs-Rechengrößenverordnung 2027'
     publisher: 'Bundesministerium für Arbeit und Soziales'
     year: 2026
-    url: 'https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/sozialversicherungs-rechengroessenverordnung-2027.html'
+    url: 'https://www.recht.bund.de/bgbl/1/2026/387/VO'
 ---
 
 Eine Erwerbsminderungsrente reicht selten, um den Lebensstandard zu halten. Viele wollen oder müssen deshalb dazuverdienen — und fragen sich, wie viel erlaubt ist, ohne die Rente zu gefährden.
@@ -95,7 +95,7 @@ Bei voller Erwerbsminderung heißt das praktisch: Die Hinzuverdienstgrenze von r
 
 ## Minijob, Teilzeit oder selbstständig: was praktisch geht
 
-- **Minijob:** Mit einer Grenze von 603 € im Monat (2026, sie steigt mit dem Mindestlohn) bleibt jeder Minijob weit unter der Hinzuverdienstgrenze. Die Arbeitszeit musst du trotzdem im Blick behalten.
+- **Minijob:** Mit einer Grenze von 633 € im Monat (2027, sie steigt mit dem Mindestlohn) bleibt jeder Minijob weit unter der Hinzuverdienstgrenze. Die Arbeitszeit musst du trotzdem im Blick behalten.
 - **Teilzeit:** Ein regulärer Job neben der Rente ist sozialversicherungspflichtig. Die Rentenbeiträge daraus erhöhen später deine Altersrente.
 - **Selbstständigkeit:** Angerechnet wird der Gewinn. Auch hier zählt, ob der zeitliche Umfang zur festgestellten Leistungsfähigkeit passt.
 

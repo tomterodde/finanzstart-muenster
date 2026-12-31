@@ -2,6 +2,7 @@
 title: 'Vermögenswirksame Leistungen: Bis zu 480 € Extra-Geld vom Arbeitgeber'
 description: 'Vermögenswirksame Leistungen einfach erklärt: wer Anspruch hat, welche Anlageformen es gibt und wie die Arbeitnehmersparzulage funktioniert, mit Rechenbeispiel.'
 pubDate: '2026-07-18'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Vermögensaufbau'
 tldr: 'Vermögenswirksame Leistungen (VL) sind bis zu 40 € pro Monat, die dein Arbeitgeber zusätzlich zum Gehalt in einen Sparvertrag einzahlt — bis zu 480 € pro Jahr geschenkt. Der Staat legt für viele Sparer die Arbeitnehmersparzulage obendrauf (bis 80 € pro Jahr beim Fondssparen). Trotzdem lassen Millionen Beschäftigte das Geld liegen, weil sie nie einen VL-Vertrag eingerichtet haben.'
@@ -66,9 +67,9 @@ Nach dem Ruhejahr startest du einfach den nächsten Vertrag. Wer das ab Berufsst
 
 ## Was du beachten solltest
 
-**VL sind steuer- und sozialversicherungspflichtig.** Die Arbeitgeber-Zahlung gilt als Arbeitslohn — vom 40-€-Brutto kommen also je nach Steuersatz effektiv 20–28 € „Kosten" bei dir an, denen der volle Sparbetrag gegenübersteht. Das Geschäft bleibt klar positiv.
+**VL sind steuer- und sozialversicherungspflichtig.** Die Arbeitgeber-Zahlung gilt als Arbeitslohn — auf 40 € Zuschuss gehen also je nach Steuersatz rund 12–20 € Steuern und Sozialabgaben von deinem Netto ab, während die vollen 40 € im Vertrag landen. Das Geschäft bleibt klar positiv.
 
-**VL ersetzen keine Altersvorsorge.** Sie sind ein geförderter Vermögensbaustein mit 7-Jahres-Horizont — kein Ersatz für die langfristige Vorsorgestruktur aus privater Rentenversicherung, [Riester](/blog/riester-rente-lohnt-sich/) oder [betrieblicher Altersvorsorge](/blog/betriebliche-altersvorsorge-erklaert/). Auch die Wahl der VL-Anlageform hängt von deiner Gesamtsituation ab: Wer in fünf Jahren bauen will, spart anders als jemand, der Vermögen aufbaut. Welche Kombination zu dir passt, klärst du am besten in einem persönlichen Beratungsgespräch.
+**VL ersetzen keine Altersvorsorge.** Sie sind ein geförderter Vermögensbaustein mit 7-Jahres-Horizont — kein Ersatz für die langfristige Vorsorgestruktur aus privater Rentenversicherung, [Altersvorsorgedepot](/blog/altersvorsorgedepot-2027-neue-foerderung/) oder [betrieblicher Altersvorsorge](/blog/betriebliche-altersvorsorge-erklaert/). Auch die Wahl der VL-Anlageform hängt von deiner Gesamtsituation ab: Wer in fünf Jahren bauen will, spart anders als jemand, der Vermögen aufbaut. Welche Kombination zu dir passt, klärst du am besten in einem persönlichen Beratungsgespräch.
 
 **Weitere Gehalts-Extras mitdenken:** VL sind einer von mehreren Nebenhebeln im Arbeitsvertrag — welche es noch gibt, zeigt der Überblick zu [Gehalts-Extras und Nettolohn-Optimierung](/blog/nettoeinkommen-optimieren-extras/).
 

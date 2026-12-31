@@ -2,23 +2,24 @@
 title: 'Rentenpunkte bei Scheidung: Versorgungsausgleich erklärt'
 description: 'Wie viele Rentenpunkte verliert man bei Scheidung? Versorgungsausgleich nach § 1587 BGB einfach erklärt — Berechnung, Ausnahmen und Strategien.'
 pubDate: '2026-05-28'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 heroImageAlt: 'Rentenpunkte bei Scheidung — Versorgungsausgleich'
 category: 'Altersvorsorge'
-tldr: 'Bei Scheidung werden die während der Ehe erworbenen Rentenpunkte zwischen den Eheleuten 50/50 ausgeglichen (Versorgungsausgleich nach § 1587 BGB / VersAusglG). Wer mehr eingezahlt hat, gibt die Hälfte der ehe-zeitlich erworbenen Punkte ab. Vor der Ehe gesammelte und nach der Scheidung gesammelte Punkte bleiben unangetastet. Beispielrechnung 10 Jahre Ehe: Verdiener mit 1,5 RP/Jahr = 15 RP, Partnerin mit 0,5 RP/Jahr = 5 RP, Differenz 10 RP, Ausgleich 5 RP — der Verdiener gibt 5 RP ab, die Partnerin bekommt 5 RP. Ausnahmen: Versorgungsausgleichsverzicht vertraglich (notariell), kurze Ehedauer unter 3 Jahren, geringfügige Differenz unter 25,90 € Monatsrente (Wertgrenze 2025).'
+tldr: 'Bei Scheidung werden die während der Ehe erworbenen Rentenpunkte zwischen den Eheleuten 50/50 ausgeglichen (Versorgungsausgleich nach § 1587 BGB / VersAusglG). Wer mehr eingezahlt hat, gibt die Hälfte der ehe-zeitlich erworbenen Punkte ab. Vor der Ehe und nach Ende der Ehezeit (Monatsende vor Zustellung des Scheidungsantrags) gesammelte Punkte bleiben unangetastet. Beispielrechnung 10 Jahre Ehe: Verdiener mit 1,5 RP/Jahr = 15 RP, Partnerin mit 0,5 RP/Jahr = 5 RP, Differenz 10 RP, Ausgleich 5 RP — der Verdiener gibt 5 RP ab, die Partnerin bekommt 5 RP. Ausnahmen: Versorgungsausgleichsverzicht vertraglich (notariell), kurze Ehedauer unter 3 Jahren, geringfügige Differenz: bei Rentenpunkten ein Kapitalwert bis 4.956 € (Ehezeitende 2027), also rund 0,5 RP.'
 faq:
   - question: 'Wie viele Rentenpunkte verliert man bei einer Scheidung?'
-    answer: 'Es werden nicht "verloren" — sondern ausgeglichen. Der Versorgungsausgleich nach § 1587 BGB / Versorgungsausgleichsgesetz teilt die während der Ehezeit erworbenen Rentenpunkte zwischen beiden Ehepartnern auf. Beispiel: 12 Jahre Ehe, Mann sammelt 18 RP (1,5/Jahr), Frau sammelt 8 RP (0,67/Jahr) — Differenz 10 RP. Hälfte = 5 RP wird ausgeglichen: Mann gibt 5 RP ab und behält 13 RP, Frau bekommt 5 RP zusätzlich (jetzt 13 RP). Punkte vor der Ehe und nach der Scheidung bleiben unangetastet. Wer mehr verdient hat, "verliert" also nur die Hälfte der ehe-bedingten RP-Differenz, nicht die Hälfte aller Rentenpunkte.'
+    answer: 'Es werden nicht "verloren" — sondern ausgeglichen. Der Versorgungsausgleich nach § 1587 BGB / Versorgungsausgleichsgesetz teilt die während der Ehezeit erworbenen Rentenpunkte zwischen beiden Ehepartnern auf. Beispiel: 12 Jahre Ehe, Mann sammelt 18 RP (1,5/Jahr), Frau sammelt 8 RP (0,67/Jahr) — Differenz 10 RP. Hälfte = 5 RP wird ausgeglichen: Mann gibt 5 RP ab und behält 13 RP, Frau bekommt 5 RP zusätzlich (jetzt 13 RP). Punkte vor der Ehe und nach Ende der Ehezeit bleiben unangetastet. Wer mehr verdient hat, "verliert" also nur die Hälfte der ehe-bedingten RP-Differenz, nicht die Hälfte aller Rentenpunkte.'
   - question: 'Wie viele Rentenpunkte bekommt eine Frau bei der Scheidung?'
     answer: 'Statistisch erhalten Frauen bei Scheidung Rentenpunkte vom Ehemann übertragen, weil Frauen während der Ehe häufiger Erwerbsunterbrechungen für Kindererziehung und Teilzeit hatten — ihre RP-Bilanz ist meist niedriger. Konkret: Bei einer Ehe von 15 Jahren mit Differenz von 12 RP zwischen den Partnern (Mann 22 RP, Frau 10 RP) erhält die Frau 6 RP vom Mann übertragen. Damit haben beide nach Versorgungsausgleich 16 RP für die Ehezeit. Bei kurzer Ehe oder ähnlichen Karrieren der Partner ist der Übertrag oft minimal oder entfällt ganz.'
   - question: 'Kann man auf den Versorgungsausgleich verzichten?'
     answer: 'Ja, in zwei Varianten: 1) Notarielle Vereinbarung im Ehevertrag — beide Partner verzichten gegenseitig auf Versorgungsausgleich. Häufig sinnvoll bei Doppelverdiener-Ehen mit ähnlichen Karrieren. 2) Vereinbarung im Scheidungsverfahren — auch hier per notariellem Akt oder gerichtlich. Achtung: Das Familiengericht prüft, ob der Verzicht eine Partei unangemessen benachteiligt — bei einseitiger Erwerbsbiografie (Hausfrauenehe) wird ein Verzicht oft als sittenwidrig eingestuft und nicht akzeptiert. Anwaltliche Beratung vor solchen Vereinbarungen ist Pflicht.'
   - question: 'Wann findet kein Versorgungsausgleich statt?'
-    answer: 'Vier Standardausschlüsse: 1) Ehedauer unter 3 Jahren (§ 3 Abs. 3 VersAusglG) — kein Ausgleich, außer ein Partner beantragt ihn. 2) Geringfügige Differenz unter Wertgrenze (2025: 25,90 € Monatsrente, also rund 0,66 RP) — Ausgleich entfällt aus Wirtschaftlichkeit. 3) Wirksamer notarieller Verzicht im Ehevertrag oder Scheidungsfolgenvereinbarung. 4) Härtefälle nach § 27 VersAusglG — z. B. wenn der ausgleichsberechtigte Partner über lange Zeit Unterhaltspflichten missbräuchlich vernachlässigt hat. In allen anderen Fällen ist der Versorgungsausgleich ein gesetzlich zwingender Teil des Scheidungsverfahrens.'
+    answer: 'Vier Standardausschlüsse: 1) Ehedauer unter 3 Jahren (§ 3 Abs. 3 VersAusglG) — kein Ausgleich, außer ein Partner beantragt ihn. 2) Geringfügige Differenz: Bei Rentenpunkten zählt der Kapitalwert, Grenze sind 120 % der monatlichen Bezugsgröße am Ende der Ehezeit (Ehezeitende 2027: 4.956 €, also rund 0,5 RP) — das Gericht soll dann nicht ausgleichen. 3) Wirksamer notarieller Verzicht im Ehevertrag oder Scheidungsfolgenvereinbarung. 4) Härtefälle nach § 27 VersAusglG — z. B. wenn der ausgleichsberechtigte Partner über lange Zeit Unterhaltspflichten missbräuchlich vernachlässigt hat. In allen anderen Fällen ist der Versorgungsausgleich ein gesetzlich zwingender Teil des Scheidungsverfahrens.'
   - question: 'Was passiert mit dem Versorgungsausgleich bei späterer Wiederheirat?'
-    answer: 'Der Versorgungsausgleich bleibt bestehen — die übertragenen Rentenpunkte sind dauerhaft. Wer als ausgleichsberechtigte Person wiederheiratet, behält die übertragenen Punkte; der ausgleichspflichtige Ex-Partner bekommt sie nicht zurück. Ausnahme: Bei Tod des ausgleichsberechtigten Partners innerhalb von 36 Monaten nach Rechtskraft des Versorgungsausgleichs kann der ausgleichspflichtige Ex-Partner einen Antrag auf Rückübertragung stellen (§ 37 VersAusglG) — sinnvoll, wenn der überlebende Ex-Partner finanziell schlechter steht als der verstorbene Berechtigte. Bei späterer Erwerbsminderungsrente oder Rente des ausgleichsberechtigten Partners spielt es keine Rolle, ob er erneut verheiratet ist.'
+    answer: 'Der Versorgungsausgleich bleibt bestehen — die übertragenen Rentenpunkte sind dauerhaft. Wer als ausgleichsberechtigte Person wiederheiratet, behält die übertragenen Punkte; der ausgleichspflichtige Ex-Partner bekommt sie nicht zurück. Ausnahme: Ist der ausgleichsberechtigte Partner gestorben und hat er die Leistung aus den übertragenen Punkten höchstens 36 Monate bezogen, kann der andere auf Antrag die Kürzung aufheben lassen (§ 37 VersAusglG). Bei späterer Erwerbsminderungsrente oder Rente des ausgleichsberechtigten Partners spielt es keine Rolle, ob er erneut verheiratet ist.'
   - question: 'Wie wirkt sich Versorgungsausgleich auf die Bruttorente aus?'
-    answer: 'Direkt: 1 abgegebene Rentenpunkt = 39,32 € weniger Bruttorente pro Monat (Stand 2025). Beispielrechnung: Geschäftsführer mit 60 RP gibt nach 25 Jahren Ehe 12 RP an die Ex-Partnerin ab (Differenz 24 RP / 2). Verlust: 472 € Bruttorente pro Monat oder rund 5.660 € pro Jahr. Auf 20 Jahre Rentenbezug: rund 113.000 € weniger Lebensrente. Die Ex-Partnerin gewinnt entsprechend 12 RP = 472 € pro Monat zusätzlich. Wirtschaftlich ist der Versorgungsausgleich also eine echte Vermögensumverteilung — nicht nur ein formaler Akt. Vor Eheschließung mit großem Einkommensgefälle: Ehevertrag mit klarer Versorgungsregelung dringend prüfen.'
+    answer: 'Direkt: 1 abgegebener Rentenpunkt = 42,52 € weniger Bruttorente pro Monat (seit Juli 2026). Beispielrechnung: Geschäftsführer mit 60 RP gibt nach 25 Jahren Ehe 12 RP an die Ex-Partnerin ab (Differenz 24 RP / 2). Verlust: 510 € Bruttorente pro Monat oder rund 6.120 € pro Jahr. Auf 20 Jahre Rentenbezug: rund 122.500 € weniger Lebensrente. Die Ex-Partnerin gewinnt entsprechend 12 RP = 510 € pro Monat zusätzlich. Wirtschaftlich ist der Versorgungsausgleich also eine echte Vermögensumverteilung — nicht nur ein formaler Akt. Vor Eheschließung mit großem Einkommensgefälle: Ehevertrag mit klarer Versorgungsregelung dringend prüfen.'
 sources:
   - title: 'Versorgungsausgleichsgesetz (VersAusglG)'
     publisher: 'Bundesministerium der Justiz'
@@ -26,7 +27,7 @@ sources:
   - title: 'Bürgerliches Gesetzbuch § 1587 BGB'
     publisher: 'Bundesministerium der Justiz'
     year: 2025
-  - title: 'Versorgungsausgleich-Wertgrenze 2025'
+  - title: 'Versorgungsausgleich-Wertgrenze (§ 18 VersAusglG)'
     publisher: 'Deutsche Rentenversicherung Bund'
     year: 2025
 ---
@@ -65,20 +66,20 @@ Nach dem Versorgungsausgleich haben **beide Partner für die Ehezeit gleich viel
 
 **Nicht ausgeglichen:**
 - Rentenpunkte aus der Zeit **vor** der Eheschließung
-- Rentenpunkte aus der Zeit **nach** der Rechtskraft der Scheidung
+- Rentenpunkte aus der Zeit **nach** Ende der Ehezeit (Monatsende vor Zustellung des Scheidungsantrags)
 - Vermögen aus Erbschaften oder Schenkungen, das nicht in Renten umgewandelt wurde
 - Lebensversicherungen mit Kapitalauszahlung (gehören in den Zugewinnausgleich, nicht in den Versorgungsausgleich)
 
 ### Wirtschaftliche Größenordnung
 
-**Wichtige Faustregel:** 1 Rentenpunkt = 39,32 € Bruttorente pro Monat (Stand 2025).
+**Wichtige Faustregel:** 1 Rentenpunkt = 42,52 € Bruttorente pro Monat (seit Juli 2026).
 
 | Übertragene RP | Bruttorente/Monat | Über 20 Jahre Rentenbezug |
 |---:|---:|---:|
-| 5 RP | 197 € | rund 47.300 € |
-| 10 RP | 393 € | rund 94.400 € |
-| 15 RP | 590 € | rund 141.500 € |
-| 20 RP | 786 € | rund 188.700 € |
+| 5 RP | 213 € | rund 51.000 € |
+| 10 RP | 425 € | rund 102.000 € |
+| 15 RP | 638 € | rund 153.000 € |
+| 20 RP | 850 € | rund 204.100 € |
 
 Bei langjährigen Ehen mit großem Einkommensgefälle sind 10–20 RP übertragene Punkte üblich — eine **echte Vermögensumverteilung im sechsstelligen Bereich** über die gesamte Rentenphase.
 
@@ -92,7 +93,7 @@ Nach **§ 3 Abs. 3 VersAusglG** findet bei einer Ehedauer von unter 3 Jahren kei
 
 ### 2. Geringfügige Differenz
 
-Liegt die Differenz beim Versorgungsausgleich unter der **Wertgrenze von 25,90 € Monatsrente (2025)** — entspricht rund 0,66 RP — entfällt der Ausgleich aus Gründen der Wirtschaftlichkeit. Familiengerichte und DRV verzichten dann auf den Ausgleich von Bagatellbeträgen.
+Bei Rentenpunkten zählt für die Geringfügigkeit der Kapitalwert: Liegt die Differenz höchstens bei **120 % der monatlichen Bezugsgröße am Ende der Ehezeit (Ehezeitende 2027: 4.956 €)** — entspricht rund 0,5 RP — soll das Familiengericht nicht ausgleichen (§ 18 VersAusglG).
 
 ### 3. Notarieller Verzicht
 
@@ -126,9 +127,9 @@ Mit Rechtskraft des Scheidungsurteils werden die Rentenpunkte umgebucht:
 
 Die Punkte sind **dauerhaft umgebucht** — auch bei späterer Wiederheirat des berechtigten Partners.
 
-### Ausnahme: Tod innerhalb von 36 Monaten
+### Ausnahme: Tod nach höchstens 36 Monaten Rentenbezug
 
-Stirbt der ausgleichsberechtigte Partner **innerhalb von 36 Monaten** nach Rechtskraft des Versorgungsausgleichs, kann der ausgleichspflichtige Ex-Partner einen **Antrag auf Rückübertragung** der Punkte stellen (§ 37 VersAusglG). Sinnvoll, wenn der ausgleichspflichtige Partner finanziell schlechter steht und die Übertragung wirtschaftlich nicht mehr nötig ist. Antrag binnen 6 Monaten nach Tod.
+Stirbt der ausgleichsberechtigte Partner und hat er die Leistung aus den übertragenen Punkten **höchstens 36 Monate bezogen**, kann der ausgleichspflichtige Ex-Partner beantragen, dass seine Rente nicht länger gekürzt wird (§ 37 VersAusglG).
 
 ### Wiederheirat: Keine Rückwirkung
 
@@ -176,9 +177,9 @@ Beispielrechnung Akademiker-Ehepaar mit 20 Jahren Ehedauer:
 - Frau mit 0,8 RP/Jahr (Karriere mit Kindererziehung): 16 RP Ehezeit
 - Differenz: 14 RP, Ausgleich 7 RP
 
-**Wirtschaftliche Konsequenz für den Mann:** 7 RP × 39,32 € = 275 € weniger Bruttorente pro Monat = rund **66.000 € geringere Lebensrente** über 20 Jahre Bezug.
+**Wirtschaftliche Konsequenz für den Mann:** 7 RP × 42,52 € = 298 € weniger Bruttorente pro Monat = rund **71.400 € geringere Lebensrente** über 20 Jahre Bezug.
 
-**Wirtschaftliche Konsequenz für die Frau:** 275 € mehr Bruttorente pro Monat = rund **66.000 € höhere Lebensrente** über 20 Jahre Bezug.
+**Wirtschaftliche Konsequenz für die Frau:** 298 € mehr Bruttorente pro Monat = rund **71.400 € höhere Lebensrente** über 20 Jahre Bezug.
 
 Wer das nüchtern sieht, versteht: Der Versorgungsausgleich ist **kein Detail**, sondern eine echte Vermögensentscheidung. Anwaltliche Beratung vor der Scheidung ist hier keine Luxus-Empfehlung, sondern wirtschaftliche Notwendigkeit.
 

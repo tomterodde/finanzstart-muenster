@@ -2,6 +2,7 @@
 title: 'Aktivrente: 2.000 € im Monat steuerfrei arbeiten'
 description: 'Aktivrente einfach erklärt: wer nach der Regelaltersgrenze 2.000 € im Monat steuerfrei verdient, wer ausgeschlossen ist und was trotzdem abgezogen wird.'
 pubDate: '2026-12-22'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 heroImageAlt: 'Aktivrente — steuerfrei arbeiten nach der Regelaltersgrenze'
 category: 'Altersvorsorge'
@@ -10,7 +11,7 @@ faq:
   - question: 'Muss ich schon Rente beziehen, um die Aktivrente zu bekommen?'
     answer: 'Nein. Laut Bundesfinanzministerium gilt die Aktivrente unabhängig davon, ob du eine Altersrente beziehst oder den Rentenbeginn aufschiebst. Entscheidend ist nur, dass du die Regelaltersgrenze erreicht hast. Der Freibetrag gilt ab dem Monat, der darauf folgt.'
   - question: 'Gilt die Aktivrente für Selbstständige oder Minijobs?'
-    answer: 'Nein. Begünstigt ist nur Arbeitslohn aus einer regulär sozialversicherungspflichtigen Beschäftigung. Einkünfte aus selbstständiger Arbeit, Gewerbebetrieb sowie Land- und Forstwirtschaft sind ausgeschlossen, ebenso aktive Beamte und Minijobs mit pauschalen Abgaben. Midijobs im Übergangsbereich (2026: 603,01 bis 2.000 € im Monat) sind dagegen erfasst.'
+    answer: 'Nein. Begünstigt ist nur Arbeitslohn aus einer regulär sozialversicherungspflichtigen Beschäftigung. Einkünfte aus selbstständiger Arbeit, Gewerbebetrieb sowie Land- und Forstwirtschaft sind ausgeschlossen, ebenso aktive Beamte und Minijobs mit pauschalen Abgaben. Midijobs im Übergangsbereich (2027: 633,01 bis 2.000 € im Monat) sind dagegen erfasst.'
   - question: 'Kann ich nicht genutzte Beträge in andere Monate übertragen?'
     answer: 'Nein. Die Aktivrente ist monatsbezogen. Verdienst du in einem Monat 1.500 €, verfallen die übrigen 500 €. Das gilt auch für Sonderzahlungen: Bei 1.500 € Monatslohn und 800 € Weihnachtsgeld im Dezember sind im Dezember 500 € der Sonderzahlung steuerfrei und 300 € steuerpflichtig.'
   - question: 'Muss ich wegen der Aktivrente eine Steuererklärung abgeben?'
@@ -68,7 +69,7 @@ Die Aktivrente ist eng zugeschnitten. Keinen Freibetrag bekommen:
 - **Aktive Beamte**, die über die Regelaltersgrenze hinaus im Dienst bleiben
 - **Minijobber**, weil dort pauschale Sozialabgaben gezahlt werden
 
-**Midijobs** im Übergangsbereich (2026: 603,01 bis 2.000 € im Monat) sind dagegen begünstigt.
+**Midijobs** im Übergangsbereich (2027: 633,01 bis 2.000 € im Monat) sind dagegen begünstigt.
 
 Hast du mehrere Jobs, gibt es den Freibetrag nur einmal. Er wird zwingend beim ersten Arbeitsverhältnis berücksichtigt. Beim Zweitjob in Steuerklasse VI nur, wenn du dem Arbeitgeber bestätigst, dass du ihn nicht schon anderswo nutzt.
 
@@ -107,7 +108,7 @@ Ob sich das lohnt, hängt von Gesundheit, weiteren Einkünften und dem Steuersat
 
 Für alle, die heute 25 oder 35 sind, ist die Aktivrente keine Antwort auf die Rentenlücke. Sie belohnt Arbeit **nach** 67 — und ob es sie in 30 Jahren noch in dieser Form gibt, weiß niemand.
 
-Die Grundstruktur bleibt deshalb dieselbe: gesetzliche Rente plus eine private und betriebliche Vorsorge, die lebenslang zahlt. Welche Kombination aus Bausteinen wie Riester, betrieblicher Altersvorsorge und privater Rentenversicherung zu dir passt, hängt von Einkommen, Steuerklasse und Familienplanung ab — das klärt man am besten in einem persönlichen Gespräch. [Wie groß deine Rentenlücke ist, kannst du hier abschätzen.](/blog/rentenluecke-berechnen-schliessen/)
+Die Grundstruktur bleibt deshalb dieselbe: gesetzliche Rente plus eine private und betriebliche Vorsorge, die lebenslang zahlt. Welche Kombination aus Bausteinen wie Altersvorsorgedepot (oder bestehendem Riester-Vertrag), betrieblicher Altersvorsorge und privater Rentenversicherung zu dir passt, hängt von Einkommen, Steuerklasse und Familienplanung ab — das klärt man am besten in einem persönlichen Gespräch. [Wie groß deine Rentenlücke ist, kannst du hier abschätzen.](/blog/rentenluecke-berechnen-schliessen/)
 
 ## Fazit
 

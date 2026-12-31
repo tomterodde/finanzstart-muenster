@@ -2,12 +2,13 @@
 title: 'Zahnzusatzversicherung: Wann sie sich wirklich lohnt'
 description: 'Zahnzusatzversicherung für Berufseinsteiger: Was die gesetzliche Kasse zahlt, was du selbst trägst — und wann eine Zusatzversicherung Sinn ergibt.'
 pubDate: '2026-04-09'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Versicherungen'
-tldr: 'Die gesetzliche Krankenversicherung zahlt nur den Festzuschuss zur Regelversorgung (50 % bzw. 60–75 % mit Bonusheft, § 55 SGB V) — bei einem Implantat von 3.000 € sind das oft nur 400–600 €. Eine gute Zahnzusatzversicherung übernimmt 70–90 % der Restkosten und ist sinnvoll für: hochwertigen Zahnersatz erwartbar, sensible Zähne, Wunsch nach Premium-Versorgung. Beiträge: 8–25 €/Monat im jungen Alter, mit Alter steigend (Altersrückstellungen). Wartezeit meist 8 Monate, Zahnstaffel-Begrenzung in den ersten 3–4 Jahren (max. 1.000–2.500 €/Jahr). Vor Abschluss: Zahnstatus muss aktuell behandelt sein (keine offenen Behandlungen).'
+tldr: 'Die gesetzliche Krankenversicherung zahlt nur den Festzuschuss zur Regelversorgung (seit 2027: 50 %, mit Bonusheft 60 bzw. 65 %, § 55 SGB V) — bei einem Implantat von 3.000 € sind das oft nur wenige hundert Euro. Eine gute Zahnzusatzversicherung übernimmt 70–90 % der Restkosten und ist sinnvoll für: hochwertigen Zahnersatz erwartbar, sensible Zähne, Wunsch nach Premium-Versorgung. Beiträge: 8–25 €/Monat im jungen Alter, mit Alter steigend (Altersrückstellungen). Wartezeit meist 8 Monate, Zahnstaffel-Begrenzung in den ersten 3–4 Jahren (max. 1.000–2.500 €/Jahr). Vor Abschluss: Zahnstatus muss aktuell behandelt sein (keine offenen Behandlungen).'
 faq:
   - question: 'Was zahlt die gesetzliche Krankenkasse beim Zahnersatz?'
-    answer: 'Festzuschuss zur Regelversorgung nach § 55 SGB V: 60 % der Standardversorgung, mit lückenlosem Bonusheft 5 Jahre 70 %, 10 Jahre 75 %. Wichtig: Der Festzuschuss gilt nur für die Regelversorgung (z. B. Metall-Brücke), nicht für gleichartige (z. B. Vollkeramik) oder andersartige (z. B. Implantat) Versorgung. Bei einem Implantat mit 3.000 € Gesamtkosten zahlt die GKV oft nur 400–600 € (entspricht der hypothetischen Brückenversorgung).'
+    answer: 'Festzuschuss zur Regelversorgung nach § 55 SGB V: 50 % der Standardversorgung, mit lückenlosem Bonusheft 5 Jahre 60 %, 10 Jahre 65 % (für Zuschüsse, die ab 2027 bewilligt werden). Wichtig: Der Festzuschuss gilt nur für die Regelversorgung (z. B. Metall-Brücke), nicht für gleichartige (z. B. Vollkeramik) oder andersartige (z. B. Implantat) Versorgung. Bei einem Implantat mit 3.000 € Gesamtkosten zahlt die GKV oft nur wenige hundert Euro (entspricht der hypothetischen Brückenversorgung).'
   - question: 'Wann lohnt sich eine Zahnzusatzversicherung?'
     answer: 'Wenn drei Bedingungen zusammenkommen: (1) Realistische Wahrscheinlichkeit hochwertiger Versorgung (Implantate, Vollkeramik), (2) Wunsch nach besserer als gesetzlicher Versorgung, (3) Eintrittsalter unter 35 (günstige Beiträge, weniger Vorerkrankungen). Faustregel: Wer für 8.000–10.000 € Zahnersatzkosten in den nächsten 20 Jahren ausgeht, fährt mit Zahnzusatzversicherung meist besser als mit Selbstsparen — bei Premium-Tarifen und ungünstigem Zahnstatus.'
   - question: 'Was kostet eine Zahnzusatzversicherung?'
@@ -31,11 +32,11 @@ Die Frage ist nicht, ob Zahnarztkosten teuer werden können. Die Frage ist, wann
 
 ## Was zahlt die GKV überhaupt?
 
-Die gesetzliche Krankenversicherung übernimmt beim Zahnersatz einen Festzuschuss — unabhängig davon, was die Behandlung tatsächlich kostet. Dieser Zuschuss beträgt aktuell ca. 60 % der sogenannten Regelversorgung.
+Die gesetzliche Krankenversicherung übernimmt beim Zahnersatz einen Festzuschuss — unabhängig davon, was die Behandlung tatsächlich kostet. Dieser Zuschuss beträgt seit 2027 50 % der sogenannten Regelversorgung (vorher 60 %).
 
 Regelversorgung heißt: die günstigste medizinisch notwendige Lösung. Willst du etwas Besseres — ästhetisch oder funktional — zahlst du die Differenz selbst.
 
-Wer seinen Bonusheft lückenlos geführt hat (5 Jahre regelmäßige Zahnarztbesuche nachgewiesen), bekommt 70 %, bei 10 Jahren 75 %.
+Wer seinen Bonusheft lückenlos geführt hat (5 Jahre regelmäßige Zahnarztbesuche nachgewiesen), bekommt 60 %, bei 10 Jahren 65 %.
 
 **Beispiel Implantat:** GKV zahlt den Festzuschuss für eine Regelversorgung (z. B. herausnehmbare Prothese) — das Implantat selbst ist keine Kassenleistung. Du zahlst den Differenzbetrag vollständig selbst.
 

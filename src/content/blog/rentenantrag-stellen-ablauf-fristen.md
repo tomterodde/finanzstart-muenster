@@ -2,12 +2,13 @@
 title: 'Rentenantrag stellen: Die Drei-Monats-Frist und der richtige Zeitpunkt'
 description: 'Wann der Rentenantrag gestellt werden muss, was § 99 SGB VI über den Rentenbeginn sagt und welche Unterlagen die Rentenversicherung braucht.'
 pubDate: '2026-10-16'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Altersvorsorge'
-tldr: 'Die Altersrente wird nicht automatisch gezahlt — sie muss beantragt werden. Nach § 99 Abs. 1 SGB VI beginnt sie mit dem Kalendermonat, zu dessen Beginn die Voraussetzungen erfüllt sind, sofern der Antrag bis zum Ende des dritten darauffolgenden Kalendermonats eingeht. Wird diese Frist versäumt, beginnt die Rente erst mit dem Monat der Antragstellung — die Monate davor sind endgültig verloren. Empfohlen wird die Antragstellung rund drei Monate vor dem gewünschten Rentenbeginn, damit die Zahlung nahtlos anschließt.'
+tldr: 'Die Altersrente wird nicht automatisch gezahlt — sie muss beantragt werden. Nach § 99 Abs. 1 SGB VI beginnt sie mit dem Kalendermonat, zu dessen Beginn die Voraussetzungen erfüllt sind, sofern der Antrag bis zum Ende des dritten Kalendermonats nach dem Monat eingeht, in dem die Voraussetzungen erfüllt wurden. Wird diese Frist versäumt, beginnt die Rente erst mit dem Monat der Antragstellung — die Monate davor sind endgültig verloren. Empfohlen wird die Antragstellung rund drei Monate vor dem gewünschten Rentenbeginn, damit die Zahlung nahtlos anschließt.'
 faq:
   - question: 'Wann muss ich den Rentenantrag spätestens stellen?'
-    answer: 'Nach § 99 Abs. 1 SGB VI spätestens bis zum Ende des dritten Kalendermonats, der auf den Monat folgt, zu dessen Beginn alle Anspruchsvoraussetzungen erfüllt sind. Ein Beispiel: Sind die Voraussetzungen zum 1. Juli erfüllt, kann ein Antrag bis zum 31. Oktober noch zu einem Rentenbeginn am 1. Juli führen. Geht er später ein, beginnt die Rente erst mit dem Antragsmonat — die Monate davor entfallen ersatzlos.'
+    answer: 'Nach § 99 Abs. 1 SGB VI spätestens bis zum Ende des dritten Kalendermonats nach dem Monat, in dem alle Anspruchsvoraussetzungen erfüllt wurden. Ein Beispiel: Sind die Voraussetzungen im Juni erfüllt, kann ein Antrag bis zum 30. September noch zu einem Rentenbeginn am 1. Juli führen. Geht er später ein, beginnt die Rente erst mit dem Antragsmonat — die Monate davor entfallen ersatzlos.'
   - question: 'Wann sollte ich den Rentenantrag am besten stellen?'
     answer: 'Etwa drei Monate vor dem gewünschten Rentenbeginn. Die Frist aus § 99 SGB VI läuft zwar rückwärts und schützt dich auch bei späterer Antragstellung, die Bearbeitung dauert aber Zeit. Wer zu spät beantragt, bekommt die Rente zwar rückwirkend, muss die Lücke bis zur ersten Zahlung aber überbrücken. Steht noch eine Kontenklärung aus, sollte diese deutlich früher erledigt sein.'
   - question: 'Welche Unterlagen brauche ich für den Rentenantrag?'
@@ -35,17 +36,17 @@ Dieser Artikel erklärt die Frist aus § 99 SGB VI, den praktisch sinnvollen Zei
 
 ## Die Drei-Monats-Frist aus § 99 SGB VI
 
-Der zentrale Satz steht in § 99 Abs. 1 SGB VI: Die Rente beginnt mit dem Kalendermonat, zu dessen Beginn die Anspruchsvoraussetzungen erfüllt sind — **wenn der Antrag bis zum Ende des dritten darauffolgenden Kalendermonats gestellt wird**.
+Der zentrale Satz steht in § 99 Abs. 1 SGB VI: Die Rente beginnt mit dem Kalendermonat, zu dessen Beginn die Anspruchsvoraussetzungen erfüllt sind — **wenn der Antrag bis zum Ende des dritten Kalendermonats nach dem Monat gestellt wird, in dem die Voraussetzungen erfüllt wurden**.
 
 Ein Beispiel macht es greifbar:
 
 | | |
 |---|---|
-| Voraussetzungen erfüllt zum | 1. Juli |
-| Antrag geht ein bis | **31. Oktober** → Rentenbeginn **1. Juli** |
-| Antrag geht ein am | 15. November → Rentenbeginn **1. November** |
+| Voraussetzungen erfüllt im | Juni |
+| Antrag geht ein bis | **30. September** → Rentenbeginn **1. Juli** |
+| Antrag geht ein am | 15. Oktober → Rentenbeginn **1. Oktober** |
 
-Im zweiten Fall sind vier Monatsrenten weg — endgültig. Ein rückwirkender Beginn ist nach Fristablauf ausgeschlossen.
+Im zweiten Fall sind drei Monatsrenten weg — endgültig. Ein rückwirkender Beginn ist nach Fristablauf ausgeschlossen.
 
 Maßgeblich ist der **Eingang bei der Rentenversicherung**, nicht das Datum auf dem Formular. Im Zweifelsfall reicht ein formloses Schreiben, um die Frist zu wahren; die Unterlagen lassen sich nachreichen.
 

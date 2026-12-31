@@ -2,12 +2,13 @@
 title: 'Sondervermögen bei Fonds: Warum dein Geld auch bei Pleite geschützt ist'
 description: 'Sondervermögen einfach erklärt: Was der Begriff bedeutet, warum Fonds dadurch insolvenzgeschützt sind und wo die Grenzen des Schutzes liegen.'
 pubDate: '2026-05-26'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Vermögensaufbau'
 tldr: 'Fonds und ETFs sind in Deutschland rechtlich als Sondervermögen organisiert (Kapitalanlagegesetzbuch, OGAW-/UCITS-Richtlinie EU-weit). Das Anlegergeld ist strikt vom Vermögen der Kapitalverwaltungsgesellschaft und der Verwahrstelle getrennt — bei deren Insolvenz bleibt das Fondsvermögen unangetastet. Wichtige Ausnahme: ETCs, ETNs und Zertifikate sind Schuldverschreibungen mit vollem Emittentenrisiko. Marktrisiko (Kursschwankungen) bleibt in jedem Fall bei den Anlegern.'
 faq:
   - question: 'Was ist Sondervermögen?'
-    answer: 'Sondervermögen ist ein rechtlicher Schutzmechanismus nach Kapitalanlagegesetzbuch (KAGB) und EU-OGAW-Richtlinie. Das Fondsvermögen wird strikt vom Vermögen der Kapitalverwaltungsgesellschaft (KVG) getrennt und von einer unabhängigen Verwahrstelle aufbewahrt. Anleger sind rechtliche Miteigentümer des Fondsvermögens — die KVG verwaltet nur.'
+    answer: 'Sondervermögen ist ein rechtlicher Schutzmechanismus nach Kapitalanlagegesetzbuch (KAGB) und EU-OGAW-Richtlinie. Das Fondsvermögen wird strikt vom Vermögen der Kapitalverwaltungsgesellschaft (KVG) getrennt und von einer unabhängigen Verwahrstelle aufbewahrt. Je nach Anlagebedingungen gehört das Fondsvermögen den Anlegern gemeinsam (Miteigentum) oder treuhänderisch der KVG, in beiden Fällen getrennt von ihrem eigenen Vermögen (§ 92 KAGB).'
   - question: 'Was passiert, wenn die Fondsgesellschaft pleite geht?'
     answer: 'Das Fondsvermögen ist insolvenzgeschützt, weil es nicht zum Vermögen der Kapitalverwaltungsgesellschaft gehört. Gläubiger der KVG können nicht darauf zugreifen. Im Insolvenzfall wird die Verwaltung auf eine andere KVG übertragen oder das Fondsvermögen an die Anleger ausgezahlt. Dein ETF bleibt wirtschaftlich erhalten.'
   - question: 'Sind ETCs (Gold-ETCs) auch Sondervermögen?'
@@ -15,7 +16,7 @@ faq:
   - question: 'Schützt Sondervermögen vor Kursverlusten?'
     answer: 'Nein. Sondervermögen schützt nur vor Insolvenzrisiken der Fondsgesellschaft und Depotbank. Das Marktrisiko — also Kursschwankungen der Aktien, Anleihen oder anderen Wertpapiere im Fonds — tragen weiterhin die Anleger. Genau dieses Marktrisiko ist auch die Grundlage für die erwartete Rendite.'
   - question: 'Woran erkenne ich, dass mein ETF Sondervermögen ist?'
-    answer: 'An der Kennzeichnung "UCITS" (Undertakings for Collective Investment in Transferable Securities) im Fondsnamen oder Factsheet. Alle in der EU zugelassenen ETFs und offenen Investmentfonds sind UCITS-konform und damit Sondervermögen. Bezeichnungen wie "ETC", "ETN", "Zertifikat" oder "Index-Note" weisen dagegen auf Schuldverschreibungen hin.'
+    answer: 'An der Kennzeichnung "UCITS" (Undertakings for Collective Investment in Transferable Securities) im Fondsnamen oder Factsheet. Die in der EU an Privatanleger vertriebenen ETFs sind in aller Regel UCITS-Fonds mit getrenntem Fondsvermögen; daneben gibt es offene Fonds ohne UCITS-Status (AIF, etwa offene Immobilienfonds), die ebenfalls getrennt verwahrt werden. Bezeichnungen wie "ETC", "ETN", "Zertifikat" oder "Index-Note" weisen dagegen auf Schuldverschreibungen hin.'
 sources:
   - title: 'Kapitalanlagegesetzbuch (KAGB) — §§ 92 ff. Sondervermögen'
     publisher: 'Bundesministerium der Justiz'
@@ -34,7 +35,7 @@ Dieser Begriff ist einer der wichtigsten in der Fondswelt — und einer der am m
 
 ## Was ist Sondervermögen?
 
-Sondervermögen ist ein rechtlicher Schutzmechanismus: **Das Geld der Anleger in einem Fonds wird strikt vom Vermögen der Fondsgesellschaft getrennt.** Es gehört rechtlich den Anlegern, nicht der Kapitalverwaltungsgesellschaft, die den Fonds managt.
+Sondervermögen ist ein rechtlicher Schutzmechanismus: **Das Geld der Anleger in einem Fonds wird strikt vom Vermögen der Fondsgesellschaft getrennt.** Es steht wirtschaftlich den Anlegern zu, nicht der Kapitalverwaltungsgesellschaft, die den Fonds managt.
 
 Praktisch heißt das: Geht die Fondsgesellschaft pleite, können Gläubiger **nicht** auf das Fondsvermögen zugreifen. Es ist insolvenzgeschützt. Ein Insolvenzverwalter muss das Fondsvermögen entweder an die Anleger ausschütten lassen oder die Verwaltung an eine andere Kapitalverwaltungsgesellschaft übertragen.
 
@@ -55,7 +56,7 @@ Sie managt den Fonds — trifft Anlageentscheidungen, verwaltet administrativ. B
 Eine unabhängige Bank verwahrt das Fondsvermögen — die eigentlichen Aktien, Anleihen, Wertpapiere. Sie prüft auch, ob die KVG die gesetzlichen Anlagegrenzen einhält.
 
 **3. Der Anleger**
-Du bist rechtlich Miteigentümer des Sondervermögens, anteilig je nach Anzahl deiner Fondsanteile.
+Dir steht das Sondervermögen anteilig nach der Anzahl deiner Fondsanteile zu, je nach Anlagebedingungen als Miteigentum oder über die treuhänderisch haltende KVG.
 
 Diese Trennung ist der Schlüssel: Weder KVG noch Verwahrstelle können allein über das Geld verfügen. Und wenn eine von beiden pleitegeht, bleibt das Fondsvermögen unangetastet.
 

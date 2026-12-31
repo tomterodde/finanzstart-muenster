@@ -2,17 +2,17 @@
 title: 'Hausratversicherung sinnvoll? Ab 10.000 € Hausrat ja, sonst nein'
 description: 'Eine Hausratversicherung lohnt sich ab etwa 10.000 € Hausratwert, für Berufseinsteiger meist für 50 bis 150 € im Jahr. Drei Stolperfallen vor dem Abschluss.'
 pubDate: '2026-04-20'
-updatedDate: '2026-06-11'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Versicherungen'
-tldr: 'Eine Hausratversicherung lohnt sich rechnerisch ab einem Hausratwert von rund 10.000 € — bei typischer Berufseinsteiger-Ausstattung ist diese Schwelle schneller erreicht als gedacht (15.000–30.000 € sind üblich). Jahresprämie liegt bei 50–150 €. Drei Stolperfallen: Unterversicherung (Faustregel 650 €/m² Wohnfläche), Zeitwert- statt Neuwertentschädigung und fehlender Fahrraddiebstahl-Einschluss (in Münster mit 5.000+ gestohlenen Fahrrädern/Jahr praktisch Pflicht). Keine Pflichtversicherung, aber für eigene Wohnung fast immer sinnvoller Grundschutz.'
+tldr: 'Eine Hausratversicherung lohnt sich rechnerisch ab einem Hausratwert von rund 10.000 € — bei typischer Berufseinsteiger-Ausstattung ist diese Schwelle schneller erreicht als gedacht (15.000–30.000 € sind üblich). Jahresprämie liegt bei 50–150 €. Drei Stolperfallen: Unterversicherung (Faustregel 650 €/m² Wohnfläche), Zeitwert- statt Neuwertentschädigung und fehlender Fahrraddiebstahl-Einschluss (in Münster mit rund 4.500 gestohlenen Fahrrädern im Jahr praktisch Pflicht). Keine Pflichtversicherung, aber für eigene Wohnung fast immer sinnvoller Grundschutz.'
 faq:
   - question: 'Ab welchem Hausratwert lohnt sich eine Hausratversicherung?'
     answer: 'Rechnerisch ab etwa 10.000 € Hausratwert — darunter zahlst du über die Jahre mehr Prämien, als der potenzielle Totalschaden ausmachen würde. Die meisten Berufseinsteiger unterschätzen ihren Hausratwert: Laptop, Smartphone, Sofa, Bett, Kleidung, Küchengeräte summieren sich schnell auf 15.000–30.000 €. Bei 50–150 € Jahresprämie ist das Verhältnis günstig.'
   - question: 'Wie hoch muss die Versicherungssumme sein?'
     answer: 'Faustregel: 650 € pro Quadratmeter Wohnfläche — bei 50 m² also 32.500 €. Bei dieser Summe bieten viele Versicherer einen "Unterversicherungsverzicht" an, der eine anteilige Leistungskürzung im Schadensfall ausschließt. Zu niedrig angesetzte Versicherungssummen sind die häufigste Ursache für Leistungskürzungen (§ 75 VVG).'
   - question: 'Ist Fahrraddiebstahl in der Hausratversicherung enthalten?'
-    answer: 'In der Grunddeckung nur Einbruchdiebstahl aus der Wohnung oder verschlossenen Räumen — einfacher Diebstahl (Fahrrad vor dem Café gestohlen) nicht. Der Zusatzbaustein "Fahrraddiebstahl" kostet 20–40 € jährlich. In fahrradintensiven Städten wie Münster mit über 5.000 gemeldeten Fahrraddiebstählen pro Jahr (Polizei NRW) praktisch Pflicht.'
+    answer: 'In der Grunddeckung nur Einbruchdiebstahl aus der Wohnung oder verschlossenen Räumen — einfacher Diebstahl (Fahrrad vor dem Café gestohlen) nicht. Der Zusatzbaustein "Fahrraddiebstahl" kostet 20–40 € jährlich. In fahrradintensiven Städten wie Münster mit rund 4.500 gemeldeten Fahrraddiebstählen im Jahr 2025 (Polizei) praktisch Pflicht.'
   - question: 'Zeitwert oder Neuwert — was ist besser?'
     answer: 'Neuwertentschädigung. Bei Zeitwerttarifen bekommst du nur den Restwert deiner Gegenstände ersetzt — ein 3 Jahre altes MacBook also deutlich unter Kaufpreis. Der Neuwert-Zuschlag kostet meistens nur 10–20 € jährlich, macht aber im Schadensfall den entscheidenden Unterschied. Standard in guten Tarifen.'
   - question: 'Was bedeutet "grobe Fahrlässigkeit" bei der Hausratversicherung?'
@@ -48,7 +48,7 @@ Die Faustregel: **Ab einem Hausratwert von 10.000 Euro wird die Versicherung rat
 
 Der Haken: Die meisten unterschätzen ihren Hausratwert massiv. Rechne selbst nach — Laptop, Smartphone, Monitor, Fahrrad, Sofa, Bett, Kleidung, Küchengeräte. Du bist schneller bei 15.000 bis 30.000 Euro, als du denkst. Die Jahresprämie von 50 bis 150 Euro ist dann eine klare Rechnung.
 
-Die Schadenseite untermauert das: Laut GDV liegt der durchschnittliche Einbruchschaden bei rund 3.200 €, der durchschnittliche Leitungswasserschaden bei rund 3.800 € — ein einziger mittlerer Schadenfall entspricht also 20 bis 60 Jahresprämien. [Was die Versicherung konkret pro Quadratmeter kostet, ist hier durchgerechnet.](/blog/hausratversicherung-kosten-qm/)
+Die Schadenseite untermauert das: Laut GDV lag der durchschnittliche Einbruchschaden 2025 bei rund 3.850 € — ein einziger mittlerer Schadenfall entspricht also vielen Jahresprämien. [Was die Versicherung konkret pro Quadratmeter kostet, ist hier durchgerechnet.](/blog/hausratversicherung-kosten-qm/)
 
 Aus eigener aktueller Erfahrung: Ich bin selbst vor Kurzem in eine neue Wohnung in Münster gezogen, und die Hausratversicherung steht bei mir als nächster Absicherungsbaustein auf der Liste — nach genau der Rechnung, die hier steht. Wer seine Einrichtung einmal ehrlich addiert hat, diskutiert nicht mehr über das Ob, sondern über die richtige Versicherungssumme.
 
@@ -68,7 +68,7 @@ In diesen Fällen: Geld sparen, Notgroschen aufbauen. Der ist ohnehin die erste 
 
 **2. Zeitwert statt Neuwert** — Billige Tarife ersetzen dir den Zeitwert. Dein 3 Jahre altes MacBook hat dann keinen Kaufpreis, sondern Restwert. Ein Tarif mit Neuwertentschädigung ist meistens nur 10 bis 20 Euro teurer pro Jahr — und macht im Schadensfall den entscheidenden Unterschied.
 
-**3. Fahrrad nicht eingeschlossen** — Einfacher Diebstahl (Fahrrad vor dem Café gestohlen) ist in der Grunddeckung nicht enthalten. In Münster, wo pro Jahr über 5.000 Fahrräder als gestohlen gemeldet werden, ist der Zusatz "Fahrraddiebstahl" fast Pflicht. Aufpreis: meist 20 bis 40 Euro pro Jahr.
+**3. Fahrrad nicht eingeschlossen** — Einfacher Diebstahl (Fahrrad vor dem Café gestohlen) ist in der Grunddeckung nicht enthalten. In Münster, wo pro Jahr rund 4.500 Fahrräder als gestohlen gemeldet werden, ist der Zusatz "Fahrraddiebstahl" fast Pflicht. Aufpreis: meist 20 bis 40 Euro pro Jahr.
 
 ## Worauf du sonst noch achten musst
 

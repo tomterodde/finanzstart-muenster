@@ -2,6 +2,7 @@
 title: 'Kirchensteuer auf Kapitalerträge: Wie das KISTAM-Verfahren und der Sperrvermerk funktionieren'
 description: 'Warum Banken Kirchensteuer auf Kapitalerträge automatisch abführen, wie die Regelabfrage beim BZSt abläuft und was ein Sperrvermerk bis zum 30. Juni bewirkt.'
 pubDate: '2026-10-20'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Vermögensaufbau'
 tldr: 'Banken fragen einmal jährlich zwischen dem 1. September und dem 31. Oktober beim Bundeszentralamt für Steuern ab, ob du einer steuererhebenden Religionsgemeinschaft angehörst. Dieses Kirchensteuerabzugsmerkmal (KISTAM) steuert, ob auf Kapitalerträge automatisch Kirchensteuer einbehalten wird. Dem kannst du mit einem Sperrvermerk widersprechen — er muss bis zum 30. Juni des Vorjahres beim BZSt eingehen. Wichtig: Der Sperrvermerk befreit nicht von der Kirchensteuer, sondern nur von der automatischen Abführung. Als Kirchenmitglied bist du dann verpflichtet, die Kapitalerträge in der Steuererklärung über die Anlage KAP zu erklären.'
@@ -82,7 +83,7 @@ Praktische Einordnung:
 
 Beim automatischen Einbehalt durch die Bank wird die Kirchensteuer auf Kapitalerträge bereits berücksichtigt — sie mindert die Abgeltungsteuer geringfügig, weil die Kirchensteuer als Sonderausgabe pauschal eingerechnet wird. Deshalb liegt der effektive Abgeltungsteuersatz für Kirchenmitglieder leicht unter 25 %.
 
-Wer stattdessen über die Veranlagung geht, bekommt denselben Effekt über den Sonderausgabenabzug — nur eben im Rahmen der Steuererklärung. Auch hier gilt: gleiches Ergebnis, anderer Weg.
+Wer stattdessen über die Veranlagung geht, bekommt denselben Effekt: Das Finanzamt berechnet die Steuer mit derselben ermäßigenden Formel (§ 32d Abs. 1 EStG), nur eben im Rahmen der Steuererklärung. Als Sonderausgabe ist diese Kirchensteuer nicht zusätzlich abziehbar. Auch hier gilt: gleiches Ergebnis, anderer Weg.
 
 ## Einordnung
 

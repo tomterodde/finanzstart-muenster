@@ -2,6 +2,7 @@
 title: 'Aussteuerung beim Krankengeld: Was nach 78 Wochen passiert'
 description: 'Aussteuerung beim Krankengeld: wann die 78 Wochen enden, wie du nahtlos Arbeitslosengeld bekommst und was mit Job und Krankenversicherung passiert.'
 pubDate: '2026-12-01'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Einkommenssicherung'
 tldr: 'Krankengeld gibt es wegen derselben Krankheit höchstens 78 Wochen innerhalb von drei Jahren (§ 48 SGB V). Die sechs Wochen Lohnfortzahlung zählen mit, gezahlt werden also höchstens 72 Wochen. Danach endet der Anspruch, das heißt Aussteuerung. Wer weiter nicht arbeiten kann, meldet sich arbeitslos: Über die Nahtlosigkeitsregelung zahlt die Arbeitsagentur Arbeitslosengeld, bis die Rentenversicherung über eine Erwerbsminderung entschieden hat. Das Arbeitsverhältnis endet durch die Aussteuerung nicht.'
@@ -57,7 +58,7 @@ Für eine andere Erkrankung gilt das nicht. Sie startet eine eigene Zählung.
 
 ## Vor der Aussteuerung: die Aufforderung nach § 51 SGB V
 
-Häufig wird die Krankenkasse schon vor Ablauf der 78 Wochen aktiv. Ist deine Erwerbsfähigkeit laut ärztlichem Gutachten erheblich gefährdet oder gemindert, kann sie dir eine Frist von zehn Wochen setzen, um bei der Rentenversicherung eine Reha zu beantragen (§ 51 Abs. 1 SGB V).
+Häufig wird die Krankenkasse schon vor Ablauf der 78 Wochen aktiv. Ist deine Erwerbsfähigkeit laut ärztlichem Gutachten erheblich gefährdet oder gemindert, kann sie dir eine Frist von vier Wochen setzen, um bei der Rentenversicherung eine Reha zu beantragen (§ 51 Abs. 1 SGB V).
 
 Diese Frist ist ernst zu nehmen. Stellst du den Antrag nicht rechtzeitig, endet das Krankengeld mit Ablauf der Frist, also unter Umständen Monate vor der Aussteuerung (§ 51 Abs. 3 SGB V). Stellst du ihn später, lebt der Anspruch erst ab diesem Tag wieder auf.
 

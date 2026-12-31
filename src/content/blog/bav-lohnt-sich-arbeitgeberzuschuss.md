@@ -2,18 +2,19 @@
 title: 'Betriebliche Altersvorsorge: Wann lohnt sich die bAV wirklich?'
 description: 'Lohnt sich die betriebliche Altersvorsorge? Was der Arbeitgeberzuschuss bringt, was versteckte Kosten kosten — und wann ein ETF besser ist.'
 pubDate: '2026-05-02'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Altersvorsorge'
-tldr: 'Die betriebliche Altersvorsorge funktioniert über Entgeltumwandlung: Beiträge bis 3.624 € pro Jahr (2025) sind steuer- und bis 7.248 € sozialabgabenfrei. Seit 2019 muss der Arbeitgeber bei Neuverträgen mindestens 15 % Zuschuss zahlen, wenn er durch die Umwandlung Sozialabgaben spart. Entscheidend für den Vorteil gegenüber einem ETF-Sparplan ist der Arbeitgeberzuschuss: Ab 25 % wird die bAV klar attraktiv, bei 50 % kaum zu schlagen. Im Alter fallen volle Kranken-/Pflegeversicherungsbeiträge und nachgelagerte Besteuerung an.'
+tldr: 'Die betriebliche Altersvorsorge funktioniert über Entgeltumwandlung: Beiträge bis 8.496 € pro Jahr (2027) sind steuer- und bis 4.248 € sozialabgabenfrei. Seit 2019 muss der Arbeitgeber bei Neuverträgen mindestens 15 % Zuschuss zahlen, wenn er durch die Umwandlung Sozialabgaben spart. Entscheidend für den Vorteil gegenüber einem ETF-Sparplan ist der Arbeitgeberzuschuss: Ab 25 % wird die bAV klar attraktiv, bei 50 % kaum zu schlagen. Im Alter fallen volle Kranken-/Pflegeversicherungsbeiträge und nachgelagerte Besteuerung an.'
 faq:
   - question: 'Was ist Entgeltumwandlung?'
-    answer: 'Entgeltumwandlung bedeutet: Du verzichtest auf einen Teil deines Bruttogehalts, der direkt in einen Altersvorsorgevertrag eingezahlt wird. Bis 3.624 € pro Jahr (2025) ist der Beitrag steuer- und bis 7.248 € sozialabgabenfrei (§ 3 Nr. 63 EStG). Dadurch sinkt das steuerpflichtige Brutto und damit auch Steuer- und SV-Last.'
+    answer: 'Entgeltumwandlung bedeutet: Du verzichtest auf einen Teil deines Bruttogehalts, der direkt in einen Altersvorsorgevertrag eingezahlt wird. Bis 8.496 € pro Jahr (2027) ist der Beitrag steuer- und bis 4.248 € sozialabgabenfrei (§ 3 Nr. 63 EStG). Dadurch sinkt das steuerpflichtige Brutto und damit auch Steuer- und SV-Last.'
   - question: 'Muss der Arbeitgeber einen Zuschuss zahlen?'
     answer: 'Ja, bei Neuverträgen seit 2019 mindestens 15 % des umgewandelten Betrags (§ 1a Abs. 1a BetrAVG), sofern der Arbeitgeber durch die Umwandlung Sozialversicherungsbeiträge spart. Für Altverträge vor 2019 gilt das seit 2022. Viele Arbeitgeber zahlen freiwillig 20–50 %.'
   - question: 'Wann lohnt sich die bAV im Vergleich zum ETF-Sparplan?'
     answer: 'Bei 50 % Arbeitgeberzuschuss ist die bAV fast immer überlegen — der sofortige Renditehebel ist hoch. Bei 25–50 % in der Regel attraktiv, abhängig von den Produktkosten. Bei nur 15 % Pflichtzuschuss kommt es auf Produktqualität und individuelle Steuersituation an. Ohne Zuschuss ist ein ETF-Sparplan wegen niedrigerer Kosten und voller Flexibilität meist besser.'
   - question: 'Wie wird die bAV-Rente im Alter besteuert?'
-    answer: 'Nachgelagert als Einkommen nach § 19 oder § 22 EStG (je nach Durchführungsweg). Zusätzlich fallen volle Beiträge zur gesetzlichen Kranken- und Pflegeversicherung an (aktuell rund 18 %, abhängig vom Zusatzbeitrag) — ein Punkt, der bei der Hochrechnung oft unterschätzt wird.'
+    answer: 'Nachgelagert als Einkommen nach § 19 oder § 22 EStG (je nach Durchführungsweg). Zusätzlich fallen volle Beiträge zur gesetzlichen Kranken- und Pflegeversicherung an (2027 rund 21,1 %, abhängig vom Zusatzbeitrag; in der Krankenversicherung mit Freibetrag von 206,50 €/Monat für Pflichtversicherte) — ein Punkt, der bei der Hochrechnung oft unterschätzt wird.'
   - question: 'Was passiert mit der bAV bei Jobwechsel?'
     answer: 'Der Vertrag kann zum neuen Arbeitgeber mitgenommen (Portabilität nach § 4 BetrAVG) oder beitragsfrei gestellt werden. Die Übertragung ist nicht immer verlustfrei, insbesondere bei Direktversicherungen mit hohen Abschlusskosten in den ersten Jahren. Vor einem Wechsel lohnt ein genauer Blick in den Vertrag.'
 sources:
@@ -34,7 +35,7 @@ Die betriebliche Altersvorsorge klingt nach einem geschenkten Vorteil: Steuern u
 
 Du verzichtest auf einen Teil deines Bruttogehalts (Entgeltumwandlung) — dieser Betrag geht direkt in einen Altersvorsorgevertrag. Du sparst:
 - Lohnsteuer auf den umgewandelten Betrag
-- Sozialversicherungsbeiträge (bis 3.624 Euro/Jahr steuerfrei, bis 7.248 Euro sozialabgabenfrei, Stand 2025)
+- Sozialversicherungsbeiträge (bis 8.496 Euro/Jahr steuerfrei, bis 4.248 Euro sozialabgabenfrei, Stand 2027)
 
 **Seit 2019 gilt:** Bei Neuverträgen muss der Arbeitgeber mindestens **15 % des umgewandelten Betrags** als Pflicht-Zuschuss dazugeben — wenn er durch deine Entgeltumwandlung Sozialabgaben spart.
 
@@ -49,7 +50,7 @@ Du verzichtest auf einen Teil deines Bruttogehalts (Entgeltumwandlung) — diese
 ## Was gegen die bAV spricht
 
 **Abzüge im Alter:** Als Rentner zahlst du auf die bAV-Leistungen:
-- Volle Kranken- und Pflegeversicherungsbeiträge (aktuell ~18 %)
+- Volle Kranken- und Pflegeversicherungsbeiträge (2027 rund 21,1 %, KV erst über 206,50 € im Monat)
 - Einkommensteuer (nachgelagerte Besteuerung)
 
 **Geringere gesetzliche Rente:** Weil du auf Bruttogehalt verzichtest, sinken deine sozialversicherungspflichtigen Einnahmen — du sammelst weniger Rentenpunkte. Dieser Effekt ist bei jungen Menschen mit langer Ansparzeit spürbar.
@@ -79,7 +80,7 @@ Ob die bAV für deine Einkommenssituation, dein Unternehmen und deine Lebensplan
 ## Vertiefung
 
 - [bAV Nachteile: Für wen lohnt sich die betriebliche Altersvorsorge nicht?](/blog/bav-nachteile-fuer-wen-lohnt-es-nicht/) — Sechs zentrale Nachteile, die in Verkaufsgesprächen oft unterschlagen werden.
-- [Welche Altersvorsorge lohnt sich 2026 wirklich?](/blog/beste-altersvorsorge-vergleich-2026/) — bAV im direkten Vergleich mit allen anderen Optionen.
+- [Welche Altersvorsorge lohnt sich 2027 wirklich?](/blog/beste-altersvorsorge-vergleich-2026/) — bAV im direkten Vergleich mit allen anderen Optionen.
 - [Wie viel pro Monat für Altersvorsorge sparen?](/blog/wie-viel-monatlich-altersvorsorge-sparen/) — Konkrete Tabelle nach Bruttogehalt.
 
 ## Fazit

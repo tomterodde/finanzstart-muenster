@@ -2,6 +2,7 @@
 title: 'Zinseszins einfach erklärt: Der mächtigste Hebel beim Vermögensaufbau'
 description: 'Was ist Zinseszins und warum ist er so mächtig? Einfache Erklärung mit Beispielrechnungen für Berufseinsteiger in Münster.'
 pubDate: '2026-04-08'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Grundlagen'
 tldr: 'Zinseszins bedeutet, dass du Zinsen auch auf bereits angesammelte Zinsen bekommst — das Kapital wächst exponentiell statt linear. Wer mit 25 statt mit 35 anfängt, hat bei gleicher Einmalanlage von 5.000 € und 5 % Rendite am Ende rund 14.000 € mehr. Entscheidend ist nicht der Betrag, sondern der Zeitpunkt.'
@@ -11,7 +12,7 @@ faq:
   - question: 'Wie viel bringt ein Sparplan von 100 € monatlich über 30 Jahre?'
     answer: 'Bei 6 % p.a. Rendite werden aus 36.000 € Einzahlungen rund 100.450 € — das entspricht fast einer Verdreifachung durch den Zinseszinseffekt. Je höher die Rendite, desto stärker der Effekt.'
   - question: 'Warum zerstört ein Sparbuch den Zinseszinseffekt?'
-    answer: 'Sparbücher zahlen aktuell 0,1–1 % Zinsen. Nach Inflation (rund 2 %) ist die reale Rendite negativ — der Zinseszins wirkt nur bei Anlageformen, deren Rendite die Inflation übersteigt.'
+    answer: 'Sparbücher zahlen aktuell 0,1–1 % Zinsen. Nach Inflation (November 2026: 2,6 %) ist die reale Rendite negativ — der Zinseszins wirkt nur bei Anlageformen, deren Rendite die Inflation übersteigt.'
   - question: 'Ab welchem Alter lohnt sich der Einstieg in den Vermögensaufbau?'
     answer: 'So früh wie möglich. Wer mit 25 einmalig 5.000 € bei 5 % anlegt, hat mit 65 rund 35.200 €. Wer bis 35 wartet und dann 5.000 € anlegt, hat mit 65 nur 21.610 € — ohne einen Cent weniger einzuzahlen.'
 sources:

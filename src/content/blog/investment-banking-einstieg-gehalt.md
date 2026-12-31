@@ -2,7 +2,7 @@
 title: 'Investment Banking: Einstieg, Gehalt und der Weg dorthin'
 description: 'Was verdient man im Investment Banking, wie läuft der Einstieg und welche Exit-Optionen gibt es? Gehalt, Arbeitszeiten und Karrierewege realistisch eingeordnet.'
 pubDate: '2026-07-04'
-updatedDate: '2026-08-25'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Karriere & Einkommen'
 tldr: 'Investment-Banking-Analysten in Deutschland starten bei rund 70.000–90.000 € Grundgehalt plus Bonus, in London deutlich höher. Der Preis sind 60–80-Stunden-Wochen. Das IB gilt als Sprungbrett — viele wechseln nach zwei bis drei Jahren in Private Equity oder ins Unternehmertum.'
@@ -14,10 +14,9 @@ faq:
   - question: 'Wie viele Stunden arbeitet man im Investment Banking?'
     answer: 'Investment-Banking-Analysten arbeiten in den ersten Jahren typischerweise 60–80 Stunden pro Woche, in intensiven Deal-Phasen auch mehr. Die hohen Gehälter sind im Wesentlichen eine Kompensation für diese Belastung und das hohe Arbeitstempo.'
 sources:
-  - title: 'Gehaltsreport Banken und Finanzdienstleistungen'
+  - title: 'Verdienste nach Branchen und Berufen'
     publisher: 'Statistisches Bundesamt (Destatis)'
-    year: 2024
-    url: 'https://www.destatis.de'
+    url: 'https://www.destatis.de/DE/Themen/Arbeit/Verdienste/_inhalt.html'
 ---
 
 Kaum ein Berufseinstieg ist so umrankt von Mythen wie das Investment Banking: Sechsstellige Gehälter mit Mitte zwanzig, aber auch Nächte im Büro und Wochenenden am Modell. Was davon stimmt?

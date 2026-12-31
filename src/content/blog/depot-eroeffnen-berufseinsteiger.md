@@ -2,15 +2,15 @@
 title: 'Depot eröffnen als Berufseinsteiger: Worauf du achten solltest'
 description: 'Wie eröffne ich ein Wertpapierdepot? Was sind die Unterschiede zwischen Banken, Direktbanken und Neo-Brokern — und worauf kommt es wirklich an?'
 pubDate: '2026-04-09'
-updatedDate: '2026-10-28'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Vermögensaufbau'
-tldr: 'Ein Wertpapierdepot ist die Voraussetzung für ETF-Sparpläne und Aktienkauf — seit PSD2 (2018) ist die Eröffnung online in 15 Minuten via Video-Ident (GwG § 12) möglich. Drei Anbietertypen: Filialbank (teuer, 20–90 €/Jahr Depotgebühr), Direktbank (ING, DKB, Comdirect: 0 €, große Auswahl), Neo-Broker (Trade Republic, Scalable: 0 €, oft kostenlose Sparpläne). Wertpapiere sind als Sondervermögen insolvenzgeschützt (KAGB). Freistellungsauftrag einrichten: Sparerpauschbetrag 1.000 € (2.000 € bei Ehepaaren, § 20 Abs. 9 EStG).'
+tldr: 'Ein Wertpapierdepot ist die Voraussetzung für ETF-Sparpläne und Aktienkauf — die Eröffnung ist online in etwa 15 Minuten per Video-Ident möglich. Drei Anbietertypen: Filialbank (teuer, 20–90 €/Jahr Depotgebühr), Direktbank (ING, DKB, Comdirect: 0 €, große Auswahl), Neo-Broker (Trade Republic, Scalable: 0 €, oft kostenlose Sparpläne). Wertpapiere im Depot gehören dir und sind bei einer Pleite der Bank geschützt, Fonds und ETFs zusätzlich als Sondervermögen (KAGB). Freistellungsauftrag einrichten: Sparerpauschbetrag 1.000 € (2.000 € bei Ehepaaren, § 20 Abs. 9 EStG).'
 faq:
   - question: 'Welche Unterlagen brauche ich für die Depoteröffnung?'
     answer: 'Personalausweis oder Reisepass für die Video-Ident oder PostIdent-Verifikation (§ 12 GwG), Steuer-ID (für Abgeltungssteuer-Abwicklung), IBAN eines Referenzkontos für Ein- und Auszahlungen. Bei deutschen Anbietern liegt der gesamte Eröffnungsprozess bei 15–30 Minuten.'
   - question: 'Sind meine Wertpapiere im Depot sicher, wenn der Broker pleitegeht?'
-    answer: 'Ja. Wertpapiere werden als Sondervermögen nach KAGB getrennt vom Bankvermögen verwahrt — sie gehören rechtlich dir, nicht dem Broker. Bei Insolvenz bekommst du dein Depot zu einem anderen Institut übertragen. Zusätzlich greift die gesetzliche Anlegerentschädigung (EdW) bis 90 % des Forderungswerts, maximal 20.000 €, für nicht herausgegebene Wertpapiere.'
+    answer: 'Ja. Wertpapiere werden getrennt vom Bankvermögen verwahrt — sie gehören rechtlich dir, nicht dem Broker. Fonds und ETFs sind zusätzlich Sondervermögen nach KAGB. Bei Insolvenz bekommst du dein Depot zu einem anderen Institut übertragen. Zusätzlich greift die gesetzliche Anlegerentschädigung (EdW) bis 90 % des Forderungswerts, maximal 20.000 €, für nicht herausgegebene Wertpapiere.'
   - question: 'Was ist ein Freistellungsauftrag und wie viel spare ich?'
     answer: 'Der Freistellungsauftrag stellt Kapitalerträge bis zum Sparerpauschbetrag von 1.000 € (bzw. 2.000 € bei zusammen veranlagten Ehepaaren, § 20 Abs. 9 EStG) von der Abgeltungssteuer frei. Ohne Freistellung zahlst du auf jeden Euro Dividende oder Gewinn 26,375 % Kapitalertragsteuer (inkl. Soli), mit Freistellung bis zum Pauschbetrag 0 €. Ersparnis: bis zu 263 € jährlich.'
   - question: 'Was kostet ein ETF-Sparplan bei deutschen Brokern?'
@@ -37,7 +37,7 @@ Ein Depot ist kein kompliziertes Produkt. Aber die Wahl des Anbieters beeinfluss
 
 Ein Wertpapierdepot ist das Konto, auf dem deine Wertpapiere — Aktien, ETFs, Anleihen, Fonds — verwahrt werden. Ohne Depot kannst du keine Wertpapiere kaufen oder halten.
 
-Das Depot ist getrennt vom Girokonto. Es gehört dir — auch wenn der Anbieter insolvent geht, sind deine Wertpapiere als Sondervermögen geschützt.
+Das Depot ist getrennt vom Girokonto. Es gehört dir — auch wenn der Anbieter insolvent geht, sind deine Wertpapiere geschützt, weil sie nicht zum Vermögen des Anbieters gehören.
 
 ## Die drei Anbietertypen im Vergleich
 
@@ -82,7 +82,7 @@ Jedem Anleger steht ein Sparerpauschbetrag von 1.000 Euro pro Jahr zu (2.000 Eur
 
 Damit das greift, musst du beim Depot einen **Freistellungsauftrag** einrichten. Das kostet zwei Minuten und spart dir sofort Steuern auf Dividenden und realisierte Gewinne.
 
-Wer studiert oder wenig verdient, kann einen Schritt weiter gehen: Liegt das zu versteuernde Einkommen voraussichtlich unter dem Grundfreibetrag (2026: 12.348 Euro), setzt die [NV-Bescheinigung](/blog/nv-bescheinigung-beantragen/) den Steuerabzug ganz aus — auch über 1.000 Euro hinaus. Sie ersetzt bei der jeweiligen Bank den Freistellungsauftrag.
+Wer studiert oder wenig verdient, kann einen Schritt weiter gehen: Liegt das zu versteuernde Einkommen voraussichtlich unter dem Grundfreibetrag (Stand 2027: 12.348 Euro), setzt die [NV-Bescheinigung](/blog/nv-bescheinigung-beantragen/) den Steuerabzug ganz aus — auch über 1.000 Euro hinaus. Sie ersetzt bei der jeweiligen Bank den Freistellungsauftrag.
 
 ## Fazit
 

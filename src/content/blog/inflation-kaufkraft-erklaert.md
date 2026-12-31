@@ -2,6 +2,7 @@
 title: 'Inflation einfach erklärt: Warum dein Geld auf dem Sparbuch schrumpft'
 description: 'Was ist Inflation, wie wirkt sie auf Kaufkraft und Ersparnisse, und was kannst du dagegen tun? Grundlagen für Berufseinsteiger in Münster.'
 pubDate: '2026-04-08'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Grundlagen'
 tldr: 'Inflation ist der allgemeine Anstieg des Preisniveaus — gemessen am Warenkorb des Statistischen Bundesamts. EZB-Zielwert: 2 % p.a. Bei 0,5 % Sparbuchzins und 2,5 % Inflation ergibt sich eine reale Rendite von −2 %. 10.000 € verlieren bei 3 % Inflation über 30 Jahre fast 60 % Kaufkraft (auf rund 4.120 € real). Aktien-ETFs und Sachwerte (Immobilien) haben historisch die Kaufkraft besser erhalten als Sparkonten, bieten aber keine Garantie.'
@@ -9,7 +10,7 @@ faq:
   - question: 'Was ist Inflation?'
     answer: 'Inflation beschreibt den allgemeinen Anstieg des Preisniveaus über einen Zeitraum. Das Statistische Bundesamt misst sie monatlich anhand eines Warenkorbs aus typischen Waren und Dienstleistungen. Bei 3 % Inflation haben 100 € heute in einem Jahr noch die Kaufkraft von rund 97 €.'
   - question: 'Wie hoch ist die Inflation in Deutschland aktuell?'
-    answer: 'Der langfristige EZB-Zielwert liegt bei 2 % pro Jahr. 2022/2023 lag die deutsche Verbraucherpreisinflation zeitweise über 8 % (Energiepreisschock, Lieferketten), 2024 hat sie sich wieder Richtung 2 %-Korridor bewegt. Aktuelle Monatswerte veröffentlicht Destatis.'
+    answer: 'Der langfristige EZB-Zielwert liegt bei 2 % pro Jahr. 2022/2023 lag die deutsche Verbraucherpreisinflation zeitweise über 8 % (Energiepreisschock, Lieferketten). Im November 2026 lag sie bei 2,6 %. Aktuelle Monatswerte veröffentlicht Destatis.'
   - question: 'Was ist die reale Rendite?'
     answer: 'Reale Rendite = Nominalzins minus Inflation. Bei 0,5 % Sparbuchzins und 2,5 % Inflation ergibt sich eine reale Rendite von −2 % — dein Kapital verliert Kaufkraft, obwohl der nominale Kontostand stabil bleibt. Nur wer über der Inflationsrate Rendite erzielt, wächst real.'
   - question: 'Welche Anlagen schützen vor Inflation?'
@@ -27,7 +28,7 @@ sources:
 
 100 Euro in der Tasche. Die Zahl ändert sich nicht. Aber was du dafür bekommst — das ändert sich jedes Jahr. Manchmal schnell, manchmal langsam. Das ist Inflation.
 
-Zwischen 2021 und 2023 hat die Inflation in Deutschland zeitweise über 8 % betragen. Wer in dieser Zeit 10.000 Euro auf dem Sparbuch hatte, hat real über 800 Euro Kaufkraft verloren — pro Jahr. Der Kontostand blieb unverändert, die Kaufkraft nicht.
+Zwischen 2021 und 2023 hat die Inflation in Deutschland zeitweise über 8 % betragen. Wer in dieser Zeit 10.000 Euro auf dem Sparbuch hatte, hat bei 8 % Inflation in einem Jahr real rund 740 Euro Kaufkraft verloren. Der Kontostand blieb unverändert, die Kaufkraft nicht.
 
 Inflation ist keine abstrakte Wirtschaftsgröße. Sie bestimmt, wie viel deine Ersparnisse in 10, 20 oder 30 Jahren noch wert sind.
 

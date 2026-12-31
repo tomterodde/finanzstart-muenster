@@ -2,20 +2,21 @@
 title: 'Krankentagegeld für Selbstständige: Tagegeld richtig wählen'
 description: 'Wie hoch sollte das Krankentagegeld für Selbstständige sein? Karenzzeit, Tagessatz und Beispielrechnung — plus Vergleich von GKV-Wahltarif und PKV-Tarif.'
 pubDate: '2026-06-02'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Einkommenssicherung'
 tldr: 'Selbstständige sollten ihr Krankentagegeld auf 70 bis 80 % des Netto-Einkommens kalibrieren, um Lebenshaltung und laufende Betriebsfixkosten zu decken. Die Karenzzeit (Beginn der Leistung) wird so gewählt, dass sie durch die eigene Liquiditätsreserve gedeckt ist — meist 22 oder 43 Tage. PKV-Tarife sind in der Regel günstiger als GKV-Wahltarife.'
 faq:
   - question: 'Brauchen Selbstständige ein Krankentagegeld?'
-    answer: 'Ja, wenn die Liquiditätsreserve eine längere Krankheit nicht abdecken kann. In der gesetzlichen Krankenversicherung erhalten Selbstständige standardmäßig kein Krankengeld — der Anspruch muss durch einen Wahltarif oder eine private Krankentagegeldversicherung aktiv abgesichert werden.'
+    answer: 'Ja, wenn die Liquiditätsreserve eine längere Krankheit nicht abdecken kann. In der gesetzlichen Krankenversicherung erhalten Selbstständige standardmäßig kein Krankengeld — der Anspruch muss durch eine Wahlerklärung, einen Wahltarif oder eine private Krankentagegeldversicherung aktiv abgesichert werden.'
   - question: 'Wie hoch sollte das Krankentagegeld sein?'
-    answer: 'Faustformel: 70 bis 80 % des monatlichen Nettoeinkommens, geteilt durch 30. Bei 3.000 € Netto sind das 70 bis 80 € pro Tag. Die Höhe soll Lebenshaltung plus unvermeidbare Geschäftsfixkosten (Miete, Versicherungen, Kredite) decken — aber nicht den vollen Verdienstausfall ersetzen, sonst zahlt der Versicherer ohnehin nicht aus.'
+    answer: 'Faustformel: 70 bis 80 % des monatlichen Nettoeinkommens, geteilt durch 30. Bei 3.000 € Netto sind das 70 bis 80 € pro Tag. Die Höhe soll Lebenshaltung plus unvermeidbare Geschäftsfixkosten (Miete, Versicherungen, Kredite) decken — aber nicht über dem Nettoeinkommen liegen, sonst kürzt der Versicherer.'
   - question: 'Welche Karenzzeit ist sinnvoll?'
-    answer: 'Die Karenzzeit ist der Zeitraum nach Krankheitsbeginn, in dem noch kein Tagegeld fließt. Wer 2 bis 3 Monatsnetto an Liquiditätsreserve hat, kann eine 43-Tage-Karenz wählen — das ist deutlich günstiger als der Start ab dem 22. oder 8. Tag. Wer keine Reserve hat, wählt einen früheren Leistungsbeginn.'
+    answer: 'Die Karenzzeit ist der Zeitraum nach Krankheitsbeginn, in dem noch kein Tagegeld fließt. Wer 2 bis 3 Monatsnetto an Liquiditätsreserve hat, kann den Leistungsbeginn ab dem 43. Tag wählen — das ist deutlich günstiger als der Start ab dem 22. oder 8. Tag. Wer keine Reserve hat, wählt einen früheren Leistungsbeginn.'
   - question: 'Was kostet Krankentagegeld für Selbstständige?'
     answer: 'Die Prämie hängt von Alter, Gesundheitszustand, Tagegeld und Karenzzeit ab. Grober Rahmen für einen 30-jährigen Selbstständigen mit 80 €/Tag ab dem 43. Tag: 25 bis 50 € im Monat über die PKV. Der GKV-Wahltarif ist meist 2- bis 3-mal so teuer, oft 80 bis 150 € im Monat.'
   - question: 'Was ist der Unterschied zum Krankengeld der GKV?'
-    answer: 'Das gesetzliche Krankengeld zahlen Krankenkassen ab dem 43. Tag der Arbeitsunfähigkeit für maximal 78 Wochen, in Höhe von 70 % des Bruttoarbeitsentgelts. Selbstständige haben darauf nur Anspruch, wenn sie freiwillig einen Wahltarif gewählt haben — sonst fließt nichts.'
+    answer: 'Das gesetzliche Krankengeld zahlen Krankenkassen ab dem 43. Tag der Arbeitsunfähigkeit für maximal 78 Wochen, in Höhe von 70 % des Bruttoarbeitsentgelts. Selbstständige haben darauf nur Anspruch, wenn sie eine Wahlerklärung abgegeben (seit 2027 meist mit drei Monaten Wartezeit) oder einen Wahltarif gewählt haben — sonst fließt nichts.'
 sources:
   - title: '§ 44 SGB V — Krankengeld'
     publisher: 'Bundesministerium der Justiz'
@@ -37,7 +38,7 @@ Selbstständige tragen das Krankheitsrisiko allein. Wer drei Monate ausfällt, h
 Angestellte werden im Krankheitsfall die ersten sechs Wochen vom Arbeitgeber bezahlt, danach übernimmt die gesetzliche Krankenkasse mit dem Krankengeld (70 % vom Bruttoeinkommen). Selbstständige haben weder die Lohnfortzahlung noch automatisch das Krankengeld.
 
 Konkret:
-- **Hauptberuflich Selbstständige in GKV:** Standardmäßig kein Krankengeld ab Tag 43. Wer einen Anspruch will, muss aktiv einen Wahltarif nach § 53 Abs. 6 SGB V abschließen.
+- **Hauptberuflich Selbstständige in GKV:** Standardmäßig kein Krankengeld ab Tag 43. Wer einen Anspruch will, muss ihn per Wahlerklärung nach § 44 Abs. 2 SGB V erklären (Krankengeld ab Tag 43, seit 2027 meist erst nach drei Monaten Wartezeit) oder einen Wahltarif nach § 53 Abs. 6 SGB V abschließen.
 - **Selbstständige in PKV:** Krankentagegeld ist als optionaler Zusatzbaustein zur Krankenversicherung wählbar. Ohne Abschluss fließt nichts.
 - **Nebenberuflich Selbstständige in GKV:** Anspruch über die Hauptbeschäftigung. Wenn das Nebeneinkommen wesentlich zur Lebenshaltung beiträgt, bleibt trotzdem eine Lücke.
 
@@ -71,7 +72,7 @@ Die Karenzzeit ist der Zeitraum nach Krankheitsbeginn, in dem noch kein Tagegeld
 
 | Karenzzeit | Leistungsbeginn | Voraussetzung |
 |---|---|---|
-| 4 Tage | ab 8. Tag | sehr hohe Prämie, selten sinnvoll |
+| 7 Tage | ab 8. Tag | sehr hohe Prämie, selten sinnvoll |
 | 21 Tage | ab 22. Tag | Liquiditätsreserve ~1 Monatsnetto |
 | 42 Tage | ab 43. Tag | Liquiditätsreserve ~2 Monatsnetto |
 | 91 Tage | ab 92. Tag | Liquiditätsreserve ~3 Monatsnetto |
@@ -123,9 +124,9 @@ Drei Konstellationen, die im Leistungsfall zum Problem werden:
 
 **1. Tagegeld zu hoch angesetzt.** Bei einem Tagegeld von 150 € auf 2.500 € Netto kürzt der Versicherer im Schadenfall — eine effektive Übersicherung gibt es nicht.
 
-**2. Karenzzeit zu kurz ohne Bedarf.** Wer 4 Tage Karenz wählt, ohne dafür einen Liquiditäts-Engpass zu vermeiden, zahlt jahrelang erhebliche Prämienaufschläge.
+**2. Karenzzeit zu kurz ohne Bedarf.** Wer nur 7 Tage Karenz wählt, ohne dafür einen Liquiditäts-Engpass zu vermeiden, zahlt jahrelang erhebliche Prämienaufschläge.
 
-**3. Krankentagegeld als Ersatz für BU verstanden.** Krankentagegeld zahlt bei akuter Arbeitsunfähigkeit, maximal 78 Wochen (bei der GKV-analogen Variante). Wer dauerhaft berufsunfähig ist, braucht eine [Berufsunfähigkeitsversicherung](/blog/bu-selbststaendige-besonderheiten/) — das Tagegeld läuft dann aus.
+**3. Krankentagegeld als Ersatz für BU verstanden.** Krankentagegeld zahlt bei akuter Arbeitsunfähigkeit, und endet bei Berufsunfähigkeit (das gesetzliche Krankengeld nach spätestens 78 Wochen). Wer dauerhaft berufsunfähig ist, braucht eine [Berufsunfähigkeitsversicherung](/blog/bu-selbststaendige-besonderheiten/) — das Tagegeld läuft dann aus.
 
 ## Fazit
 

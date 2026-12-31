@@ -2,6 +2,7 @@
 title: 'Altersvorsorgedepot oder normaler ETF-Sparplan? Die Entscheidung im Detail'
 description: 'Lohnt sich das geförderte Altersvorsorgedepot gegenüber einem freien ETF-Sparplan? Förderquote, Kosten, Bindung und Flexibilität im direkten Vergleich.'
 pubDate: '2026-08-25'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Altersvorsorge'
 tldr: 'Beide Wege investieren in ETFs — der Unterschied liegt in Förderung und Bindung. Das Altersvorsorgedepot bringt bis zu 30 % staatliche Förderung (Zulage bis 540 €/Jahr auf 1.800 € Eigenbeitrag) und steuerfreies Wachstum, dafür ist das Kapital bis mindestens 65 gebunden und die Auszahlung nachgelagert versteuert. Ein normaler ETF-Sparplan bekommt keine Förderung und unterliegt laufender Abgeltungssteuer inklusive Vorabpauschale, ist dafür aber jederzeit verfügbar — für Notgroschen, vorgezogene Ziele oder wenn Flexibilität wichtiger ist als Förderung. Beide Bausteine schließen sich nicht aus: viele kombinieren geförderte Basis und flexiblen Sparplan.'
@@ -57,7 +58,7 @@ Beim Altersvorsorgedepot ist das Standardprodukt auf **1,0 % p.a.** gedeckelt. E
 
 In der Praxis ist die Entscheidung selten ein Entweder-oder. Wer die geförderten 1.800 €/Jahr über das Altersvorsorgedepot spart, nimmt die volle Zulage mit — für alles, was darüber hinausgeht oder kurzfristiger verfügbar sein soll, bleibt ein normaler ETF-Sparplan die naheliegende Ergänzung. So verbindest du den Förderungsvorteil mit der Flexibilität, die ein reines Fördersparen nicht bietet.
 
-Wie sich das Altersvorsorgedepot insgesamt in die Vorsorge-Planung einordnet — auch im Vergleich zu Rürup, bAV und Riester-Bestandsverträgen —, zeigt der [Überblick der Altersvorsorge-Optionen 2026](/blog/beste-altersvorsorge-vergleich-2026/).
+Wie sich das Altersvorsorgedepot insgesamt in die Vorsorge-Planung einordnet — auch im Vergleich zu Rürup, bAV und Riester-Bestandsverträgen —, zeigt der [Überblick der Altersvorsorge-Optionen 2027](/blog/beste-altersvorsorge-vergleich-2026/).
 
 ## Fazit
 

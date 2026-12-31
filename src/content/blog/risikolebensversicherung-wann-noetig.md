@@ -2,9 +2,10 @@
 title: 'Risikolebensversicherung: Wann sie nötig ist — und wann nicht'
 description: 'Wann brauche ich eine Risikolebensversicherung? Was sie kostet, wann sie unverzichtbar ist und für wen sie überflüssig ist.'
 pubDate: '2026-04-28'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Einkommenssicherung'
-tldr: 'Die Risikolebensversicherung (RLV) zahlt eine vereinbarte Summe an Hinterbliebene, wenn der Versicherte während der Laufzeit stirbt. Kein Sparanteil, kein Rückkaufswert — dadurch günstig: gesunde 30-Jährige zahlen für 300.000 € Versicherungssumme und 20 Jahre Laufzeit oft 10–20 € monatlich. Unverzichtbar bei Kindern, Immobilienkredit oder unverheirateten Paaren. Faustregel Versicherungssumme: 3–5 Jahresnettogehälter plus Restschuld. Kapitallebensversicherungen sind wegen Kostenstruktur selten empfehlenswert — RLV plus ETF-Sparplan ist transparenter.'
+tldr: 'Die Risikolebensversicherung (RLV) zahlt eine vereinbarte Summe an Hinterbliebene, wenn der Versicherte während der Laufzeit stirbt. Kein Sparanteil, kein Rückkaufswert — dadurch günstig: gesunde 30-Jährige zahlen für 300.000 € Versicherungssumme und 20 Jahre Laufzeit oft 10–20 € monatlich. Unverzichtbar bei Kindern, Immobilienkredit oder unverheirateten Paaren. Faustregel Versicherungssumme: 3–5 Jahresnettogehälter plus Restschuld. Todesfallschutz und Vermögensaufbau lassen sich getrennt oft transparenter regeln als in einer klassischen Kapitallebensversicherung.'
 faq:
   - question: 'Wer braucht eine Risikolebensversicherung?'
     answer: 'Primär: Eltern mit Kindern, Paare mit Immobilienkredit, unverheiratete Paare (keine gesetzliche Hinterbliebenenrente), Alleinverdiener-Haushalte. Ziel ist immer, Personen abzusichern, die wirtschaftlich vom eigenen Einkommen abhängen, oder Kredite, die sonst die Hinterbliebenen belasten würden.'
@@ -13,7 +14,7 @@ faq:
   - question: 'Was kostet eine Risikolebensversicherung?'
     answer: 'Für gesunde Nichtraucher zwischen 30 und 40 liegen Jahresprämien typischerweise bei 100–250 € bei 300.000 € Versicherungssumme und 20 Jahren Laufzeit. Raucher zahlen meist das 2- bis 3-fache. Vorerkrankungen führen je nach Schwere zu Zuschlägen oder Ausschlüssen.'
   - question: 'Sollte ich eine Kapitallebensversicherung abschließen?'
-    answer: 'Meist nein. Kombiprodukte mit Sparanteil (Kapital-/Renten-Lebensversicherung) haben hohe Kosten und sind intransparent. Sinnvoller ist die Trennung: günstige reine Risikolebensversicherung für den Todesfallschutz plus ETF-Sparplan für den Vermögensaufbau — jedes Produkt tut dann, was es am besten kann.'
+    answer: 'Für den reinen Todesfallschutz brauchst du sie nicht. Eine klassische Kapitallebensversicherung bindet Schutz und Sparen in einem Vertrag und ist weniger flexibel. Oft ist die Trennung sinnvoller: eine reine Risikolebensversicherung für den Todesfall und der Vermögensaufbau separat, etwa über eine geförderte oder fondsgebundene Vorsorge, bei Bedarf ergänzt um einen ETF-Sparplan.'
   - question: 'Muss der Begünstigte namentlich genannt werden?'
     answer: 'Ja, insbesondere bei unverheirateten Paaren und komplexen Familienkonstellationen. Ohne namentliche Benennung fällt die Leistung in den Nachlass und kann durch gesetzliche Erbfolge an andere Personen gehen. Das widerrufliche Bezugsrecht im Vertrag regelt das eindeutig.'
 sources:
@@ -63,7 +64,7 @@ Das macht sie günstig: Eine 30-jährige, gesunde Person zahlt für 300.000 Euro
 
 ## Kombiversicherungen meiden
 
-Angebote wie "Kapitallebensversicherung" kombinieren Risikoschutz mit einem Sparanteil. Das klingt nach zwei für den Preis von einem — ist aber oft teurer und weniger transparent als Risikoversicherung + separater ETF-Sparplan.
+Angebote wie "Kapitallebensversicherung" kombinieren Risikoschutz mit einem Sparanteil. Das klingt nach zwei für den Preis von einem — ist aber oft weniger transparent und weniger flexibel als eine Risikoversicherung plus separat geregelter Vermögensaufbau.
 
 ## Fazit
 

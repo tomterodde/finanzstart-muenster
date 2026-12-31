@@ -2,9 +2,10 @@
 title: 'Fondsgebundene Rentenversicherung: Chance oder teures Produkt?'
 description: 'Was ist eine fondsgebundene Rentenversicherung, wie funktioniert sie — und wann ist sie besser oder schlechter als ein ETF-Sparplan?'
 pubDate: '2026-04-23'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Altersvorsorge'
-tldr: 'Eine fondsgebundene Rentenversicherung kombiniert Versicherungsmantel mit Fondsanlage. Steuervorteil: Während der Ansparphase keine Abgeltungssteuer auf Kursgewinne und Umschichtungen; bei Rentenbezug nach dem 62. Lebensjahr und 12 Jahren Laufzeit gilt das Halbeinkünfteverfahren (§ 20 Abs. 1 Nr. 6 EStG) — nur 50 % der Erträge werden mit dem persönlichen Steuersatz belastet. Gegenargument: Abschlusskosten (2,5–5 % der Beitragssumme), Verwaltungskosten (0,2–0,5 % p.a.), Fondskosten (0,1–0,5 % p.a.). Gesamtkosten 1–2 % p.a. vs. 0,1–0,2 % bei ETF-Sparplan. Lohnt sich bei Nettotarifen, 30+ Jahren Laufzeit und niedrigem Steuersatz im Rentenalter.'
+tldr: 'Eine fondsgebundene Rentenversicherung kombiniert Versicherungsmantel mit Fondsanlage. Steuervorteil: Während der Ansparphase keine Abgeltungssteuer auf Kursgewinne und Umschichtungen; bei Kapitalauszahlung nach dem 62. Lebensjahr und 12 Jahren Laufzeit gilt das Halbeinkünfteverfahren (§ 20 Abs. 1 Nr. 6 EStG) — nur 50 % der Erträge werden mit dem persönlichen Steuersatz belastet. Gegenargument: Abschlusskosten (2,5–5 % der Beitragssumme), Verwaltungskosten (0,2–0,5 % p.a.), Fondskosten (0,1–0,5 % p.a.). Gesamtkosten 1–2 % p.a. vs. 0,1–0,2 % bei ETF-Sparplan. Lohnt sich bei Nettotarifen, 30+ Jahren Laufzeit und niedrigem Steuersatz im Rentenalter.'
 faq:
   - question: 'Was ist eine fondsgebundene Rentenversicherung?'
     answer: 'Ein Hybridprodukt aus Rentenversicherung und Fondsanlage: Der Versicherer verwaltet einen Sparvertrag mit Renten-Auszahlungsoption, investiert die Beiträge aber in Investmentfonds oder ETFs statt in den klassischen Deckungsstock. Anders als klassische Lebensversicherungen gibt es keine garantierte Verzinsung — die Wertentwicklung hängt vollständig von der Fondswahl ab.'
@@ -13,7 +14,7 @@ faq:
   - question: 'Wie hoch sind die Kosten einer Fondspolice?'
     answer: 'Mehrere Kostenschichten: Abschlusskosten 2,5–5 % der Beitragssumme (über fünf Jahre gezillmert nach § 169 VVG), Verwaltungskosten 0,2–0,5 % p.a., Fondskosten (TER) 0,1–0,5 % p.a., Risikokosten für Todesfallschutz. Gesamtbelastung bei Provisionstarifen häufig 1–2 % p.a. Nettotarife ohne Abschlussprovision reduzieren die Effektivkosten deutlich.'
   - question: 'Fondspolice oder ETF-Sparplan — was ist besser?'
-    answer: 'Abhängig von Steuersituation, Zeithorizont und Kostenstruktur. Fondspolice lohnt sich bei: Laufzeit ab 30 Jahren, niedrigem Steuersatz im Rentenalter (<25 %), geplanten Umschichtungen, Nettotarifen. ETF-Sparplan lohnt sich bei: kürzeren Laufzeiten, hoher Flexibilität, Standard-Allokation ohne Umschichtung. Die Kostenfrage ist entscheidend: Ein teurer Provisionstarif kann den Steuervorteil vollständig auffressen.'
+    answer: 'Abhängig von Steuersituation, Zeithorizont und Kostenstruktur. Fondspolice lohnt sich bei: Laufzeit ab 30 Jahren, niedrigem Steuersatz im Rentenalter, geplanten Umschichtungen, Nettotarifen. ETF-Sparplan lohnt sich bei: kürzeren Laufzeiten, hoher Flexibilität, Standard-Allokation ohne Umschichtung. Die Kostenfrage ist entscheidend: Ein teurer Provisionstarif kann den Steuervorteil vollständig auffressen.'
   - question: 'Was passiert bei Kündigung einer Fondspolice?'
     answer: 'Auszahlung des Rückkaufswerts — in den ersten Jahren oft deutlich unter den eingezahlten Beiträgen, weil Abschlusskosten zuerst verrechnet werden (Zillmerung nach § 169 VVG). Bei Kündigung vor 12 Jahren Laufzeit oder vor dem 62. Lebensjahr entfällt außerdem der Halbeinkünftevorteil — die gesamten Erträge werden mit der Abgeltungssteuer (26,375 %) belastet.'
 sources:
@@ -45,7 +46,7 @@ Innerhalb des Versicherungsmantels fallen während der Laufzeit **keine Steuern*
 
 Bei Auszahlung im Rentenalter (ab 62 Jahren, nach mindestens 12 Jahren Laufzeit) gilt das sogenannte **Halbeinkünfteverfahren**: Nur die Hälfte der Erträge wird besteuert — zum persönlichen Einkommensteuersatz.
 
-Das kann attraktiv sein — besonders wenn der Steuersatz im Rentenalter unter 25 % (Abgeltungssteuer) liegt.
+Weil nur die Hälfte besteuert wird, kann das auch bei Steuersätzen über 25 % noch günstiger sein als die Abgeltungssteuer im Depot.
 
 ## Der eigentliche Kern: die lebenslange Rente
 
@@ -74,7 +75,7 @@ Ein fairer Vergleich betrachtet nicht nur die Rendite, sondern alle Eigenschafte
 |---|---|---|
 | Renditechance | fondsbasiert, minus ~1–2 % Kosten (Provisionstarif) bzw. ~0,5 % (Nettotarif) | fondsbasiert, ~0,1–0,2 % Kosten |
 | Steuer Ansparphase | steuerfrei, voller Zinseszins | Vorabpauschale + Steuer bei Umschichtung |
-| Steuer Auszahlung | Halbeinkünfteverfahren ab 62/12 Jahre | Abgeltungssteuer 26,375 % |
+| Steuer Auszahlung | Halbeinkünfteverfahren ab 62/12 Jahre | Abgeltungssteuer 26,375 % (Aktienfonds: auf 70 % des Gewinns) |
 | Lebenslange Rentengarantie | ja (garantierter Rentenfaktor) | nein — Entnahme auf eigenes Risiko |
 | Langlebigkeitsschutz | ja | nein |
 | Flexibilität / Zugriff | eingeschränkt (Kündigung kostet) | jederzeit |
@@ -86,7 +87,7 @@ Die Tabelle zeigt: Rendite ist nur eine von sieben Dimensionen. Wer ausschließl
 
 Die Fondspolice kann besser sein als ein ETF-Depot, wenn:
 
-- Du in der Rentenphase einen **niedrigen Steuersatz** hast (unter 25 %)
+- Du in der Rentenphase einen **niedrigen Steuersatz** hast
 - Du das Kapital **häufig umschichtest** (bei ETF: jede Umschichtung ist steuerpflichtig)
 - Du einen **sehr langen Zeithorizont** hast (30+ Jahre) — dann amortisieren sich die Anfangskosten
 - Du einen modernen "Nettotarif" ohne Abschlusskosten wählst

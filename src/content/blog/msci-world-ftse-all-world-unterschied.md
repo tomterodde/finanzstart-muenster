@@ -2,6 +2,7 @@
 title: 'MSCI World vs. FTSE All-World: Welchen ETF-Index wählen?'
 description: 'Was ist der Unterschied zwischen MSCI World und FTSE All-World? Welcher Index ist für Berufseinsteiger die bessere Wahl?'
 pubDate: '2026-04-29'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Vermögensaufbau'
 tldr: 'Der MSCI World enthält rund 1.500 Unternehmen aus 23 Industrieländern, ohne Schwellenländer; der FTSE All-World umfasst 3.500–4.000 Unternehmen inklusive Emerging Markets (~10–12 %). Historisch entwickeln sich beide Indizes sehr ähnlich — langfristig kein statistisch signifikanter Unterschied. Entscheidend sind für Einsteiger Broker-Verfügbarkeit, TER und Ausschüttungsart, nicht die Indexwahl.'
@@ -11,7 +12,7 @@ faq:
   - question: 'Welcher ETF hat historisch besser abgeschnitten?'
     answer: 'Langfristig sehr ähnlich — kein statistisch signifikanter Unterschied. In Phasen starker Schwellenländer-Performance lag der FTSE All-World vorne, in schwachen Emerging-Markets-Jahren der MSCI World. Da Schwellenländer nur 10–12 % des All-World ausmachen, bleiben die Unterschiede marginal.'
   - question: 'Was kosten MSCI World und FTSE All-World ETFs?'
-    answer: 'Typische TER (Total Expense Ratio): MSCI-World-ETFs liegen bei 0,12–0,20 %, FTSE-All-World-ETFs bei 0,15–0,22 %. Günstige Anbieter sind iShares und Xtrackers (MSCI World), Vanguard (FTSE All-World).'
+    answer: 'Typische TER (Total Expense Ratio): MSCI-World-ETFs liegen bei 0,12–0,20 %, FTSE-All-World-ETFs bei 0,07–0,14 %. Günstige Anbieter sind iShares und Xtrackers (MSCI World), Vanguard (FTSE All-World).'
   - question: 'Soll ich einen All-World-ETF oder MSCI World plus Emerging Markets separat wählen?'
     answer: 'Für Einsteiger reicht ein einzelner All-World-ETF — weniger Komplexität, kein Rebalancing nötig. Die Kombination MSCI World + Emerging Markets separat (z.B. 70/30) bietet mehr Kontrolle über die Gewichtung, erfordert aber gelegentliches Nachjustieren.'
   - question: 'Welcher Index ist für Berufseinsteiger die richtige Wahl?'
@@ -46,7 +47,7 @@ Größte Positionen: Ähnlich wie MSCI World, aber mit zusätzlichem Anteil an c
 | Unternehmen | ~1.500 | ~3.500–4.000 |
 | Schwellenländer | nein | ja (~10–12 %) |
 | USA-Anteil | ~65–70 % | ~60–65 % |
-| Typische Kosten (TER) | 0,12–0,20 % | 0,15–0,22 % |
+| Typische Kosten (TER) | 0,12–0,20 % | 0,07–0,14 % |
 | Bekannte ETFs | iShares Core MSCI World | Vanguard FTSE All-World |
 
 ## Wer schneidet besser ab?
@@ -69,7 +70,7 @@ Für die meisten Berufseinsteiger: **Beide sind gut.** Die Entscheidung sollte v
 - Welcher hat die niedrigere TER?
 - Thesaurierend oder ausschüttend? [Unterschied erklärt hier.](/blog/thesaurierend-vs-ausschuettend-etf/)
 
-Ein MSCI World ETF von iShares oder Xtrackers mit TER um 0,12–0,15 % ist eine solide, bewährte Wahl. Ein Vanguard FTSE All-World mit TER ~0,22 % ebenfalls.
+Ein MSCI World ETF von iShares oder Xtrackers mit TER um 0,12–0,15 % ist eine solide, bewährte Wahl. Ein Vanguard FTSE All-World mit TER 0,14 % ebenfalls.
 
 ## Fazit
 

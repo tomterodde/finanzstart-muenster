@@ -2,22 +2,22 @@
 title: 'Wie verdienen Private-Equity-Firmen Geld? Das 2/20-Modell erklärt'
 description: 'Wie verdienen PE-Firmen wirklich Geld? Management Fees, Carried Interest, Multiple Arbitrage und Add-on-Strategien — die vier Ertragsquellen einfach erklärt.'
 pubDate: '2026-05-29'
-updatedDate: '2026-07-06'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 heroImageAlt: 'Wie Private-Equity-Firmen Geld verdienen — Geschäftsmodell und Mechanik'
 category: 'Private Equity'
-tldr: 'PE-Firmen verdienen Geld über vier Hauptquellen: 1) Management Fee — rund 2 % p.a. auf das verwaltete Kapital, deckt Personal und Verwaltung. 2) Carried Interest — rund 20 % der Gewinne über einer "Hurdle Rate" (typisch 8 %), der eigentliche Performance-Hebel. 3) Transaktionsgebühren — für Kauf, Verkauf und Refinanzierungen der Portfolio-Unternehmen. 4) Performance der Portfolio-Unternehmen selbst — Wertsteigerung durch Wachstum, operative Verbesserungen und Add-ons. Konkrete Wertsteigerungs-Hebel: EBITDA-Wachstum (durch organisches Wachstum und Akquisitionen), Multiple Arbitrage (höhere Bewertungsmultiples beim Exit), Leverage (Schuldentilgung erhöht Eigenkapitalanteil), operative Verbesserungen. Top-Quartil-Fonds erzielen 13–20 % IRR netto, davon entfallen typisch rund 5–7 % auf Carry.'
+tldr: 'PE-Firmen verdienen Geld über vier Hauptquellen: 1) Management Fee — rund 2 % p.a. auf das verwaltete Kapital, deckt Personal und Verwaltung. 2) Carried Interest — rund 20 % der Gewinne über einer "Hurdle Rate" (typisch 8 %), der eigentliche Performance-Hebel. 3) Transaktionsgebühren — für Kauf, Verkauf und Refinanzierungen der Portfolio-Unternehmen. 4) Performance der Portfolio-Unternehmen selbst — Wertsteigerung durch Wachstum, operative Verbesserungen und Add-ons. Konkrete Wertsteigerungs-Hebel: EBITDA-Wachstum (durch organisches Wachstum und Akquisitionen), Multiple Arbitrage (höhere Bewertungsmultiples beim Exit), Leverage (Schuldentilgung erhöht Eigenkapitalanteil), operative Verbesserungen. Top-Quartil-Fonds erzielen 13–20 % IRR netto, zwischen Brutto- und Netto-Rendite liegen durch Gebühren und Carry oft rund 3–6 Prozentpunkte.'
 faq:
   - question: 'Wie verdienen Private-Equity-Firmen Geld?'
     answer: 'PE-Firmen haben vier zentrale Einnahmequellen: 1) Management Fee — typisch 1,5–2,0 % p.a. auf das verwaltete Kapital. Bei einem 1 Mrd. €-Fonds entspricht das 20 Mio. € pro Jahr für Personal und Verwaltung. 2) Carried Interest ("Carry") — typisch 20 % der Gewinne über einer Mindestrendite (Hurdle Rate, oft 8 %). Bei einem 50 Mio. € Gewinn aus einem Deal erhält die PE-Firma 20 % = 10 Mio. € als Performance-Beteiligung. 3) Transaktionsgebühren — pauschal 1–3 % bei Akquisitionen und Verkäufen, plus Beratungsgebühren bei größeren Strukturierungen. 4) Co-Investment-Erträge — viele PE-Manager investieren persönlich mit (typisch 1–5 % des Fondsvolumens) und profitieren entsprechend von der Wertsteigerung. Hauptverdienstquelle ist der Carry, der nur bei guter Performance fließt.'
   - question: 'Was ist die 2/20-Regel in Private Equity?'
-    answer: 'Die 2/20-Regel beschreibt die typische Gebührenstruktur bei PE-Fonds: 1) "2" steht für 2 % Management Fee — jährliche Gebühr auf das verwaltete Kapital, unabhängig von Performance. 2) "20" steht für 20 % Carried Interest — Erfolgsbeteiligung der PE-Firma am Gewinn über einer Hurdle Rate (typisch 8 % p.a.). Konkrete Anwendung: Ein 1 Mrd. €-Fonds erwirtschaftet über 10 Jahre eine Bruttorendite von 12 % p.a. Die PE-Firma verdient: 200 Mio. € Management Fee (2 % × 10 Jahre × 1 Mrd. €) + 20 % von (12 % − 8 % Hurdle) × 1 Mrd. € × 10 Jahre = 80 Mio. € Carry. Für die Investoren bleibt netto: 12 % − 2 % − 0,8 % = 9,2 % p.a. Die 2/20-Struktur ist Standard seit den 1980er Jahren, wird aber zunehmend kritisiert für ihre Höhe.'
+    answer: 'Die 2/20-Regel beschreibt die typische Gebührenstruktur bei PE-Fonds: 1) "2" steht für 2 % Management Fee — jährliche Gebühr auf das verwaltete Kapital, unabhängig von Performance. 2) "20" steht für 20 % Carried Interest — Erfolgsbeteiligung der PE-Firma am Gewinn über einer Hurdle Rate (typisch 8 % p.a.). Konkrete Anwendung: Ein 1 Mrd. €-Fonds erwirtschaftet über 10 Jahre eine Bruttorendite von 12 % p.a. Die PE-Firma verdient: 200 Mio. € Management Fee (2 % × 10 Jahre × 1 Mrd. €) + 20 % Carry auf den Gewinn über der Hurdle (vereinfacht ohne Catch-up) = rund 190 Mio. € Carry. Für die Investoren bleiben netto grob 9 % p.a. Die 2/20-Struktur ist Standard seit den 1980er Jahren, wird aber zunehmend kritisiert für ihre Höhe.'
   - question: 'Was ist Carried Interest?'
-    answer: 'Carried Interest (kurz "Carry") ist die Erfolgsbeteiligung der PE-Firma am Gewinn der Investoren. Mechanik: Erst muss der Fonds eine Mindestrendite ("Hurdle Rate", typisch 8 % p.a.) für die Investoren erwirtschaften. Erst danach beginnt der Carry: Von den Gewinnen über der Hurdle Rate erhält die PE-Firma 20 %, die Investoren 80 %. Bei sehr erfolgreichen Fonds ("Top-Quartil") kann der Carry hohe zweistellige Millionenbeträge pro Partner erreichen. Bei schwachen Fonds (Bottom-Quartil) gibt es keinen Carry. Diese Struktur soll die PE-Manager mit Investoren-Interessen ausrichten ("Skin in the Game"). Steuerlich werden Carry-Zahlungen in Deutschland und USA oft als Kapitalerträge (statt Lohneinkommen) behandelt — Steuersatz typisch 25 % statt 42–45 %, was politisch kontrovers ist.'
+    answer: 'Carried Interest (kurz "Carry") ist die Erfolgsbeteiligung der PE-Firma am Gewinn der Investoren. Mechanik: Erst muss der Fonds eine Mindestrendite ("Hurdle Rate", typisch 8 % p.a.) für die Investoren erwirtschaften. Erst danach beginnt der Carry: Von den Gewinnen über der Hurdle Rate erhält die PE-Firma 20 %, die Investoren 80 %. Bei sehr erfolgreichen Fonds ("Top-Quartil") kann der Carry hohe zweistellige Millionenbeträge pro Partner erreichen. Bei schwachen Fonds (Bottom-Quartil) gibt es keinen Carry. Diese Struktur soll die PE-Manager mit Investoren-Interessen ausrichten ("Skin in the Game"). Steuerlich ist Carry in Deutschland bei vermögensverwaltenden Fonds zu 40 % steuerfrei, der Rest wird mit dem persönlichen Satz besteuert (§ 18 Abs. 1 Nr. 4, § 3 Nr. 40a EStG). In den USA gilt oft der niedrigere Satz für langfristige Kapitalgewinne — beides ist politisch umstritten.'
   - question: 'Was verdient ein Private-Equity-Manager?'
-    answer: 'PE-Gehälter sind hoch, aber stark variabel. Typische Vergütung 2024 in DACH-Region: 1) Analyst (Einstieg nach Studium/Banking, 23–27 Jahre): Grundgehalt 70.000–110.000 € + Bonus 30–80 % = Total 90.000–200.000 €. 2) Associate (3–5 Jahre Erfahrung): Grundgehalt 110.000–160.000 € + Bonus 50–100 % = Total 165.000–320.000 €. 3) Vice President (5–8 Jahre): Grundgehalt 180.000–260.000 € + Bonus 60–120 % = Total 290.000–570.000 €. 4) Principal/Director (8–12 Jahre): Grundgehalt 250.000–400.000 € + Bonus + ggf. Carry-Beteiligung = Total 500.000–1.500.000 €. 5) Partner (12+ Jahre): Grundgehalt 400.000–700.000 € + Bonus + signifikante Carry-Beteiligung = oft 1–10 Mio. € pro Jahr bei guter Fonds-Performance, in Top-Jahren auch deutlich mehr. Internationale Häuser zahlen tendenziell mehr als deutsche Mid-Market-Spezialisten.'
+    answer: 'PE-Gehälter sind hoch, aber stark variabel. Grobe Marktspannen für Deutschland (Grundgehalt plus Bonus, ohne Carry): 1) Analyst: 100.000–150.000 € (Grundgehalt 70.000–90.000 €). 2) Associate: 150.000–250.000 € (Grundgehalt 90.000–130.000 €). 3) Vice President und Principal: 250.000–400.000 €, ab hier meist erste Carry-Beteiligung. 4) Partner: ab 300.000 € Grundgehalt und Bonus, dazu Carry, der bei guten Fonds sieben- bis achtstellig sein kann. Internationale Häuser zahlen tendenziell mehr als deutsche Mid-Market-Spezialisten.'
   - question: 'Wie viel Rendite macht Private Equity?'
-    answer: 'Laut Cambridge Associates und Bain Global PE Report 2024: Top-Quartil-PE-Fonds erzielen langfristig 13–20 % IRR netto pro Jahr (nach allen Gebühren). Median-Fonds liefern 11–15 %. Bottom-Quartil-Fonds liegen bei 0–8 % und unterperformen damit oft den Aktienmarkt. Wichtige Unterscheidung: Brutto-IRR (vor Gebühren) liegt 4–6 Prozentpunkte höher als Netto-IRR. Die 2/20-Gebührenstruktur frisst rund 5–7 Prozentpunkte pro Jahr. Im historischen Vergleich (1990–2024) schlägt Top-Quartil-PE den globalen Aktienmarkt (MSCI World rund 8–10 % p.a.) um 4–10 Prozentpunkte. Bei Median-Performance ist der Mehrwert oft gering bis null. Daher ist die Manager-Auswahl entscheidend — pauschal "in PE investieren" bringt keinen garantierten Vorteil.'
+    answer: 'Laut Cambridge Associates und Bain Global PE Report 2024: Top-Quartil-PE-Fonds erzielen langfristig 13–20 % IRR netto pro Jahr (nach allen Gebühren). Median-Fonds liefern 11–15 %. Bottom-Quartil-Fonds liegen bei 0–8 % und unterperformen damit oft den Aktienmarkt. Wichtige Unterscheidung: Brutto-IRR (vor Gebühren) liegt oft rund 3–6 Prozentpunkte höher als die Netto-IRR — das ist die Last aus 2/20 und weiteren Gebühren. Im historischen Vergleich (1990–2024) schlägt Top-Quartil-PE den globalen Aktienmarkt (MSCI World rund 8–10 % p.a.) um 4–10 Prozentpunkte. Bei Median-Performance ist der Mehrwert oft gering bis null. Daher ist die Manager-Auswahl entscheidend — pauschal "in PE investieren" bringt keinen garantierten Vorteil.'
   - question: 'Was sind die vier Hebel der Wertschöpfung in PE?'
     answer: 'PE-Firmen treiben Wertschöpfung über vier Hauptmechanismen: 1) EBITDA-Wachstum durch organisches Geschäftswachstum — Marktanteile gewinnen, neue Produkte, Internationalisierung. Typischer Anteil an der Wertsteigerung: 30–50 %. 2) Multiple Arbitrage — höherer Verkaufs-Multiple als Kauf-Multiple. Wenn ein Unternehmen für 7× EBITDA gekauft und für 10× EBITDA verkauft wird, entsteht Wert allein durch die Bewertungsänderung. Anteil: 15–30 %. 3) Add-on-Akquisitionen ("Buy-and-Build") — kleinere Wettbewerber dazukaufen, Plattform vergrößern, Synergien heben. Bei klassischen Buy-and-Build-Strategien Anteil bis 40 %. 4) Leverage und Schuldentilgung — durch Bankkredite finanzierter Kauf, danach Schuldenabbau aus operativen Cashflows. Erhöht den Eigenkapitalanteil. Anteil: 15–25 %. Das Mix dieser Hebel unterscheidet sich je nach PE-Strategie (klassischer LBO vs. Wachstumskapital vs. Distressed).'
 sources:
@@ -101,7 +101,7 @@ Schritt 2: Hurdle Rate (8 %) erst an Investoren
 - Bei 8 % p.a. wäre Endvermögen: 2,16 Mrd. €
 - Gewinn bis zur Hurdle: 1,16 Mrd. € → an Investoren
 
-Schritt 3: Carry auf Gewinne über der Hurdle
+Schritt 3: Carry auf Gewinne über der Hurdle (vereinfacht ohne Catch-up; mit vollem Catch-up wären es rund 420 Mio. €)
 - Gewinne über der Hurdle: 2,1 Mrd. € − 1,16 Mrd. € = 940 Mio. €
 - Davon 20 % Carry: **188 Mio. € Carry für die PE-Firma**
 - 80 % Investoren-Anteil: 752 Mio. €
@@ -149,7 +149,7 @@ Viele PE-Partner investieren **persönlich Kapital** in ihre eigenen Fonds — t
 
 **Warum:** "Skin in the Game" — die Investoren sehen, dass die Manager ihr eigenes Geld einsetzen, was Anreize ausrichtet.
 
-**Verdienst:** Bei einer 12 %-Rendite des Fonds verdienen die Partner zusätzlich zu ihrem Carry auch noch die Rendite auf ihr eigenes Kapital. Bei 5 Mio. € Co-Investment und 12 % p.a. über 10 Jahre: rund **15,5 Mio. €** zusätzlich.
+**Verdienst:** Bei einer 12 %-Rendite des Fonds verdienen die Partner zusätzlich zu ihrem Carry auch noch die Rendite auf ihr eigenes Kapital. Bei 5 Mio. € Co-Investment und 12 % p.a. über 10 Jahre: aus den 5 Mio. € rund **15,5 Mio. €** Endvermögen, also gut 10 Mio. € Gewinn.
 
 ## Wie schaffen PE-Firmen Wertsteigerung?
 
@@ -197,7 +197,7 @@ Plattform kaufen, kleinere Wettbewerber dazukaufen. Effekt:
 **Beispiel:**
 - Kauf: 500 Mio. € (200 Mio. € EK + 300 Mio. € Fremdkapital)
 - Nach 5 Jahren: Verkauf für 750 Mio. €, 100 Mio. € Schulden noch offen
-- Eigenkapital-Rendite: 650 Mio. € / 200 Mio. € = **3,25× (rund 26 % p.a.)**
+- Eigenkapital-Rendite: 650 Mio. € / 200 Mio. € = **3,25× (rund 27 % p.a.)**
 - Ohne Leverage wäre die Eigenkapital-Rendite nur 1,5× (rund 8,5 % p.a.) gewesen
 
 **Aber:** Hoher Leverage erhöht auch das Risiko. Bei wirtschaftlichen Krisen können hochverschuldete Portfolio-Unternehmen insolvent gehen.
@@ -237,7 +237,7 @@ Plattform kaufen, kleinere Wettbewerber dazukaufen. Effekt:
 
 **Drei zentrale Lehren:**
 
-1. **Die Gebührenstruktur ist hoch — aber nicht unfair.** 2/20 ist Industriestandard und richtet Anreize zwischen Investoren und Managern aus. Aber die Belastung ist real (5–7 Prozentpunkte pro Jahr).
+1. **Die Gebührenstruktur ist hoch — aber nicht unfair.** 2/20 ist Industriestandard und richtet Anreize zwischen Investoren und Managern aus. Aber die Belastung ist real (oft rund 3–6 Prozentpunkte pro Jahr).
 
 2. **Top-Quartil-Auswahl ist entscheidend.** Nur Top-Fonds erreichen Brutto-Rendite über 13 %, die nach Gebühren noch deutlich über Aktienmarkt liegen.
 
@@ -249,11 +249,11 @@ Plattform kaufen, kleinere Wettbewerber dazukaufen. Effekt:
 
 Steuerlich werden **Carry-Zahlungen** in vielen Ländern als **Kapitalerträge** (statt Lohneinkommen) behandelt:
 
-- **Deutschland:** 25 % Abgeltungsteuer (statt 42–45 % Spitzensteuersatz)
+- **Deutschland:** bei vermögensverwaltenden Fonds 40 % steuerfrei, 60 % zum persönlichen Steuersatz (§ 18 Abs. 1 Nr. 4, § 3 Nr. 40a EStG)
 - **USA:** "Long-term capital gains" mit max. 20 % (statt 37 % Einkommensteuer)
-- **Großbritannien:** ähnliche Steuerermäßigung
+- **Großbritannien:** seit April 2026 als Gewerbeeinkommen, für qualifizierten Carry effektiv rund 34,1 %
 
-**Kritik:** PE-Partner mit hohem Carry-Verdienst zahlen so deutlich weniger Steuern als Spitzenverdiener mit klassischem Gehalt. Politische Forderungen nach Reform existieren in mehreren Ländern, sind aber bisher nicht umgesetzt.
+**Kritik:** PE-Partner mit hohem Carry-Verdienst zahlen so deutlich weniger Steuern als Spitzenverdiener mit klassischem Gehalt. Politische Forderungen nach Reform existieren in mehreren Ländern; Großbritannien hat die Besteuerung 2026 verschärft.
 
 ## Fazit
 
@@ -261,7 +261,7 @@ PE-Firmen verdienen über vier Quellen: Management Fee (Basis), Carried Interest
 
 **Drei nüchterne Erkenntnisse:**
 
-1. **Die 2/20-Struktur ist real teuer.** 5–7 Prozentpunkte Renditeverlust pro Jahr im Vergleich zu Brutto.
+1. **Die 2/20-Struktur ist real teuer.** Oft rund 3–6 Prozentpunkte Renditeverlust pro Jahr im Vergleich zu Brutto.
 2. **Nur Top-Performance lohnt für Investoren.** Median-Fonds bringen oft kaum Mehrwert vs. Aktienmarkt.
 3. **PE-Partner können sehr viel Geld verdienen.** Bei Top-Fonds 1–10+ Mio. € pro Jahr für Senior Partner, weniger für Bottom-Quartil.
 

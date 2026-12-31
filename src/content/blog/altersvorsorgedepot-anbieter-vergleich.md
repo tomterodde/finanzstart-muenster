@@ -2,10 +2,10 @@
 title: 'Altersvorsorgedepot Anbieter: Wer bietet es ab 2027 an? (Stand September 2026)'
 description: 'Neobroker, Versicherer, Fondsgesellschaften und Banken: Wer was zum Altersvorsorgedepot 2027 angekündigt hat und warum laut nicht gleich gut bedeutet.'
 pubDate: '2026-08-29'
-updatedDate: '2026-09-22'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Altersvorsorge'
-tldr: 'Am Altersvorsorgedepot arbeitet die gesamte Finanzbranche: Neobroker wie Trade Republic und Scalable Capital haben am lautesten angekündigt (Start Q1 2027, gebührenfreies Depot), decken aber vor allem die garantielose Variante ab. Versicherer wie Allianz und ERGO planen alle drei gesetzlichen Produktkategorien inklusive 80-%-Beitragsgarantie, Fondsgesellschaften wie Union Investment, DWS und Fidelity kommen über Banken und Vermittler in den Markt. Stand September 2026: Das Altersvorsorgereformgesetz ist verkündet (BGBl. 2026 I Nr. 156 vom 29.5.2026), das Zertifizierungsverfahren beim Bundeszentralamt für Steuern läuft — öffentlich bestätigte Produktfreigaben gibt es aber noch keine. Konkrete Kostenzahlen haben bislang nur Scalable Capital und quirion genannt; alle übrigen Angaben bleiben Absichtserklärungen. Verträge sind erst ab dem 1.1.2027 möglich.'
+tldr: 'Am Altersvorsorgedepot arbeitet die gesamte Finanzbranche: Neobroker wie Trade Republic und Scalable Capital haben am lautesten angekündigt (Start Q1 2027, gebührenfreies Depot), decken aber vor allem die garantielose Variante ab. Versicherer wie Allianz und ERGO planen alle drei gesetzlichen Produktkategorien inklusive 80-%-Beitragsgarantie, Fondsgesellschaften wie Union Investment, DWS und Fidelity kommen über Banken und Vermittler in den Markt. Stand September 2026: Das Altersvorsorgereformgesetz ist verkündet (BGBl. 2026 I Nr. 156 vom 29.5.2026), das Zertifizierungsverfahren beim Bundeszentralamt für Steuern läuft — öffentlich bestätigte Produktfreigaben gibt es aber noch keine. Konkrete Kostenzahlen haben bislang nur Scalable Capital und quirion genannt; alle übrigen Angaben bleiben Absichtserklärungen. Verträge sind seit dem 1.1.2027 möglich.'
 faq:
   - question: 'Bieten nur Neobroker das Altersvorsorgedepot an?'
     answer: 'Nein. Anbieter können laut Gesetz Banken, Neobroker, Fondsgesellschaften und Versicherungsunternehmen sein. Trade Republic und Scalable Capital sind lediglich am schnellsten und lautesten mit Ankündigungen gewesen. Allianz und ERGO planen Angebote in allen drei gesetzlichen Produktkategorien, Union Investment kommt über die Genossenschaftsbanken, DWS über die Deutsche Bank, Fidelity und Franklin Templeton über eigene und Partner-Plattformen.'
@@ -16,7 +16,7 @@ faq:
   - question: 'Sind die genannten Konditionen schon verbindlich?'
     answer: 'Überwiegend nein. Stand September 2026 haben erst Scalable Capital und quirion konkrete Kostenzahlen genannt; alle übrigen Aussagen sind Absichtserklärungen. Das Zertifizierungsverfahren beim Bundeszentralamt für Steuern läuft, öffentlich bestätigte Produktfreigaben gibt es aber noch nicht. Zusätzlich offen: die Verordnung, mit der die Bundesregierung einen öffentlichen Träger mit einem eigenen Standarddepot beauftragen könnte — sie liegt laut Bundesfinanzministerium derzeit nicht vor. Erst mit den Produktfreigaben werden aus Ankündigungen bindende Vertragskonditionen.'
   - question: 'Sollte ich jetzt schon einen Anbieter auswählen?'
-    answer: 'Dafür ist es noch zu früh — Verträge lassen sich erst ab dem offiziellen Start am 1.1.2027 abschließen, und die konkreten Konditionen vieler Anbieter stehen noch nicht fest. Sinnvoller ist es, die Entwicklung bis Herbst/Winter 2026 zu beobachten, wenn nach der Zertifizierung verbindliche Angebote vorliegen, und die Produktkategorie erst danach mit einem Berater auf die eigene Situation zuzuschneiden.'
+    answer: 'Verträge sind seit dem 1.1.2027 möglich. Prüfe trotzdem zuerst, ob das jeweilige Produkt zertifiziert ist und die Konditionen feststehen, und wähle die Produktkategorie mit einem Berater passend zu deiner Situation.'
 sources:
   - title: 'Gesetz zur Reform der steuerlich geförderten privaten Altersvorsorge (pAV-Reformgesetz)'
     publisher: 'Deutscher Bundestag / Bundesrat'
@@ -31,7 +31,7 @@ sources:
     url: 'https://www.dasinvestment.com/altersvorsorge-depot-etf-fonds-produkte-ueberblick/'
 ---
 
-Das Altersvorsorgedepot startet am 1. Januar 2027 — aber bei welchem Anbieter? Wer die Berichterstattung verfolgt, bekommt schnell den Eindruck, das Rennen sei bereits gelaufen und die Neobroker hätten es gewonnen. Dieser Eindruck täuscht.
+Das Altersvorsorgedepot ist am 1. Januar 2027 gestartet — aber bei welchem Anbieter? Wer die Berichterstattung verfolgt, bekommt schnell den Eindruck, das Rennen sei bereits gelaufen und die Neobroker hätten es gewonnen. Dieser Eindruck täuscht.
 
 Anbieter können laut Gesetz Banken, Neobroker, Fondsgesellschaften **und** Versicherungsunternehmen sein. Die gesamte Finanzbranche arbeitet daran — nur mit sehr unterschiedlicher Lautstärke.
 
@@ -100,7 +100,7 @@ Erst mit den Produktfreigaben des Bundeszentralamts für Steuern werden aus Absi
 
 ## Was das für dich jetzt bedeutet
 
-Ein Vertrag lässt sich frühestens ab dem 1.1.2027 abschließen. Sinnvoll ist es, die Entwicklung im Herbst und Winter 2026 zu beobachten und die Auswahl in zwei Schritten anzugehen: **erst die Produktkategorie** (mit oder ohne Garantie, mit oder ohne Verrentungsoption), **dann den Anbieter** innerhalb dieser Kategorie.
+Verträge sind seit dem 1.1.2027 möglich. Sinnvoll ist es, die Auswahl in zwei Schritten anzugehen: **erst die Produktkategorie** (mit oder ohne Garantie, mit oder ohne Verrentungsoption), **dann den Anbieter** innerhalb dieser Kategorie.
 
 Wer schon jetzt sparen will, kann das über einen normalen [ETF-Sparplan](/blog/etf-sparplan-einsteiger-muenster/) tun und später ins geförderte System wechseln — [wie sich Altersvorsorgedepot und freier ETF-Sparplan grundsätzlich unterscheiden, zeigt der Vergleichsartikel](/blog/altersvorsorgedepot-vs-etf-sparplan/).
 
@@ -110,7 +110,7 @@ Was die neue Förderung in deinem Fall konkret bringt — und ob sich ein besteh
 
 Trade Republic und Scalable Capital sind am lautesten, nicht automatisch am besten. Versicherer wie Allianz und ERGO decken das gesamte Produktspektrum inklusive Garantie und Verrentung ab, Fondsgesellschaften wie Union Investment, DWS und Fidelity kommen über Banken und Vermittler, die Direktbanken folgen.
 
-Bindend ist bislang fast nichts — konkrete Zahlen nennen Stand September 2026 nur Scalable Capital und quirion, und auch die werden erst mit der Produktfreigabe verbindlich. Die eigentliche Vergleichsbasis entsteht damit erst zum Start. Welche Kombination aus gefördertem Depot, bestehenden Verträgen und ergänzenden Bausteinen für dich sinnvoll ist, hängt von Steuersituation, Einkommen und Anlagehorizont ab — ein Gespräch mit einem Finanzberater hilft, das auf die eigene Situation zuzuschneiden. Dieser Artikel wird aktualisiert, sobald sich der Stand ändert.
+Bindend ist bislang fast nichts — konkrete Zahlen nennen Stand September 2026 nur Scalable Capital und quirion, und auch die werden erst mit der Produktfreigabe verbindlich. Die eigentliche Vergleichsbasis entsteht erst mit den zertifizierten Produkten. Welche Kombination aus gefördertem Depot, bestehenden Verträgen und ergänzenden Bausteinen für dich sinnvoll ist, hängt von Steuersituation, Einkommen und Anlagehorizont ab — ein Gespräch mit einem Finanzberater hilft, das auf die eigene Situation zuzuschneiden. Dieser Artikel wird aktualisiert, sobald sich der Stand ändert.
 
 ---
 

@@ -2,7 +2,7 @@
 title: 'Provisionsbasiertes Einkommen: Wie es funktioniert — und wann es sich lohnt'
 description: 'Provision statt Fixgehalt — was steckt dahinter? Wie Provisionsmodelle funktionieren, welche Vor- und Nachteile sie haben und für wen sie geeignet sind.'
 pubDate: '2026-04-20'
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Karriere & Einkommen'
 tldr: 'Auf Provisionsbasis arbeiten heißt: Die Vergütung hängt ganz oder teilweise an Abschlüssen statt an der Arbeitszeit. Üblich sind drei Modelle: reine Provision ohne Fixlohn, Fixgehalt plus Provision und ein Garantiegehalt, das je nach Vertrag mit späteren Provisionen verrechnet wird. Für Angestellte zählt Provision zum Gehalt und ist lohnsteuer- und sozialversicherungspflichtig, der Mindestlohn gilt trotzdem; bei selbstständigen Vermittlern regeln §§ 87, 87a und 92 HGB, wann der Anspruch entsteht.'
@@ -14,7 +14,7 @@ faq:
   - question: 'Was bedeutet Storno-Haftung in der Provisionsbranche?'
     answer: 'Nach § 49 VAG darf ein Vermittler bei Lebens-, Renten-, privaten Kranken- und Restschuldversicherungen die Abschlussprovision nur so weit behalten, wie sie bei gleichmäßiger Verteilung über die ersten fünf Jahre bis zur Kündigung verdient wäre. Ausgelöst wird das durch Kündigung, Prämienfreistellung oder in der PKV das Ruhen der Leistungen. Beispiel: Kündigung nach 12 von 60 Monaten — 48/60, also 80 % der Provision gehen zurück; nach 36 Monaten sind es noch 40 %, ab Monat 61 nichts mehr. Vertriebe halten dafür meist eine Stornoreserve ein, häufig rund 10 % der Provision. Wichtig: Stornofälle reduzieren das Nettoeinkommen erheblich — Beratungsqualität ist deshalb auch finanziell direkt selbst-incentiviert.'
   - question: 'Zählt Provision zum Gehalt?'
-    answer: 'Für Angestellte ja. Provision ist Arbeitslohn: Sie ist lohnsteuer- und sozialversicherungspflichtig und fließt in die Entgeltfortzahlung bei Krankheit (§ 4 EFZG) und in das Urlaubsentgelt (§ 11 BUrlG) ein. Auch bei Provisionsvergütung gilt der gesetzliche Mindestlohn von 13,90 € pro Stunde (2026, ab 2027 14,60 €) — reicht die Provision in einem Monat nicht, muss der Arbeitgeber aufstocken. Für selbstständige Handelsvertreter ist Provision dagegen Betriebseinnahme, kein Gehalt, und einen Mindestlohn gibt es nicht.'
+    answer: 'Für Angestellte ja. Provision ist Arbeitslohn: Sie ist lohnsteuer- und sozialversicherungspflichtig und fließt in die Entgeltfortzahlung bei Krankheit (§ 4 EFZG) und in das Urlaubsentgelt (§ 11 BUrlG) ein. Auch bei Provisionsvergütung gilt der gesetzliche Mindestlohn von 14,60 € pro Stunde (seit 2027) — reicht die Provision in einem Monat nicht, muss der Arbeitgeber aufstocken. Für selbstständige Handelsvertreter ist Provision dagegen Betriebseinnahme, kein Gehalt, und einen Mindestlohn gibt es nicht.'
   - question: 'Wie funktioniert Bestandsaufbau und passives Einkommen?'
     answer: 'Bestandsprovisionen sind kumulativ: Jeder Vertrag, der über die Storno-Frist hinaus bestehen bleibt, generiert dauerhaft jährliche Bestandsprovisionen — solange der Vertrag aktiv ist. Mathematisches Modell: Bei 30 Neukunden/Jahr und durchschnittlich 200 €/Jahr Bestandsprovision pro Kunde wächst der Bestand um 6.000 €/Jahr (vor Kündigungen). Bei 5 % jährlicher Kündigungsrate stabilisiert sich der Bestand bei ca. 120.000 € jährlicher Bestandsprovision (Sättigungsgrenze: Neugeschäft = Verluste). Multiplikator-Effekt: 5 Jahre konsequenter Aufbau mit 30 Neukunden/Jahr = ca. 150 aktive Verträge = 30.000 €/Jahr passive Provisionen. Plus Neugeschäft als Wachstumshebel. Der Bestand ist außerdem veräußerbar: Beim Ausstieg lassen sich Bestände an Nachfolger verkaufen, typisch zu 1,5–3-fachem Jahres-Bestandsumsatz.'
 sources:
@@ -70,7 +70,7 @@ Ob das ein Risiko oder eine Chance ist, hängt am Modell. Zwischen „reine Prov
 
 **Garantiegehalt — die Bedeutung im Detail:** Ein Garantiegehalt sichert dir eine Mindestzahlung, egal wie der Monat läuft. Entscheidend ist ein Satz im Vertrag: Ist es **anrechenbar**, wird es mit deinen späteren Provisionen verrechnet. Dann ist es wirtschaftlich ein Vorschuss, und ein Minus auf dem Verrechnungskonto kann zurückgefordert werden. Ist es **nicht anrechenbar**, kommt die Provision obendrauf.
 
-Für Angestellte gibt es eine harte Untergrenze: Der gesetzliche Mindestlohn (2026: 13,90 € pro Stunde, ab 2027: 14,60 €) gilt auch bei Provisionsvergütung. Für selbstständige Handelsvertreter gilt er nicht — dort ist reine Provision der Normalfall.
+Für Angestellte gibt es eine harte Untergrenze: Der gesetzliche Mindestlohn (seit Januar 2027: 14,60 € pro Stunde) gilt auch bei Provisionsvergütung. Für selbstständige Handelsvertreter gilt er nicht — dort ist reine Provision der Normalfall.
 
 ### Beispiel: Ein Monat, drei Provisionsmodelle
 

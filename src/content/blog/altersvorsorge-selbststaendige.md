@@ -2,21 +2,21 @@
 title: 'Altersvorsorge für Selbstständige: Wer muss, wer kann, wer sollte'
 description: 'Selbstständige haben keine Rentenversicherungspflicht — aber das größte Altersvorsorge-Risiko. Was sind die Optionen, Pflichten und Strategien?'
 pubDate: '2026-04-14'
-updatedDate: '2026-08-25'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Altersvorsorge'
-tldr: 'Selbstständige sind — anders als Angestellte — mehrheitlich nicht pflichtversichert in der gesetzlichen Rente. Ausnahmen nach § 2 SGB VI: Handwerker (erste 18 Jahre), Lehrer/Erzieher, Pflegepersonen, Künstler (über Künstlersozialkasse, § 1 KSVG), arbeitnehmerähnliche Selbstständige mit nur einem Auftraggeber. Optionen: freiwillige GRV (Mindestbeitrag 2025: 103,42 €/Monat, max. 1.497,30 € bis Beitragsbemessungsgrenze), Rürup-Rente (steuerlich absetzbar bis 29.344 €/Person 2025, § 10 Abs. 1 Nr. 2b EStG), privates Depot (keine Förderung, volle Flexibilität). Sparquote-Empfehlung für Selbstständige: 20–30 % des Nettoeinkommens (Destatis: 43 % der Selbstständigen ohne ausreichende Altersvorsorge). Altersarmutsrisiko laut DIW 2023: Selbstständige 3x höher als Angestellte.'
+tldr: 'Selbstständige sind — anders als Angestellte — mehrheitlich nicht pflichtversichert in der gesetzlichen Rente. Ausnahmen nach § 2 SGB VI: Handwerker (erste 18 Jahre), Lehrer/Erzieher, Pflegepersonen, Künstler (über Künstlersozialkasse, § 1 KSVG), arbeitnehmerähnliche Selbstständige mit nur einem Auftraggeber. Optionen: freiwillige GRV (Mindestbeitrag 2027: 117,74 €/Monat, max. 1.646,10 € bis Beitragsbemessungsgrenze), Rürup-Rente (steuerlich absetzbar bis 32.308 €/Person 2027, § 10 Abs. 1 Nr. 2b EStG), privates Depot (keine Förderung, volle Flexibilität). Sparquote-Empfehlung für Selbstständige: 20–30 % des Nettoeinkommens (Destatis: 43 % der Selbstständigen ohne ausreichende Altersvorsorge). Altersarmutsrisiko laut DIW 2023: Selbstständige 3x höher als Angestellte.'
 faq:
   - question: 'Muss ich als Selbstständiger in die Rentenversicherung einzahlen?'
     answer: 'Grundsätzlich nein — aber § 2 SGB VI listet Pflichtversicherte: Handwerker (erste 18 Jahre nach Gewerbeanmeldung), Lehrer und Erzieher ohne eigene Angestellte, Pflegepersonen, Hebammen, selbstständige Künstler und Publizisten (über Künstlersozialkasse nach KSVG), arbeitnehmerähnliche Selbstständige mit nur einem Auftraggeber und ohne Angestellte. Finanzberater und IT-Freelancer sind in der Regel nicht pflichtversichert — tragen das Altersvorsorgerisiko aber komplett selbst.'
   - question: 'Wie hoch sind die Rürup-Beiträge steuerlich absetzbar?'
-    answer: 'Höchstbetrag 2025 nach § 10 Abs. 3 EStG: 29.344 € für Einzelpersonen, 58.688 € für Zusammenveranlagte (gekoppelt an Beitragsbemessungsgrenze knappschaftliche Rentenversicherung). 100 % der Einzahlungen sind 2025 als Sonderausgaben absetzbar (stufenweise seit 2005 von 60 % auf 100 % gestiegen). Bei Grenzsteuersatz 42 % plus Soli bedeutet eine 10.000-€-Einzahlung rund 4.400 € Steuerersparnis. Nachgelagerte Besteuerung: Rentenbezug zu 100 % steuerpflichtig ab Rentenbeginn 2040.'
+    answer: 'Höchstbetrag 2027 nach § 10 Abs. 3 EStG: 32.308 € für Einzelpersonen, 64.616 € für Zusammenveranlagte (gekoppelt an Beitragsbemessungsgrenze knappschaftliche Rentenversicherung). 100 % der Einzahlungen sind seit 2023 als Sonderausgaben absetzbar (stufenweise seit 2005 von 60 % auf 100 % gestiegen). Bei Grenzsteuersatz 42 % plus Soli bedeutet eine 10.000-€-Einzahlung rund 4.400 € Steuerersparnis. Nachgelagerte Besteuerung: Rentenbezug zu 84,5 % steuerpflichtig bei Rentenbeginn 2027, zu 100 % erst ab Rentenbeginn 2058.'
   - question: 'Was ist der Unterschied zwischen Rürup und freiwilliger GRV?'
-    answer: 'Rürup (Basisrente, § 10 EStG): Private Versicherung, Kapital gebunden, keine Auszahlung als Einmalbetrag, nicht pfändbar, nicht vererbbar (außer über Zusatzbausteine), steuerlich abziehbar. Freiwillige GRV (§ 7 SGB VI): Staatlich, erwirbt Rentenpunkte, aktuelle Rentenformel unsicher, aber Erwerbsminderungsrente und Hinterbliebenenschutz inklusive, Mindestbeitrag 103,42 €/Monat (2025). Beide steuerlich ähnlich behandelt, aber GRV politisch risikobehaftet, Rürup vertraglich fix.'
+    answer: 'Rürup (Basisrente, § 10 EStG): Private Versicherung, Kapital gebunden, keine Auszahlung als Einmalbetrag, nicht pfändbar, nicht vererbbar (außer über Zusatzbausteine), steuerlich abziehbar. Freiwillige GRV (§ 7 SGB VI): Staatlich, erwirbt Rentenpunkte, aktuelle Rentenformel unsicher, aber Hinterbliebenenschutz inklusive (eine neue Erwerbsminderungsrente entsteht durch freiwillige Beiträge allein nicht), Mindestbeitrag 117,74 €/Monat (2027). Beide steuerlich ähnlich behandelt, aber GRV politisch risikobehaftet, Rürup vertraglich fix.'
   - question: 'Wie viel sollten Selbstständige für die Rente sparen?'
     answer: '20–30 % des Nettoeinkommens. Hintergrund: Angestellten-Sparrate von 10–15 % deckt die Lücke, die nach dem gesetzlichen Rentenbeitrag (18,6 % brutto, paritätisch zur Hälfte mit Arbeitgeber) bleibt. Selbstständige haben weder Arbeitgeberanteil noch gesetzliche Rente automatisch, müssen also doppelt so viel aus eigenem Einkommen vorsorgen. Bei 3.500 € Netto bedeutet das 700–1.050 €/Monat — idealerweise aufgeteilt auf Rürup (Steuervorteil) und Depot (Flexibilität).'
   - question: 'Was ist, wenn ich schwankendes Einkommen als Selbstständiger habe?'
-    answer: 'Flexible Modelle nutzen: Rürup-Verträge erlauben Zuzahlungen und Beitragsanpassungen (meist jährlich); freiwillige GRV kann jeden Monat neu festgelegt werden (§ 163 SGB VI); ETF-Sparpläne sind jederzeit pausierbar. Strategie: Im Jahresabschluss nach Gewinnermittlung entscheiden, wie viel in Rürup fließt (Steuerersparnis noch rückwirkend bis 31.12. nutzbar). In guten Monaten Sonderzahlungen ins Depot, in schwachen Monaten Mindestbeitrag aufrechterhalten, um Disziplin und Kapitalaufbau zu sichern.'
+    answer: 'Flexible Modelle nutzen: Rürup-Verträge erlauben Zuzahlungen und Beitragsanpassungen (meist jährlich); freiwillige GRV kann jeden Monat neu festgelegt werden (§§ 161, 167 SGB VI); ETF-Sparpläne sind jederzeit pausierbar. Strategie: Kurz vor Jahresende anhand der vorläufigen Gewinnzahlen entscheiden, wie viel zusätzlich in Rürup fließt. Für das Steuerjahr zählt nur, was bis zum 31.12. gezahlt ist. In guten Monaten Sonderzahlungen ins Depot, in schwachen Monaten Mindestbeitrag aufrechterhalten, um Disziplin und Kapitalaufbau zu sichern.'
 sources:
   - title: 'Sozialgesetzbuch Sechstes Buch (SGB VI) § 2 Versicherungspflicht Selbstständiger'
     publisher: 'Bundesministerium der Justiz'
@@ -35,7 +35,7 @@ Wer angestellt ist, zahlt automatisch in die gesetzliche Rentenversicherung. Wer
 
 Nicht alle Selbstständigen sind frei von der Rentenversicherungspflicht. Einige Berufsgruppen sind pflichtversichert:
 
-- **Handwerker** (erste 18 Jahre der Selbstständigkeit)
+- **Handwerker** (Befreiung auf Antrag erst nach 18 Jahren mit Pflichtbeiträgen)
 - **Lehrer, Erzieher, Pflegepersonen** (sofern selbstständig tätig)
 - **Künstler und Publizisten** (über die Künstlersozialkasse)
 - **Selbstständige mit nur einem Auftraggeber** (arbeitnehmerähnlich)
@@ -47,15 +47,15 @@ Wer nicht pflichtversichert ist, hat die freie Wahl — aber auch die volle Vera
 Selbstständige können freiwillig in die gesetzliche Rentenversicherung einzahlen. Das lohnt sich besonders:
 - Wenn du Rentenpunkte aus früheren Angestelltenjahren hast und sie aufstocken willst
 - Wenn du die 5-jährige Mindestversicherungszeit noch nicht erfüllt hast (sonst verfallen die Ansprüche)
-- Wenn du von der Erwerbsminderungsrente profitieren möchtest
+- Wenn du deiner Familie den Anspruch auf Hinterbliebenenrente sichern möchtest (eine neue Erwerbsminderungsrente entsteht durch freiwillige Beiträge allein nicht)
 
-Der Beitrag ist flexibel: du kannst den Mindestbeitrag zahlen (ca. 100 Euro/Monat) oder bis zur Beitragsbemessungsgrenze einzahlen.
+Der Beitrag ist flexibel: du kannst den Mindestbeitrag zahlen (rund 118 Euro/Monat, 2027) oder bis zur Beitragsbemessungsgrenze einzahlen.
 
 ## Rürup-Rente (Basisrente): Steuerlich attraktiv für Selbstständige
 
 Die Rürup-Rente ist bisher das einzige staatlich geförderte Altersvorsorgeprodukt, das Selbstständige voll nutzen können. Riester ist für Angestellte und Beamte konzipiert — das ändert sich ab 2027: [Das neue Altersvorsorgedepot öffnet die staatliche Förderung erstmals auch für Selbstständige](/blog/altersvorsorgedepot-selbststaendige/).
 
-**Vorteil:** Beiträge sind als Sonderausgaben absetzbar — bis zu 29.344 Euro (2025, Einzelperson). Bei einem Steuersatz von 42 % bedeutet das eine erhebliche Steuerentlastung.
+**Vorteil:** Beiträge sind als Sonderausgaben absetzbar — bis zu 32.308 Euro (2027, Einzelperson). Bei einem Steuersatz von 42 % bedeutet das eine erhebliche Steuerentlastung.
 
 **Nachteil:** Das Kapital ist gebunden — keine Auszahlung als Einmalbetrag, keine Kündigung, nicht beleihbar. Erst ab 62 Jahren als monatliche Rente.
 
@@ -79,7 +79,7 @@ Bei schwankendem Einkommen (typisch für Selbstständige): In guten Monaten mehr
 
 ## Vertiefung
 
-- [Welche Altersvorsorge lohnt sich 2026 wirklich?](/blog/beste-altersvorsorge-vergleich-2026/) — Vergleich aller Optionen mit dediziertem Selbstständigen-Profil.
+- [Welche Altersvorsorge lohnt sich 2027 wirklich?](/blog/beste-altersvorsorge-vergleich-2026/) — Vergleich aller Optionen mit dediziertem Selbstständigen-Profil.
 - [Wie viel pro Monat für Altersvorsorge sparen?](/blog/wie-viel-monatlich-altersvorsorge-sparen/) — Beispielrechnung Selbstständige mit 5.000 € Gewinn.
 - [Die 3 Säulen der Altersvorsorge erklärt](/blog/drei-saeulen-altersvorsorge-erklaert/) — Was für Selbstständige in welcher Säule funktioniert.
 

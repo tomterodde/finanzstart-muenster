@@ -2,7 +2,7 @@
 title: 'Stornohaftung: Warum Vermittler Provision zurückzahlen müssen (§ 49 VAG)'
 description: 'Stornohaftung einfach erklärt: warum Vermittler bei früher Kündigung Provision zurückzahlen, wie die Frist nach § 49 VAG rechnet und was die Stornoreserve ist.'
 pubDate: '2026-09-22'
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 heroImageAlt: 'Stornohaftung — Rückzahlung von Abschlussprovision bei früher Kündigung'
 category: 'Karriere & Einkommen'
@@ -96,7 +96,7 @@ Das LVRG hat den **Höchstzillmersatz** von 40 ‰ auf 25 ‰ gesenkt. Das ist e
 
 Ein echter Provisionsdeckel wurde 2019 vom Bundesfinanzministerium entworfen — und **nie verabschiedet**. Er scheiterte 2020 am Widerstand innerhalb der Koalition.
 
-Gesetzlich gedeckelt ist bis heute nur die **Restschuldversicherung**: Nach **§ 50a VAG** darf die Vergütung dort seit dem 1. Juli 2022 2,5 % der versicherten Darlehenssumme nicht überschreiten.
+Gesetzlich gedeckelt sind bis heute nur zwei Bereiche: In der privaten Krankenvollversicherung nach **§ 50 VAG** (höchstens 3,3 % der Beitragssumme je Vertrag) und in der **Restschuldversicherung** nach **§ 50a VAG**, wo die Vergütung seit dem 1. Juli 2022 2,5 % der versicherten Darlehenssumme nicht überschreiten darf.
 
 ## Fazit
 

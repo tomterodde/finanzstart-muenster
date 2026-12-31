@@ -2,17 +2,17 @@
 title: '5 Finanzfehler beim Berufsstart in Münster — und wie du sie vermeidest'
 description: 'Erster Job, erstes Gehalt, erste Wohnung: Diese 5 Finanzfehler machen die meisten Berufseinsteiger in Münster, und sie kosten mehr, als du denkst.'
 pubDate: '2026-04-07'
-updatedDate: '2026-10-28'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Vermögensaufbau'
-tldr: 'Die fünf häufigsten Finanzfehler von Berufseinsteigern: 1) Gehalt vollständig ausgeben — empfohlen 10–20 % Sparquote per Dauerauftrag; 2) Versicherungen ignorieren oder blind abschließen — Pflicht sind nur private Haftpflicht (§ 823 BGB, 50–80 €/Jahr) und Berufsunfähigkeitsversicherung; 3) Keine Steuererklärung — durchschnittliche Rückerstattung 1.063 € (Destatis 2024); 4) Kein Notgroschen — 3 Nettomonatsgehälter auf Tagesgeldkonto verhindern Dispo-Zinsen (Bundesbank: 10,5 % Durchschnittszins 2024); 5) Altersvorsorge aufschieben — 10 Jahre später starten halbiert das Endvermögen trotz gleicher Einzahlung.'
+tldr: 'Die fünf häufigsten Finanzfehler von Berufseinsteigern: 1) Gehalt vollständig ausgeben — empfohlen 10–20 % Sparquote per Dauerauftrag; 2) Versicherungen ignorieren oder blind abschließen — fast immer sinnvoll sind private Haftpflicht (§ 823 BGB, 50–80 €/Jahr) und Berufsunfähigkeitsversicherung; 3) Keine Steuererklärung — durchschnittliche Rückerstattung 1.063 € (Destatis 2024); 4) Kein Notgroschen — 3 Nettomonatsgehälter auf Tagesgeldkonto verhindern Dispo-Zinsen (Bundesbank: 10,5 % Durchschnittszins 2024); 5) Altersvorsorge aufschieben — 10 Jahre später starten halbiert das Endvermögen trotz gleicher Einzahlung.'
 faq:
   - question: 'Wie viel Prozent sollte man als Berufseinsteiger sparen?'
     answer: 'Faustregel 10–20 % des Nettoeinkommens. Bei 1.800 € netto wären das 180–360 € monatlich, aufgeteilt auf Notgroschen (Tagesgeld) und langfristigen Vermögensaufbau (ETF-Sparplan, bAV). Wichtig: Dauerauftrag einrichten, der direkt nach Gehaltseingang auf ein separates Konto überweist — "Erst sparen, dann ausgeben". Die durchschnittliche deutsche Sparquote liegt 2024 bei 11,1 % (Bundesbank).'
   - question: 'Welche Versicherungen braucht ein Berufseinsteiger unbedingt?'
-    answer: 'Zwei Pflicht-Versicherungen: 1) Private Haftpflichtversicherung (50–80 €/Jahr) — schützt vor Schadensersatzforderungen nach § 823 BGB, die im Extremfall das gesamte Lebensvermögen treffen können. 2) Berufsunfähigkeitsversicherung (10–30 €/Monat bei gesunden Einsteigern) — laut Morgen & Morgen wird jeder Vierte vor Rentenalter berufsunfähig. Alles weitere (Hausrat, Rechtsschutz, Zahn) situationsabhängig.'
+    answer: 'Zwei Versicherungen sind fast immer sinnvoll (gesetzlich vorgeschrieben sind sie nicht): 1) Private Haftpflichtversicherung (50–80 €/Jahr) — schützt vor Schadensersatzforderungen nach § 823 BGB, die im Extremfall das gesamte Lebensvermögen treffen können. 2) Berufsunfähigkeitsversicherung (10–30 €/Monat bei gesunden Einsteigern) — laut Morgen & Morgen wird jeder Vierte vor Rentenalter berufsunfähig. Alles weitere (Hausrat, Rechtsschutz, Zahn) situationsabhängig.'
   - question: 'Lohnt sich die Steuererklärung für Berufseinsteiger?'
-    answer: 'Ja, fast immer. Die durchschnittliche Rückerstattung bei antragsveranlagten Arbeitnehmern liegt bei 1.063 € (Destatis 2024). Absetzbar: Werbungskosten (Arbeitsmittel, Fortbildung, doppelte Haushaltsführung, Umzug wegen Job — § 9 EStG), Sonderausgaben (Versicherungen, Altersvorsorge), außergewöhnliche Belastungen. Software wie ELSTER (kostenlos), WISO oder Smartsteuer automatisieren den Prozess. Abgabefrist 31. Juli des Folgejahres (mit Steuerberater 28. Februar).'
+    answer: 'Ja, fast immer. Die durchschnittliche Rückerstattung bei antragsveranlagten Arbeitnehmern liegt bei 1.063 € (Destatis 2024). Absetzbar: Werbungskosten (Arbeitsmittel, Fortbildung, doppelte Haushaltsführung, Umzug wegen Job — § 9 EStG), Sonderausgaben (Versicherungen, Altersvorsorge), außergewöhnliche Belastungen. Software wie ELSTER (kostenlos), WISO oder Smartsteuer automatisieren den Prozess. Wer freiwillig abgibt, hat dafür vier Jahre Zeit; bei Abgabepflicht gilt der 31. Juli des Folgejahres (mit Steuerberater in der Regel Ende Februar des übernächsten Jahres).'
   - question: 'Wie hoch sollte der Notgroschen sein?'
     answer: 'Drei Netto-Monatsgehälter als Liquiditätsreserve auf Tagesgeldkonto (täglich verfügbar, gesetzliche Einlagensicherung bis 100.000 €). Bei 1.800 € Netto also 5.400 €. Zweck: unerwartete Ausgaben (Autoreparatur, kaputte Haushaltsgeräte, Umzug) oder Einkommensausfälle ohne Dispo-Kredit bewältigen. Dispo-Zinsen liegen laut Bundesbank 2024 bei rund 10,5 % — jeder vermiedene Dispo-Monat spart spürbar Zinsen.'
   - question: 'Warum sollte man früh mit der Altersvorsorge anfangen?'
@@ -94,7 +94,7 @@ Das ist der teuerste Satz, den ein Berufseinsteiger sagen kann.
 
 Wir haben es im [Artikel über die Rentenlücke](/blog/rentenlücke-berufseinsteiger-münster/) bereits durchgerechnet: Wer mit 25 statt mit 35 anfängt, hat am Ende doppelt so viel Kapital — bei identischer monatlicher Einzahlung. Das ist der Zinseszins-Effekt, und er funktioniert nur, wenn man früh anfängt.
 
-100 € im Monat ab 25 sind langfristig mehr wert als 300 € ab 35. Das klingt kontraintuitiv — ist aber Mathematik.
+100 € im Monat ab 25 bringen langfristig etwa so viel wie 200 € ab 35 (Annahme: 6 % Rendite pro Jahr), und du zahlst dafür insgesamt deutlich weniger ein. Das klingt kontraintuitiv — ist aber Mathematik.
 
 Für alle unter 25 kommt ab 2027 ein ganz konkreter Anlass dazu: Beim neuen Altersvorsorgedepot gibt es für einen Abschluss vor dem 25. Geburtstag einen einmaligen Bonus von 200 Euro — [was das für Berufseinsteiger in Münster heißt](/blog/altersvorsorgedepot-muenster/).
 

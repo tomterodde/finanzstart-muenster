@@ -2,6 +2,7 @@
 title: 'Private Haftpflichtversicherung: Die wichtigste Versicherung überhaupt'
 description: 'Private Haftpflichtversicherung für Berufseinsteiger: Warum sie unverzichtbar ist, was sie kostet und worauf du beim Abschluss achten solltest.'
 pubDate: '2026-04-08'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Einkommenssicherung'
 tldr: 'Die private Haftpflichtversicherung deckt Personen-, Sach- und Vermögensschäden, die du Dritten verursachst — gesetzliche Grundlage ist § 823 BGB (unbegrenzte Haftung). Jahresbeitrag für Singles: 50–100 €, Familien 70–130 €. Empfohlene Deckungssumme: mindestens 10 Mio. €, besser 30–50 Mio. €. Für Kinder und Personenschäden können Forderungen in den Millionenbereich gehen. Familienversicherung über die Eltern endet meist mit Studienabschluss oder erstem Job.'
@@ -47,7 +48,7 @@ Einige alltägliche Situationen, die ohne Versicherung teuer werden können:
 
 **Unachtsamkeit im Straßenverkehr:** Als Fußgänger oder Radfahrer verursachst du einen Unfall, bei dem jemand verletzt wird.
 
-**Kind oder Haustier richtet Schaden an:** Wenn dein Kind oder Hund Schäden verursacht, kannst du — je nach Situation — mithaftbar sein.
+**Kind oder Haustier richtet Schaden an:** Wenn dein Kind Schäden verursacht, kannst du — je nach Situation — mithaftbar sein; kleine Haustiere wie Katzen sind meist mitversichert. Für Hunde und Pferde brauchst du dagegen eine eigene Tierhalterhaftpflicht.
 
 **Wichtiger Ausschluss:** Schäden, die du absichtlich verursachst, sind nicht versichert. Und Schäden am eigenen Eigentum — natürlich auch nicht.
 

@@ -2,6 +2,7 @@
 title: 'Lohnsteuerbescheinigung: Was in welcher Zeile steht'
 description: 'Lohnsteuerbescheinigung einfach erklärt: wann sie kommt, was in Zeile 3, 4, 15 und 22 bis 27 steht und wie du sie für die Steuererklärung nutzt.'
 pubDate: '2026-12-15'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 heroImageAlt: 'Lohnsteuerbescheinigung — die wichtigsten Zeilen erklärt'
 category: 'Vermögensaufbau'
@@ -85,7 +86,7 @@ Deine Aufgabe ist deshalb nicht das Abschreiben, sondern das **Prüfen**:
 2. Passt Zeile 3 zu deinen Gehaltsabrechnungen? Die Dezemberabrechnung zeigt meist die Jahressummen.
 3. Ist das Kirchensteuermerkmal richtig? Wer ausgetreten ist, sollte hier keine Kirchensteuer sehen.
 
-**Wann eine Steuererklärung Pflicht ist:** wenn Zeile 15 mehr als 410 € ausweist, wenn du gleichzeitig mehrere Arbeitgeber hattest (Steuerklasse VI), bei der Kombination III/V oder dem Faktorverfahren und wenn ein Freibetrag eingetragen war (§ 46 EStG). Die Frist für die Erklärung 2026 ohne Steuerberater ist der **31. Juli 2027**.
+**Wann eine Steuererklärung Pflicht ist:** wenn Zeile 15 mehr als 410 € ausweist, wenn du gleichzeitig mehrere Arbeitgeber hattest (Steuerklasse VI), bei der Kombination III/V oder dem Faktorverfahren und wenn ein Freibetrag eingetragen war (§ 46 EStG). Die Frist für die Erklärung 2026 ohne Steuerberater endet am **2. August 2027**, weil der 31. Juli 2027 ein Samstag ist.
 
 **Wann sie sich freiwillig lohnt:** fast immer, wenn deine Werbungskosten über dem Arbeitnehmer-Pauschbetrag von 1.230 € liegen — etwa durch einen weiten Arbeitsweg, Fortbildungen oder ein Arbeitszimmer. [Was du als Berufseinsteiger absetzen kannst, steht hier.](/blog/steuererklaerung-berufseinsteiger-muenster/) [Welche Fortbildungskosten zählen, zeigt dieser Artikel.](/blog/fortbildung-steuerlich-absetzen/)
 

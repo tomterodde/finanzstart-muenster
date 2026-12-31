@@ -2,6 +2,7 @@
 title: 'Altersvorsorgedepot in Münster: Was ab 2027 gilt und wer es anbietet'
 description: 'Ab Januar 2027 ersetzt das Altersvorsorgedepot die Riester-Rente. Was das für Berufseinsteiger, Studierende und Selbstständige in Münster konkret bedeutet.'
 pubDate: '2026-10-22'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Altersvorsorge'
 tldr: 'Ab dem 1. Januar 2027 ersetzt das Altersvorsorgedepot die Riester-Rente für Neuverträge. Für Münster ist vor allem ein Detail relevant: Der Berufseinsteigerbonus von einmalig 200 Euro gilt bei Abschluss vor dem 25. Geburtstag — und mit rund 56.000 Studierenden an Universität und FH ist das hier eine ungewöhnlich große Zielgruppe. Dazu kommt die Öffnung für Selbstständige und Freiberufler, die bei Riester faktisch ausgeschlossen waren. Anbieter werden Neobroker, Direktbanken, Fondsgesellschaften und Versicherer sein; regional kommen Sparkasse Münsterland Ost und Volksbank Münsterland über ihre Verbundpartner dazu. Verbindliche Konditionen gibt es erst mit der Zertifizierung durch das Bundeszentralamt für Steuern.'
@@ -9,11 +10,11 @@ faq:
   - question: 'Ab wann kann ich in Münster ein Altersvorsorgedepot abschließen?'
     answer: 'Ab dem 1. Januar 2027. Das Altersvorsorgereformgesetz wurde am 29. Mai 2026 im Bundesgesetzblatt verkündet (BGBl. 2026 I Nr. 156), der Starttermin steht damit fest. Vorher sind keine Verträge möglich — unabhängig vom Anbieter und unabhängig davon, was einzelne Häuser bereits bewerben. Die Produkte müssen zuvor durch das Bundeszentralamt für Steuern zertifiziert werden.'
   - question: 'Lohnt sich das Altersvorsorgedepot für Studierende in Münster?'
-    answer: 'Der Berufseinsteigerbonus von einmalig 200 Euro setzt einen Abschluss vor dem 25. Geburtstag voraus — das trifft einen großen Teil der Studierenden und Berufsstarter in Münster. Die Zulagen selbst hängen aber am Eigenbeitrag: Für die volle Grundzulage von 540 Euro sind 1.800 Euro im Jahr nötig, also 150 Euro monatlich. Wer das im Studium nicht aufbringt, bekommt anteilig weniger. Die Kinderzulage von 300 Euro greift dagegen bereits ab 25 Euro Monatsbeitrag.'
+    answer: 'Förderberechtigt bist du im Studium nur, wenn du zu den begünstigten Gruppen gehörst, etwa durch einen rentenversicherungspflichtigen Werkstudenten- oder Minijob. Der Berufseinsteigerbonus von einmalig 200 Euro setzt außerdem einen Abschluss vor dem 25. Geburtstag voraus — das trifft einen großen Teil der Studierenden und Berufsstarter in Münster. Die Zulagen selbst hängen aber am Eigenbeitrag: Für die volle Grundzulage von 540 Euro sind 1.800 Euro im Jahr nötig, also 150 Euro monatlich. Wer das im Studium nicht aufbringt, bekommt anteilig weniger. Die Kinderzulage von 300 Euro greift dagegen bereits ab 25 Euro Monatsbeitrag.'
   - question: 'Welche Anbieter gibt es in Münster?'
     answer: 'Anbieten dürfen laut Gesetz Banken, Neobroker, Fondsgesellschaften und Versicherungsunternehmen. Bundesweit haben Scalable Capital und quirion als Erste konkrete Kostenzahlen genannt, Trade Republic und mehrere Direktbanken planen den Start. Regional kommen Sparkasse Münsterland Ost und Volksbank Münsterland über ihre Verbundpartner in Frage, dazu Versicherer über ihre Vertriebe und freie Vermittler vor Ort. Bindend wird all das erst mit der jeweiligen Produktfreigabe.'
   - question: 'Was passiert mit meinem bestehenden Riester-Vertrag?'
-    answer: 'Er läuft unverändert weiter. Alle vor dem 31.12.2026 abgeschlossenen Riester-Verträge behalten Zulagen, Steuervorteile und Produktmerkmale. Ein Wechsel ins Altersvorsorgedepot ist ab 1.1.2027 förderunschädlich möglich, mit gesetzlich gedeckelten Gebühren. Ob sich der Wechsel rechnet, hängt vom konkreten Altvertrag ab — bei stark kostenbelasteten Riester-Versicherungen eher, bei günstigen Fondssparplänen mit bereits angespartem Kapital oft nicht.'
+    answer: 'Er läuft unverändert weiter. Ohne neuen geförderten Vertrag gilt: Alle bis zum 31.12.2026 abgeschlossenen Riester-Verträge behalten Zulagen, Steuervorteile und Produktmerkmale. Ein Wechsel ins Altersvorsorgedepot ist ab 1.1.2027 förderunschädlich möglich, mit gesetzlich gedeckelten Gebühren. Ob sich der Wechsel rechnet, hängt vom konkreten Altvertrag ab — bei stark kostenbelasteten Riester-Versicherungen eher, bei günstigen Fondssparplänen mit bereits angespartem Kapital oft nicht.'
 sources:
   - title: 'Altersvorsorgereformgesetz, verkündet am 29.05.2026 (BGBl. 2026 I Nr. 156)'
     publisher: 'Bundesgesetzblatt'
@@ -34,13 +35,13 @@ Dieser Artikel ordnet ein, was das für Münster konkret heißt — und was bis 
 
 ## Der Berufseinsteigerbonus: der Punkt, der für Münster zählt
 
-Wer den Vertrag **vor dem 25. Geburtstag** abschließt, erhält einmalig **200 Euro** zusätzlich zur regulären Zulage.
+Wer förderberechtigt ist (etwa durch einen rentenversicherungspflichtigen Job) und den Vertrag **vor dem 25. Geburtstag** abschließt, erhält einmalig **200 Euro** zusätzlich zur regulären Zulage. Ein Studium allein reicht für die Förderung nicht.
 
 Das klingt nach wenig und ist es auf den ersten Blick auch. Der Hebel liegt in der Laufzeit: 200 Euro, die mit 24 eingezahlt werden und bis 67 mitlaufen, werden bei 6 % Rendite zu rund 2.000 Euro. Der Bonus wirkt also nicht als Betrag, sondern als Zeitvorsprung.
 
 In einer Stadt, in der Zehntausende Menschen genau in diesem Altersfenster stehen, ist das die praktisch relevanteste Einzelregelung der Reform. Sie ist außerdem **nicht nachholbar** — wer mit 26 abschließt, bekommt sie nicht mehr.
 
-**Wichtig bleibt die Einordnung:** Der Bonus ist ein Argument für den frühen Abschluss, nicht für einen übereilten. Vor dem 1.1.2027 lässt sich ohnehin kein Vertrag schließen.
+**Wichtig bleibt die Einordnung:** Der Bonus ist ein Argument für den frühen Abschluss, nicht für einen übereilten. Verträge sind seit dem 1.1.2027 möglich.
 
 ## Was sich sonst ändert
 
@@ -74,7 +75,7 @@ Anbieten dürfen nach dem Gesetz Banken, Neobroker, Fondsgesellschaften und Vers
 
 Der Reifegrad je Anbieter und die bislang genannten Zahlen stehen im [Anbieter-Überblick](/blog/altersvorsorgedepot-anbieter-vergleich/); was der Kostendeckel von 1,0 % tatsächlich umfasst, erklärt der [Artikel zum Standardprodukt](/blog/altersvorsorgedepot-kosten-standardprodukt/).
 
-## Was bis Januar 2027 noch offen ist
+## Was zum Start noch offen war
 
 Zwei Dinge sind trotz verkündetem Gesetz nicht abgeschlossen:
 
@@ -83,7 +84,7 @@ Zwei Dinge sind trotz verkündetem Gesetz nicht abgeschlossen:
 
 An Starttermin, Zulagenmodell und Kostendeckel ändert das nichts. An der Frage, welches konkrete Produkt am 2. Januar 2027 das bessere ist, sehr wohl.
 
-## Was du bis dahin sinnvoll tun kannst
+## Was du vor dem Abschluss tun solltest
 
 Das Altersvorsorgedepot ist ein Baustein, kein Gesamtkonzept. Wer 2027 damit startet, sollte vorher zwei Dinge geklärt haben:
 
@@ -97,7 +98,7 @@ Welche Kombination aus Altersvorsorgedepot, bestehenden Verträgen, betriebliche
 
 Für Münster sind zwei Punkte der Reform besonders relevant: der Berufseinsteigerbonus, der genau die hiesige Altersstruktur trifft und nach dem 25. Geburtstag nicht nachholbar ist — und die Öffnung für Selbstständige, die eine jahrzehntealte Förderlücke schließt.
 
-Der konkrete nächste Schritt vor Januar 2027: Rentenlücke berechnen und Absicherung prüfen. Die Anbieterfrage lässt sich in Ruhe entscheiden, wenn im Winter die ersten zertifizierten Produkte tatsächlich vergleichbar sind. Dieser Artikel wird aktualisiert, sobald das der Fall ist.
+Der konkrete nächste Schritt vor dem Abschluss: Rentenlücke berechnen und Absicherung prüfen. Die Anbieterfrage lässt sich in Ruhe entscheiden, sobald die zertifizierten Produkte tatsächlich vergleichbar sind. Dieser Artikel wird aktualisiert, sobald das der Fall ist.
 
 ---
 

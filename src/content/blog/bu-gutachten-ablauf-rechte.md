@@ -2,6 +2,7 @@
 title: 'BU-Gutachten: Ablauf, deine Rechte und worauf es ankommt'
 description: 'Wann der Versicherer ein Gutachten anordnet, wie die Begutachtung abläuft und welche Rechte du dabei hast — Gutachterauswahl, Einsichtsrecht und Begleitperson.'
 pubDate: '2026-10-04'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Einkommenssicherung'
 tldr: 'Ein medizinisches Gutachten ordnet der BU-Versicherer an, wenn die eingereichten Arztberichte den Grad der Berufsunfähigkeit nicht eindeutig belegen. Du musst daran mitwirken, hast aber konkrete Rechte: Du kannst einen vorgeschlagenen Gutachter aus wichtigem Grund ablehnen, eine Begleitperson mitnehmen und Einsicht in das fertige Gutachten verlangen — gestützt auf Art. 15 DSGVO und, nach der Rechtsprechung, auf § 202 VVG analog. Das Gutachten bewertet nicht die Diagnose, sondern die funktionelle Einschränkung im Verhältnis zu deiner konkreten Tätigkeit.'
@@ -40,7 +41,7 @@ Dieser Artikel erklärt, wann begutachtet wird, wie der Termin abläuft und welc
 Die Begutachtung ist kein Standardschritt, sondern eine Reaktion auf eine Lücke. Typische Auslöser:
 
 - **Die Arztberichte belegen die Diagnose, nicht die Funktionseinschränkung.** Ein Befund sagt, was du hast — nicht, was du dadurch nicht mehr kannst.
-- **Die Prognose ist offen.** § 172 VVG verlangt eine voraussichtliche Dauer von mindestens sechs Monaten. Bei frischen Erkrankungen ist das oft noch nicht beurteilbar.
+- **Die Prognose ist offen.** § 172 VVG stellt auf eine voraussichtlich dauerhafte Einschränkung ab, viele Bedingungen lassen dafür sechs Monate genügen. Bei frischen Erkrankungen ist das oft noch nicht beurteilbar.
 - **Widersprüche in den Unterlagen.** Abweichende Einschätzungen mehrerer Ärzte führen fast immer zur Begutachtung.
 - **Schwer objektivierbare Krankheitsbilder.** Bei psychischen Erkrankungen und Schmerzsyndromen ist der Anteil der Begutachtungen deutlich höher als etwa bei onkologischen Diagnosen.
 

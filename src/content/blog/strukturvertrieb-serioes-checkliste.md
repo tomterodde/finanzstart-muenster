@@ -2,7 +2,7 @@
 title: 'Strukturvertrieb seriös erkennen: Die 10-Punkte-Checkliste'
 description: 'Ist dieser Strukturvertrieb seriös? 10 prüfbare Kriterien wie Vermittlerregister, Eintrittsgebühren, Stornohaftung und Ausbildung, mit Prüfschritten.'
 pubDate: '2026-06-15'
-updatedDate: '2026-10-05'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Karriere & Einkommen'
 tldr: 'Ob ein Strukturvertrieb seriös ist, lässt sich in unter einer Stunde prüfen: Registernummer im DIHK-Vermittlerregister (vermittlerregister.info), keine Eintrittsgebühren oder Eigenkauf-Pflichten, IHK-Sachkundeausbildung (§ 34d/f GewO) im Onboarding, transparente Provisions- und Stornohaftungsregeln, Produkte mehrerer Gesellschaften, schriftliche Beratungsdokumentation und Einkommen primär aus Kundengeschäft statt Anwerbung. Fällt einer der 10 Punkte durch, ist Vorsicht geboten — fallen mehrere durch, Finger weg.'
@@ -63,7 +63,7 @@ Strukturvertrieb seriös oder Finger weg? Die Frage stellt sich doppelt: als Kun
 
 ## Punkt 7–10: Der Verhaltens-Test
 
-**7. Schriftliche Beratungsdokumentation.** Beratungsprotokoll nach § 6 VVG ist Pflicht, nicht Kür. Als Kunde: Kein Protokoll = kein Abschluss. Als Einsteiger: Ein Vertrieb, der Dokumentation als lästig behandelt, bringt dir Rechtsverstöße bei.
+**7. Schriftliche Beratungsdokumentation.** Beratungsprotokoll nach §§ 61, 62 VVG ist Pflicht, nicht Kür. Als Kunde: Kein Protokoll = kein Abschluss. Als Einsteiger: Ein Vertrieb, der Dokumentation als lästig behandelt, bringt dir Rechtsverstöße bei.
 
 **8. Einkommensquelle Kundengeschäft.** Der Pyramiden-Test in einer Frage: *Fließt Geld, wenn ein neuer Berater unterschreibt — oder erst, wenn ein Kunde ein Produkt abschließt?* Nur das Zweite ist ein legitimes Vertriebsmodell. Anwerbeprämien pro Kopf sind das Kernmerkmal verbotener Systeme. Legitim ist dagegen die **Superprovision**: Führungskräfte verdienen an den Kundenabschlüssen ihres Teams mit, nicht an dessen Anwerbung. [Wie die Differenzprovision gerechnet wird und wo die Grenze zu § 16 UWG verläuft, steht hier.](/blog/superprovision-differenzprovision-erklaert/)
 

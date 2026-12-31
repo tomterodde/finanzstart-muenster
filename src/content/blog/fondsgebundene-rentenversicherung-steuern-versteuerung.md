@@ -2,7 +2,7 @@
 title: 'Fondsgebundene Rentenversicherung Steuern: So wird sie versteuert'
 description: 'Wie wird eine fondsgebundene Rentenversicherung versteuert? Ansparphase, Kapitalauszahlung und Verrentung — inklusive Halbeinkünfteverfahren und 12+62-Regel.'
 pubDate: '2026-05-30'
-updatedDate: '2026-09-22'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Altersvorsorge'
 tldr: 'In der Ansparphase fallen bei einer fondsgebundenen Rentenversicherung keine Steuern auf Erträge an — Umschichtungen im Vertrag sind steuerfrei. Bei Kapitalauszahlung ab Alter 62 und nach 12 Jahren Laufzeit greift das Halbeinkünfteverfahren: nur die Hälfte des Ertrags wird zum persönlichen Steuersatz besteuert. Bei Verrentung wird nur der niedrige Ertragsanteil versteuert.'
@@ -67,7 +67,7 @@ Beispielrechnung: 30 Jahre Laufzeit, 200 € Monatsbeitrag, Renteneintritt mit 6
 | Vollbesteuerung mit Abgeltungssteuer | 78.000 € × 26,375 % = 20.573 € |
 | ETF-Depot (Abgeltungssteuer mit 30 % Teilfreistellung Aktien) | 78.000 € × 0,7 × 26,375 % = 14.401 € |
 
-Die Versicherung mit 12+62-Regel ist also auch gegenüber dem teilfreigestellten ETF-Depot steuerlich günstiger — vorausgesetzt, der persönliche Steuersatz im Rentenalter liegt unter 53 %. Was bei den allermeisten Rentnern der Fall ist.
+Die Versicherung mit 12+62-Regel ist also auch gegenüber dem teilfreigestellten ETF-Depot steuerlich günstiger — vorausgesetzt, der persönliche Steuersatz im Rentenalter liegt unter rund 37 % (ohne die zusätzliche 15-%-Teilfreistellung der Police gerechnet). Bei den meisten Rentnern ist das der Fall.
 
 ## Steuern bei Verrentung: der Ertragsanteil
 
@@ -82,11 +82,11 @@ Der Ertragsanteil hängt vom Alter bei Rentenbeginn ab:
 | 65 | 18 % |
 | **67** | **17 %** |
 | 70 | 15 % |
-| 72 | 14 % |
+| 72 | 13 % |
 
 Beispiel: Wer mit 67 eine monatliche Privatrente von 1.000 € erhält, versteuert davon nur 170 €. Bei einem Steuersatz von 25 % im Rentenalter sind das 42,50 € Steuer pro Monat — die Nettorente liegt bei 957,50 €.
 
-Diese Verrentungsoption ist der eigentliche Sinn der fondsgebundenen Rentenversicherung. Ein ETF-Depot kennt diesen steuergünstigen Mechanismus nicht: Wer aus dem Depot eine monatliche Auszahlung erzeugt, zahlt auf jeden realisierten Kursgewinn die volle Abgeltungssteuer.
+Diese Verrentungsoption ist der eigentliche Sinn der fondsgebundenen Rentenversicherung. Ein ETF-Depot kennt diesen steuergünstigen Mechanismus nicht: Wer aus dem Depot eine monatliche Auszahlung erzeugt, zahlt auf jeden realisierten Kursgewinn Abgeltungssteuer (bei Aktienfonds auf 70 % des Gewinns).
 
 ## Was die fondsgebundene Rentenversicherung steuerlich kann — und was nicht
 

@@ -2,27 +2,28 @@
 title: 'Krankenkasse als Berufseinsteiger: Wechseln, sparen, richtig wählen'
 description: 'Welche Krankenkasse lohnt sich für Berufseinsteiger in Münster? Was GKV und PKV unterscheidet und worauf du beim ersten Job achten solltest.'
 pubDate: '2026-04-08'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Versicherungen'
-tldr: 'Berufseinsteiger unter der Jahresarbeitsentgeltgrenze (2025: 73.800 €) sind in der GKV pflichtversichert. Der Basissatz beträgt 14,6 % des Bruttogehalts (hälftig vom Arbeitgeber getragen), dazu kommt ein kassenindividueller Zusatzbeitrag von 1,5–3,5 %. Der Zusatzbeitrag ist der einzige Hebel beim Kassenvergleich — die Differenz zwischen günstigster und teuerster Kasse liegt bei 300–600 € pro Jahr. Wechsel nach 12 Monaten Mitgliedschaft möglich (§ 175 SGB V), bei Zusatzbeitragserhöhung greift Sonderkündigungsrecht. Familienversicherung endet bei Einkommen über 505 €/Monat (§ 10 SGB V).'
+tldr: 'Berufseinsteiger unter der Jahresarbeitsentgeltgrenze (2027: 84.150 €) sind in der GKV pflichtversichert. Der Basissatz beträgt 14,6 % des Bruttogehalts (hälftig vom Arbeitgeber getragen), dazu kommt ein kassenindividueller Zusatzbeitrag (2027 im Schnitt 2,9 %), ebenfalls hälftig getragen. Er ist der wichtigste Preishebel beim Kassenvergleich — dein Anteil unterscheidet sich je nach Gehalt um mehrere hundert Euro pro Jahr. Wechsel nach 12 Monaten Mitgliedschaft möglich (§ 175 SGB V), bei Zusatzbeitragserhöhung greift Sonderkündigungsrecht. Familienversicherung endet bei Einkommen über 590 €/Monat (2027, beim Minijob 633 €, § 10 SGB V).'
 faq:
-  - question: 'Wie hoch ist der Krankenkassenbeitrag 2025?'
-    answer: 'Der gesetzliche Basissatz beträgt 14,6 % des Bruttogehalts (§ 241 SGB V), hälftig von Arbeitgeber und Arbeitnehmer getragen — also je 7,3 %. Dazu kommt der kassenindividuelle Zusatzbeitrag (2025 durchschnittlich 2,5 %, Spanne 1,5–3,5 %), der seit 2019 paritätisch finanziert wird. Bei 3.000 € Brutto beträgt der Arbeitnehmeranteil rund 294 € monatlich.'
+  - question: 'Wie hoch ist der Krankenkassenbeitrag 2027?'
+    answer: 'Der gesetzliche Basissatz beträgt 14,6 % des Bruttogehalts (§ 241 SGB V), hälftig von Arbeitgeber und Arbeitnehmer getragen — also je 7,3 %. Dazu kommt der kassenindividuelle Zusatzbeitrag (2027 durchschnittlich 2,9 %), der seit 2019 paritätisch finanziert wird. Bei 3.000 € Brutto beträgt der Arbeitnehmeranteil zur Krankenversicherung rund 263 € monatlich.'
   - question: 'Wann endet die Familienversicherung bei den Eltern?'
-    answer: 'Automatisch, sobald das Einkommen die Grenze von 505 €/Monat überschreitet (2025, § 10 Abs. 1 Nr. 5 SGB V). Mit dem ersten sozialversicherungspflichtigen Job endet die Familienversicherung taggenau zum Arbeitsbeginn. Der neue Arbeitgeber leitet die Anmeldung bei der gewählten Kasse ein — die aktive Kassenwahl liegt aber beim Arbeitnehmer.'
+    answer: 'Automatisch, sobald das Einkommen die Grenze von 590 €/Monat überschreitet (2027, beim Minijob 633 €, § 10 Abs. 1 Nr. 5 SGB V). Mit dem ersten sozialversicherungspflichtigen Job endet die Familienversicherung taggenau zum Arbeitsbeginn. Der neue Arbeitgeber leitet die Anmeldung bei der gewählten Kasse ein — die aktive Kassenwahl liegt aber beim Arbeitnehmer.'
   - question: 'Wie kann ich die Krankenkasse wechseln?'
-    answer: 'Nach mindestens 12 Monaten Mitgliedschaft mit Kündigungsfrist von zwei Monaten zum Monatsende (§ 175 SGB V). Erhöht die bisherige Kasse den Zusatzbeitrag, greift das Sonderkündigungsrecht und ein sofortiger Wechsel ist möglich. Formaler Ablauf: Neue Kasse auswählen, Aufnahmeantrag stellen — die neue Kasse übernimmt die Kündigung der alten.'
+    answer: 'Nach mindestens 12 Monaten Mitgliedschaft mit Kündigungsfrist von zwei Monaten zum Monatsende (§ 175 SGB V). Erhöht die bisherige Kasse den Zusatzbeitrag, greift das Sonderkündigungsrecht ohne 12-Monats-Bindung: Du erklärst den Wechsel bis zum Ende des ersten Monats mit höherem Beitrag, er wirkt zum Ende des übernächsten Monats. Formaler Ablauf: Neue Kasse auswählen, Aufnahmeantrag stellen — die neue Kasse übernimmt die Kündigung der alten.'
   - question: 'Wann ist PKV statt GKV sinnvoll?'
-    answer: 'PKV ist für Arbeitnehmer erst ab einem Jahresbruttoeinkommen von 73.800 € (2025, Jahresarbeitsentgeltgrenze § 6 SGB V) wählbar. Vorteil: bessere Leistungen, junge Gesunde oft günstiger. Nachteil: Beiträge steigen mit dem Alter, Rückkehr in die GKV nach 55 praktisch unmöglich (§ 6 Abs. 3a SGB V), Kinder und Partner nicht automatisch mitversichert. Für Berufseinsteiger unter der Grenze nicht relevant.'
+    answer: 'PKV ist für Arbeitnehmer erst ab einem Jahresbruttoeinkommen über 84.150 € (2027, Jahresarbeitsentgeltgrenze § 6 SGB V) wählbar. Vorteil: bessere Leistungen, junge Gesunde oft günstiger. Nachteil: Beiträge steigen mit dem Alter, Rückkehr in die GKV nach 55 praktisch unmöglich (§ 6 Abs. 3a SGB V), Kinder und Partner nicht automatisch mitversichert. Für Berufseinsteiger unter der Grenze nicht relevant.'
   - question: 'Lohnt sich die günstigste Krankenkasse automatisch?'
     answer: 'Nicht unbedingt. Entscheidend ist das Gesamtpaket: Zusatzbeitrag + Zusatzleistungen + digitale Services + Erreichbarkeit. Eine Kasse mit 0,5 %-Punkten höherem Zusatzbeitrag kann bei Nutzung von Bonusprogrammen, Zahnprophylaxe oder Osteopathie trotzdem günstiger sein. Vergleichsportale wie Krankenkasseninfo.de zeigen aktuelle Beiträge.'
 sources:
   - title: 'Sozialgesetzbuch V (SGB V) — §§ 175, 241, 6, 10'
     publisher: 'Bundesministerium der Justiz'
     year: 2025
-  - title: 'Jahresarbeitsentgeltgrenze und Beitragsbemessungsgrenzen 2025'
+  - title: 'Jahresarbeitsentgeltgrenze und Beitragsbemessungsgrenzen 2027'
     publisher: 'Bundesministerium für Arbeit und Soziales (BMAS)'
-    year: 2025
+    year: 2026
   - title: 'GKV-Kennzahlen'
     publisher: 'GKV-Spitzenverband'
     year: 2024
@@ -38,7 +39,7 @@ In Deutschland gibt es zwei Systeme:
 
 **Gesetzliche Krankenversicherung (GKV)** — für die meisten Arbeitnehmer die Standardoption. Der Beitrag berechnet sich als Prozentsatz deines Bruttogehalts. Arbeitgeber und Arbeitnehmer teilen sich den Beitrag je zur Hälfte.
 
-**Private Krankenversicherung (PKV)** — für Arbeitnehmer ab einem bestimmten Jahresbruttoeinkommen optional wählbar (2025: ab 73.800 € pro Jahr). Der Beitrag hängt nicht vom Gehalt, sondern von Alter, Gesundheitszustand und gewähltem Tarif ab.
+**Private Krankenversicherung (PKV)** — für Arbeitnehmer ab einem bestimmten Jahresbruttoeinkommen optional wählbar (2027: über 84.150 € pro Jahr). Der Beitrag hängt nicht vom Gehalt, sondern von Alter, Gesundheitszustand und gewähltem Tarif ab.
 
 Als frischer Berufseinsteiger mit einem Einstiegsgehalt unter dieser Grenze bist du in der Regel **pflichtversichert in der GKV**. Die PKV ist für dich also vorerst keine Option — was die Entscheidung vereinfacht.
 
@@ -46,21 +47,21 @@ Als frischer Berufseinsteiger mit einem Einstiegsgehalt unter dieser Grenze bist
 
 Der gesetzliche Basissatz liegt bei **14,6% deines Bruttogehalts** — je 7,3% du und dein Arbeitgeber.
 
-Dazu kommt ein kassenindividueller **Zusatzbeitrag**, den du allein trägst. Dieser variiert je nach Kasse und liegt 2025 zwischen ca. 1,5% und 3,5%.
+Dazu kommt ein kassenindividueller **Zusatzbeitrag**, den du dir ebenfalls hälftig mit dem Arbeitgeber teilst. Er variiert je nach Kasse; der amtliche Durchschnitt liegt 2027 bei 2,9%.
 
 Ein Beispiel bei 3.000 € Brutto:
 - Basissatz: 438 € (je 219 € du und Arbeitgeber)
-- Zusatzbeitrag 2%: 60 € — komplett von dir
-- Dein monatlicher Anteil: **279 € brutto**
+- Zusatzbeitrag 2,9%: 87 € (je 43,50 € du und Arbeitgeber)
+- Dein monatlicher Anteil: **262,50 €**
 
-Der Zusatzbeitrag ist der entscheidende Hebel beim Kassenvergleich — er unterscheidet sich zwischen den Kassen um bis zu 500 € pro Jahr.
+Der Zusatzbeitrag ist der entscheidende Hebel beim Kassenvergleich — bei 3.000 € Brutto macht 1 Prozentpunkt Unterschied für dich 180 € im Jahr aus.
 
 ## Welche Kasse ist die beste?
 
 Es gibt keine universell beste Kasse — aber es gibt klare Auswahlkriterien:
 
 **1. Zusatzbeitrag**
-Je niedriger, desto weniger zahlst du. Der Unterschied zwischen einer günstigen und einer teuren Kasse kann bei mittlerem Gehalt leicht 300–600 € im Jahr ausmachen.
+Je niedriger, desto weniger zahlst du. Der Unterschied zwischen einer günstigen und einer teuren Kasse kann bei mittlerem Gehalt für deinen Anteil leicht 200 bis 400 € im Jahr ausmachen.
 
 **2. Zusatzleistungen**
 Manche Kassen bieten Leistungen, die über das gesetzliche Minimum hinausgehen: Zahnprophylaxe, Sehhilfen, Osteopathie, Auslandsreiseschutz, Bonusprogramme. Wenn du solche Leistungen nutzt, kann eine Kasse mit höherem Beitrag trotzdem günstiger sein als eine mit niedrigem.
@@ -77,13 +78,13 @@ Vergleichsportale wie Krankenkasseninfo.de oder Check24 geben einen aktuellen Ü
 
 Du kannst deine Krankenkasse wechseln, wenn du mindestens **12 Monate** Mitglied warst — mit einer Kündigungsfrist von **zwei Monaten zum Monatsende**.
 
-Ausnahme: Wenn deine Kasse den Zusatzbeitrag erhöht, hast du ein **Sonderkündigungsrecht** — und kannst sofort wechseln. Nutze das aktiv: Viele Menschen ignorieren diese Mitteilungen und zahlen jahrelang zu viel.
+Ausnahme: Wenn deine Kasse den Zusatzbeitrag erhöht, hast du ein **Sonderkündigungsrecht** ohne 12-Monats-Bindung. Es gilt bis zum Ende des ersten Monats mit höherem Beitrag, der Wechsel wirkt zum Ende des übernächsten Monats. Nutze das aktiv: Viele Menschen ignorieren diese Mitteilungen und zahlen jahrelang zu viel.
 
 Der Wechsel ist einfach: Neue Kasse aussuchen, Aufnahmeantrag stellen, die neue Kasse übernimmt die Kündigung der alten in der Regel selbst.
 
 ## Familienversicherung: Wann läuft sie aus?
 
-Wenn du bisher über deine Eltern familienversichert warst, endet das automatisch, sobald du ein Einkommen über 505 € monatlich (2025) hast. Mit dem ersten Job bist du also aus der Familienversicherung raus — und musst dich eigenständig versichern.
+Wenn du bisher über deine Eltern familienversichert warst, endet das automatisch, sobald du ein Einkommen über 590 € monatlich (2027, beim Minijob 633 €) hast. Mit dem ersten Job bist du also aus der Familienversicherung raus — und musst dich eigenständig versichern.
 
 Das passiert nicht automatisch: Du musst dich aktiv bei einer Krankenkasse anmelden. Dein Arbeitgeber leitet in der Regel die Anmeldung ein, wenn du eine Kassenwahl triffst.
 

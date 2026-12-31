@@ -1,7 +1,8 @@
 ---
 title: 'Aktuar: Gehalt, Ausbildung und der unterschätzte Beruf hinter jeder Versicherung'
-description: 'Aktuar-Gehalt 2026: Was Berufseinsteiger und erfahrene Versicherungsmathematiker verdienen, wie die DAV-Ausbildung abläuft und warum Aktuare gesucht sind.'
+description: 'Aktuar-Gehalt: Was Berufseinsteiger und erfahrene Versicherungsmathematiker verdienen, wie die DAV-Ausbildung abläuft und warum Aktuare gesucht sind.'
 pubDate: '2026-08-11'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Karriere & Einkommen'
 tldr: 'Aktuare (Versicherungsmathematiker) berechnen Risiken, Prämien und Rückstellungen für Versicherer, Rückversicherer und Pensionskassen. Der Einstieg erfolgt über ein Mathematik-, Statistik- oder Wirtschaftsmathematik-Studium, gefolgt von einer berufsbegleitenden Ausbildung zum Aktuar (DAV) über mehrere Jahre. Berufseinsteiger verdienen rund 50.000–65.000 €, examinierte Aktuare 75.000–110.000 €, leitende Aktuare und Chief Actuaries deutlich sechsstellig. Der Beruf ist in Deutschland strukturell unterbesetzt — entsprechend gut sind Einstiegschancen und Gehaltsentwicklung.'

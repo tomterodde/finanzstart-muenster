@@ -2,17 +2,17 @@
 title: 'Rürup für Angestellte: Wann sich die Basisrente lohnt'
 description: 'Lohnt sich Rürup für Angestellte? Warum Riester und bAV meist zuerst kommen, in welcher Nische die Basisrente sinnvoll ist — und welche Nachteile sie hat.'
 pubDate: '2026-06-26'
-updatedDate: '2026-12-30'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Altersvorsorge'
-tldr: 'Auch Angestellte können eine Rürup-Rente (Basisrente) abschließen — der erste Schritt ist sie aber selten. Riester (Zulagen, Neuverträge nur bis 31.12.2026) und die betriebliche Altersvorsorge (Arbeitgeberzuschuss) bieten Vorteile, die Rürup fehlen. Für Angestellte lohnt Rürup vor allem bei hohem Einkommen nahe dem Spitzensteuersatz, wenn die anderen geförderten Wege ausgeschöpft sind: hohe Absetzbarkeit (2025 bis 29.344 € für Singles), lebenslange Rente und Pfändungsschutz. Die Kehrseite: keine Kapitalauszahlung, kaum Flexibilität, eingeschränkte Vererbbarkeit.'
+tldr: 'Auch Angestellte können eine Rürup-Rente (Basisrente) abschließen — der erste Schritt ist sie aber selten. Riester (Zulagen, Neuverträge nur bis 31.12.2026) und die betriebliche Altersvorsorge (Arbeitgeberzuschuss) bieten Vorteile, die Rürup fehlen. Für Angestellte lohnt Rürup vor allem bei hohem Einkommen nahe dem Spitzensteuersatz, wenn die anderen geförderten Wege ausgeschöpft sind: hohe Absetzbarkeit (2027 bis 32.308 € für Singles, Rentenversicherungsbeiträge zählen mit), lebenslange Rente und Pfändungsschutz. Die Kehrseite: keine Kapitalauszahlung, kaum Flexibilität, eingeschränkte Vererbbarkeit.'
 faq:
   - question: 'Können Angestellte eine Rürup-Rente abschließen?'
     answer: 'Ja. Die Rürup- oder Basisrente steht jedem offen, nicht nur Selbstständigen. Für Angestellte ist sie aber meist nicht der erste Baustein, weil Riester und die betriebliche Altersvorsorge zusätzliche Förderungen bieten, die Rürup nicht hat.'
   - question: 'Lohnt sich Rürup für normale Angestellte?'
     answer: 'Für die meisten Angestellten kommen Riester (wegen der Zulagen, Neuverträge nur bis 31.12.2026) und die bAV (wegen des Arbeitgeberzuschusses) zuerst. Rürup wird vor allem dann interessant, wenn diese Wege ausgeschöpft sind und ein hohes, gut versteuertes Einkommen vorliegt — dann wirkt der Steuervorteil am stärksten.'
   - question: 'Wie viel kann man bei Rürup von der Steuer absetzen?'
-    answer: '2025 sind Rürup-Beiträge bis 29.344 € für Singles und bis 58.688 € für gemeinsam veranlagte Paare als Sonderausgaben absetzbar (§ 10 Abs. 1 Nr. 2 EStG), seit 2023 zu 100 %. Bei einem Grenzsteuersatz von 42 % spart jeder eingezahlte Euro rund 0,42 € Steuern.'
+    answer: '2027 sind Altersvorsorgeaufwendungen bis 32.308 € für Singles und bis 64.616 € für gemeinsam veranlagte Paare als Sonderausgaben absetzbar (§ 10 Abs. 3 EStG), seit 2023 zu 100 %. Bei Angestellten zählen die Beiträge zur gesetzlichen Rentenversicherung (Arbeitnehmer- und Arbeitgeberanteil) auf diesen Höchstbetrag mit. Bei einem Grenzsteuersatz von 42 % spart jeder eingezahlte Euro rund 0,42 € Steuern.'
   - question: 'Kann ich mir die Rürup-Rente auszahlen lassen?'
     answer: 'Nein. Rürup leistet ausschließlich eine lebenslange monatliche Rente ab Rentenbeginn — eine Kapitalauszahlung ist gesetzlich ausgeschlossen. Das Guthaben ist außerdem nicht frei vererbbar; eine Hinterbliebenenabsicherung muss als Zusatzbaustein vereinbart werden.'
 sources:
@@ -33,7 +33,7 @@ Die ehrliche Antwort: Möglich ist es für jeden, sinnvoll aber nur in einer bes
 
 Die Basisrente hat drei strukturelle Stärken, die unabhängig vom Berufsstatus gelten:
 
-- **Hoher Steuervorteil:** 2025 sind Beiträge bis 29.344 € (Singles) als Sonderausgaben absetzbar — zu 100 %. Bei hohem Grenzsteuersatz ist das ein kräftiger Hebel in der Ansparphase.
+- **Hoher Steuervorteil:** 2027 sind bis 32.308 € (Singles) als Sonderausgaben absetzbar — zu 100 %. Als Angestellter teilst du dir diesen Rahmen mit deinen Beiträgen zur gesetzlichen Rente. Bei hohem Grenzsteuersatz ist das ein kräftiger Hebel in der Ansparphase.
 - **Lebenslange Rente:** Rürup zahlt garantiert bis zum Lebensende, egal wie alt du wirst — eine Absicherung des Langlebigkeitsrisikos, die ein reines Depot nicht bietet.
 - **Pfändungsschutz:** Das angesparte Kapital ist in der Ansparphase weitgehend vor Pfändung geschützt (§ 851c ZPO) — relevant bei beruflichen oder finanziellen Risiken.
 
@@ -73,7 +73,7 @@ Rürup ist bewusst unflexibel — das ist der Preis für den Steuervorteil:
 - **Keine Kapitalauszahlung:** Es gibt ausschließlich eine monatliche Rente, kein Einmalkapital.
 - **Eingeschränkte Vererbbarkeit:** Ohne Zusatzbaustein verfällt das Guthaben beim frühen Tod.
 - **Keine Flexibilität:** Du kommst vor Rentenbeginn nicht an das Geld — keine Kündigung, keine Entnahme.
-- **Nachgelagerte Besteuerung:** Die Rente wird im Alter voll versteuert; der Steuervorteil von heute ist teils ein Steuerstundungseffekt.
+- **Nachgelagerte Besteuerung:** Die Rente ist im Alter steuerpflichtig (bei Rentenbeginn 2027 zu 84,5 %, ab 2058 voll); der Steuervorteil von heute ist teils ein Steuerstundungseffekt.
 
 Ob diese Nachteile für dich ins Gewicht fallen oder durch den Steuervorteil aufgewogen werden, hängt von deinem Einkommen, deiner Steuersituation und deinen Zielen ab — das lässt sich pauschal nicht beantworten und gehört in eine individuelle Beratung.
 

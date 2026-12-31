@@ -1,8 +1,8 @@
 ---
 title: 'Steuerberater: Gehalt, Examen und der Weg in die eigene Kanzlei'
-description: 'Steuerberater-Gehalt 2026: was Steuerassistenten, angestellte Steuerberater und Kanzleiinhaber verdienen, wie schwer das Examen ist und warum Nachwuchs fehlt.'
+description: 'Steuerberater-Gehalt: was Steuerassistenten, angestellte Steuerberater und Kanzleiinhaber verdienen, wie schwer das Examen ist und warum Nachwuchs fehlt.'
 pubDate: '2026-07-24'
-updatedDate: '2026-08-03'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Karriere & Einkommen'
 tldr: 'Steuerassistenten steigen mit rund 45.000–55.000 € ein, nach dem bestandenen Steuerberaterexamen sind 60.000–85.000 € üblich, erfahrene angestellte Steuerberater erreichen sechsstellig. Der eigentliche Einkommenshebel ist die Selbstständigkeit: Kanzleiinhaber liegen im Schnitt deutlich über 150.000 €. Das Examen ist mit Durchfallquoten um 50 % eine der härtesten Berufsprüfungen — dafür herrscht massiver Nachwuchsmangel.'

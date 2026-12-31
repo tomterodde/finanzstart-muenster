@@ -2,9 +2,10 @@
 title: 'Altersvorsorgedepot Auszahlung: Zeitrente, Verrentung oder Kombination?'
 description: 'Wie wird das Altersvorsorgedepot ausgezahlt? Auszahlplan bis 85, lebenslange Verrentung oder Kombi mit 30 % Einmalzahlung — die drei Optionen im Vergleich.'
 pubDate: '2026-08-27'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Altersvorsorge'
-tldr: 'Die Auszahlungsphase des Altersvorsorgedepots beginnt frühestens mit 65, spätestens mit 70 Jahren. Drei Optionen stehen zur Wahl: 1) Auszahlplan (Zeitrente) mindestens bis zum 85. Lebensjahr — planbare Raten, aber kein Langlebigkeitsschutz danach; 2) lebenslange Verrentung (Leibrente) — Planungssicherheit bis zum Lebensende, dafür geringere monatliche Rate und meist keine Vererbbarkeit des Restkapitals; 3) Kombination aus bis zu 30 % Einmalzahlung zu Rentenbeginn plus Verrentung des Restkapitals. Alle drei Formen werden — soweit sie auf geförderten Beiträgen beruhen — nachgelagert mit dem persönlichen Einkommensteuersatz versteuert, ähnlich der Bagatellgrenzen-Regelung bei Riester für sehr kleine Renten.'
+tldr: 'Die Auszahlungsphase des Altersvorsorgedepots beginnt frühestens mit 65, spätestens mit 70 Jahren. Drei Optionen stehen zur Wahl: 1) Auszahlplan (Zeitrente) mindestens bis zum 85. Lebensjahr — planbare Raten, aber kein Langlebigkeitsschutz danach; 2) lebenslange Verrentung (Leibrente) — Planungssicherheit bis zum Lebensende, dafür geringere monatliche Rate und meist keine Vererbbarkeit des Restkapitals; 3) Kombination aus bis zu 30 % Einmalzahlung zu Rentenbeginn plus Verrentung des Restkapitals. Alle drei Formen werden — soweit sie auf geförderten Beiträgen beruhen — nachgelagert mit dem persönlichen Einkommensteuersatz versteuert, wie bei der Riester-Rente.'
 faq:
   - question: 'Ab wann kann ich mir das Altersvorsorgedepot auszahlen lassen?'
     answer: 'Frühestens ab 65 Jahren, spätestens musst du mit der Auszahlung bis 70 beginnen. Das ist enger gefasst als bei einem freien ETF-Depot, aber flexibler als die feste Rentenpflicht klassischer Riester-Versicherungen, weil du innerhalb dieses Fensters selbst wählst, wann genau du startest.'

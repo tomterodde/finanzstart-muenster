@@ -2,7 +2,7 @@
 title: 'Wie lange ALG1? Bezugsdauer-Tabelle nach Alter und Versicherungszeit'
 description: 'Wie lange wird Arbeitslosengeld 1 gezahlt? Vollständige Tabelle nach Versicherungszeit und Alter — von 6 bis 24 Monaten, plus Sonderregelungen ab 50, 55 und 58.'
 pubDate: '2026-06-01'
-updatedDate: '2026-06-11'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Einkommenssicherung'
 tldr: 'Die Bezugsdauer des Arbeitslosengeldes 1 hängt von der Versicherungspflichtzeit der letzten 5 Jahre und dem Alter ab. Sie reicht von 6 Monaten (bei 12 Monaten Versicherungszeit) bis 24 Monaten (ab Alter 58 mit 48 Monaten Versicherungszeit). Die Anwartschaft entsteht durch 12 Monate Versicherungspflicht innerhalb der letzten 30 Monate.'
@@ -16,7 +16,7 @@ faq:
   - question: 'Wird die ALG1-Dauer durch eine Sperrzeit gekürzt?'
     answer: 'Ja. Eine Sperrzeit von 12 Wochen wegen Eigenkündigung oder Pflichtverletzung mindert den ALG1-Anspruch um ein Viertel der gesamten Anspruchsdauer — bei 12 Monaten Anspruch also um 3 Monate. Sperrzeiten sind in § 159 SGB III geregelt.'
   - question: 'Was passiert nach Ablauf des ALG1?'
-    answer: 'Nach Ablauf des ALG1 kann ein Antrag auf Bürgergeld (früher Arbeitslosengeld 2) gestellt werden. Bürgergeld ist eine Bedarfsleistung und wird auf eigenes Vermögen und Partnereinkommen geprüft. Es liegt deutlich unter dem ALG1.'
+    answer: 'Nach Ablauf des ALG1 kann ein Antrag auf Grundsicherungsgeld (bis Juni 2026 Bürgergeld) gestellt werden. Es ist eine Bedarfsleistung und wird auf eigenes Vermögen und Partnereinkommen geprüft. Es liegt deutlich unter dem ALG1.'
 sources:
   - title: '§ 147 SGB III — Grundsatz zur Dauer des Anspruchs auf Arbeitslosengeld'
     publisher: 'Bundesministerium der Justiz'
@@ -70,7 +70,7 @@ Wichtig:
 - Die Rahmenfrist von 30 Monaten ist nicht die gleiche wie der 5-Jahres-Zeitraum für die Bezugsdauer
 - Zeiten in Elterngeldbezug, Pflegezeit oder Krankengeld zählen als Versicherungszeiten
 
-Wer diese Schwelle nicht erreicht — z. B. Berufseinsteiger nach kurzer Beschäftigung oder Selbstständige ohne freiwillige Arbeitslosenversicherung — hat keinen ALG1-Anspruch und ist auf das Bürgergeld verwiesen.
+Wer diese Schwelle nicht erreicht — z. B. Berufseinsteiger nach kurzer Beschäftigung oder Selbstständige ohne freiwillige Arbeitslosenversicherung — hat keinen ALG1-Anspruch und ist bei Bedürftigkeit auf das Grundsicherungsgeld verwiesen.
 
 ## Die Sonderregelungen ab 50, 55 und 58
 
@@ -86,19 +86,19 @@ Entscheidend ist das **vollendete Lebensjahr bei Anspruchsentstehung**, nicht da
 
 Zwei Situationen können die Bezugsdauer kürzen:
 
-**Sperrzeit (§ 159 SGB III):** Bei Eigenkündigung ohne wichtigen Grund oder bei sozialwidrigem Verhalten verhängt die Bundesagentur eine Sperrzeit von in der Regel 12 Wochen. Diese mindert nicht nur den Auszahlungsstart, sondern auch die Gesamtanspruchsdauer um **mindestens ein Viertel des ursprünglichen Anspruchs**. Aus 12 Monaten ALG1 werden so 9 Monate.
+**Sperrzeit (§ 159 SGB III):** Bei Eigenkündigung ohne wichtigen Grund oder anderem versicherungswidrigem Verhalten verhängt die Bundesagentur eine Sperrzeit von in der Regel 12 Wochen. Diese mindert nicht nur den Auszahlungsstart, sondern auch die Gesamtanspruchsdauer um **mindestens ein Viertel des ursprünglichen Anspruchs**. Aus 12 Monaten ALG1 werden so 9 Monate.
 
-**Restanspruch aus früherer Arbeitslosigkeit:** Wer in den letzten 4 Jahren bereits ALG1 bezogen hat, kann den nicht ausgeschöpften Restanspruch reaktivieren — wenn die neue Anwartschaft nicht ausreicht, ist das ein Pluspunkt. Wenn doch, läuft die alte Anspruchsdauer aus.
+**Restanspruch aus früherer Arbeitslosigkeit:** Reicht die neue Anwartschaft nicht, kannst du einen Restanspruch noch bis zu 4 Jahre nach seiner Entstehung geltend machen. Entsteht ein neuer Anspruch und sind seit dem alten noch keine 5 Jahre vergangen, wird der Rest hinzugerechnet, höchstens bis zur Höchstdauer für dein Alter.
 
 ## Was passiert nach Ablauf des ALG1?
 
-Wer nach Ende der ALG1-Bezugsdauer immer noch arbeitslos ist, kann Bürgergeld nach SGB II beantragen. Wichtige Unterschiede:
+Wer nach Ende der ALG1-Bezugsdauer immer noch arbeitslos ist, kann Grundsicherungsgeld nach SGB II beantragen. Wichtige Unterschiede:
 
-- Bürgergeld ist **bedarfsabhängig** — eigenes Vermögen und Einkommen des Partners werden geprüft
-- Die Regelleistung liegt deutlich unter dem ALG1 (Stand 2025: 563 € für Alleinstehende, dazu Kosten der Unterkunft)
-- Geschütztes Vermögen ist begrenzt (15.000 € pro Person plus Schonvermögen je nach Alter)
+- Grundsicherungsgeld ist **bedarfsabhängig** — eigenes Vermögen und Einkommen des Partners werden geprüft
+- Die Regelleistung liegt deutlich unter dem ALG1 (2027: 563 € für Alleinstehende, dazu Kosten der Unterkunft)
+- Geschütztes Vermögen ist begrenzt: je nach Alter 5.000 bis 20.000 € pro Person, geförderte Altersvorsorge zählt nicht mit
 
-Wer nicht in den Bezug von Bürgergeld fallen will, muss vorsorgen — entweder durch eine ausreichende Liquiditätsreserve oder durch ergänzende Absicherungen wie Berufsunfähigkeit oder Erwerbsminderung. Wie groß die [Lücke zwischen Brutto und ALG1 konkret ist, zeigt die ALG1-Tabelle nach Gehalt und Steuerklasse](/blog/alg1-rechner-wie-viel-arbeitslosengeld/) — [Anspruchsvoraussetzungen und Sperrzeiten stehen im Überblicksartikel](/blog/alg1-arbeitslosengeld-berechnung/).
+Wer nicht auf Grundsicherungsgeld angewiesen sein will, sollte vorsorgen — vor allem mit einer ausreichenden Liquiditätsreserve. Gegen den Einkommensausfall durch Krankheit hilft zusätzlich eine Berufsunfähigkeitsversicherung, gegen Arbeitslosigkeit nicht. Wie groß die [Lücke zwischen Brutto und ALG1 konkret ist, zeigt die ALG1-Tabelle nach Gehalt und Steuerklasse](/blog/alg1-rechner-wie-viel-arbeitslosengeld/) — [Anspruchsvoraussetzungen und Sperrzeiten stehen im Überblicksartikel](/blog/alg1-arbeitslosengeld-berechnung/).
 
 ## Praktische Konsequenzen für die Finanzplanung
 
@@ -106,7 +106,7 @@ Drei Schlussfolgerungen aus der Bezugsdauer-Logik:
 
 **1. 12 Monate sind das Standard-Szenario.** Wer unter 50 ist und mindestens 2 Jahre durchgehend angestellt war, bekommt 12 Monate Zeit, eine neue Stelle zu finden. Das ist die Größenordnung, auf die eine Liquiditätsreserve und die Risikobetrachtung kalibriert werden sollten.
 
-**2. Eigenkündigung kann teuer werden.** 3 Monate Sperrzeit plus Kürzung um ein Viertel der Anspruchsdauer — das sind in Summe schnell 5 bis 6 Monate ohne Leistung. Wer kündigen will, sollte den Anschlussjob in der Tasche haben oder die Sperrzeit-Gründe genau prüfen.
+**2. Eigenkündigung kann teuer werden.** 12 Wochen Sperrzeit ohne Zahlung, und die Anspruchsdauer sinkt um mindestens ein Viertel — bei 12 Monaten Anspruch gehen 3 Monate Arbeitslosengeld verloren. Wer kündigen will, sollte den Anschlussjob in der Tasche haben oder die Sperrzeit-Gründe genau prüfen.
 
 **3. Die Sonderregelungen ab 50/55/58 helfen nur bei langer Versicherungszeit.** Wer sich spät selbstständig macht und keine freiwillige Arbeitslosenversicherung führt, verliert sukzessive den verlängerten Anspruch — das ist eine planungsrelevante Größe für Späteinsteiger.
 

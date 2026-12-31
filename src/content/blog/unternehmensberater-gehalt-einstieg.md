@@ -1,8 +1,8 @@
 ---
 title: 'Unternehmensberater: Gehalt, Einstieg und die Exit-Optionen danach'
-description: 'Unternehmensberater-Gehalt 2026: Was Einsteiger bei MBB, Big Four und Mittelstandsberatungen verdienen, wie der Einstieg gelingt und welche Exits warten.'
+description: 'Unternehmensberater-Gehalt: Was Einsteiger bei MBB, Big Four und Mittelstandsberatungen verdienen, wie der Einstieg gelingt und welche Exits warten.'
 pubDate: '2026-07-14'
-updatedDate: '2026-08-25'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Karriere & Einkommen'
 tldr: 'Einsteiger in der Unternehmensberatung verdienen je nach Haus 50.000 bis über 100.000 € im ersten Jahr: Top-Strategieberatungen (MBB) zahlen inklusive Bonus am meisten, Big Four und Mittelstandsberatungen deutlich weniger. Der Preis sind hohe Arbeitsbelastung und Reisetätigkeit — der Lohn neben dem Gehalt: steile Lernkurve und starke Exit-Optionen.'
@@ -24,7 +24,7 @@ sources:
 
 Kaum ein Berufseinstieg polarisiert so wie die Unternehmensberatung: 70-Stunden-Wochen und Hotelleben auf der einen Seite — Einstiegsgehälter, von denen Gleichaltrige träumen, auf der anderen.
 
-Der deutsche Beratungsmarkt setzt laut Bundesverband Deutscher Unternehmensberatungen (BDU) rund 45 Milliarden € pro Jahr um und wächst seit Jahren. Entsprechend groß ist der Hunger nach Absolventen — auch aus Münster.
+Der deutsche Beratungsmarkt hat laut Bundesverband Deutscher Unternehmensberatungen (BDU) 2025 rund 49 Milliarden € umgesetzt, nach Jahren des Wachstums allerdings nur noch mit einem kleinen Plus. Entsprechend groß ist der Hunger nach Absolventen — auch aus Münster.
 
 Dieser Artikel zeigt, was Berater wirklich verdienen, wie der Einstieg funktioniert und warum viele den Job vor allem wegen der Zeit *danach* machen.
 

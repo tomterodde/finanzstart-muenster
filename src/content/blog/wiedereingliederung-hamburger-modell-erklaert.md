@@ -2,6 +2,7 @@
 title: 'Hamburger Modell: Stufenweise Wiedereingliederung nach Krankheit erklärt'
 description: 'Wie die stufenweise Wiedereingliederung (Hamburger Modell) nach langer Krankheit funktioniert — Ablauf, Dauer und wer währenddessen dein Einkommen zahlt.'
 pubDate: '2026-09-06'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Einkommenssicherung'
 tldr: 'Das Hamburger Modell (§ 74 SGB V bzw. § 44 SGB IX) ist die stufenweise Wiedereingliederung nach langer Krankheit: Du bist offiziell weiter arbeitsunfähig geschrieben, arbeitest aber schrittweise steigende Stunden nach einem individuellen, ärztlich erstellten Plan. Finanziert wird die Zeit über Krankengeld oder Übergangsgeld — nicht über reguläres Gehalt. Die Wiedereingliederung ist freiwillig für beide Seiten und dauert meist zwischen 6 Wochen und 6 Monaten.'
@@ -15,7 +16,7 @@ faq:
   - question: 'Wie lange dauert eine stufenweise Wiedereingliederung?'
     answer: 'Typisch sind 6 Wochen bis 6 Monate, im Einzelfall auch länger. Die genaue Dauer und die Stufenschritte legt der behandelnde Arzt individuell fest — orientiert an Diagnose, bisherigem Krankheitsverlauf und Belastbarkeit.'
   - question: 'Muss mein Arbeitgeber bei der Wiedereingliederung mitmachen?'
-    answer: 'Die Wiedereingliederung ist für beide Seiten freiwillig — der Arbeitgeber kann sie ablehnen. Allerdings ist er ab 6 Wochen Arbeitsunfähigkeit innerhalb von 12 Monaten verpflichtet, ein betriebliches Eingliederungsmanagement (BEM) anzubieten (§ 167 Abs. 2 SGB IX), in dessen Rahmen die Wiedereingliederung meist besprochen wird.'
+    answer: 'Die Wiedereingliederung ist grundsätzlich freiwillig, und der Arbeitgeber kann sie ablehnen. Bei schwerbehinderten und gleichgestellten Beschäftigten muss er sie in der Regel ermöglichen (§ 164 Abs. 4 SGB IX). Allerdings ist er ab 6 Wochen Arbeitsunfähigkeit innerhalb von 12 Monaten verpflichtet, ein betriebliches Eingliederungsmanagement (BEM) anzubieten (§ 167 Abs. 2 SGB IX), in dessen Rahmen die Wiedereingliederung meist besprochen wird.'
 sources:
   - title: '§ 74 SGB V (Stufenweise Wiedereingliederung)'
     publisher: 'Bundesministerium der Justiz'
@@ -66,11 +67,11 @@ Manche Arbeitgeber zahlen freiwillig einen Zuschuss zum Krankengeld für die tat
 
 ## Freiwilligkeit auf beiden Seiten
 
-Weder Arbeitnehmer noch Arbeitgeber sind zur Wiedereingliederung verpflichtet — sie funktioniert nur im gegenseitigen Einvernehmen. In der Praxis liegt die Initiative aber oft beim Arbeitgeber, weil er ab 6 Wochen Arbeitsunfähigkeit innerhalb von 12 Monaten gesetzlich verpflichtet ist, ein **betriebliches Eingliederungsmanagement (BEM)** anzubieten (§ 167 Abs. 2 SGB IX). Im Rahmen des BEM wird meist auch die stufenweise Wiedereingliederung besprochen — die Teilnahme am BEM selbst ist für Beschäftigte freiwillig, wird aber häufig empfohlen, weil es der strukturierte Rahmen ist, in dem Lösungen entstehen.
+Als Arbeitnehmer bist du nicht zur Wiedereingliederung verpflichtet, und auch der Arbeitgeber grundsätzlich nicht. Eine Ausnahme gilt für schwerbehinderte und gleichgestellte Beschäftigte: Hier muss er sie in der Regel ermöglichen (§ 164 Abs. 4 SGB IX). In der Praxis liegt die Initiative aber oft beim Arbeitgeber, weil er ab 6 Wochen Arbeitsunfähigkeit innerhalb von 12 Monaten gesetzlich verpflichtet ist, ein **betriebliches Eingliederungsmanagement (BEM)** anzubieten (§ 167 Abs. 2 SGB IX). Im Rahmen des BEM wird meist auch die stufenweise Wiedereingliederung besprochen — die Teilnahme am BEM selbst ist für Beschäftigte freiwillig, wird aber häufig empfohlen, weil es der strukturierte Rahmen ist, in dem Lösungen entstehen.
 
 ## Was bei Ablehnung durch den Arbeitgeber passiert
 
-Lehnt der Arbeitgeber die Wiedereingliederung ab, bleibt die reguläre Krankschreibung bis zur vollen Genesung bestehen — die Finanzierung über Krankengeld läuft unverändert weiter (bis zur 78-Wochen-Grenze). Ein Zwang zur Wiedereingliederung besteht rechtlich nicht, in der betrieblichen Praxis ist eine Ablehnung aber selten, weil sie oft auch im Interesse des Arbeitgebers liegt: Ein gut vorbereiteter, schrittweiser Wiedereinstieg senkt das Risiko eines erneuten Ausfalls.
+Lehnt der Arbeitgeber die Wiedereingliederung ab, bleibt die reguläre Krankschreibung bis zur vollen Genesung bestehen — die Finanzierung über Krankengeld läuft unverändert weiter (bis zur 78-Wochen-Grenze). Ein Zwang zur Wiedereingliederung besteht außerhalb der Regeln für schwerbehinderte Menschen rechtlich nicht, in der betrieblichen Praxis ist eine Ablehnung aber selten, weil sie oft auch im Interesse des Arbeitgebers liegt: Ein gut vorbereiteter, schrittweiser Wiedereinstieg senkt das Risiko eines erneuten Ausfalls.
 
 ## Fazit
 

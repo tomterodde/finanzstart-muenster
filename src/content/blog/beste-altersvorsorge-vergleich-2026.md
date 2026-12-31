@@ -1,21 +1,21 @@
 ---
-title: 'Welche Altersvorsorge lohnt sich 2026 wirklich? Großer Vergleich'
-description: 'Welche Altersvorsorge ist die beste? Die 6 Optionen 2026 im Vergleich: gesetzliche Rente, bAV, Riester, Rürup, ETF und Privatrente, mit Empfehlung je Profil.'
+title: 'Welche Altersvorsorge lohnt sich 2027 wirklich? Großer Vergleich'
+description: 'Welche Altersvorsorge ist die beste? Die 6 Optionen 2027 im Vergleich: gesetzliche Rente, bAV, Riester, Rürup, ETF und Privatrente, mit Empfehlung je Profil.'
 pubDate: '2026-05-15'
 updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
-heroImageAlt: 'Welche Altersvorsorge lohnt sich wirklich — Vergleich 2026'
+heroImageAlt: 'Welche Altersvorsorge lohnt sich wirklich — Vergleich 2027'
 category: 'Altersvorsorge'
-tldr: 'Es gibt nicht "die beste Altersvorsorge" — sondern die beste **Mischung** für dein Profil. Rendite ist nur eine von mehreren Bewertungsdimensionen; Steuervorteile, Zulagen, lebenslange Verrentung, Garantien und Pfändungsschutz sind ebenso entscheidend. Sechs zentrale Bausteine 2026: gesetzliche Rente (Pflicht), bAV, Riester (für nahezu alle Angestellten attraktiv durch Zulagen + Hartz-IV-Schutz; Neuverträge nur bis 31.12.2026, danach Altersvorsorgedepot oder Garantieprodukt), Rürup (Selbstständige + Spitzenverdiener), fondsgebundene Privatrente "Flex" (verbindet Rendite mit lebenslanger Garantie — ein Standard-Baustein) und ETF-Sparplan (Anlageinstrument als Ergänzung, kein Ersatz für die rentenversicherungsbasierte Grundstruktur). Die konkrete Gewichtung hängt von Steuerklasse, Familienstand, Erwerbsstatus und Sicherheitsbedürfnis ab — das gehört in ein Beratungsgespräch.'
+tldr: 'Es gibt nicht "die beste Altersvorsorge" — sondern die beste **Mischung** für dein Profil. Rendite ist nur eine von mehreren Bewertungsdimensionen; Steuervorteile, Zulagen, lebenslange Verrentung, Garantien und Pfändungsschutz sind ebenso entscheidend. Sechs zentrale Bausteine 2027: gesetzliche Rente (Pflicht), bAV, Riester (für nahezu alle Angestellten attraktiv durch Zulagen + Grundsicherungs-Schutz; Neuverträge nur bis 31.12.2026, danach Altersvorsorgedepot oder Garantieprodukt), Rürup (Selbstständige + Spitzenverdiener), fondsgebundene Privatrente "Flex" (verbindet Rendite mit lebenslanger Garantie — ein Standard-Baustein) und ETF-Sparplan (Anlageinstrument als Ergänzung, kein Ersatz für die rentenversicherungsbasierte Grundstruktur). Die konkrete Gewichtung hängt von Steuerklasse, Familienstand, Erwerbsstatus und Sicherheitsbedürfnis ab — das gehört in ein Beratungsgespräch.'
 faq:
-  - question: 'Welche Altersvorsorge ist die beste 2026?'
-    answer: 'Es gibt keine einzelne "beste" Altersvorsorge — nur die beste **Kombination** für dein Profil. Eine solide Grundarchitektur kombiniert eine fondsgebundene Privatrente (Flex) für lebenslange Verrentung mit Renditechance, Riester bei Nicht-Selbstständigen für Zulagen und Hartz-IV-Schutz (Neuverträge nur bis 31.12.2026), bAV bei adäquatem Arbeitgeberzuschuss, Rürup bei Selbstständigen oder Spitzenverdienern — und einen ETF-Sparplan als ergänzenden Renditebaustein. Welche Gewichtung individuell sinnvoll ist, hängt von Steuerklasse, Familienstand, Erwerbsstatus und Sicherheitsbedürfnis ab. Diese Entscheidung gehört in ein Beratungsgespräch, nicht in einen Blogartikel.'
+  - question: 'Welche Altersvorsorge ist die beste 2027?'
+    answer: 'Es gibt keine einzelne "beste" Altersvorsorge — nur die beste **Kombination** für dein Profil. Eine solide Grundarchitektur kombiniert eine fondsgebundene Privatrente (Flex) für lebenslange Verrentung mit Renditechance, Riester bei Nicht-Selbstständigen für Zulagen und Grundsicherungs-Schutz (Neuverträge nur bis 31.12.2026), bAV bei adäquatem Arbeitgeberzuschuss, Rürup bei Selbstständigen oder Spitzenverdienern — und einen ETF-Sparplan als ergänzenden Renditebaustein. Welche Gewichtung individuell sinnvoll ist, hängt von Steuerklasse, Familienstand, Erwerbsstatus und Sicherheitsbedürfnis ab. Diese Entscheidung gehört in ein Beratungsgespräch, nicht in einen Blogartikel.'
   - question: 'Welche Altersvorsorge lohnt sich wirklich?'
-    answer: 'Jeder der fünf Hauptbausteine hat einen klaren Lohn-Kontext: 1) Fondsgebundene Privatrente (Flex) — verbindet Renditechance aus Fonds mit lebenslanger Rentengarantie, garantiertem Rentenfaktor und steuerbegünstigter Auszahlung. Standard-Baustein in nahezu jeder Strategie, weil sie das Langlebigkeitsrisiko absichert. 2) Riester — bei nahezu allen sozialversicherungspflichtig Beschäftigten lohnend durch Zulagen, Sonderausgaben-Abzug, 100 % Beitragsgarantie und Hartz-IV-Schutz (Neuverträge nur bis 31.12.2026, bestehende laufen weiter). 3) bAV — bei adäquatem Arbeitgeberzuschuss, der Zuschuss ist garantierte Rendite. 4) Rürup — bei Selbstständigen (mangels Riester-Zugang) und Spitzenverdienern mit hohem Steuersatz. 5) ETF-Sparplan — als Ergänzung zur rentenversicherungsbasierten Grundstruktur. Welche Kombination konkret passt, ist Beratungssache.'
+    answer: 'Jeder der fünf Hauptbausteine hat einen klaren Lohn-Kontext: 1) Fondsgebundene Privatrente (Flex) — verbindet Renditechance aus Fonds mit lebenslanger Rentengarantie, garantiertem Rentenfaktor und steuerbegünstigter Auszahlung. Standard-Baustein in nahezu jeder Strategie, weil sie das Langlebigkeitsrisiko absichert. 2) Riester — bei nahezu allen sozialversicherungspflichtig Beschäftigten lohnend durch Zulagen, Sonderausgaben-Abzug, 100 % Beitragsgarantie und Grundsicherungs-Schutz (Neuverträge nur bis 31.12.2026, bestehende laufen weiter). 3) bAV — bei adäquatem Arbeitgeberzuschuss, der Zuschuss ist garantierte Rendite. 4) Rürup — bei Selbstständigen (mangels Riester-Zugang) und Spitzenverdienern mit hohem Steuersatz. 5) ETF-Sparplan — als Ergänzung zur rentenversicherungsbasierten Grundstruktur. Welche Kombination konkret passt, ist Beratungssache.'
   - question: 'Welche private Altersvorsorge ist die beste?'
-    answer: 'Die Frage ist methodisch falsch gestellt. Eine fondsgebundene Privatrente (Flex) und ein ETF-Sparplan lösen unterschiedliche Probleme: Flex sichert das Langlebigkeitsrisiko über eine lebenslange Rentengarantie und nutzt steuerbegünstigte Auszahlungswege (Halbeinkünfteverfahren ab 62/12 Jahre); ein ETF-Sparplan bietet Flexibilität und Renditechance, aber keine Rentengarantie. Riester ergänzt mit Zulagen und Hartz-IV-Schutz, Rürup mit Steueroptimierung. Eine seriöse Strategie kombiniert mehrere Bausteine — die richtige Mischung hängt von Steuerklasse, Familienstand und Erwerbsstatus ab und entsteht im Beratungsgespräch.'
+    answer: 'Die Frage ist methodisch falsch gestellt. Eine fondsgebundene Privatrente (Flex) und ein ETF-Sparplan lösen unterschiedliche Probleme: Flex sichert das Langlebigkeitsrisiko über eine lebenslange Rentengarantie und nutzt steuerbegünstigte Auszahlungswege (Halbeinkünfteverfahren ab 62/12 Jahre); ein ETF-Sparplan bietet Flexibilität und Renditechance, aber keine Rentengarantie. Riester ergänzt mit Zulagen und Grundsicherungs-Schutz, Rürup mit Steueroptimierung. Eine seriöse Strategie kombiniert mehrere Bausteine — die richtige Mischung hängt von Steuerklasse, Familienstand und Erwerbsstatus ab und entsteht im Beratungsgespräch.'
   - question: 'Was ist aktuell die beste Altersvorsorge?'
-    answer: 'Es kommt auf die Dimension an: Reine Renditechance — ein globaler Aktien-ETF; Steuervorteil in der Einzahlphase — Rürup bei Selbstständigen oder bAV bei gutem Arbeitgeberzuschuss; staatliche Zulagen — Riester für sozialversicherungspflichtig Beschäftigte (Neuverträge nur bis 31.12.2026, danach die neuen geförderten Verträge); lebenslange Rentengarantie + Renditechance — fondsgebundene Privatrente (Flex); Pfändungsschutz und Hartz-IV-Schutz — Riester und Rürup. Eine Strategie, die nur eine Dimension optimiert, lässt die anderen ungeschützt. Genau deshalb ist Altersvorsorge keine Produktwahl, sondern eine Kombinations-Entscheidung — die individuell durchgerechnet werden muss.'
+    answer: 'Es kommt auf die Dimension an: Reine Renditechance — ein globaler Aktien-ETF; Steuervorteil in der Einzahlphase — Rürup bei Selbstständigen oder bAV bei gutem Arbeitgeberzuschuss; staatliche Zulagen — Riester für sozialversicherungspflichtig Beschäftigte (Neuverträge nur bis 31.12.2026, danach die neuen geförderten Verträge); lebenslange Rentengarantie + Renditechance — fondsgebundene Privatrente (Flex); Pfändungsschutz und Grundsicherungs-Schutz — Riester und Rürup. Eine Strategie, die nur eine Dimension optimiert, lässt die anderen ungeschützt. Genau deshalb ist Altersvorsorge keine Produktwahl, sondern eine Kombinations-Entscheidung — die individuell durchgerechnet werden muss.'
   - question: 'Welche Bank hat die beste Altersvorsorge?'
     answer: 'Die Frage ist meist falsch adressiert: Altersvorsorge wird selten über Banken abgeschlossen, sondern über Versicherer (Flex, Riester, Rürup, bAV) oder über Broker (ETF-Sparplan). Versicherer wie Volkswohlbund, Hannoversche, Allianz, Continentale oder Stuttgarter haben jeweils Stärken bei unterschiedlichen Produktlinien — Vertragsbedingungen, Rentenfaktor, Kostenstruktur und Fondsauswahl unterscheiden sich erheblich. Ein qualifizierter Berater mit Zugang zu mehreren Anbietern kann den Vergleich machen. ETF-Sparplan separat über Neobroker (Trade Republic, Scalable Capital, ING) — niedrige Kosten, aber ohne Verrentungsoption.'
   - question: 'Welches Unternehmen hat die beste Altersvorsorge?'
@@ -41,20 +41,20 @@ sources:
 
 "Welche Altersvorsorge ist die beste?" — Eine der häufigsten Suchanfragen rund um die Rente. Die ehrliche Antwort ist nicht spektakulär, aber wichtig: **Es gibt keine "beste" Altersvorsorge.** Es gibt eine durchdachte **Kombination** mehrerer Bausteine — und die hängt von deinem konkreten Profil ab.
 
-**Wichtiger Hinweis vorweg:** Rendite ist nur **eine** Bewertungsdimension. Wer Altersvorsorge ausschließlich nach Rendite vergleicht, übersieht: lebenslange Rentengarantie (Langlebigkeitsrisiko), staatliche Zulagen, Steuervorteile, Pfändungs- und Hartz-IV-Schutz, garantierte Rentenfaktoren, steuerbegünstigte Auszahlungsformen. Ein ETF-Sparplan hat hohe Renditechance — aber keine dieser anderen Eigenschaften. Eine seriöse Strategie kombiniert mehrere Bausteine.
+**Wichtiger Hinweis vorweg:** Rendite ist nur **eine** Bewertungsdimension. Wer Altersvorsorge ausschließlich nach Rendite vergleicht, übersieht: lebenslange Rentengarantie (Langlebigkeitsrisiko), staatliche Zulagen, Steuervorteile, Pfändungs- und Grundsicherungs-Schutz, garantierte Rentenfaktoren, steuerbegünstigte Auszahlungsformen. Ein ETF-Sparplan hat hohe Renditechance — aber keine dieser anderen Eigenschaften. Eine seriöse Strategie kombiniert mehrere Bausteine.
 
-Dieser Artikel macht den nüchternen Vergleich aller 6 zentralen Bausteine 2026 — mit allen relevanten Dimensionen, nicht nur Rendite.
+Dieser Artikel macht den nüchternen Vergleich aller 6 zentralen Bausteine 2027 — mit allen relevanten Dimensionen, nicht nur Rendite.
 
 ## Die 6 Bausteine im Schnellüberblick
 
-| Baustein | Renditechance | Steuervorteil | Zulagen / Garantien | Lebenslange Rente | Pfändungs-/HartzIV-Schutz |
+| Baustein | Renditechance | Steuervorteil | Zulagen / Garantien | Lebenslange Rente | Pfändungs-/Grundsicherungs-Schutz |
 |---|---|---|---|---|---|
 | **Gesetzliche Rente** | ~0–1 % real | 9,3 % AN-Anteil | Vollständig | **Ja** | Teilweise |
 | **bAV** | Vertragsabhängig | Voll bis 8 % BBG | Garantierte Mindestrente | **Ja** | Eingeschränkt |
 | **Riester** (Neuverträge nur bis 31.12.2026) | Fondsgebunden möglich | Zulagen + Sonderausgaben | **100 % Beitragsgarantie + Zulagen** | **Ja** | **Ja** |
-| **Rürup** | Fondsgebunden möglich | **Bis 27.566 €/Jahr 2025** | Garantieanteil je nach Tarif | **Ja** | **Ja** |
+| **Rürup** | Fondsgebunden möglich | **Bis 32.308 €/Jahr 2027** | Garantieanteil je nach Tarif | **Ja** | **Ja** |
 | **Fondsgebundene Privatrente (Flex)** | Fondsabhängig (Aktienquote frei) | Halbeinkünfteverfahren bei Auszahlung ab 62/12 J. | Garantierter Rentenfaktor | **Ja, mit Renditechance** | Eingeschränkt |
-| **ETF-Sparplan** | 6–7 % real | Keiner | Keine | **Nein** | Nein |
+| **ETF-Sparplan** | 6–7 % vor Inflation (Annahme) | Keiner | Keine | **Nein** | Nein |
 
 **Erkenntnis:** Jeder Baustein hat ein klares Profil. Der ETF-Sparplan dominiert in der Rendite-Spalte — aber er ist die einzige Option ohne lebenslange Rente, ohne Zulagen, ohne Pfändungsschutz. Genau deshalb gehört er als **Ergänzung** in eine Strategie, nicht als Hauptbaustein.
 
@@ -62,9 +62,9 @@ Dieser Artikel macht den nüchternen Vergleich aller 6 zentralen Bausteine 2026 
 
 ### 1. Gesetzliche Rente (Säule 1)
 
-**Pflicht für alle Angestellten.** Beitragssatz 18,6 % vom Brutto bis Beitragsbemessungsgrenze (8.050 €/Monat 2025), hälftig zwischen AN und AG.
+**Pflicht für alle Angestellten.** Beitragssatz 18,6 % vom Brutto bis Beitragsbemessungsgrenze (8.850 €/Monat 2027), hälftig zwischen AN und AG.
 
-**Lohnt sich strukturell:** Solidarsystem mit Inflationsausgleich. Aber: Rentenniveau sinkt von 48 % auf 43–45 % bis 2040. Selbstständige sind nicht Pflichtversicherte (Ausnahmen).
+**Lohnt sich strukturell:** Solidarsystem mit Inflationsausgleich. Aber: Das Rentenniveau ist nur bis 2031 bei 48 % gesichert, danach sinkt es laut Rentenversicherungsbericht 2026 auf 46,4 % bis 2040. Selbstständige sind nicht Pflichtversicherte (Ausnahmen).
 
 **Strategischer Hebel:** Freiwillige Beiträge oder Ausgleichszahlung können sinnvoll sein — vor allem bei Spitzensteuersatz und kurzem Anlagehorizont. [Details zu Rentenpunkten kaufen stehen hier.](/blog/rentenpunkte-kaufen-freiwillige-beitraege/)
 
@@ -99,30 +99,30 @@ KV/PV sind bei einer Auszahlung auf einmal gerechnet: Der Betrag wird auf 120 Mo
 
 > **Riester ab 2027:** Neue Verträge nach dem bisherigen Riester-Modell sind nur bis zum 31. Dezember 2026 möglich. Danach treten geförderte Nachfolger an ihre Stelle: das [Altersvorsorgedepot](/blog/altersvorsorgedepot-2027-neue-foerderung/) ohne Garantie oder ein Garantieprodukt, das 80 % oder 100 % deiner Beiträge absichert. Hast du schon einen Riester-Vertrag, läuft er mit der bisherigen Förderung weiter, solange du keinen neuen geförderten Vertrag abschließt: Damit endet die alte Förderung [endgültig für alle deine Riester-Verträge](/blog/riester-jetzt-noch-abschliessen-vertragsschutz/). [Weiterlaufen lassen oder wechseln? →](/blog/riester-bestandsvertrag-altersvorsorgedepot-wechseln/)
 
-**Lohnt sich für:** nahezu alle sozialversicherungspflichtig Beschäftigten — die strukturellen Vorteile sind breiter als oft dargestellt.
+**Lohnt sich im bestehenden Vertrag für:** nahezu alle sozialversicherungspflichtig Beschäftigten — die strukturellen Vorteile sind breiter als oft dargestellt.
 
 **Vorteile, die bei reinem Renditevergleich übersehen werden:**
 - **Zulagen:** Grundzulage 175 €/Jahr, Kinderzulage 300 € pro ab 2008 geborenem Kind (185 € davor)
 - **Sonderausgaben-Abzug** bis 2.100 €/Jahr — zusätzlich zu Zulagen
 - **100 % Beitragsgarantie** zum Renteneintritt (Sicherheit der Einzahlungen)
-- **Hartz-IV-Schutz:** Das angesparte Guthaben wird bei ALG-II/Bürgergeld nicht als Vermögen angerechnet
+- **Grundsicherungs-Schutz:** Das angesparte Guthaben wird beim Grundsicherungsgeld nicht als Vermögen angerechnet
 - **Pfändungsschutz** in der Ansparphase
 - **Lebenslange Rente** mit garantiertem Rentenfaktor
 
-**Förderung 2026:**
+**Förderung im Bestandsvertrag (2027):**
 - 4 % vom rentenversicherungspflichtigen Bruttoeinkommen (max. 2.100 €/Jahr Eigenbeitrag)
 - Bei 1 Kind (geb. 2010), 60 €/Monat Eigenbeitrag: 475 € Zulagen auf 720 € Einzahlung = **66 % Zulagenrendite** auf den Eigenbeitrag — bevor irgendeine Fonds-Rendite überhaupt anfällt
 
-**Individuelle Prüfung sinnvoll bei:** Selbstständigen (kein Riester-Anspruch — dann Rürup prüfen) sowie sehr kurzem Anlagehorizont. In den allermeisten anderen Konstellationen ist Riester ein lohnender Baustein — die konkrete Tarifwahl (klassisch, fondsgebunden, Wohn-Riester) gehört in die Beratung. [Wann sich ein Riester-Vertrag lohnt, steht hier.](/blog/riester-rente-lohnt-sich/)
+**Individuelle Prüfung sinnvoll bei:** Selbstständigen (kein Riester-Anspruch — dann Rürup und seit 2027 das Altersvorsorgedepot prüfen) sowie sehr kurzem Anlagehorizont. In den allermeisten anderen Konstellationen ist Riester ein lohnender Baustein — die konkrete Tarifwahl (klassisch, fondsgebunden, Wohn-Riester) gehört in die Beratung. [Wann sich ein Riester-Vertrag lohnt, steht hier.](/blog/riester-rente-lohnt-sich/)
 
 ### 4. Rürup-Rente (Basisrente)
 
 **Lohnt sich bei:** Selbstständigen und Spitzenverdienern mit Steuersatz über 35 %.
 
-**Förderung 2026:**
-- Sonderausgaben-Höchstbetrag: 26.528 € pro Jahr (alleinstehend)
-- 2026 sind 100 % der Beiträge absetzbar (zuvor abgestuft)
-- Steuerersparnis bei 42 % Spitzensteuersatz: bis 11.140 € pro Jahr
+**Förderung 2027:**
+- Sonderausgaben-Höchstbetrag: 32.308 € pro Jahr (alleinstehend)
+- Seit 2023 sind 100 % der Beiträge absetzbar (zuvor abgestuft)
+- Steuerersparnis bei 42 % Spitzensteuersatz: bis rund 13.570 € pro Jahr
 
 **Wichtig:** Rürup ist nicht vererbbar (außer Hinterbliebenenrente bei Ehepartner) — kinderlose Singles tragen das Verlustrisiko bei frühem Tod. [Details zu Rürup für Selbstständige stehen hier.](/blog/ruerup-rente-selbststaendige/)
 
@@ -147,7 +147,7 @@ KV/PV sind bei einer Auszahlung auf einmal gerechnet: Der Betrag wird auf 120 Mo
 **Sinnvolle Ergänzung** zur rentenversicherungsbasierten Grundstruktur — kein Ersatz.
 
 **Stärken:**
-- Renditeperspektive: 6–8 % real p.a. (historisch MSCI World 1970–2024)
+- Renditeperspektive: 6–8 % p.a. vor Inflation (historisch MSCI World 1970–2024)
 - Niedrige Kosten: TER 0,07–0,30 % p.a.
 - Volle Flexibilität: täglich verfügbar
 - Voll vererbbar
@@ -157,7 +157,7 @@ KV/PV sind bei einer Auszahlung auf einmal gerechnet: Der Betrag wird auf 120 Mo
 - Keine lebenslange Rentengarantie (Langlebigkeitsrisiko bleibt beim Anleger)
 - Keine staatlichen Zulagen
 - Kein Steuervorteil in der Einzahlphase
-- Kein Pfändungs- oder Hartz-IV-Schutz
+- Kein Pfändungs- oder Grundsicherungs-Schutz
 - Keine Verbindlichkeit beim Sparen — Sparplan kann jederzeit pausiert oder aufgelöst werden, was in volatilen Lebensphasen oft passiert
 
 **Richtige Einordnung:** Der ETF-Sparplan ist ein hervorragendes **Anlageinstrument** — aber kein vollständiges Altersvorsorge-Konzept. Wer ihn als einzige Vorsorge betreibt, optimiert eine Dimension (Rendite) und ignoriert alle anderen (Langlebigkeit, Steuer, Zulagen, Schutz). [Details zu ETF-Sparplan stehen hier.](/blog/etf-sparplan-einsteiger-muenster/)
@@ -170,7 +170,7 @@ Die folgenden Profile zeigen, **welche Bausteine** typischerweise zusammenpassen
 
 ### Profil 1: Berufseinsteiger 25–35, Angestellt
 
-**Typische Bausteine:** Flex (fondsgebunden, hohe Aktienquote, langer Horizont) + Riester (volle Zulagennutzung, Hartz-IV-Schutz beim Berufsstart wertvoll) + bAV bei adäquatem Arbeitgeberzuschuss + ETF-Sparplan als ergänzender Renditebaustein.
+**Typische Bausteine:** Flex (fondsgebunden, hohe Aktienquote, langer Horizont) + Riester (volle Zulagennutzung, Grundsicherungs-Schutz beim Berufsstart wertvoll) + bAV bei adäquatem Arbeitgeberzuschuss + ETF-Sparplan als ergänzender Renditebaustein.
 
 **Strategischer Vorteil dieser Phase:** Lange Ansparzeit erlaubt hohe Aktienquoten in fondsgebundenen Verträgen — Renditechance und lebenslange Rentengarantie schließen sich nicht aus.
 
@@ -182,7 +182,7 @@ Die folgenden Profile zeigen, **welche Bausteine** typischerweise zusammenpassen
 
 ### Profil 3: Selbstständige 30–50
 
-**Typische Bausteine:** Rürup (statt Riester, da kein Anspruch) + Flex (private Eigeninitiative, da keine bAV) + ETF-Sparplan + erhöhter Liquiditätspuffer.
+**Typische Bausteine:** Rürup + Altersvorsorgedepot (seit 2027 auch für Selbstständige förderfähig) + Flex (private Eigeninitiative, da keine bAV) + ETF-Sparplan + erhöhter Liquiditätspuffer.
 
 [Details zu Selbstständige-Vorsorge stehen hier.](/blog/altersvorsorge-selbststaendige/)
 
@@ -204,7 +204,7 @@ Es gibt im Netz unzählige Rechner, die 200 €/Monat über 30 Jahre durch versc
 
 2. **Sie ignorieren staatliche Förderung.** Riester-Zulagen, Rürup-Steuerersparnis, bAV-Sozialversicherungsfreiheit, ETF-Teilfreistellung — diese Effekte verändern die Netto-Bilanz erheblich und sind individuell sehr unterschiedlich.
 
-3. **Sie blenden Schutzmechanismen aus.** Pfändungsschutz, Hartz-IV-Schutz, Beitragsgarantie, garantierter Rentenfaktor — all das hat einen monetären Wert, der in Rendite-Tabellen nicht auftaucht.
+3. **Sie blenden Schutzmechanismen aus.** Pfändungsschutz, Grundsicherungs-Schutz, Beitragsgarantie, garantierter Rentenfaktor — all das hat einen monetären Wert, der in Rendite-Tabellen nicht auftaucht.
 
 **Konsequenz:** Eine ehrliche Vergleichsbetrachtung läuft nicht über eine Rendite-Tabelle, sondern über die individuelle Frage, welche Risiken du absichern willst und welche du selbst tragen kannst. Genau das ist Beratung.
 
@@ -226,7 +226,7 @@ Es gibt keine „beste" Altersvorsorge — es gibt eine **durchdachte Kombinatio
 
 **Drei Erkenntnisse zum Mitnehmen:**
 
-1. **Rendite ist nicht alles.** Lebenslange Rentengarantie, staatliche Zulagen, Steuervorteile, Pfändungs- und Hartz-IV-Schutz sind ebenso entscheidende Bewertungsdimensionen.
+1. **Rendite ist nicht alles.** Lebenslange Rentengarantie, staatliche Zulagen, Steuervorteile, Pfändungs- und Grundsicherungs-Schutz sind ebenso entscheidende Bewertungsdimensionen.
 2. **Pauschalurteile sind falsch.** „Riester ist tot", „ETF schlägt alles", „bAV lohnt sich nicht" — diese Aussagen ignorieren strukturelle Vorteile der jeweiligen Produkte und sind Vereinfachungen, die seriöse Vorsorge unterlaufen.
 3. **Beratung ersetzt keinen Blogartikel — und umgekehrt.** Welche Bausteine in welcher Gewichtung für **deine** Situation passen, lässt sich nicht hier abschließend beantworten. Aber wer den Blogartikel gelesen hat, kommt mit besseren Fragen ins Beratungsgespräch.
 

@@ -2,7 +2,7 @@
 title: 'Rentenfreibetrag 2027 und 2026: Was bleibt von der Rente steuerfrei?'
 description: 'Wie hoch ist der Rentenfreibetrag bei Renteneintritt 2027 oder 2026? Tabelle nach Jahr, Berechnung mit Beispiel und welche Bruttorente steuerfrei bleibt.'
 pubDate: '2026-05-26'
-updatedDate: '2026-12-30'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Altersvorsorge'
 tldr: 'Bei Renteneintritt 2027 sind 84,5 % der Rente steuerpflichtig, 15,5 % bleiben als Rentenfreibetrag lebenslang steuerfrei (Renteneintritt 2026: 84 % und 16 %). Eine reine gesetzliche Rente bleibt bei Rentenbeginn 2027 bis rund 1.440 € brutto im Monat steuerfrei (Rentenbeginn 2026: rund 1.450 €), wenn man Grundfreibetrag, Pauschalen und Kranken- und Pflegeversicherungsbeiträge berücksichtigt.'
@@ -132,7 +132,7 @@ Drei Schlussfolgerungen für Berufseinsteiger und Berufstätige unter 40:
 
 **2. Die gesetzliche Rente allein reicht nicht.** Das hat nichts mit Panikmache zu tun, sondern mit Mathematik: Eine Bruttorente von 1.350 € entspricht in der Kaufkraft heute weniger als 700 € — und schließt die Rentenlücke vieler Berufseinsteiger bei weitem nicht (mehr dazu in [Rentenlücke berechnen und schließen](/blog/rentenluecke-berechnen-schliessen/)).
 
-**3. Steuerliche Vorteile beim Ansparen nutzen.** Genau weil die Rente später besteuert wird, ist die heutige Förderung beim Einzahlen attraktiv: Riester-Zulagen, Basisrente (Rürup), betriebliche Altersvorsorge und fondsgebundene Privatrente haben jeweils eigene Steuerlogiken. Welche Kombination zu deinem Einkommen und deinen Zielen passt, ist eine individuelle Entscheidung — und gehört in ein Beratungsgespräch.
+**3. Steuerliche Vorteile beim Ansparen nutzen.** Genau weil die Rente später besteuert wird, ist die heutige Förderung beim Einzahlen attraktiv: Zulagen (Altersvorsorgedepot oder bestehender Riester-Vertrag), Basisrente (Rürup), betriebliche Altersvorsorge und fondsgebundene Privatrente haben jeweils eigene Steuerlogiken. Welche Kombination zu deinem Einkommen und deinen Zielen passt, ist eine individuelle Entscheidung — und gehört in ein Beratungsgespräch.
 
 ## Fazit
 

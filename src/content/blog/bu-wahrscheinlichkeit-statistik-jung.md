@@ -2,6 +2,7 @@
 title: 'Wie wahrscheinlich ist Berufsunfähigkeit wirklich? Zahlen, die überraschen'
 description: 'Jeder vierte Arbeitnehmer wird berufsunfähig, bevor er in Rente geht — was sind die häufigsten Ursachen, und warum trifft es nicht nur körperliche Berufe?'
 pubDate: '2026-05-07'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Einkommenssicherung'
 tldr: 'Rund 25 % aller Erwerbstätigen in Deutschland werden vor dem regulären Renteneintritt berufsunfähig. Psychische Erkrankungen führen mit 30–35 % die Ursachenstatistik an — weit vor Bewegungsapparat (20–25 %) und Krebs (15–18 %). Auch Büroangestellte sind substanziell gefährdet; Warten verteuert die BU-Prämie und riskiert Ausschlüsse.'
@@ -13,7 +14,7 @@ faq:
   - question: 'Trifft Berufsunfähigkeit nur körperlich arbeitende Menschen?'
     answer: 'Nein. Körperliche Berufe sind früher und häufiger betroffen und zahlen höhere Prämien — in absoluten Zahlen sind Kaufleute, IT-Experten, Lehrer und Sozialarbeiter aber ebenso gefährdet, besonders durch psychische Erkrankungen.'
   - question: 'Reicht die gesetzliche Erwerbsminderungsrente?'
-    answer: 'Nein. Sie zahlt erst, wenn du in keinem Beruf mehr mindestens 3 Stunden täglich arbeiten kannst, und liegt durchschnittlich bei nur 800–900 € monatlich. Für den konkreten ausgeübten Beruf gibt es keine staatliche Absicherung.'
+    answer: 'Nein. Die volle Rente gibt es erst, wenn du in keinem Beruf mehr mindestens 3 Stunden täglich arbeiten kannst, die halbe bei 3 bis unter 6 Stunden. Neue Erwerbsminderungsrenten lagen 2025 im Schnitt bei rund 1.067 € monatlich. Für den konkreten ausgeübten Beruf gibt es keine staatliche Absicherung.'
   - question: 'Warum wird eine BU mit zunehmendem Alter teurer oder unmöglich?'
     answer: 'Mit 27 und ohne Vorerkrankungen bekommst du Top-Konditionen. Mit 35 und z.B. einer Rücken- oder Angstdiagnose drohen Risikozuschläge, Ausschlüsse oder Ablehnung. Jung und gesund zahlst du zudem eine niedrigere Prämie über die gesamte Laufzeit.'
 sources:
@@ -59,7 +60,7 @@ Besonders Berufseinsteiger unterschätzen das psychische Risiko: hohe Erwartunge
 
 ## Was die gesetzliche Absicherung leistet — und was nicht
 
-Wer berufsunfähig wird, bekommt **keine** Leistung aus der gesetzlichen Rentenversicherung für seinen konkreten Beruf. Die gesetzliche Erwerbsminderungsrente greift nur, wenn man **in gar keinem** Beruf mehr als 3 Stunden täglich arbeiten kann — und ist oft sehr niedrig. [Was die Erwerbsminderungsrente zahlt, erklärt dieser Artikel.](/blog/erwerbsminderungsrente-was-zahlt-der-staat/)
+Wer berufsunfähig wird, bekommt **keine** Leistung aus der gesetzlichen Rentenversicherung für seinen konkreten Beruf. Die volle gesetzliche Erwerbsminderungsrente gibt es nur, wenn man **in gar keinem** Beruf mehr mindestens 3 Stunden täglich arbeiten kann, die halbe bei 3 bis unter 6 Stunden. Beide sind oft niedrig. [Was die Erwerbsminderungsrente zahlt, erklärt dieser Artikel.](/blog/erwerbsminderungsrente-was-zahlt-der-staat/)
 
 Der Unterschied: BU-Versicherung zahlt, wenn du deinen konkreten Beruf nicht mehr ausüben kannst. Staatliche Rente zahlt erst, wenn du fast gar nicht mehr arbeitsfähig bist.
 
@@ -77,7 +78,7 @@ Die Prämie ist jung deutlich günstiger — weil das Risiko statistisch geringe
 
 ## Fazit
 
-Berufsunfähigkeit ist kein Randrisiko für Handwerker. Es ist ein Massenrisiko, das jeden dritten bis vierten Erwerbstätigen trifft — und das häufig psychisch verursacht wird. Wer jung und gesund ist, hat die beste Verhandlungsposition für eine BU-Versicherung. Warten kostet — buchstäblich.
+Berufsunfähigkeit ist kein Randrisiko für Handwerker. Es ist ein Massenrisiko, das etwa jeden vierten Erwerbstätigen trifft — und das häufig psychisch verursacht wird. Wer jung und gesund ist, hat die beste Verhandlungsposition für eine BU-Versicherung. Warten kostet — buchstäblich.
 
 ---
 

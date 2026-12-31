@@ -2,6 +2,7 @@
 title: 'Grundrente: Voraussetzungen, Höhe und wer den Zuschlag wirklich bekommt'
 description: 'Grundrente einfach erklärt: welche 33 bzw. 35 Jahre zählen, wie der Zuschlag berechnet wird und warum kein Antrag nötig ist. Mit Tabelle und Rechenbeispiel.'
 pubDate: '2026-08-05'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Altersvorsorge'
 tldr: 'Die Grundrente ist ein Zuschlag zur gesetzlichen Rente für langjährig Versicherte mit unterdurchschnittlichem Verdienst: Nötig sind mindestens 33 Jahre Grundrentenzeiten (voller Zuschlag ab 35) und ein Lebensdurchschnittsverdienst zwischen 30 und 80 % des Durchschnittsentgelts. Der Zuschlag kommt automatisch ohne Antrag und beträgt laut Deutscher Rentenversicherung im Schnitt rund 86 € im Monat.'
@@ -45,7 +46,7 @@ Der Anspruch beginnt bei **33 Jahren** Grundrentenzeiten mit einem gestaffelten 
 | Zählt als Grundrentenzeit | Zählt nicht |
 |---|---|
 | Pflichtbeiträge aus Beschäftigung | Arbeitslosengeld-Bezug |
-| Pflichtbeiträge aus Selbstständigkeit | Bürgergeld / Arbeitslosengeld II |
+| Pflichtbeiträge aus Selbstständigkeit | Grundsicherungsgeld (früher ALG II) |
 | Kindererziehungszeiten | Schul- und Studienzeiten |
 | Pflege von Angehörigen | Freiwillige Beiträge |
 | Zeiten mit Krankengeld-Bezug | Minijob ohne eigene Beiträge |
@@ -64,21 +65,21 @@ Die Mechanik in drei Schritten (§ 76g SGB VI):
 
 1. Die durchschnittlichen Entgeltpunkte aus bis zu 35 Jahren werden **verdoppelt** — höchstens aber auf 0,8 Punkte pro Jahr aufgefüllt.
 2. Der so entstandene Zuschlag wird um **12,5 % gekürzt**.
-3. Das Ergebnis wird mit dem aktuellen Rentenwert (rund 41 €) multipliziert.
+3. Das Ergebnis wird mit dem aktuellen Rentenwert (42,52 € seit Juli 2026) multipliziert.
 
-**Rechenbeispiel:** Eine Verkäuferin hat 35 Jahre lang stets 60 % des Durchschnittslohns verdient — 0,6 Entgeltpunkte pro Jahr. Die Verdopplung würde 1,2 ergeben, gedeckelt wird auf 0,8: also +0,2 Punkte pro Jahr. Über 35 Jahre sind das 7 Punkte, nach der 12,5-%-Kürzung 6,125 Punkte — ein Zuschlag von rund **250 € brutto im Monat**.
+**Rechenbeispiel:** Eine Verkäuferin hat 35 Jahre lang stets 60 % des Durchschnittslohns verdient — 0,6 Entgeltpunkte pro Jahr. Die Verdopplung würde 1,2 ergeben, gedeckelt wird auf 0,8: also +0,2 Punkte pro Jahr. Über 35 Jahre sind das 7 Punkte, nach der 12,5-%-Kürzung 6,125 Punkte — ein Zuschlag von rund **260 € brutto im Monat**.
 
 Das Beispiel zeigt zugleich, warum der Durchschnitt bei nur 86 € liegt: Die meisten Berechtigten haben kürzere Grundrentenzeiten oder nur in Teilphasen so niedrige Verdienste.
 
 ## Die Einkommensprüfung im Alter
 
-Der Zuschlag ist einkommensabhängig: Die Rentenversicherung gleicht automatisch mit den Finanzämtern ab, ob das Einkommen im Alter über dem Freibetrag liegt (2025: rund 1.440 € monatlich für Alleinstehende, rund 2.240 € für Paare; die Werte steigen jährlich). Einkommen darüber wird zu 60 % angerechnet, deutlich höheres Einkommen voll.
+Der Zuschlag ist einkommensabhängig: Die Rentenversicherung gleicht automatisch mit den Finanzämtern ab, ob das Einkommen im Alter über dem Freibetrag liegt (seit Juli 2026: rund 1.555 € monatlich für Alleinstehende, rund 2.425 € für Paare; die Werte steigen mit dem Rentenwert). Einkommen darüber wird zu 60 % angerechnet, deutlich höheres Einkommen voll.
 
 Praktisch heißt das: Wer neben kleiner Rente etwa hohe Mieteinnahmen oder eine gut verdienende Partnerin hat, bekommt den Zuschlag gekürzt oder gar nicht.
 
 ## Was das für deine Vorsorgeplanung bedeutet
 
-Für Berufseinsteiger ist die Grundrente vor allem eine Einordnungshilfe: Sie zeigt, wie eng der Staat das Sicherheitsnetz spannt — ein durchschnittlicher Zuschlag von 86 € korrigiert Härtefälle, ersetzt aber keine Vorsorgestrategie. Wer absehbar in Teilzeit arbeitet, Kinder erzieht oder in niedrig entlohnten Branchen bleibt, sollte die eigene Lücke früh kennen und gegensteuern — mit staatlich geförderten Bausteinen wie [Riester](/blog/riester-rente-lohnt-sich/) und privater Rentenversicherung als Fundament.
+Für Berufseinsteiger ist die Grundrente vor allem eine Einordnungshilfe: Sie zeigt, wie eng der Staat das Sicherheitsnetz spannt — ein durchschnittlicher Zuschlag von 86 € korrigiert Härtefälle, ersetzt aber keine Vorsorgestrategie. Wer absehbar in Teilzeit arbeitet, Kinder erzieht oder in niedrig entlohnten Branchen bleibt, sollte die eigene Lücke früh kennen und gegensteuern — mit staatlich geförderten Bausteinen wie dem [Altersvorsorgedepot](/blog/altersvorsorgedepot-2027-neue-foerderung/) (oder einem bestehenden Riester-Vertrag) und privater Rentenversicherung als Fundament.
 
 Welche Kombination zu deiner Erwerbsbiografie passt, hängt von Einkommen, Familienplanung und Förderansprüchen ab — das gehört in ein persönliches Beratungsgespräch. Wer schon näher am Rentenalter steht und eine kleine Rente erwartet, findet [hier die konkreten Handlungsoptionen](/blog/kleine-rente-rentenlücke-was-tun/).
 

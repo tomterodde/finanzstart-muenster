@@ -2,10 +2,10 @@
 title: 'Eigenkapital für Immobilienkauf: Wie viel brauchst du wirklich?'
 description: 'Wie viel Eigenkapital braucht man für den Immobilienkauf? Was zählt als Eigenkapital, und wie sparst du es effizient an?'
 pubDate: '2026-04-17'
-updatedDate: '2026-08-25'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Vermögensaufbau'
-tldr: 'Die Faustregel lautet: 20 % des Kaufpreises Eigenkapital zusätzlich zu den Nebenkosten (Grunderwerbsteuer NRW: 6,5 %, Notar rund 1,5 %, Grundbuch 0,5 %, Maklercourtage hälftig 3,57 %). Gesamt-Nebenkosten in NRW: rund 12 % des Kaufpreises. Bei 400.000 € Kaufpreis in Münster bedeutet das 132.000 € Eigenkapital plus 268.000 € Kredit. Höheres Eigenkapital reduziert den Zinsaufschlag für hohe Beleihungsquoten um 0,5–1,5 % (Bundesbank-Zinsstatistik): Auf 20 Jahre und 300.000 € Kredit summiert sich das auf 30.000–90.000 € Zinsersparnis. Beleihungswert max. 80 % des Verkehrswertes (§ 16 PfandBG).'
+tldr: 'Die Faustregel lautet: 20 % des Kaufpreises Eigenkapital zusätzlich zu den Nebenkosten (Grunderwerbsteuer NRW: 6,5 %, Notar rund 1,5 %, Grundbuch 0,5 %, Maklercourtage hälftig 3,57 %). Gesamt-Nebenkosten in NRW: rund 12 % des Kaufpreises. Bei 400.000 € Kaufpreis in Münster bedeutet das 128.000 € Eigenkapital plus 320.000 € Kredit. Höheres Eigenkapital reduziert den Zinsaufschlag für hohe Beleihungsquoten um 0,5–1,5 % (Bundesbank-Zinsstatistik): Auf 20 Jahre und 300.000 € Kredit summiert sich das bei 2 % Anfangstilgung auf rund 20.000–70.000 € Zinsersparnis. Für die Pfandbriefdeckung zählen nur bis zu 60 % des Beleihungswerts (§ 14 PfandBG).'
 faq:
   - question: 'Wie viel Eigenkapital brauche ich für einen Immobilienkauf?'
     answer: 'Empfehlung: 20 % des Kaufpreises plus Nebenkosten in voller Höhe. In NRW (inklusive Münster) bedeuten die Nebenkosten rund 12 % (6,5 % Grunderwerbsteuer nach GrEStG, 1,5 % Notar, 0,5 % Grundbuch, 3,57 % Maklerprovision hälftig). Bei 400.000 € Kaufpreis also 80.000 € + 48.000 € = rund 130.000 € Eigenkapital. Weniger ist möglich, erhöht aber Zinsaufschläge und Ausfallrisiko.'
@@ -21,7 +21,7 @@ sources:
   - title: 'Grunderwerbsteuergesetz (GrEStG)'
     publisher: 'Bundesministerium der Justiz'
     year: 2025
-  - title: 'Pfandbriefgesetz (PfandBG) — § 16 Beleihungswert'
+  - title: 'Pfandbriefgesetz (PfandBG) — §§ 14 und 16, Beleihungsgrenze und Beleihungswert'
     publisher: 'Bundesministerium der Justiz'
     year: 2025
   - title: 'Zinsstatistik Immobilienkredite'
@@ -52,9 +52,9 @@ Nebenkosten beim Immobilienkauf (je nach Bundesland):
 Insgesamt: **10–15 % Nebenkosten** auf den Kaufpreis.
 
 **Beispiel Münster:** Kaufpreis 400.000 Euro
-- Nebenkosten: ca. 52.000 Euro (13 %)
-- Empfohlenes Eigenkapital (20 % + Nebenkosten): ca. 132.000 Euro
-- Kredit: ca. 268.000 Euro
+- Nebenkosten: ca. 48.000 Euro (12 %)
+- Empfohlenes Eigenkapital (20 % + Nebenkosten): ca. 128.000 Euro
+- Kredit: ca. 320.000 Euro
 
 Wer weniger mitbringt, zahlt mehr Zinsen und hat weniger Sicherheitspuffer.
 

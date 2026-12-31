@@ -1,30 +1,30 @@
 ---
-title: 'Honorarberatung vs. Provisionsberatung: Was lohnt sich wirklich? (2026)'
+title: 'Honorarberatung vs. Provisionsberatung: Was lohnt sich wirklich? (2027)'
 description: 'Honorar- oder Provisionsberatung — welcher Weg passt zu wem? Kosten, Marktanteil, regulatorischer Schutz und die ehrliche Antwort für 90 % der Privathaushalte.'
 pubDate: '2026-05-23'
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
-heroImageAlt: 'Honorarberatung vs. Provisionsberatung — Vergleich und Empfehlung 2026'
+heroImageAlt: 'Honorarberatung vs. Provisionsberatung — Vergleich und Empfehlung 2027'
 category: 'Vermögensaufbau'
-tldr: 'Honorarberatung (§ 34h GewO) wird in Deutschland von nur rund 1,5 % der Privathaushalte genutzt (Policen Direkt / IVFP 2024) — bei direkten Kosten von 150–300 €/Stunde oder 1.500–3.000 € pro Finanzplan plus Honorar für jedes Folgegespräch. Provisionsberatung (§ 34d/34f GewO) ist für 90 % aller Privathaushalte der strukturell finanzierbare Weg: keine direkten Kosten, jahrzehntelange Folgebetreuung über die Bestandsprovision finanziert, Zugang zum gesamten deutschen Versicherungs- und Investmentmarkt. Regulatorischer Schutz in beiden Modellen identisch — § 18 WpHG (Protokoll), § 64 WpHG (Geeignetheit), § 70 WpHG (Zuwendungen), BaFin-Aufsicht, abgesenkter Höchstzillmersatz von 25 ‰ seit der LV-Reform 2015, fünfjährige Stornohaftung nach § 49 VAG. Honorarberatung lohnt rechnerisch erst ab rund 250.000 € liquidem Vermögen oder bei rein punktuellen Spezialfragen — bei der typischen Berufseinsteiger-/Familiensituation ist Provisionsberatung die pragmatische Wahl.'
+tldr: 'Honorarberatung (§ 34h GewO) wird in Deutschland von nur rund 1,5 % der Privathaushalte genutzt (Policen Direkt / IVFP 2024) — bei direkten Kosten von 150–300 €/Stunde oder 1.500–3.000 € pro Finanzplan plus Honorar für jedes Folgegespräch. Provisionsberatung (§ 34d/34f GewO) ist für 90 % aller Privathaushalte der strukturell finanzierbare Weg: keine direkten Kosten, jahrzehntelange Folgebetreuung über die Bestandsprovision finanziert, Zugang zum gesamten deutschen Versicherungs- und Investmentmarkt. Regulatorischer Schutz in beiden Modellen identisch — Geeignetheitserklärung und Offenlegung der Zuwendungen (§§ 17, 18 FinVermV), Beratungsdokumentation bei Versicherungen (§ 61 VVG), abgesenkter Höchstzillmersatz von 25 ‰ seit der LV-Reform 2015, fünfjährige Stornohaftung nach § 49 VAG. Honorarberatung lohnt rechnerisch erst ab rund 250.000 € liquidem Vermögen oder bei rein punktuellen Spezialfragen — bei der typischen Berufseinsteiger-/Familiensituation ist Provisionsberatung die pragmatische Wahl.'
 faq:
   - question: 'Was ist der Unterschied zwischen Honorarberatung und Provisionsberatung?'
     answer: 'Provisionsberatung (§ 34d/34f GewO): Berater wird vom Produktanbieter (Versicherer, Fondsgesellschaft) bezahlt, nicht vom Kunden. Direkte Kosten für den Kunden: 0 €. Die Vergütung ist in den Produktkosten kalkuliert — Abschlusscourtage rund 2,5–4 % der Beitragssumme bei Lebens-/Rentenversicherungen (einen gesetzlichen Provisionsdeckel gibt es nicht — das LVRG 2015 hat nur den Höchstzillmersatz (die Abschlusskosten, die der Versicherer auf den Vertrag anrechnen darf) auf 25 ‰ gesenkt), laufende Bestandsprovision 0,2–1 % auf Fondsvolumen. Honorarberatung (§ 34h GewO): Der Berater darf keine Produktprovisionen behalten und wird ausschließlich vom Kunden bezahlt — Stundensatz 150–300 €, Pauschale für Finanzplan 1.500–3.000 €. Jedes Folgegespräch wieder kostenpflichtig. Wirtschaftliche Konsequenz: Honorarberatung verlangt Eingangsinvestition, Provisionsberatung trägt die Beratung über die Vertragslaufzeit. Beratungsqualität und regulatorischer Schutz sind in beiden Modellen identisch.'
   - question: 'Welche Beratung lohnt sich wirklich für Berufseinsteiger?'
     answer: 'Für Berufseinsteiger und Familien mit normalem Einkommen ist Provisionsberatung der pragmatische Weg — aus drei Gründen: 1) Keine Eingangskosten: Honorarberatung mit 1.500–3.000 € für einen Erstplan ist bei einem Berufseinsteiger-Netto von 2.500 € strukturell schwierig. 2) Jahrzehntelange Folgebetreuung über die Bestandsprovision finanziert: Jährliche Anpassungsgespräche, Vertragsanpassungen bei Lebensereignissen (Heirat, Kind, Hauskauf) inklusive. 3) Voller Marktzugang: § 34d/34f-Berater können Produkte aller relevanten Anbieter vergleichen, nicht nur eines Versicherers. Die Marktstatistik bestätigt das: 98,5 % aller Privathaushalte nutzen Provisionsberatung, nur 1,5 % Honorarberatung (Policen Direkt 2024). Bei sehr hohem Vermögen (ab 250.000 € liquide) oder rein punktuellen Spezialfragen kann Honorarberatung wirtschaftlich sinnvoll sein.'
   - question: 'Wie hoch sind die Kosten bei Provisionsberatung versus Honorarberatung?'
-    answer: 'Konkrete Beispielrechnung — typischer Berufseinsteiger mit BU, bAV, Riester und ETF-Sparplan über 30 Jahre Beratung: Honorarberatung: 2.500 € Erstplan + rund 500 €/Jahr für jährliche Anpassungsgespräche = rund 17.500 € Lebenskosten direkt aus dem Nettoeinkommen. Provisionsberatung: 0 € direkt vom Kunden. Vergütung über Produkte — bei einer BU mit 70 € Monatsbeitrag und einer bAV mit 100 € Monatsbeitrag entstehen über 30 Jahre rund 6.000 € Abschluss- und Bestandsprovisionen, die im Produkt kalkuliert sind (transparent im Produktinformationsblatt). Das Verhältnis ist eindeutig: Provisionsberatung kostet rund ein Drittel und liefert dabei mehr Folgebetreuung. Honorarberatung rechnet sich erst, wenn der direkte Honorarvorteil größer als die kalkulierten Produktprovisionen wäre — typisch ab rund 250.000 € liquidem Vermögen.'
+    answer: 'Konkrete Beispielrechnung — typischer Berufseinsteiger mit BU, bAV, Altersvorsorgedepot und ETF-Sparplan über 30 Jahre Beratung: Honorarberatung: 2.500 € Erstplan + rund 500 €/Jahr für jährliche Anpassungsgespräche + rund 3.500 € für Sonder- und Leistungsfallgespräche = rund 21.000 € Lebenskosten direkt aus dem Nettoeinkommen. Provisionsberatung: 0 € direkt vom Kunden. Vergütung über Produkte — bei BU, bAV, Rentenversicherung, Sachversicherungen und Fondssparplan zusammen entstehen über 30 Jahre rund 11.000 € Abschluss- und Bestandsprovisionen, die im Produkt kalkuliert sind (transparent im Produktinformationsblatt). Das Verhältnis ist eindeutig: Provisionsberatung kostet in diesem Beispiel rund die Hälfte und liefert dabei mehr Folgebetreuung. Honorarberatung rechnet sich erst, wenn der direkte Honorarvorteil größer als die kalkulierten Produktprovisionen wäre — typisch ab rund 250.000 € liquidem Vermögen.'
   - question: 'Welche Zulassungen haben Honorar- und Provisionsberater?'
-    answer: 'Provisionsberater: § 34d GewO für Versicherungsvermittler — IHK-Registrierung, Sachkundeprüfung, Berufshaftpflicht 1,3 Mio. € Pflicht. § 34f GewO für Finanzanlagenvermittler — IHK-Registrierung, Sachkundeprüfung. § 34c GewO bei Immobiliendarlehen. Honorarberater: § 34h GewO — gleiche IHK-Registrierung, gleiche Sachkundeprüfung, gleiche Berufshaftpflicht — aber: Provisionen müssen an den Kunden weitergegeben werden, vergüten darf nur der Kunde. Beratungspflichten gelten in beiden Modellen identisch: § 18 WpHG (schriftliches Protokoll), § 63 WpHG (anlegergerechte Beratung), § 64 WpHG (Geeignetheitsprüfung), § 70 WpHG (Offenlegung Zuwendungen). Beide Modelle stehen unter BaFin-Aufsicht. Im öffentlichen Vermittlerregister der DIHK (vermittlerregister.info) kostenlos prüfbar.'
+    answer: 'Provisionsberater: § 34d GewO für Versicherungsvermittler — IHK-Registrierung, Sachkundeprüfung, Berufshaftpflicht mit mindestens 1.564.610 € je Versicherungsfall Pflicht. § 34f GewO für Finanzanlagenvermittler — IHK-Registrierung, Sachkundeprüfung. § 34i GewO bei Immobiliardarlehen. Honorarberater: § 34h GewO — gleiche IHK-Registrierung, gleiche Sachkundeprüfung, gleiche Berufshaftpflicht — aber: Provisionen müssen an den Kunden weitergegeben werden, vergüten darf nur der Kunde. Beratungspflichten gelten in beiden Modellen weitgehend gleich: bei Finanzanlagen §§ 16 bis 18 FinVermV (Geeignetheit, Zuwendungen, Geeignetheitserklärung), bei Versicherungen § 61 VVG (Beratung und Dokumentation). Die Aufsicht über § 34d/34f/34h liegt bei IHK oder Gewerbeamt, nicht bei der BaFin. Im öffentlichen Vermittlerregister der DIHK (vermittlerregister.info) kostenlos prüfbar.'
   - question: 'Ist Honorarberatung unabhängiger als Provisionsberatung?'
-    answer: 'Diese Annahme greift zu kurz. Beide Modelle haben strukturelle Anreize, die offen gelegt werden müssen: 1) Provisionsberater hat Anreize über Produktcourtagen, aber: abgesenkter Höchstzillmersatz (25 ‰ bei LV seit 2015), fünfjährige Stornohaftung (Berater verliert die Provision, wenn der Vertrag früh storniert wird → kein Anreiz, schlechte Produkte zu verkaufen), Offenlegung aller Zuwendungen nach § 70 WpHG. 2) Honorarberater hat Anreize über Stundenhonorar — je länger das Gespräch, desto höher das Honorar. Außerdem: Empfehlung kostenintensiver Spezialanalysen, die wiederum berechnet werden. Echte Unabhängigkeit hängt nicht am Vergütungsmodell, sondern an: Marktauswahl (mehrere Anbieter im Portfolio, kein Ein-Versicherer-Vertrieb), Beratungsdokumentation, BaFin-Registrierung, Transparenz der Zuwendungen. Diese Faktoren sind in beiden Modellen prüfbar.'
+    answer: 'Diese Annahme greift zu kurz. Beide Modelle haben strukturelle Anreize, die offen gelegt werden müssen: 1) Provisionsberater hat Anreize über Produktcourtagen, aber: abgesenkter Höchstzillmersatz (25 ‰ bei LV seit 2015), fünfjährige Stornohaftung (Berater verliert die Provision, wenn der Vertrag früh storniert wird → kein Anreiz, schlechte Produkte zu verkaufen), Offenlegung der Zuwendungen nach § 17 FinVermV. 2) Honorarberater hat Anreize über Stundenhonorar — je länger das Gespräch, desto höher das Honorar. Außerdem: Empfehlung kostenintensiver Spezialanalysen, die wiederum berechnet werden. Echte Unabhängigkeit hängt nicht am Vergütungsmodell, sondern an: Marktauswahl (mehrere Anbieter im Portfolio, kein Ein-Versicherer-Vertrieb), Beratungsdokumentation, Eintrag im Vermittlerregister, Transparenz der Zuwendungen. Diese Faktoren sind in beiden Modellen prüfbar.'
   - question: 'Wann lohnt sich Honorarberatung wirklich?'
-    answer: 'Honorarberatung lohnt rechnerisch in vier Konstellationen: 1) Ab rund 250.000 € liquidem Vermögen — bei dieser Größe können produktspezifische Provisionen höher sein als ein Pauschalhonorar von 3.000–5.000 €. 2) Spitzenverdiener mit komplexer Steuersituation (über 200.000 € Bruttojahresgehalt) — Steueroptimierungsberatung kann direkt mit Honorar kalkuliert werden. 3) Reine Spezialfragen — z. B. einmalige Erbschaftsplanung, Unternehmensnachfolge-Beratung. 4) Anleger, die nur ETF und Tagesgeld benötigen und keine Folgebetreuung wollen. Für die übrigen 95 % der Privathaushalte (normale Einkommens-/Vorsorgesituation) ist Provisionsberatung wirtschaftlich der überlegene Weg — das bestätigt auch der Marktanteil: nur 1,5 % Honorarberatungs-Marktanteil (Policen Direkt 2024). Wer das ignoriert, kauft sich Beratung für ein Vielfaches der Marktpreise.'
+    answer: 'Honorarberatung lohnt rechnerisch in vier Konstellationen: 1) Ab rund 250.000 € liquidem Vermögen — bei dieser Größe können produktspezifische Provisionen höher sein als ein Pauschalhonorar von 3.000–5.000 €. 2) Spitzenverdiener mit komplexer Steuersituation (über 200.000 € Bruttojahresgehalt) — Steueroptimierungsberatung kann direkt mit Honorar kalkuliert werden. 3) Reine Spezialfragen — z. B. einmalige Erbschaftsplanung, Unternehmensnachfolge-Beratung. 4) Anleger, die nur ETF und Tagesgeld benötigen und keine Folgebetreuung wollen. Für die übrigen Privathaushalte (normale Einkommens-/Vorsorgesituation) ist Provisionsberatung wirtschaftlich der überlegene Weg — das bestätigt auch der Marktanteil: nur 1,5 % Honorarberatungs-Marktanteil (Policen Direkt 2024). Wer das ignoriert, kauft sich Beratung für ein Vielfaches der Marktpreise.'
 sources:
   - title: 'Gewerbeordnung (GewO) §§ 34c, 34d, 34f, 34h — Vermittlerzulassungen'
     publisher: 'Bundesministerium der Justiz'
     year: 2025
-  - title: 'Wertpapierhandelsgesetz (WpHG) §§ 63-70 — Beratungspflichten und Zuwendungen'
+  - title: 'Finanzanlagenvermittlungsverordnung (FinVermV) §§ 16-18 — Geeignetheit, Zuwendungen, Geeignetheitserklärung'
     publisher: 'Bundesministerium der Justiz'
     year: 2025
   - title: 'Marktstudie Honorar- vs. Provisionsberatung in Deutschland'
@@ -53,7 +53,7 @@ Ein Sonderfall der Provisionsberatung ist der **Versicherungsmakler**: Auch er w
 
 ## Konkrete Kostenrechnung: Berufseinsteiger über 30 Jahre
 
-**Szenario:** Berufseinsteiger, 27 Jahre, 2.500 € netto, normale Vorsorge: BU (70 €/Monat), bAV (100 €/Monat), Riester (60 €/Monat), ETF-Sparplan (150 €/Monat).
+**Szenario:** Berufseinsteiger, 27 Jahre, 2.500 € netto, normale Vorsorge: BU (70 €/Monat), bAV (100 €/Monat), Altersvorsorgedepot (60 €/Monat), ETF-Sparplan (150 €/Monat).
 
 ### Provisionsberatung über 30 Jahre
 
@@ -61,13 +61,13 @@ Ein Sonderfall der Provisionsberatung ist der **Versicherungsmakler**: Auch er w
 |---|---:|
 | Erstgespräch | 0 € |
 | Vollständige Analyse + Strategie | 0 € |
-| Vertragsabschluss BU, bAV, Riester | 0 € |
+| Vertragsabschluss BU, bAV, Altersvorsorgedepot | 0 € |
 | Jährliche Anpassungsgespräche | 0 € |
 | Vertragsanpassungen bei Lebensereignissen | 0 € |
 | Beratung im Leistungsfall | 0 € |
 | **Direkte Kosten Lebenszeit** | **0 €** |
 
-**Vergütung des Beraters über Produktstruktur:** Kalkuliert in den Produkten, transparent ausgewiesen im Produktinformationsblatt. Über 30 Jahre rund **6.000–8.000 €** kumuliert aus Abschluss- und Bestandsprovisionen.
+**Vergütung des Beraters über Produktstruktur:** Kalkuliert in den Produkten, transparent ausgewiesen im Produktinformationsblatt. Über 30 Jahre in unserem Beispiel rund **11.000 €** kumuliert aus Abschluss- und Bestandsprovisionen.
 
 ### Honorarberatung über 30 Jahre
 
@@ -107,7 +107,7 @@ Honorarberatung wird seit Jahren als "die bessere Beratung" beworben — der Mar
 - **Höchstzillmersatz 25 ‰** — Obergrenze der auf den Vertrag anrechenbaren Abschlusskosten bei Lebensversicherungen
 - **Fünfjährige Stornohaftung** — der Berater verliert seine Provision, wenn der Kunde innerhalb 5 Jahren kündigt
 - **Effektivkostenausweis Pflicht** — alle Kosten transparent im Produktinformationsblatt
-- **§ 70 WpHG** — Offenlegung aller Zuwendungen
+- **§ 17 FinVermV** — Offenlegung der Zuwendungen bei Finanzanlagen
 
 Ein Provisionsberater, der teure schlechte Produkte verkauft, **verliert systematisch sein Geld** über Storno und Reputationsschaden. Das ist ein wirksamerer Disziplinierungs-Mechanismus als reine Honorarvergütung.
 
@@ -117,12 +117,12 @@ Ein Provisionsberater, der teure schlechte Produkte verkauft, **verliert systema
 
 | Pflicht | Provisionsberatung | Honorarberatung |
 |---|---|---|
-| Beratungsprotokoll (§ 18 WpHG) | ✅ | ✅ |
-| Geeignetheitsprüfung (§ 64 WpHG) | ✅ | ✅ |
-| Offenlegung Zuwendungen (§ 70 WpHG) | ✅ | ✅ |
+| Geeignetheitserklärung (§ 18 FinVermV) | ✅ | ✅ |
+| Geeignetheitsprüfung (§ 16 FinVermV) | ✅ | ✅ |
+| Offenlegung Zuwendungen (§§ 17, 17a FinVermV) | ✅ | ✅ |
 | Produktinformationsblatt | ✅ | ✅ |
 | Effektivkostenausweis | ✅ | ✅ |
-| BaFin-Aufsicht | ✅ | ✅ |
+| Aufsicht (IHK oder Gewerbeamt) | ✅ | ✅ |
 
 Transparenzpflichten sind **identisch**. Wer Honorarberatung wegen Transparenz wählt, liegt empirisch falsch.
 
@@ -195,19 +195,19 @@ Die richtige Frage ist nicht "Honorar oder Provision?", sondern: **"Ist dieser B
 
 - **§ 34d/34f/34h GewO-Zulassung** prüfbar
 - **DIHK-Vermittlerregister** (vermittlerregister.info) öffentlich abrufbar
-- **Berufshaftpflicht 1,3 Mio. €** Pflicht
-- **BaFin-Aufsicht** (bei reinen Anlagenvermittlern Aufsicht durch IHK, bei größeren Strukturen direkt BaFin)
+- **Berufshaftpflicht** Pflicht (Versicherungsvermittler: mindestens 1.564.610 € je Fall, Finanzanlagenvermittler: 1.276.000 €)
+- **Aufsicht** durch IHK oder Gewerbeamt (BaFin nur bei Instituten mit eigener BaFin-Erlaubnis)
 
 ### Indikator 3: Beratungsqualität
 
-- **Schriftliches Beratungsprotokoll** nach § 18 WpHG vor jedem Vertragsabschluss
+- **Schriftliche Dokumentation** vor jedem Vertragsabschluss (§ 18 FinVermV bei Finanzanlagen, § 61 VVG bei Versicherungen)
 - **Vollständige Analyse vor Produktempfehlung** — keine "Quick-Sale-Termine"
 - **Mehrere Termine** für Erstkonzept, nicht alles in einer Sitzung
-- **Bedenkzeit** angeboten (14 Tage Widerrufsrecht § 152 VVG für Versicherungen)
+- **Bedenkzeit** angeboten (14 Tage Widerrufsrecht nach § 8 VVG, bei Lebensversicherungen 30 Tage nach § 152 VVG)
 
 [Wie man konkret prüft, ob ein Finanzberater seriös ist, steht hier.](/blog/wie-finde-ich-einen-guten-finanzberater/)
 
-[Wie man die GewO-Zulassung kostenlos im BaFin-Vermittlerregister prüft, steht hier.](/blog/bafin-vermittlerregister-pruefen-leitfaden/)
+[Wie man die GewO-Zulassung kostenlos im Vermittlerregister prüft, steht hier.](/blog/bafin-vermittlerregister-pruefen-leitfaden/)
 
 ## Fazit
 

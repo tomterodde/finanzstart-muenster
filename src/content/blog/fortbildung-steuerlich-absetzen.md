@@ -1,19 +1,20 @@
 ---
 title: 'Fortbildung steuerlich absetzen: Werbungskosten und staatliche Förderung kombinieren'
-description: 'Fortbildung als doppelter Hebel: voll absetzbare Werbungskosten plus staatliche Förderung wie Aufstiegs-BAföG, Bildungsgutschein und Bildungsprämie.'
+description: 'Fortbildung als doppelter Hebel: voll absetzbare Werbungskosten plus staatliche Förderung wie Aufstiegs-BAföG, Bildungsgutschein und Bildungsscheck NRW.'
 pubDate: '2026-04-28'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Karriere & Einkommen'
-tldr: 'Beruflich veranlasste Fortbildung ist als Werbungskosten in unbegrenzter Höhe absetzbar (§ 9 Abs. 1 EStG) — anders als die Erstausbildung (Sonderausgaben, max. 6.000 €/Jahr, § 10 Abs. 1 Nr. 7 EStG). Bei Grenzsteuersatz 30–42 % bedeutet das eine Steuerersparnis von 30–42 % der Kursgebühren plus Reisekosten, Fachliteratur, Computer/Laptop, Prüfungsgebühren. Zusätzlich kombinierbar mit staatlicher Förderung: Aufstiegs-BAföG nach AFBG (50 % Zuschuss + 50 % zinsgünstiges Darlehen, Erlass bei Bestehen, gilt für Meister/Fachwirt/Techniker bis 16.000 €), Bildungsgutschein der Agentur für Arbeit (100 % der Kosten + Lebensunterhalt für Arbeitssuchende und von Arbeitslosigkeit Bedrohte, § 81 SGB III), Bildungsprämie des Bundes (50 % der Kursgebühren bis 500 €, Einkommensgrenze 20.000 € Single/40.000 € Verheiratete), QualiSchecks NRW. Wichtig: Förderung mindert Werbungskosten — nur die selbst getragenen Kosten sind absetzbar. Geschickte Kombination spart 60–80 % der Bruttokurskosten.'
+tldr: 'Beruflich veranlasste Fortbildung ist als Werbungskosten in unbegrenzter Höhe absetzbar (§ 9 Abs. 1 EStG) — anders als die Erstausbildung (Sonderausgaben, max. 6.000 €/Jahr, § 10 Abs. 1 Nr. 7 EStG). Bei Grenzsteuersatz 30–42 % bedeutet das eine Steuerersparnis von 30–42 % der Kursgebühren plus Reisekosten, Fachliteratur, Computer/Laptop, Prüfungsgebühren. Zusätzlich kombinierbar mit staatlicher Förderung: Aufstiegs-BAföG nach AFBG (50 % Zuschuss + 50 % zinsgünstiges Darlehen, Erlass bei Bestehen, gilt für Meister/Fachwirt/Techniker bis 15.000 € Lehrgangs- und Prüfungskosten), Bildungsgutschein der Agentur für Arbeit (100 % der Kosten + Lebensunterhalt für Arbeitssuchende und von Arbeitslosigkeit Bedrohte, § 81 SGB III), Bildungsscheck NRW (50 % der Kursgebühren bis 500 €, zu versteuerndes Einkommen höchstens 50.000 € bzw. 100.000 € bei Zusammenveranlagung). Wichtig: Förderung mindert Werbungskosten — nur die selbst getragenen Kosten sind absetzbar. Geschickte Kombination spart 60–80 % der Bruttokurskosten.'
 faq:
   - question: 'Was ist der Unterschied zwischen Erstausbildung und Fortbildung?'
-    answer: 'Steuerlich entscheidend (§ 9 Abs. 6 EStG, § 10 Abs. 1 Nr. 7 EStG): Kosten der Erstausbildung (Studium ohne vorherige Berufsausbildung, erste Berufsausbildung) sind nur Sonderausgaben bis 6.000 €/Jahr — wirken sich nur aus, wenn überhaupt steuerpflichtige Einkünfte da sind, kein Verlustvortrag. Fortbildung nach abgeschlossener Erstausbildung (Master nach Bachelor mit Lehre, MBA, Meisterkurs, Sprachkurs C1+, IHK-Aufstiegslehrgänge) sind Werbungskosten in unbegrenzter Höhe — auch bei null Einkommen als Verlustvortrag in spätere Jahre nutzbar. Strittiger Bereich: Master direkt nach Bachelor ohne Berufsausbildung. BFH und BVerfG haben zugunsten der Erstausbildungslogik entschieden — Master nach reinem Bachelor bleibt Sonderausgabe. Mit dazwischenliegender Berufsausbildung (auch dual) wird der Master Fortbildung.'
+    answer: 'Steuerlich entscheidend (§ 9 Abs. 6 EStG, § 10 Abs. 1 Nr. 7 EStG): Kosten der Erstausbildung (Studium ohne vorherige Berufsausbildung, erste Berufsausbildung) sind nur Sonderausgaben bis 6.000 €/Jahr — wirken sich nur aus, wenn überhaupt steuerpflichtige Einkünfte da sind, kein Verlustvortrag. Fortbildung nach abgeschlossener Erstausbildung (Master nach Bachelor mit Lehre, MBA, Meisterkurs, Sprachkurs C1+, IHK-Aufstiegslehrgänge) sind Werbungskosten in unbegrenzter Höhe — auch bei null Einkommen als Verlustvortrag in spätere Jahre nutzbar. Häufige Frage: Master direkt nach Bachelor. Der Bachelor gilt als abgeschlossenes Erststudium, deshalb ist ein anschließender Master ein Zweitstudium: Die Kosten sind Werbungskosten, auch ohne Berufsausbildung dazwischen (§ 9 Abs. 6 EStG).'
   - question: 'Welche Kosten sind als Fortbildung absetzbar?'
-    answer: 'Vollständige Liste: (1) Kursgebühren, Seminargebühren, Lehrgangsgebühren — direkt abzugsfähig, (2) Prüfungsgebühren bei IHK/HWK/Hochschule, (3) Fachliteratur und Fachzeitschriften, (4) Arbeitsmittel und Software für die Fortbildung — Laptop bis 952 € sofort, darüber abschreiben, (5) Reisekosten zum Lehrgangsort: 0,30 €/km Pendlerpauschale für täglichen Hin-/Rückweg ODER bei mehrtägigen Veranstaltungen tatsächliche Fahrtkosten + Verpflegungspauschale (28 € Tagessatz, 14 € An-/Abreise) + Übernachtungskosten gegen Beleg, (6) Büromaterial, Schreibtisch anteilig, häusliches Arbeitszimmer wenn Mittelpunkt der Tätigkeit, (7) Mitgliedsbeiträge in Berufsverbänden, soweit fortbildungsbezogen, (8) Zinsen für Bildungskredite. Förderbeträge müssen abgezogen werden.'
+    answer: 'Vollständige Liste: (1) Kursgebühren, Seminargebühren, Lehrgangsgebühren — direkt abzugsfähig, (2) Prüfungsgebühren bei IHK/HWK/Hochschule, (3) Fachliteratur und Fachzeitschriften, (4) Arbeitsmittel und Software für die Fortbildung — Laptop und Software sofort absetzbar (Nutzungsdauer ein Jahr laut BMF), (5) Reisekosten zum Lehrgangsort: bei Fortbildung neben dem Job mit dem Auto 0,30 € je gefahrenem Kilometer (Hin- und Rückweg) oder die tatsächlichen Fahrtkosten; bei Vollzeit-Maßnahmen gilt nur die Entfernungspauschale von 0,38 € je Entfernungskilometer. Bei mehrtägigen auswärtigen Veranstaltungen kommen Verpflegungspauschale (28 € Tagessatz, 14 € An-/Abreise) + Übernachtungskosten gegen Beleg, (6) Büromaterial, Schreibtisch anteilig, häusliches Arbeitszimmer wenn Mittelpunkt der Tätigkeit, (7) Mitgliedsbeiträge in Berufsverbänden, soweit fortbildungsbezogen, (8) Zinsen für Bildungskredite. Förderbeträge müssen abgezogen werden.'
   - question: 'Wie funktioniert das Aufstiegs-BAföG?'
-    answer: 'Aufstiegs-BAföG nach AFBG (Aufstiegsfortbildungsförderungsgesetz, früher Meister-BAföG) fördert Aufstiegsfortbildungen ab DQR-Stufe 5: Meister, Fachwirt, Techniker, Erzieher, Betriebswirt IHK, Bilanzbuchhalter, Operative Professionals. Förderung 2025: Lehrgangs- und Prüfungskosten bis 15.000 €, davon 50 % Zuschuss (nicht zurückzuzahlen) + 50 % zinsgünstiges KfW-Darlehen (0 % während Förderung, 0,75 % danach). Bei Bestehen der Prüfung werden 50 % des Restdarlehens erlassen — netto bezahlt der Teilnehmer ca. 25–30 % der Kosten. Plus: Bei Vollzeit-Fortbildung Lebensunterhaltsbeitrag (Single 974 €/Monat) als Zuschuss/Darlehen. Antrag beim Bezirksregierung Münster bei Wohnsitz Münster — Bearbeitungszeit 4–8 Wochen. Wichtig: Antrag VOR Maßnahmebeginn stellen.'
+    answer: 'Aufstiegs-BAföG nach AFBG (Aufstiegsfortbildungsförderungsgesetz, früher Meister-BAföG) fördert Aufstiegsfortbildungen ab DQR-Stufe 5: Meister, Fachwirt, Techniker, Erzieher, Betriebswirt IHK, Bilanzbuchhalter, Operative Professionals. Förderung (Stand Januar 2027): Lehrgangs- und Prüfungskosten bis 15.000 €, davon 50 % Zuschuss (nicht zurückzuzahlen) + 50 % KfW-Darlehen (zinsfrei während Fortbildung und Karenzzeit, danach variabel verzinst). Bei Bestehen der Prüfung werden 50 % des Restdarlehens erlassen — netto bezahlt der Teilnehmer ca. 25–30 % der Kosten. Plus: Bei Vollzeit-Fortbildung Lebensunterhaltsbeitrag (Single bis 1.019 €/Monat) vollständig als Zuschuss, abhängig von Einkommen und Vermögen. Antrag bei der Bezirksregierung Köln, auch bei Wohnsitz Münster — Bearbeitungszeit 4–8 Wochen. Wichtig: Antrag VOR Maßnahmebeginn stellen.'
   - question: 'Was ist der Bildungsgutschein?'
-    answer: 'Förderinstrument der Agentur für Arbeit nach § 81 SGB III für Arbeitssuchende, von Arbeitslosigkeit bedrohte Beschäftigte (Kurzarbeit, befristet) und Beschäftigte ohne Berufsabschluss. Förderung: 100 % der Lehrgangs-, Prüfungs- und Reisekosten plus Weiterzahlung des Arbeitslosengeldes/Lebensunterhaltsbeitrags. Voraussetzung: Beratungsgespräch beim Jobcenter/Arbeitsagentur, Notwendigkeit der Maßnahme zur Wiedereingliederung oder Erhalt der Beschäftigung wird festgestellt, AZAV-zertifizierter Bildungsträger. Themen: meist Umschulungen (Pflegefachkraft, IT-Fachinformatiker), Sprachkurse, Berufsabschluss-Vorbereitung. Antrag im Jobcenter Münster (Dahlweg 100). Kombinierbar mit Werbungskosten-Abzug nicht — was die Agentur zahlt, kannst du nicht absetzen.'
+    answer: 'Förderinstrument der Agentur für Arbeit nach § 81 SGB III für Arbeitssuchende, von Arbeitslosigkeit bedrohte Beschäftigte (Kurzarbeit, befristet) und Beschäftigte ohne Berufsabschluss. Förderung: 100 % der Lehrgangs-, Prüfungs- und Reisekosten plus Weiterzahlung des Arbeitslosengeldes/Lebensunterhaltsbeitrags. Voraussetzung: Beratungsgespräch beim Jobcenter/Arbeitsagentur, Notwendigkeit der Maßnahme zur Wiedereingliederung oder Erhalt der Beschäftigung wird festgestellt, AZAV-zertifizierter Bildungsträger. Themen: meist Umschulungen (Pflegefachkraft, IT-Fachinformatiker), Sprachkurse, Berufsabschluss-Vorbereitung. Antrag vor Beginn bei der Agentur für Arbeit, wer Grundsicherungsgeld bekommt, stellt ihn beim Jobcenter. Kombinierbar mit Werbungskosten-Abzug nicht — was die Agentur zahlt, kannst du nicht absetzen.'
   - question: 'Was wird bei Arbeitgeberbeteiligung steuerlich?'
     answer: 'Wenn der Arbeitgeber Fortbildung zahlt im überwiegend eigenbetrieblichen Interesse (BFH 17.07.2014): kein geldwerter Vorteil — also weder Lohnsteuer noch Sozialabgaben für den Arbeitnehmer. Maßnahme muss arbeitsplatzbezogen sein (Mitarbeiterführungsseminar, fachliche Weiterbildung, Compliance-Schulung). Dann auch keine Werbungskosten möglich, weil der Arbeitnehmer nichts selbst zahlt. Bei Mischformen (Arbeitgeber zahlt 70 %, Arbeitnehmer 30 %): Eigenanteil ist Werbungskosten. Rückzahlungsklauseln ("falls Sie kündigen, zahlen Sie das Seminar zurück") sind grundsätzlich erlaubt, aber zeitlich begrenzt — BAG-Rechtsprechung: max. 5 Jahre bei sehr teuren Maßnahmen, anteilige Rückzahlung. Wichtig: Klauseln genau lesen, bevor unterschrieben wird.'
 sources:
@@ -39,13 +40,13 @@ Die Steuerwirkung hängt davon ab, ob die Maßnahme als **Erstausbildung** oder 
 - Kein Verlustvortrag
 
 **Fortbildung (Werbungskosten, § 9 EStG):**
-- Master nach Bachelor mit dazwischenliegender Lehre
+- Master nach abgeschlossenem Bachelor
 - MBA, Meisterkurs, Aufstiegslehrgänge
 - Sprachkurs C1+, Fachzertifikate
 - Unbegrenzt absetzbar
 - Verlustvortrag in spätere Jahre möglich
 
-Wichtige Grenzfrage: **Master direkt nach Bachelor.** Ohne Berufsausbildung dazwischen gilt der BFH-Spruch — der Master bleibt Erstausbildung (Sonderausgabe). Mit dualer Ausbildung oder Lehre dazwischen wird er Fortbildung.
+Häufige Frage: **Master direkt nach Bachelor.** Mit dem Bachelor ist dein Erststudium abgeschlossen — der Master ist ein Zweitstudium, die Kosten sind Werbungskosten, auch ohne Lehre dazwischen.
 
 ## Was alles als Fortbildung absetzbar ist
 
@@ -56,8 +57,8 @@ Vollständige Liste der abzugsfähigen Kosten:
 | Lehrgangsgebühren | IHK-Fachwirt, MBA, Meisterkurs |
 | Prüfungsgebühren | IHK, HWK, Hochschule |
 | Fachliteratur | Bücher, Fachzeitschriften, Online-Abos |
-| Arbeitsmittel | Laptop bis 952 € sofort, Software |
-| Reisekosten | 0,30 €/km oder Bahn/Flug |
+| Arbeitsmittel | Laptop und Software sofort absetzbar |
+| Reisekosten | 0,30 € je gefahrenem km (neben dem Job) oder Bahn/Flug |
 | Verpflegung | 28 €/Tag, 14 € An-/Abreise |
 | Übernachtung | gegen Beleg |
 | Berufsverbandsbeiträge | soweit fortbildungsbezogen |
@@ -76,16 +77,16 @@ Das Aufstiegs-BAföG (früher Meister-BAföG) fördert nach AFBG alle Aufstiegsf
 - Bilanzbuchhalter
 - Operative Professionals
 
-**Förderung 2025:**
+**Förderung (Stand Januar 2027):**
 - Lehrgangs-/Prüfungskosten bis 15.000 €
 - 50 % Zuschuss (nicht zurückzahlbar)
-- 50 % KfW-Darlehen (0 % während Förderung, 0,75 % danach)
+- 50 % KfW-Darlehen (zinsfrei während Fortbildung und Karenzzeit, danach variabel verzinst)
 - **Bei Bestehen der Prüfung: 50 % Erlass des Restdarlehens**
-- Bei Vollzeit: Lebensunterhalt (Single 974 €/Monat)
+- Bei Vollzeit: Lebensunterhalt als Vollzuschuss (Single bis 1.019 €/Monat, einkommensabhängig)
 
 **Netto-Eigenanteil bei Bestehen:** ca. 25–30 % der Bruttokosten.
 
-Antrag bei der Bezirksregierung Münster (für Wohnsitz Münster) — VOR Maßnahmebeginn. Bearbeitungszeit 4–8 Wochen.
+Antrag bei der Bezirksregierung Köln (zuständig für ganz NRW, auch für Münster) — VOR Maßnahmebeginn. Bearbeitungszeit 4–8 Wochen.
 
 ## Bildungsgutschein: 100 % gefördert
 
@@ -94,19 +95,17 @@ Für Arbeitssuchende und von Arbeitslosigkeit Bedrohte (Kurzarbeit, Befristung) 
 - Weiterzahlung Arbeitslosengeld
 - Plus Lebensunterhaltsbeitrag
 
-**Voraussetzung:** Beratung beim Jobcenter Münster (Dahlweg 100), AZAV-zertifizierter Träger, Notwendigkeit zur Wiedereingliederung.
+**Voraussetzung:** Beratung bei der Agentur für Arbeit (mit Grundsicherungsgeld: beim Jobcenter), AZAV-zertifizierter Träger, Notwendigkeit zur Wiedereingliederung.
 
 Typische Maßnahmen: Umschulung Pflegefachkraft, IT-Fachinformatiker, Sprachkurse, Berufsabschluss nachholen.
 
 **Achtung:** Was die Agentur zahlt, kannst du nicht zusätzlich absetzen.
 
-## Bildungsprämie und QualiSchecks NRW
+## Bildungsscheck NRW
 
-**Bildungsprämie des Bundes:** 50 % der Kursgebühren bis 500 €. Einkommensgrenze: 20.000 € Single, 40.000 € Verheiratete. Für Erwerbstätige mit Wochenarbeitszeit über 15 Stunden.
+**Bildungsscheck NRW:** 50 % der Kursgebühren bis 500 €, einmal pro Kalenderjahr. Voraussetzung: Wohnsitz in NRW und ein zu versteuerndes Einkommen von höchstens 50.000 € (100.000 € bei Zusammenveranlagung). Die frühere Bildungsprämie des Bundes ist Ende 2021 ausgelaufen.
 
-**Bildungsscheck NRW:** 50 % der Weiterbildungskosten bis 500 €. Einkommensgrenze 40.000 € Single. Beratung in NRW-Beratungsstellen.
-
-Beide Förderungen schließen sich aus, aber jede ist separat mit Werbungskosten-Abzug für den nicht geförderten Teil kombinierbar.
+Den nicht geförderten Teil kannst du als Werbungskosten absetzen.
 
 ## Arbeitgeber zahlt: Was steuerlich gilt
 

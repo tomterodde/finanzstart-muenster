@@ -1,21 +1,22 @@
 ---
-title: 'Gesundheitsreform 2026 beschlossen: Was jetzt auf GKV-Versicherte zukommt'
+title: 'Gesundheitsreform 2026: Was seit dem Beschluss für GKV-Versicherte gilt'
 description: 'Das Kabinett hat am 29.04.2026 das Sparpaket über 16,3 Mrd. € beschlossen: höhere Zuzahlungen, gestrichene Leistungen, höhere Versicherungspflichtgrenze.'
 pubDate: '2026-04-29'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Einkommenssicherung'
-tldr: 'Das Bundeskabinett hat am 29.04.2026 das Sparpaket von Gesundheitsministerin Warken (CDU) beschlossen — Einsparvolumen 16,3 Milliarden Euro für 2027 zur Schließung der GKV-Finanzlücke von rund 15 Milliarden Euro. Beitragssatz bleibt bei 14,6 %. Versicherte zahlen mehr für Medikamente, die kostenlose Familienmitversicherung wird eingeschränkt, Hautkrebs-Screening und homöopathische Arzneien fallen aus dem Leistungskatalog. Krankengeld bleibt voll erhalten (SPD-Erfolg). Verabschiedung im Bundestag noch vor der Sommerpause geplant.'
+tldr: 'Die GKV-Reform ist am 10.07.2026 beschlossen worden und gilt überwiegend ab 2027: Zuzahlungen 7,50 bis 15 € je Medikament und 15 € je Krankenhaustag, Versicherungspflichtgrenze 84.150 €, Beitragsbemessungsgrenze 76.500 €. Das Krankengeld bleibt bei 70 %. Das Hautkrebs-Screening wurde nicht gestrichen, sondern wird bis Ende 2027 überprüft. Ab 2028 kommt ein Zuschlag für bisher beitragsfrei mitversicherte Ehepartner.'
 faq:
   - question: 'Was ändert sich konkret für gesetzlich Versicherte ab 2027?'
-    answer: 'Die wichtigsten Punkte aus dem Kabinettsbeschluss vom 29.04.2026: Höhere Zuzahlungen für Medikamente in der Apotheke, eingeschränkte beitragsfreie Familienmitversicherung, Wegfall der Hautkrebs-Früherkennung ab 35 (alle zwei Jahre), keine Erstattung homöopathischer Arzneien mehr, Pflicht zur ärztlichen Zweitmeinung bei bestimmten planbaren Operationen. Der allgemeine Beitragssatz bleibt bei 14,6 % — das war das oberste Reformziel. Krankengeld wird weiterhin in voller Höhe gezahlt.'
+    answer: 'Seit 2027 gelten höhere Zuzahlungen (7,50 bis 15 € je Medikament, 15 € je Krankenhaustag), niedrigere Zahnersatz-Festzuschüsse und höhere Rechengrößen. Homöopathie darf keine freiwillige Kassenleistung mehr sein. Ab 2028 kommt ein Beitragszuschlag von 2,5 % für viele mitversicherte Ehepartner, Kinder bleiben beitragsfrei. Das Hautkrebs-Screening ab 35 bleibt vorerst erhalten und wird bis Ende 2027 überprüft. Der allgemeine Beitragssatz bleibt bei 14,6 %. Das Krankengeld beträgt weiter 70 % brutto; endet der Job während der Krankheit, sinkt es auf 60 % (mit Kind 67 %) vom Netto.'
   - question: 'Wie hoch ist das Einsparvolumen der Gesundheitsreform 2026?'
-    answer: 'Ministerin Warken rechnet mit Einsparungen von 16,3 Milliarden Euro im Jahr 2027 — damit soll das prognostizierte GKV-Defizit von rund 15 Milliarden Euro geschlossen werden. Die Last verteilt sich laut Gesetzentwurf auf Versicherte (Zuzahlungen, Familienversicherung), Pharmaindustrie (Vergütungsdeckel), Ärzte und Krankenhäuser (Honorarwachstum gekoppelt an Kasseneinnahmen) sowie die Kassen selbst (Verwaltungseinsparungen). Ab 2028 kommt eine Abgabe auf stark zuckerhaltige Getränke hinzu, die der GKV jährlich rund 450 Millionen Euro bringen soll.'
+    answer: 'Zum Kabinettsentwurf rechnete Ministerin Warken mit Einsparungen von 16,3 Milliarden Euro im Jahr 2027 — damit soll das prognostizierte GKV-Defizit von rund 15 Milliarden Euro geschlossen werden. Die Last verteilt sich laut Gesetzentwurf auf Versicherte (Zuzahlungen, Familienversicherung), Pharmaindustrie (Vergütungsdeckel), Ärzte und Krankenhäuser (Honorarwachstum gekoppelt an Kasseneinnahmen) sowie die Kassen selbst (Verwaltungseinsparungen). Ab 2028 kommt eine Abgabe auf stark zuckerhaltige Getränke hinzu, die der GKV jährlich rund 450 Millionen Euro bringen soll.'
   - question: 'Was bedeutet die höhere Versicherungspflichtgrenze für Angestellte?'
-    answer: 'Die geplante außerordentliche Anhebung der Versicherungspflichtgrenze (Jahresarbeitsentgeltgrenze, JAEG) verschiebt die Schwelle, ab der Angestellte in die private Krankenversicherung wechseln dürfen, deutlich nach oben. Damit verlieren mehr Besserverdiener die Wahlfreiheit zwischen GKV und PKV — der PKV-Verband spricht von einer "faktischen Bürgerversicherung für Angestellte". Wer aktuell knapp unter der Grenze liegt und einen PKV-Wechsel erwägt, sollte die finalen Werte des Gesetzentwurfs abwarten und die persönliche Situation prüfen lassen — einmal verschoben, ist ein Wechsel oft jahrelang nicht mehr möglich.'
+    answer: 'Die Versicherungspflichtgrenze (JAEG) ist die Schwelle, ab der Angestellte in die private Krankenversicherung wechseln dürfen. Sie liegt 2027 bei 84.150 € (2026: 77.400 €). Wer am 31.12.2026 privat versichert war, für den gelten 80.550 €. Wer knapp darunter liegt, kann 2027 noch nicht wechseln und sollte seine Situation prüfen lassen.'
   - question: 'Welche Leistungen entfallen durch die Reform?'
-    answer: 'Konkret gestrichen werden: 1) Hautkrebs-Screening ab 35 — der bisherige Anspruch auf eine Früherkennungsuntersuchung alle zwei Jahre entfällt, da laut Expertenkommission keine ausreichende Evidenz für eine Reduktion von Krankheits- und Todesfällen vorliegt. 2) Homöopathische Arzneimittel — werden nicht mehr von der GKV erstattet, weil die wissenschaftliche Wirksamkeit nicht belegt ist. 3) Bestimmte planbare Operationen sind nur noch nach Einholung einer ärztlichen Zweitmeinung möglich, um medizinisch nicht zwingend nötige Eingriffe zu reduzieren.'
+    answer: 'Weggefallen ist die Möglichkeit der Kassen, Homöopathie und anthroposophische Leistungen freiwillig zu erstatten. Zahnersatz-Festzuschüsse sinken. Das zunächst zur Streichung diskutierte Hautkrebs-Screening ab 35 bleibt vorerst Kassenleistung und wird bis Ende 2027 vom Gemeinsamen Bundesausschuss überprüft. Neu ist, dass bei bestimmten planbaren Eingriffen eine ärztliche Zweitmeinung zur Pflicht wird; welche Eingriffe das sind, legt der Gemeinsame Bundesausschuss schrittweise fest.'
   - question: 'Lohnen sich private Zusatzversicherungen jetzt mehr?'
-    answer: 'Die Antwort hängt vom individuellen Bedarf ab. Wenn Leistungen aus dem GKV-Katalog herausfallen (etwa Hautkrebs-Screening, Homöopathie) oder Zuzahlungen steigen, gewinnen private Zusatzversicherungen an Wert — besonders Zahnzusatz, stationäre Tarife und Heilpraktiker-Bausteine. Wichtig: Zusatzversicherungen sollten möglichst früh abgeschlossen werden, bevor Vorerkrankungen den Zugang erschweren oder verteuern. Welche Bausteine in deinem Fall sinnvoll sind, hängt von Familienstand, Vorerkrankungen und Einkommen ab und gehört in ein persönliches Beratungsgespräch.'
+    answer: 'Die Antwort hängt vom individuellen Bedarf ab. Wenn Leistungen aus dem GKV-Katalog herausfallen (etwa Homöopathie) oder Zuzahlungen steigen, gewinnen private Zusatzversicherungen an Wert — besonders Zahnzusatz, stationäre Tarife und Heilpraktiker-Bausteine. Wichtig: Zusatzversicherungen sollten möglichst früh abgeschlossen werden, bevor Vorerkrankungen den Zugang erschweren oder verteuern. Welche Bausteine in deinem Fall sinnvoll sind, hängt von Familienstand, Vorerkrankungen und Einkommen ab und gehört in ein persönliches Beratungsgespräch.'
 sources:
   - title: 'Kabinettsbeschluss zum GKV-Stabilisierungsgesetz'
     publisher: 'Bundesministerium für Gesundheit (BMG)'
@@ -30,7 +31,7 @@ sources:
 
 Das Bundeskabinett hat am 29. April 2026 das Sparpaket von Gesundheitsministerin Nina Warken (CDU) beschlossen. Bundeskanzler Friedrich Merz sprach von einer "historischen" Reform. Was vor zwei Wochen noch [angekündigt war](/blog/krankenkasse-reform-2026-beitragsstabilitaet/), ist jetzt offizieller Gesetzentwurf — mit konkreten Zahlen und Konsequenzen für jeden gesetzlich Versicherten.
 
-Verabschiedet werden soll das Gesetz noch **vor der Sommerpause** im Bundestag. Merz machte deutlich: Spielraum für weitere Korrekturen nach unten gibt es nicht.
+**Update (Stand Januar 2027):** Bundestag und Bundesrat haben das Gesetz am 10. Juli 2026 beschlossen. Die meisten Regeln gelten seit dem 1. Januar 2027. Einige Punkte haben sich gegenüber dem Kabinettsentwurf geändert – die folgenden Abschnitte nennen den beschlossenen Stand.
 
 ## Das Ziel: 16,3 Milliarden Euro Einsparung
 
@@ -38,30 +39,27 @@ Die gesetzliche Krankenversicherung steuert ohne Reform auf ein Defizit von rund
 
 Oberstes Ziel: Der allgemeine Beitragssatz bleibt bei **14,6 Prozent**. Keine weitere Erhöhung für Versicherte und Arbeitgeber. Dafür müssen alle Beteiligten Federn lassen — Versicherte, Pharmaindustrie, Ärzte, Krankenhäuser und die Kassen selbst.
 
-Der Koalitionspartner SPD sieht eine "Unwucht" zu Lasten der Versicherten. SPD-Chefin Bärbel Bas konnte immerhin durchsetzen, dass das **Krankengeld in voller Höhe erhalten bleibt** — ursprünglich war eine Kürzung geplant.
+Der Koalitionspartner SPD sieht eine "Unwucht" zu Lasten der Versicherten. SPD-Chefin Bärbel Bas konnte immerhin durchsetzen, dass das **Krankengeld in voller Höhe erhalten bleibt** — ursprünglich war eine Kürzung geplant. Eine Ausnahme gibt es seit 2027: Endet der Job während der Krankheit, sinkt das Krankengeld auf 60 % (mit Kind 67 %) vom Netto.
 
 ## Was sich für Versicherte ändert
 
-**Höhere Zuzahlungen für Medikamente.** Der genaue Erhöhungssatz steht noch nicht fest, aber die Belastung steigt. Wer regelmäßig Rezepte einlöst — chronisch Kranke, Familien mit Kindern — wird das spürbar merken. Die Belastungsgrenze nach § 62 SGB V (2 % des Bruttoeinkommens, 1 % bei chronisch Kranken) bleibt bestehen.
+**Höhere Zuzahlungen.** Seit 2027 zahlst du je Medikament mindestens 7,50 € und höchstens 15 €, im Krankenhaus 15 € pro Tag. Die Belastungsgrenze nach § 62 SGB V (2 % des Bruttoeinkommens, 1 % bei chronisch Kranken) bleibt bestehen.
 
-**Eingeschränkte Familienmitversicherung.** Bisher konnten Ehepartner und Kinder unter bestimmten Voraussetzungen kostenlos mitversichert werden. Die Reform schränkt das ein — Details zur konkreten Ausgestaltung folgen mit dem Gesetzestext.
+**Eingeschränkte Familienmitversicherung.** Ab 2028 wird für viele bisher beitragsfrei mitversicherte Ehe- und Lebenspartner ein Zuschlag von 2,5 % fällig. Ausnahmen gelten unter anderem, wenn ein Kind unter 12 Jahren im Haushalt lebt, bei der Pflege von Angehörigen und bei voller Erwerbsminderung. Kinder bleiben beitragsfrei.
 
 **Höhere Beiträge für Besserverdiener.** Die Beitragsbemessungsgrenze steigt — mehr Einkommen wird beitragspflichtig. [Wie die Beitragsbemessungsgrundlage funktioniert, erklärt dieser Artikel.](/blog/beitragsbemessungsgrundlage-erklaert/)
 
-**Gestrichene Leistungen.** Zwei konkrete Streichungen sind beschlossen:
-
-- **Hautkrebs-Früherkennung ab 35** entfällt. Bisher hatten Versicherte alle zwei Jahre Anspruch auf das Screening. Die Expertenkommission begründet das damit, dass eine Reduktion von Krankheits- und Todesfällen nicht ausreichend belegt sei.
-- **Homöopathische Arzneien** werden nicht mehr von der GKV bezahlt — wegen fehlender wissenschaftlicher Evidenz.
+**Leistungen.** Kassen dürfen **Homöopathie und anthroposophische Leistungen** nicht mehr freiwillig erstatten, die Festzuschüsse für Zahnersatz sinken. Die **Hautkrebs-Früherkennung ab 35** wurde dagegen nicht gestrichen: Sie bleibt vorerst Kassenleistung und wird bis Ende 2027 überprüft.
 
 **Pflicht zur ärztlichen Zweitmeinung.** Bei bestimmten planbaren Operationen müssen Versicherte künftig vor dem Eingriff eine zweite Meinung einholen. Ziel: weniger medizinisch unnötige Eingriffe.
 
 ## Der heimliche Brennpunkt: Versicherungspflichtgrenze
 
-Politisch besonders heikel ist die geplante außerordentliche Anhebung der **Versicherungspflichtgrenze** (Jahresarbeitsentgeltgrenze). Sie bestimmt, ab welchem Einkommen Angestellte überhaupt in die private Krankenversicherung wechseln dürfen.
+Politisch besonders heikel war die außerordentliche Anhebung der **Versicherungspflichtgrenze** (Jahresarbeitsentgeltgrenze) auf 84.150 € im Jahr 2027. Sie bestimmt, ab welchem Einkommen Angestellte überhaupt in die private Krankenversicherung wechseln dürfen.
 
 Wird diese Grenze deutlich angehoben, verlieren Tausende Berufseinsteiger und Aufsteiger faktisch die Möglichkeit, jemals in die PKV zu wechseln. Der PKV-Verband spricht von einer "faktischen Bürgerversicherung für Angestellte" — Wahlfreiheit und Wettbewerb zwischen den Systemen würden ausgehöhlt.
 
-Für junge Berufstätige in Münster und anderswo heißt das konkret: Wer perspektivisch über die alte Grenze (2026: 73.800 €) kommt und einen PKV-Wechsel erwägt, sollte die finalen Werte sehr genau verfolgen. [Was ein PKV-Wechsel im Detail bedeutet, ist hier erklärt.](/blog/wechsel-gesetzliche-krankenversicherung/) Einmal in der GKV gefangen, bleibt der Wechsel oft für Jahre verschlossen.
+Für junge Berufstätige in Münster und anderswo heißt das konkret: Wer über der alten Grenze (2026: 77.400 €), aber unter 84.150 € verdient und einen PKV-Wechsel erwägt, sollte seine Situation prüfen. [Was ein PKV-Wechsel im Detail bedeutet, ist hier erklärt.](/blog/wechsel-gesetzliche-krankenversicherung/) Einmal in der GKV gefangen, bleibt der Wechsel oft für Jahre verschlossen.
 
 ## Vergütungsdeckel für Ärzte, Kliniken, Pharma
 
@@ -69,7 +67,7 @@ Honorare und Preise dürfen künftig nur noch so schnell wachsen wie die Einnahm
 
 ## Neue Einnahmequelle: Zuckersteuer ab 2028
 
-Die einzige nennenswerte neue Einnahmequelle für die Kassen: Eine Abgabe auf stark zuckerhaltige Getränke ab **2028**. Erwartetes Volumen: rund **450 Millionen Euro pro Jahr**. Vorbild ist die britische "Sugar Tax" von 2018, die den Zuckerkonsum in Limonaden um etwa 20 Prozent gesenkt hat.
+Die einzige nennenswerte neue Einnahmequelle für die Kassen: Eine Abgabe auf stark zuckerhaltige Getränke ab **2028**. Im Kabinettsentwurf war dafür ein separates Gesetzgebungsverfahren vorgesehen, Höhe und Start stehen damit unter Vorbehalt. Vorbild ist die britische "Sugar Tax" von 2018, die den Zuckerkonsum in Limonaden um etwa 20 Prozent gesenkt hat.
 
 ## Was das für deine Finanzplanung bedeutet
 
@@ -83,11 +81,11 @@ Die einzige nennenswerte neue Einnahmequelle für die Kassen: Eine Abgabe auf st
 
 ## Fazit
 
-Die Gesundheitsreform 2026 hält den Beitragssatz stabil — aber nicht umsonst. Versicherte zahlen mehr für Medikamente, verlieren Leistungen aus dem Katalog und verlieren — wenn die Versicherungspflichtgrenze tatsächlich deutlich steigt — Wahlfreiheit beim Versicherungssystem. Wer in den nächsten Monaten finanzielle Entscheidungen rund um Krankenversicherung, Zusatzversicherung oder PKV-Wechsel trifft, sollte den finalen Gesetzestext abwarten und die individuelle Situation prüfen lassen. Pauschalantworten gibt es bei diesem Thema nicht.
+Die Gesundheitsreform 2026 hält den Beitragssatz stabil — aber nicht umsonst. Versicherte zahlen mehr für Medikamente, und mit der höheren Versicherungspflichtgrenze wird der Wechsel in die PKV für Angestellte schwerer. Wer Entscheidungen rund um Krankenversicherung, Zusatzversicherung oder PKV-Wechsel trifft, sollte die individuelle Situation prüfen lassen. Pauschalantworten gibt es bei diesem Thema nicht.
 
 ---
 
-*Stand 29.04.2026. Der Gesetzentwurf liegt im Kabinett vor und geht jetzt ins parlamentarische Verfahren. Konkrete Werte (etwa zur Versicherungspflichtgrenze, zu Zuzahlungshöhen) können sich noch ändern. Dieser Artikel wird bei wesentlichen Änderungen aktualisiert.*
+*Ursprünglich veröffentlicht zum Kabinettsbeschluss am 29.04.2026, aktualisiert auf das am 10.07.2026 beschlossene Gesetz.*
 
 ---
 

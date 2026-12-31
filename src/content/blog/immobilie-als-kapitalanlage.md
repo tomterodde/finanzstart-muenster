@@ -2,10 +2,10 @@
 title: 'Immobilie als Kapitalanlage: Was du wirklich wissen musst'
 description: 'Immobilie als Kapitalanlage: Wann lohnt sich eine vermietete Wohnung, was sind die echten Kosten — und wann ist ein ETF-Sparplan die bessere Wahl?'
 pubDate: '2026-04-08'
-updatedDate: '2026-08-25'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Vermögensaufbau'
-tldr: 'Eine Kapitalanlage-Immobilie rechnet sich, wenn die Nettomietrendite (nach Bewirtschaftungskosten, Instandhaltungsrücklage und Steuern) attraktiv bleibt — typischerweise 1,5–2,5 % aus einer Bruttorendite von 4 %. In Münster liegen die Kaufpreisfaktoren (Kaufpreis ÷ Jahreskaltmiete) derzeit bei 25–35, was die Mietrendite deutlich drückt. Kaufnebenkosten in NRW: 6,5 % Grunderwerbsteuer + rund 2 % Notar/Grundbuch, plus ggf. bis 3,57 % Makler. Abschreibung (AfA): 2 % p.a. für Bestand, 3 % für Neubauten ab 2023.'
+tldr: 'Eine Kapitalanlage-Immobilie rechnet sich, wenn die Nettomietrendite (nach Bewirtschaftungskosten und Instandhaltungsrücklage, vor Steuern) attraktiv bleibt — typischerweise 1,5–2,5 % aus einer Bruttorendite von 4 %. In Münster liegen die Kaufpreisfaktoren (Kaufpreis ÷ Jahreskaltmiete) derzeit bei 25–35, was die Mietrendite deutlich drückt. Kaufnebenkosten in NRW: 6,5 % Grunderwerbsteuer + rund 2 % Notar/Grundbuch, plus ggf. bis 3,57 % Makler. Abschreibung (AfA): 2 % p.a. für Bestand, 3 % für Neubauten ab 2023.'
 faq:
   - question: 'Was ist der Unterschied zwischen Brutto- und Nettomietrendite?'
     answer: 'Bruttomietrendite = Jahreskaltmiete ÷ Kaufpreis × 100. Nettomietrendite zieht davon alle Kosten ab: nicht umlagefähige Nebenkosten, Instandhaltungsrücklage (Faustregel 1–1,5 €/m² monatlich), Mietausfälle, Kreditzinsen und Steuern. Aus 4 % Bruttorendite werden oft nur 1,5–2,5 % netto — die Bruttorendite ist als Entscheidungsgrundlage ungeeignet.'
@@ -80,7 +80,7 @@ In Münster liegen die Kaufpreisfaktoren für gute Lagen aktuell bei **25–35**
 **2. Finanzierung ist tragfähig**
 Wenn du fremdfinanzierst (Kredit), muss die Mieteinnahme idealerweise die Kreditrate weitgehend decken — sonst zahlst du monatlich drauf. Das ist kein automatisches K.O.-Kriterium, aber ein Risikofaktor.
 
-Faustregel: Bei aktuellen Zinsniveaus (2024/25: ca. 3,5–4,5% für 10 Jahre) und Kaufpreisfaktoren über 25 ist die Wohnung in den meisten Fällen nicht selbsttragend.
+Faustregel: Bei aktuellen Zinsniveaus (Ende 2026: rund 4,2–4,5% für 10 Jahre) und Kaufpreisfaktoren über 25 ist die Wohnung in den meisten Fällen nicht selbsttragend.
 
 **3. Lage hat Potenzial**
 Münster ist grundsätzlich ein attraktiver Standort — Universitätsstadt, gute Infrastruktur, stabile Nachfrage. Das spricht langfristig für Wertstabilität. Aber auch hier gilt: Innerhalb Münsters gibt es große Unterschiede zwischen Lagen.

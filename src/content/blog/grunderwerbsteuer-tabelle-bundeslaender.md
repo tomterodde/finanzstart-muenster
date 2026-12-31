@@ -1,7 +1,8 @@
 ---
-title: 'Grunderwerbsteuer 2026: Tabelle aller Bundesländer und was der Hauskauf wirklich kostet'
+title: 'Grunderwerbsteuer 2027: Tabelle aller Bundesländer und was der Hauskauf wirklich kostet'
 description: 'Grunderwerbsteuer nach Bundesland in der Tabelle: von 3,5 % in Bayern bis 6,5 % in NRW. Mit Rechenbeispiel zu allen Kaufnebenkosten und Sparmöglichkeiten.'
 pubDate: '2026-08-01'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Vermögensaufbau'
 tldr: 'Die Grunderwerbsteuer fällt bei jedem Immobilienkauf an und liegt je nach Bundesland zwischen 3,5 % (Bayern) und 6,5 % (NRW, Brandenburg, Saarland, Schleswig-Holstein). Bei einer 400.000-€-Immobilie in NRW sind das 26.000 € — der größte Einzelposten der Kaufnebenkosten, der komplett aus Eigenkapital bezahlt werden muss.'
@@ -36,7 +37,7 @@ Der Steuersatz ist Ländersache (§ 11 GrEStG) — seit der Föderalismusreform 
 |---|---|---|
 | Bayern | 3,5 % | 14.000 € |
 | Baden-Württemberg | 5,0 % | 20.000 € |
-| Bremen | 5,0 % | 20.000 € |
+| Bremen | 5,5 % | 22.000 € |
 | Niedersachsen | 5,0 % | 20.000 € |
 | Rheinland-Pfalz | 5,0 % | 20.000 € |
 | Sachsen-Anhalt | 5,0 % | 20.000 € |
@@ -74,10 +75,10 @@ Der kritische Punkt für die Finanzierung: Banken beleihen den Immobilienwert �
 
 ## Wo sich legal sparen lässt
 
-Drei Stellschrauben mindern die Steuer:
+Zwei Stellschrauben mindern die Steuer, eine oft genannte dritte nicht:
 
 - **Bewegliches Zubehör herausrechnen:** Einbauküche, Sauna, Gartenhaus oder Markisen sind kein „Grundstück" — wird ihr Wert im Kaufvertrag separat ausgewiesen, fällt darauf keine Grunderwerbsteuer an. Achtung: Banken finanzieren diesen Anteil oft nicht mit, und das Finanzamt prüft unrealistische Ansätze.
-- **Instandhaltungsrücklage bei Eigentumswohnungen:** Der übernommene Anteil an der Rücklage der Eigentümergemeinschaft kann die Bemessungsgrundlage mindern.
+- **Nicht (mehr) möglich: Instandhaltungsrücklage:** Der übernommene Anteil an der Rücklage der Eigentümergemeinschaft mindert die Bemessungsgrundlage nicht (BFH, Urteil vom 16.09.2020, II R 49/17).
 - **Bei Neubau: Grundstück und Bau trennen:** Kaufst du erst das Grundstück und schließt den Bauvertrag rechtlich unabhängig ab, fällt die Steuer nur auf den Grundstückspreis an. Die Finanzämter prüfen hier allerdings streng auf ein „einheitliches Vertragswerk".
 
 Realistische Einordnung: Bei einer Bestandswohnung reden wir über wenige hundert bis wenige tausend Euro Ersparnis — die Standortwahl des Bundeslands hat zehnmal mehr Hebel, ist aber selten frei wählbar.
@@ -90,7 +91,7 @@ Wie viel Eigenkapital für dein Kaufziel realistisch nötig ist und in welcher R
 
 ## Fazit
 
-Die Grunderwerbsteuer kostet je nach Bundesland 3,5 bis 6,5 % des Kaufpreises — in NRW gehört sie mit 26.000 € bei einer 400.000-€-Immobilie zu den teuersten Positionen des gesamten Kaufs. Sparen lässt sich im Detail (Zubehör, Rücklage, Neubau-Trennung), aber nicht im Grundsatz.
+Die Grunderwerbsteuer kostet je nach Bundesland 3,5 bis 6,5 % des Kaufpreises — in NRW gehört sie mit 26.000 € bei einer 400.000-€-Immobilie zu den teuersten Positionen des gesamten Kaufs. Sparen lässt sich im Detail (Zubehör, Neubau-Trennung), aber nicht im Grundsatz.
 
 Die wichtigste Konsequenz ist banal und wird trotzdem ständig unterschätzt: Wer kaufen will, braucht die Nebenkosten von rund 12 % als Eigenkapital — zusätzlich zum Puffer. Diese Zahl gehört an den Anfang jeder Immobilienplanung, nicht ans Ende.
 

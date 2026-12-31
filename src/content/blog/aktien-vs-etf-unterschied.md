@@ -2,12 +2,13 @@
 title: 'Aktien vs. ETF: Was ist der Unterschied — und was passt für Einsteiger?'
 description: 'Was unterscheidet eine Einzelaktie von einem ETF? Risiko, Aufwand, Rendite — ein direkter Vergleich für Berufseinsteiger.'
 pubDate: '2026-04-21'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Vermögensaufbau'
-tldr: 'Eine Einzelaktie ist ein Anteil an einem Unternehmen mit konzentriertem Ausfallrisiko; ein ETF ist ein Korb aus hunderten bis tausenden Aktien (z.B. MSCI World: ~1.500 Unternehmen) und streut das unternehmensspezifische Risiko weg. Studien zeigen: Über 90 % aller aktiv gemanagten Fonds schlagen den Index langfristig nicht. Für Einsteiger ist der ETF der günstigere, risikoadäquatere Einstieg.'
+tldr: 'Eine Einzelaktie ist ein Anteil an einem Unternehmen mit konzentriertem Ausfallrisiko; ein ETF ist ein Korb aus hunderten bis tausenden Aktien (z.B. MSCI World: ~1.300 Unternehmen) und streut das unternehmensspezifische Risiko weg. Studien zeigen: Über 90 % aller aktiv gemanagten Fonds schlagen den Index langfristig nicht. Für Einsteiger ist der ETF der günstigere, risikoadäquatere Einstieg.'
 faq:
   - question: 'Was ist der Unterschied zwischen einer Aktie und einem ETF?'
-    answer: 'Eine Aktie ist ein Anteil an einem einzelnen Unternehmen — dein Kapital hängt an dessen Erfolg. Ein ETF (Exchange Traded Fund) bildet einen Index aus vielen Unternehmen nach; mit einem MSCI-World-ETF bist du an rund 1.500 Firmen aus 23 Industrieländern gleichzeitig beteiligt.'
+    answer: 'Eine Aktie ist ein Anteil an einem einzelnen Unternehmen — dein Kapital hängt an dessen Erfolg. Ein ETF (Exchange Traded Fund) bildet einen Index aus vielen Unternehmen nach; mit einem MSCI-World-ETF bist du an rund 1.300 Firmen aus 23 Industrieländern gleichzeitig beteiligt.'
   - question: 'Kann man mit Einzelaktien mehr verdienen als mit ETFs?'
     answer: 'Theoretisch ja, praktisch selten. Laut SPIVA-Studien schlagen über 90 % aller aktiv gemanagten Fonds — von professionellen Managern geführt — ihren Vergleichsindex langfristig nicht. Privatanleger haben weniger Zeit und Information und stehen noch schlechter da.'
   - question: 'Was ist das unternehmensspezifische Risiko?'
@@ -33,7 +34,7 @@ Das Risiko ist konzentriert auf ein einziges Unternehmen. Das ist kein theoretis
 
 ## Was ist ein ETF?
 
-Ein ETF (Exchange Traded Fund) ist ein Korb aus vielen Wertpapieren, der einen Index abbildet. Ein MSCI-World-ETF enthält ~1.500 Unternehmen aus 23 Ländern — einen einzigen Kauf, und du bist an Apple, Microsoft, Toyota, Nestlé und hunderten anderen beteiligt.
+Ein ETF (Exchange Traded Fund) ist ein Korb aus vielen Wertpapieren, der einen Index abbildet. Ein MSCI-World-ETF enthält ~1.300 Unternehmen aus 23 Ländern — einen einzigen Kauf, und du bist an Apple, Microsoft, Toyota, Nestlé und hunderten anderen beteiligt.
 
 Fällt ein Unternehmen aus dem Index, wird es automatisch ersetzt. Du entscheidest nichts — der Algorithmus macht das.
 

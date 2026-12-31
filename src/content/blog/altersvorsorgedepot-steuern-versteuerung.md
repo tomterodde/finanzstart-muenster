@@ -2,9 +2,10 @@
 title: 'Altersvorsorgedepot Steuern: So wird es versteuert'
 description: 'Wie wird das neue Altersvorsorgedepot steuerlich behandelt? Geförderter Anteil, freiwillige Mehreinzahlungen bis 6.840 €, Ansparphase und Auszahlung im Detail.'
 pubDate: '2026-08-23'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Altersvorsorge'
-tldr: 'Das Altersvorsorgedepot kennt zwei steuerliche Schichten: Bis 1.800 €/Jahr Eigenbeitrag ist "gefördert" (Sonderausgabenabzug nach Günstigerprüfung gegen die Zulage, wie bei Riester) — bei Auszahlung ab frühestens 65 wird dieser Teil nachgelagert voll mit dem persönlichen Steuersatz versteuert. Freiwillige Mehreinzahlungen bis insgesamt 6.840 €/Jahr sind "ungefördert": keine Zulage, aber in der Ansparphase ebenfalls steuerfreies Wachstum ohne laufende Abgeltungssteuer oder Vorabpauschale. Bei Auszahlung wird hier nur der Ertragsanteil besteuert — bei Verrentung altersabhängig gestaffelt, bei Einmalzahlung nach 12 Jahren Laufzeit im Halbeinkünfteverfahren (nur 50 % der Erträge steuerpflichtig), sonst volle Abgeltungssteuer von 26,375 %.'
+tldr: 'Das Altersvorsorgedepot kennt zwei steuerliche Schichten: Bis 1.800 €/Jahr Eigenbeitrag ist "gefördert" (Sonderausgabenabzug nach Günstigerprüfung gegen die Zulage, wie bei Riester) — bei Auszahlung ab frühestens 65 wird dieser Teil nachgelagert voll mit dem persönlichen Steuersatz versteuert. Freiwillige Mehreinzahlungen bis insgesamt 6.840 €/Jahr sind "ungefördert": keine Zulage, aber in der Ansparphase ebenfalls steuerfreies Wachstum ohne laufende Abgeltungssteuer oder Vorabpauschale. Bei Auszahlung wird hier nur der Ertragsanteil besteuert — bei Verrentung altersabhängig gestaffelt, bei Einmalzahlung nach 12 Jahren Laufzeit im Halbeinkünfteverfahren (nur 50 % der Erträge steuerpflichtig), sonst zählen die Erträge voll zum zu versteuernden Einkommen.'
 faq:
   - question: 'Muss ich das Altersvorsorgedepot in der Steuererklärung angeben?'
     answer: 'Ja. Für den geförderten Teil (bis 1.800 € Eigenbeitrag) läuft automatisch eine Günstigerprüfung: Das Finanzamt vergleicht, ob der Sonderausgabenabzug oder die bereits erhaltene Zulage für dich vorteilhafter ist, und rechnet die Differenz an. Das läuft strukturell wie bei Riester über die Anlage AV in der Steuererklärung.'
@@ -47,7 +48,7 @@ Ab frühestens 65 Jahren beginnt die Auszahlungsphase — und hier trennen sich 
 
 - Bei **Verrentung**: Ertragsanteil altersabhängig gestaffelt, ähnlich wie bei einer privaten Rentenversicherung.
 - Bei **Einmalzahlung nach mindestens 12 Jahren Laufzeit**: Halbeinkünfteverfahren — nur die Hälfte der Erträge ist steuerpflichtig. Das ist exakt die gleiche 12-Jahres-Logik wie bei der [fondsgebundenen Rentenversicherung](/blog/fondsgebundene-rentenversicherung-steuern-versteuerung/).
-- Ohne diese 12-Jahres-Bedingung: volle Abgeltungssteuer von 26,375 % auf die Erträge.
+- Ohne diese 12-Jahres-Bedingung: Die Erträge zählen voll zum zu versteuernden Einkommen und werden mit deinem persönlichen Steuersatz belastet.
 
 ## Die Günstigerprüfung: Zulage oder Sonderausgabenabzug?
 
@@ -61,7 +62,7 @@ Ob sich die geförderte Grenze ausschöpfen oder sogar der freiwillige Rahmen bi
 
 ## Fazit
 
-Die Steuerlogik des Altersvorsorgedepots ist komplexer als bei Riester, weil sie zwei Schichten kennt — aber in beiden Fällen günstiger als ein normales, ungefördertes Investment: steuerfreies Wachstum in der Ansparphase, und selbst der ungeförderte Mehrbetrag profitiert am Ende vom Halbeinkünfteverfahren statt der vollen Abgeltungssteuer. Wer die Details für die eigene Situation durchrechnen will — insbesondere die Günstigerprüfung und die Frage, ob sich Mehreinzahlungen über die geförderte Grenze hinaus lohnen —, sollte das im Beratungsgespräch mit den eigenen Zahlen tun.
+Die Steuerlogik des Altersvorsorgedepots ist komplexer als bei Riester, weil sie zwei Schichten kennt — aber in beiden Fällen günstiger als ein normales, ungefördertes Investment: steuerfreies Wachstum in der Ansparphase, und selbst der ungeförderte Mehrbetrag kann am Ende vom Halbeinkünfteverfahren profitieren. Wer die Details für die eigene Situation durchrechnen will — insbesondere die Günstigerprüfung und die Frage, ob sich Mehreinzahlungen über die geförderte Grenze hinaus lohnen —, sollte das im Beratungsgespräch mit den eigenen Zahlen tun.
 
 ---
 

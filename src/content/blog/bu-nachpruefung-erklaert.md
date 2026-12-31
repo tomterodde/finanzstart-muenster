@@ -2,6 +2,7 @@
 title: 'BU-Nachprüfung: Wann die Versicherung die Rente wieder streichen darf'
 description: 'Nach der BU-Anerkennung ist der Fall nicht erledigt: Wie die Nachprüfung nach § 174 VVG abläuft, welche Fristen gelten und welche Mitwirkungspflichten du hast.'
 pubDate: '2026-10-08'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Einkommenssicherung'
 tldr: 'Auch nach einer Anerkennung darf der Versicherer regelmäßig überprüfen, ob die Berufsunfähigkeit fortbesteht. Er wird aber nur dann leistungsfrei, wenn er dir die Veränderung in Textform mitteilt und begründet — und die Zahlung endet frühestens mit Ablauf des dritten Monats nach Zugang dieser Mitteilung (§ 174 VVG). Maßgeblich ist der Vergleich mit den Verhältnissen zum Zeitpunkt des Anerkenntnisses, nicht mit dem Zustand vor der Erkrankung. Eine bloße Besserung reicht nicht: Die Einschränkung muss unter die vertragliche Schwelle von in der Regel 50 % gefallen sein.'
@@ -58,7 +59,7 @@ Eine feste gesetzliche Frequenz gibt es nicht. Bei irreversiblen Krankheitsbilde
 
 ## Was eine Veränderung rechtlich bedeutet
 
-Hier liegt das häufigste Missverständnis. Eine gesundheitliche Besserung allein beendet die Leistung nicht. Die Einschränkung muss **unter die vertragliche Schwelle** gefallen sein — regelmäßig die 50 % aus § 172 VVG.
+Hier liegt das häufigste Missverständnis. Eine gesundheitliche Besserung allein beendet die Leistung nicht. Die Einschränkung muss **unter die vertragliche Schwelle** gefallen sein — regelmäßig 50 %. Diese Schwelle steht in deinen Versicherungsbedingungen, nicht im Gesetz.
 
 Drei Konstellationen sind praktisch relevant:
 

@@ -1,8 +1,8 @@
 ---
-title: 'Was deckt eine Berufsunfähigkeitsversicherung ab? (Leistungen 2026)'
+title: 'Was deckt eine Berufsunfähigkeitsversicherung ab? (Leistungen 2027)'
 description: 'Was leistet eine BU konkret? Wann zahlt sie, wann nicht — und wo liegen die häufigsten Streitpunkte? Klar erklärt mit Statistiken und typischen Fallstricken.'
 pubDate: '2026-06-04'
-updatedDate: '2026-10-13'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 heroImageAlt: 'Was deckt eine Berufsunfähigkeitsversicherung ab — Leistungsumfang'
 category: 'Einkommenssicherung'
@@ -11,11 +11,11 @@ faq:
   - question: 'Was deckt eine Berufsunfähigkeitsversicherung ab?'
     answer: 'Sie deckt das Risiko, deinen zuletzt ausgeübten Beruf zu mindestens 50 % nicht mehr ausüben zu können — durch Krankheit ODER Unfall, dauerhaft oder voraussichtlich für mindestens 6 Monate. Die Versicherung zahlt eine vereinbarte monatliche Rente bis zum Ende der Berufsunfähigkeit oder zum Ende der Vertragslaufzeit (typisch 67 Jahre). Zentrale Leistungsmerkmale guter Tarife: 1) Verzicht auf abstrakte Verweisung — Versicherung kann dich nicht auf einen anderen, theoretisch noch ausübbaren Beruf verweisen. 2) Nachversicherungsgarantie — Erhöhung der BU-Rente ohne erneute Gesundheitsprüfung bei Lebensereignissen wie Heirat, Geburt, Gehaltserhöhung. 3) Rückwirkende Leistung — Zahlung ab Beginn der BU, auch wenn Feststellung später erfolgt. 4) Weltweiter Schutz — auch bei BU-Eintritt im Ausland.'
   - question: 'Wann bekommt man Geld von der Berufsunfähigkeitsversicherung?'
-    answer: 'Drei kumulative Voraussetzungen müssen erfüllt sein (§ 172 VVG): 1) Du kannst deinen zuletzt ausgeübten Beruf zu mindestens 50 % nicht mehr ausüben. 2) Diese Einschränkung wird voraussichtlich für mindestens 6 Monate andauern. 3) Du beantragst die Leistung schriftlich bei der Versicherung mit ärztlichen Nachweisen. Praktischer Ablauf: Antrag stellen → Versicherung prüft Unterlagen 4–12 Wochen → bei positiver Prüfung Auszahlung rückwirkend ab Beginn BU → laufende Auszahlung der monatlichen BU-Rente solange BU besteht. Bei Ablehnung Widerspruch innerhalb 4 Wochen möglich, mit Anwalt oder Verbraucherzentrale Erfolgsaussichten oft deutlich höher.'
+    answer: 'Drei kumulative Voraussetzungen müssen erfüllt sein (§ 172 VVG in Verbindung mit den Vertragsbedingungen, die die 50 % und die 6 Monate festlegen): 1) Du kannst deinen zuletzt ausgeübten Beruf zu mindestens 50 % nicht mehr ausüben. 2) Diese Einschränkung wird voraussichtlich für mindestens 6 Monate andauern. 3) Du beantragst die Leistung schriftlich bei der Versicherung mit ärztlichen Nachweisen. Praktischer Ablauf: Antrag stellen → Versicherung prüft Unterlagen 4–12 Wochen → bei positiver Prüfung Auszahlung rückwirkend ab Beginn BU → laufende Auszahlung der monatlichen BU-Rente solange BU besteht. Bei Ablehnung kannst du widersprechen oder klagen; eine vierwöchige Widerspruchsfrist wie bei Behörden gibt es nicht, Ansprüche verjähren in der Regel erst nach drei Jahren. Mit Anwalt oder Verbraucherzentrale sind die Erfolgsaussichten oft deutlich höher.'
   - question: 'Wann zahlt eine Berufsunfähigkeitsversicherung nicht?'
-    answer: 'Sechs zentrale Ablehnungsgründe: 1) Berufsunfähigkeit liegt unter 50 % — die häufigste Ablehnungsursache. 2) Voraussichtliche Dauer unter 6 Monaten — temporäre Krankheit fällt unter Krankengeld, nicht BU. 3) Anzeigepflichtverletzung bei Antragstellung — verschwiegene Vorerkrankungen führen zu Rücktritt nach § 19 VVG (innerhalb 5 Jahren möglich). 4) Vorvertragliche Pflichtverletzung — Berufswechsel ohne Anzeige beim Versicherer. 5) Vorsatz oder grobe Fahrlässigkeit — etwa bei selbst herbeigeführter Schädigung. 6) Auslandsaufenthalt über vertragliche Frist hinaus (selten in modernen Tarifen). Wichtig: Ablehnungsquote bei guten Tarifen nach GDV 2024 rund 22 %, aber rund die Hälfte der Ablehnungen werden nach Widerspruch oder Klage revidiert.'
+    answer: 'Sechs zentrale Ablehnungsgründe: 1) Berufsunfähigkeit liegt unter 50 % — die häufigste Ablehnungsursache. 2) Voraussichtliche Dauer unter 6 Monaten — temporäre Krankheit fällt unter Krankengeld, nicht BU. 3) Anzeigepflichtverletzung bei Antragstellung — verschwiegene Vorerkrankungen führen zu Rücktritt nach § 19 VVG (innerhalb 5 Jahren möglich). 4) Vertragliche Ausschlüsse — etwa Vorerkrankungen, die im Vertrag ausgenommen sind. Einen Berufswechsel musst du in üblichen BU-Verträgen nicht melden. 5) Vorsatz — etwa bei absichtlich herbeigeführter Schädigung; grobe Fahrlässigkeit ist in üblichen Bedingungen mitversichert. 6) Auslandsaufenthalt über vertragliche Frist hinaus (selten in modernen Tarifen). Wichtig: Ablehnungsquote bei guten Tarifen nach GDV 2024 rund 22 %, aber rund die Hälfte der Ablehnungen werden nach Widerspruch oder Klage revidiert.'
   - question: 'Was ist der Unterschied zwischen BU und Erwerbsunfähigkeit?'
-    answer: 'Fundamental unterschiedlich. BU (private Versicherung): Zahlt, wenn du deinen zuletzt ausgeübten Beruf zu mindestens 50 % nicht mehr ausüben kannst — auch wenn du theoretisch einen anderen Beruf ausüben könntest. Erwerbsunfähigkeitsrente (gesetzlich, § 43 SGB VI): Zahlt nur, wenn du in keinem Beruf mehr mindestens 3 Stunden täglich arbeiten kannst — strengster Begriff. Höhe: Erwerbsminderungsrente liegt im Schnitt bei 850 €/Monat (DRV 2024) — deckt also nur Existenzminimum, nicht den Lebensstandard. Erwerbsunfähigkeitsversicherung (private Variante): Zwischenstufe — leichter zu bekommen als BU, niedrigere Beiträge, aber strengerer Leistungsbegriff. Für die meisten Erwerbstätigen ist BU die richtige Wahl, weil sie den Lebensstandard absichert.'
+    answer: 'Fundamental unterschiedlich. BU (private Versicherung): Zahlt, wenn du deinen zuletzt ausgeübten Beruf zu mindestens 50 % nicht mehr ausüben kannst — auch wenn du theoretisch einen anderen Beruf ausüben könntest. Erwerbsunfähigkeitsrente (gesetzlich, § 43 SGB VI): Die volle Rente gibt es nur, wenn du in keinem Beruf mehr mindestens 3 Stunden täglich arbeiten kannst, die halbe bei 3 bis unter 6 Stunden — ein sehr strenger Begriff. Höhe: Neue Erwerbsminderungsrenten lagen 2025 im Schnitt bei rund 1.067 €/Monat (DRV) — deckt also nur Existenzminimum, nicht den Lebensstandard. Erwerbsunfähigkeitsversicherung (private Variante): Zwischenstufe — leichter zu bekommen als BU, niedrigere Beiträge, aber strengerer Leistungsbegriff. Für die meisten Erwerbstätigen ist BU die richtige Wahl, weil sie den Lebensstandard absichert.'
   - question: 'Was ist der Unterschied zwischen BU und Arbeitsunfähigkeitsversicherung?'
     answer: 'BU zahlt bei dauerhafter Berufsunfähigkeit (mindestens 6 Monate, mindestens 50 % Einschränkung). Arbeitsunfähigkeitsversicherung (AU) zahlt bei akuter, vorübergehender Arbeitsunfähigkeit (klassischerweise 4–18 Monate Dauer) — als Ergänzung zum gesetzlichen Krankengeld, das ab der 7. Krankheitswoche greift und nach 78 Wochen ausläuft. AU-Versicherungen sind Spezialprodukte für Selbstständige (kein Krankengeld vom Staat) oder Gutverdiener (Differenz zum vorherigen Netto schließen). BU und AU schließen sich nicht aus — manche Verträge kombinieren beide Schutzbestandteile in einem Tarif. Faustregel: BU als Hauptschutz, AU optional als Ergänzung.'
   - question: 'Was ist der Unterschied zwischen BU und Dienstunfähigkeitsversicherung?'
@@ -46,7 +46,7 @@ Dieser Artikel erklärt, was BU **wirklich leistet**, **wann sie zahlt**, **wann
 
 **§ 172 VVG** definiert Berufsunfähigkeit:
 
-> Berufsunfähig ist der Versicherte, der seinen zuletzt ausgeübten Beruf, so wie er ihn vor Eintritt des Versicherungsfalls ohne gesundheitliche Beeinträchtigungen ausgeübt hat, infolge Krankheit, Körperverletzung oder Kräfteverfalls ganz oder teilweise voraussichtlich auf Dauer nicht mehr ausüben kann.
+> Berufsunfähig ist, wer seinen zuletzt ausgeübten Beruf, so wie er ohne gesundheitliche Beeinträchtigung ausgestaltet war, infolge Krankheit, Körperverletzung oder mehr als altersentsprechendem Kräfteverfall ganz oder teilweise voraussichtlich auf Dauer nicht mehr ausüben kann.
 
 Die zentrale Schwelle: **50 % Beeinträchtigung, voraussichtlich 6+ Monate.**
 
@@ -56,7 +56,7 @@ Die BU zahlt, wenn die Berufsunfähigkeit verursacht wird durch:
 
 1. **Krankheit** — der mit Abstand häufigste Fall (rund 91 % aller BU-Fälle laut GDV 2024)
 2. **Körperverletzung / Unfall** — rund 9 % aller Fälle
-3. **Kräfteverfall** — altersbedingter oder belastungsbedingter Abbau
+3. **Kräfteverfall** — mehr als altersentsprechend
 
 **Wichtig:** Im Gegensatz zur **Unfallversicherung** zahlt die BU **auch bei Krankheiten** — und damit bei den weit überwiegenden Ursachen.
 
@@ -139,15 +139,13 @@ Wer bei Antragstellung Vorerkrankungen verschwiegen hat, riskiert Rücktritt vom
 
 Bei akuten Erkrankungen mit klarer Heilungsperspektive zahlt die BU nicht — dann greift Krankengeld.
 
-### 4. Berufswechsel ohne Anzeige
+### 4. Vertragliche Ausschlüsse
 
-Wer den Beruf wechselt (z. B. von Bürotätigkeit zu Außendienst), ohne den Versicherer zu informieren, kann im Leistungsfall Probleme bekommen — vor allem wenn der neue Beruf risikoreicher ist.
+Wurde im Vertrag etwas ausgenommen, etwa eine Vorerkrankung, leistet der Versicherer dafür nicht. Ein späterer Berufswechsel muss in üblichen BU-Verträgen dagegen nicht gemeldet werden – prüfe zur Sicherheit deine Bedingungen. Versichert ist der Beruf, den du zuletzt ausgeübt hast.
 
-**Strategie:** Berufswechsel immer schriftlich anzeigen. Beitragsanpassung möglich, aber Schutz bleibt.
+### 5. Vorsätzliche Herbeiführung
 
-### 5. Vorsatz oder grobe Fahrlässigkeit
-
-Selbst herbeigeführte Schädigung (Suizidversuch, Drogenkonsum, illegale Aktivitäten) ist meist nicht versichert.
+Absichtlich herbeigeführte Schädigungen, Suizidversuche und vorsätzliche Straftaten sind in der Regel ausgeschlossen. Grobe Fahrlässigkeit ist in üblichen Bedingungen mitversichert.
 
 ### 6. Auslandsaufenthalt über vertragliche Frist
 
@@ -174,7 +172,7 @@ Formale Fehler lassen sich vermeiden: Wie du den [BU-Leistungsantrag Schritt fü
 | Produkt | Leistungsbegriff | Höhe Leistung | Beitrag |
 |---|---|---|---|
 | **Berufsunfähigkeit (BU)** | 50 % im Beruf | Vereinbarte BU-Rente | Mittel |
-| **Erwerbsminderungsrente (DRV)** | Komplett erwerbsunfähig | rund 850 €/Monat | Pflichtbeitrag |
+| **Erwerbsminderungsrente (DRV)** | Komplett erwerbsunfähig | im Schnitt rund 1.067 €/Monat (Neurenten 2025) | Pflichtbeitrag |
 | **Erwerbsunfähigkeitsversicherung** | Komplett arbeitsunfähig | Vereinbarte Rente | Niedrig |
 | **Grundfähigkeitsversicherung** | Verlust körperl. Grundfähigkeit | Vereinbarte Rente | Niedrig–Mittel |
 | **Dread Disease** | Definierte schwere Diagnosen | Einmalige Summe | Niedrig |
@@ -190,7 +188,7 @@ Formale Fehler lassen sich vermeiden: Wie du den [BU-Leistungsantrag Schritt fü
 **Sieben Pflicht-Kriterien für eine gute BU:**
 
 1. **Verzicht auf abstrakte Verweisung** — Keine Verweisung auf Theorieberufe
-2. **Verzicht auf konkrete Verweisung in der Auszahlungsphase** — Versicherung darf nicht reduzieren, wenn du später einen anderen Beruf findest
+2. **Faire Regelung zur konkreten Verweisung** — Klar begrenzt, ab welcher Einkommenseinbuße eine neue Tätigkeit nicht mehr zählt
 3. **Nachversicherungsgarantie** — Erhöhung ohne Gesundheitsprüfung bei Lebensereignissen
 4. **Rückwirkende Leistung** — Zahlung ab Beginn BU
 5. **Weltweiter Schutz** — Auch bei Auslandsaufenthalt
@@ -221,7 +219,7 @@ Die BU deckt das Risiko ab, deinen Beruf zu mindestens 50 % nicht mehr ausüben 
 
 1. **Die BU ist besser als ihr Ruf.** Effektive Ablehnungsquote nur rund 11 % bei guten Tarifen.
 2. **Die Tarifqualität macht den Unterschied.** Verzicht auf abstrakte Verweisung, Nachversicherungsgarantie und ausreichende Versicherungssumme sind nicht verhandelbar.
-3. **Anzeigepflicht ernst nehmen.** Verschwiegene Vorerkrankungen sind der häufigste Ablehnungsgrund — wahrheitsgemäß und vollständig angeben.
+3. **Anzeigepflicht ernst nehmen.** Verschwiegene Vorerkrankungen gehören zu den häufigen Ablehnungsgründen — wahrheitsgemäß und vollständig angeben.
 
 Welche BU-Bedingungen für deine konkrete Berufssituation und deinen Gesundheitszustand optimal sind — das ist eine Beratungsfrage. Die richtige Tarifauswahl entscheidet über Beitragshöhe, Annahme und Leistung im Ernstfall.
 

@@ -2,7 +2,7 @@
 title: 'ETF-Sparplan beim Depotübertrag: Läuft er automatisch weiter?'
 description: 'Beim Broker-Wechsel wird dein ETF-Bestand übertragen — dein Sparplan-Auftrag aber nicht automatisch. So vermeidest du eine Lücke beim Depotübertrag.'
 pubDate: '2026-09-18'
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Vermögensaufbau'
 tldr: 'Ein Depotübertrag verschiebt deine bereits gekauften ETF-Anteile steuerneutral zum neuen Broker (§ 43a EStG regelt die Übermittlung der Anschaffungsdaten) — der laufende Sparplan-Auftrag selbst wird dabei aber NICHT automatisch mitübertragen. Er muss beim neuen Broker separat neu eingerichtet werden, idealerweise mit derselben ISIN, um die Anlagehistorie ohne Bruch fortzuführen. Ein Depotübertrag dauert meist 1–3 Wochen; wer den alten Sparplan zu früh kündigt, riskiert eine Lücke von ein bis mehreren Sparraten.'
@@ -14,7 +14,7 @@ faq:
   - question: 'Wie lange dauert ein Depotübertrag?'
     answer: 'Zwischen deutschen Brokern und Banken meist 1 bis 3 Wochen. Bei komplizierteren Fällen — etwa Wertpapieren mit ausländischer Verwahrstelle — kann es länger dauern. Der Übertragsauftrag wird beim neuen (aufnehmenden) Broker gestellt, nicht beim alten.'
   - question: 'Was kostet ein Depotübertrag?'
-    answer: 'Viele Broker bieten kostenlose Depotüberträge an oder erstatten Gebühren, die die abgebende Bank berechnet, um den Wechsel attraktiver zu machen. Vor dem Wechsel lohnt sich ein Blick ins Preisverzeichnis beider Broker.'
+    answer: 'Für den Übertrag selbst darf deine alte Bank nach der BGH-Rechtsprechung (XI ZR 200/03) kein Entgelt verlangen. Kosten können bei Wertpapieren mit ausländischer Verwahrung durch fremde Spesen entstehen, ein Blick ins Preisverzeichnis lohnt sich.'
   - question: 'Wie vermeide ich eine Lücke in meinem Sparplan beim Wechsel?'
     answer: 'Kündige den alten Sparplan nicht sofort. Stelle zuerst den Übertragsauftrag beim neuen Broker, richte dort den neuen Sparplan mit derselben ISIN ein, und beende den alten Sparplan erst, wenn der neue tatsächlich aktiv ist. So verpasst du keine Sparrate während der mehrwöchigen Übertragsdauer.'
 sources:
@@ -60,7 +60,7 @@ Wer den alten Sparplan sofort kündigt und erst danach mit dem Übertrag beginnt
 
 ## Was der Wechsel kostet
 
-Viele Broker haben erkannt, dass Wechselbarrieren Kunden abschrecken, und bieten kostenlose Depotüberträge oder eine Erstattung der Gebühren an, die die abgebende Bank in Rechnung stellt. Vor dem Wechsel lohnt sich trotzdem ein Blick ins Preisverzeichnis beider Anbieter — insbesondere bei älteren Depots bei klassischen Filialbanken können Übertragsgebühren anfallen.
+Für den Übertrag selbst darf die abgebende Bank nach der Rechtsprechung des BGH (XI ZR 200/03) kein Entgelt verlangen, auch nicht bei klassischen Filialbanken. Kosten können durch fremde Spesen entstehen, etwa bei Wertpapieren mit ausländischer Verwahrung. Ein Blick ins Preisverzeichnis beider Anbieter lohnt sich deshalb trotzdem.
 
 ## Fazit
 

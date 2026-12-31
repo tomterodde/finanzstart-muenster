@@ -1,28 +1,28 @@
 ---
-title: 'Unfallversicherung sinnvoll? Nur 8 % der BU-Fälle sind Unfälle'
-description: 'Eine Unfallversicherung deckt nur 8 % der BU-Fälle ab, Krankheiten 92 %. Wann sie trotzdem sinnvoll ist, etwa für Kinder, und für wen nicht.'
+title: 'Unfallversicherung sinnvoll? Nur 7 % der BU-Fälle sind Unfälle'
+description: 'Eine Unfallversicherung deckt nur rund 7 % der BU-Fälle ab, Krankheiten 93 %. Wann sie trotzdem sinnvoll ist, etwa für Kinder, und für wen nicht.'
 pubDate: '2026-04-08'
-updatedDate: '2026-07-22'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Einkommenssicherung'
-tldr: 'Die private Unfallversicherung leistet eine einmalige Invaliditätssumme bei dauerhaften unfallbedingten Beeinträchtigungen — ausgezahlt anhand der Gliedertaxe (z. B. Verlust eines Arms = 70 % der Versicherungssumme). Sie deckt nur Unfälle (rund 8 % aller Invaliditätsursachen), nicht Krankheiten — die machen aber rund 92 % aller dauerhaften Erwerbsminderungen aus. Daher ist sie kein Ersatz für eine Berufsunfähigkeitsversicherung. Sinnvoll für: Kinder (BU oft nicht möglich), Berufstätige mit hohem Unfallrisiko, Hausfrauen/-männer ohne Erwerbseinkommen. Faustregel Versicherungssumme: 5–6-faches Bruttojahresgehalt mit 350–500 % Progression.'
+tldr: 'Die private Unfallversicherung leistet eine einmalige Invaliditätssumme bei dauerhaften unfallbedingten Beeinträchtigungen — ausgezahlt anhand der Gliedertaxe (z. B. Verlust eines Arms = 70 % der Versicherungssumme). Sie deckt nur Unfälle (rund 7 % der Ursachen für Berufsunfähigkeit), nicht Krankheiten — auf die entfallen rund 93 %. Daher ist sie kein Ersatz für eine Berufsunfähigkeitsversicherung. Sinnvoll für: Kinder (BU oft nicht möglich), Berufstätige mit hohem Unfallrisiko, Hausfrauen/-männer ohne Erwerbseinkommen. Faustregel Versicherungssumme: 5–6-faches Bruttojahresgehalt mit 350–500 % Progression.'
 faq:
   - question: 'Was leistet eine private Unfallversicherung?'
     answer: 'Bei dauerhaften körperlichen Beeinträchtigungen durch Unfall (Mindest-Invaliditätsgrad meist 1 %, sinnvoll erst ab Schwellen wie 25 % oder 50 %) zahlt sie eine Einmalleistung. Die Höhe richtet sich nach Gliedertaxe (Tabelle für Verlust/Funktionsverlust einzelner Körperteile) und vereinbarter Versicherungssumme. Mit Progression (typisch 225–500 %) steigt die Leistung bei höheren Invaliditätsgraden überproportional.'
   - question: 'Was ist der Unterschied zur Berufsunfähigkeitsversicherung?'
-    answer: 'Unfallversicherung: einmalige Kapitalzahlung nur bei Unfällen, unabhängig vom Beruf. BU: monatliche Rente bei dauerhaftem Verlust der Berufsfähigkeit zu mindestens 50 %, sowohl durch Unfall als auch Krankheit. Statistisch: nur 8 % aller Berufsunfähigkeitsfälle sind unfallbedingt — die restlichen 92 % entstehen durch Krankheit (Psyche, Skelett, Krebs, Herz-Kreislauf). Die BU ist daher der zentrale Einkommensschutz; die Unfallversicherung ergänzend.'
+    answer: 'Unfallversicherung: einmalige Kapitalzahlung nur bei Unfällen, unabhängig vom Beruf. BU: monatliche Rente bei dauerhaftem Verlust der Berufsfähigkeit zu mindestens 50 %, sowohl durch Unfall als auch Krankheit. Statistisch: nur rund 7 % aller Berufsunfähigkeitsfälle sind unfallbedingt — die restlichen 93 % entstehen durch Krankheit (Psyche, Skelett, Krebs, Herz-Kreislauf). Die BU ist daher der zentrale Einkommensschutz; die Unfallversicherung ergänzend.'
   - question: 'Für wen ist eine Unfallversicherung sinnvoll?'
-    answer: 'Klar sinnvoll: (1) Kinder — eine BU ist für Kinder nicht abschließbar, eine Kinder-Unfallversicherung schließt einen Teil der Lücke, (2) Personen mit erhöhtem Unfallrisiko (Handwerker, Sportler, Pflegekräfte), (3) Hausfrauen/-männer ohne BU-Zugang. Weniger sinnvoll: Bürotätige Berufstätige mit ausreichender BU — die Unfallversicherung deckt dann nur 8 % der Risikofälle ab.'
+    answer: 'Klar sinnvoll: (1) Kinder — eine BU ist für jüngere Kinder meist noch nicht abschließbar (Schüler-BU oft erst ab etwa 10 Jahren), eine Kinder-Unfallversicherung schließt einen Teil der Lücke, (2) Personen mit erhöhtem Unfallrisiko (Handwerker, Sportler, Pflegekräfte), (3) Hausfrauen/-männer ohne BU-Zugang. Weniger sinnvoll: Bürotätige Berufstätige mit ausreichender BU — die Unfallversicherung deckt dann nur rund 7 % der Risikofälle ab.'
   - question: 'Wie hoch sollte die Versicherungssumme sein?'
     answer: 'Faustregel: 5–6-fache Bruttojahresgehalt mit 350–500 % Progression. Bei einem Bruttojahresgehalt von 50.000 € entspricht das einer Grundsumme von 250.000–300.000 € mit 500 %-Progression — d. h. bei 100 % Invalidität Auszahlung von 1,25–1,5 Mio. €. Wichtig: Die Versicherungssumme muss zur tatsächlich notwendigen Lebensanpassung passen (Umbau Haus, Hilfsmittel, lebenslange Pflege).'
   - question: 'Welche Kosten sind realistisch?'
-    answer: 'Erwachsene mit 250.000 € Versicherungssumme und 350 %-Progression: rund 100–250 €/Jahr je nach Beruf und Anbieter. Gefahrengruppen unterscheiden A (Bürojobs, niedrigere Beiträge) und B (handwerklich, höhere Beiträge). Kinder: 60–120 €/Jahr für 200.000 €. Wichtig: Genau auf Ausschlüsse achten (z. B. Bewusstseinsstörungen, manche Risikosportarten), Bauchspeicheldrüsen-Klauseln und Mitwirkungsanteile (häufiger Streitpunkt).'
+    answer: 'Erwachsene mit 250.000 € Versicherungssumme und 350 %-Progression: rund 100–250 €/Jahr je nach Beruf und Anbieter. Gefahrengruppen unterscheiden A (Bürojobs, niedrigere Beiträge) und B (handwerklich, höhere Beiträge). Kinder: 60–120 €/Jahr für 200.000 €. Wichtig: Genau auf Ausschlüsse achten (z. B. Bewusstseinsstörungen, manche Risikosportarten), Bandscheiben-Ausschlüsse und Mitwirkungsanteile (häufiger Streitpunkt).'
   - question: 'Bin ich nicht schon über die gesetzliche Unfallversicherung geschützt?'
     answer: 'Nur teilweise. Die gesetzliche Unfallversicherung (Berufsgenossenschaft) zahlt ausschließlich bei Arbeitsunfällen und auf dem direkten Arbeitsweg — nicht bei Unfällen in Freizeit, Sport, Haushalt oder im Urlaub. Genau dieser private Bereich, in dem der überwiegende Teil aller Unfälle passiert (Destatis-Unfallstatistik), ist nur über eine private Unfallversicherung abgedeckt. Wer nur auf den gesetzlichen Schutz vertraut, ist außerhalb der Arbeit ungeschützt.'
   - question: 'Brauche ich eine Unfallversicherung wenn ich eine BU habe?'
     answer: 'In der Regel nicht zwingend — die BU deckt sowohl Krankheits- als auch Unfallfolgen ab und ist damit der umfassendere Schutz. Eine Unfallversicherung kann aber als günstige Ergänzung sinnvoll sein, wenn ein Unfall zwar zu dauerhafter Invalidität führt, aber nicht zur Berufsunfähigkeit (z. B. Verlust eines Fingers bei einem Bürojob, der weiter ausgeübt werden kann). Praxisbeispiel: Programmierer verliert nach Unfall einen Daumen — kann weiter arbeiten, BU zahlt nicht, Unfallversicherung zahlt 20 % der Versicherungssumme aus der Gliedertaxe für Behandlungskosten und Lebensanpassung. Zweite Sinn-Frage: Wenn die BU eine Einmalleistung bei Unfalltod oder Schwerstinvalidität nicht enthält, kann die Unfallversicherung diese Lücke schließen. Pauschal: erst BU, dann ggf. UV als Ergänzung — niemals umgekehrt.'
   - question: 'Unfallversicherung ja oder nein — was sagt die Statistik?'
-    answer: 'Die Statistik spricht eine klare Sprache: Nur rund 9 % aller Berufsunfähigkeitsfälle in Deutschland sind unfallbedingt (GDV/Morgen & Morgen 2024). 91 % entstehen durch Krankheiten — vor allem Psyche (30 %), Bewegungsapparat (20 %), Krebs (17 %) und Herz-Kreislauf (14 %). Wer ausschließlich auf eine Unfallversicherung setzt, ist bei 91 % aller relevanten Fälle ungeschützt. Konkrete Empfehlung für die Entscheidung: 1) Berufstätig mit Bürojob ohne BU? Erst BU abschließen, UV optional. 2) Berufstätig mit BU? UV als günstige Ergänzung (50–150 €/Jahr) prüfen. 3) Kind, das keine BU bekommen kann? UV ja, ist die einzige niedrigschwellige Option. 4) Erwachsener ohne BU-Zugang wegen Vorerkrankungen? UV plus Grundfähigkeitsversicherung kombiniert prüfen.'
+    answer: 'Die Statistik spricht eine klare Sprache: Nur rund 7 % aller Berufsunfähigkeitsfälle in Deutschland sind unfallbedingt (Morgen & Morgen, Stand 2026). Rund 93 % entstehen durch Krankheiten — vor allem Psyche (rund 32 %), Bewegungsapparat (18 %), Krebs (16 %) und Herz-Kreislauf (6 %). Wer ausschließlich auf eine Unfallversicherung setzt, ist bei rund 93 % aller relevanten Fälle ungeschützt. Konkrete Empfehlung für die Entscheidung: 1) Berufstätig mit Bürojob ohne BU? Erst BU abschließen, UV optional. 2) Berufstätig mit BU? UV als günstige Ergänzung (50–150 €/Jahr) prüfen. 3) Kind, das keine BU bekommen kann? UV ja, ist die einzige niedrigschwellige Option. 4) Erwachsener ohne BU-Zugang wegen Vorerkrankungen? UV plus Grundfähigkeitsversicherung kombiniert prüfen.'
 sources:
   - title: 'GDV — Private Unfallversicherung'
     url: 'https://www.gdv.de/gdv/themen/sach-und-haftpflichtversicherung/unfallversicherung'
@@ -66,13 +66,13 @@ Und hier liegt das entscheidende Missverständnis:
 
 Das klingt selbstverständlich, hat aber enorme Konsequenzen: Die häufigsten Ursachen für Berufsunfähigkeit in Deutschland sind **keine Unfälle**, sondern:
 
-1. Psychische Erkrankungen (Burnout, Depression): ca. 30%
-2. Erkrankungen des Bewegungsapparats (Rücken, Gelenke): ca. 20%
-3. Krebs und schwere Erkrankungen: ca. 17%
-4. Herz-Kreislauf-Erkrankungen: ca. 14%
-5. Unfälle: ca. 9%
+1. Psychische Erkrankungen (Burnout, Depression): ca. 32%
+2. Erkrankungen des Bewegungsapparats (Rücken, Gelenke): ca. 18%
+3. Krebs: ca. 16%
+4. Unfälle: ca. 7%
+5. Herz-Kreislauf-Erkrankungen: ca. 6%
 
-Für rund **91% der Berufsunfähigkeitsfälle** leistet die Unfallversicherung also gar nichts. Wer glaubt, mit einer Unfallversicherung ausreichend abgesichert zu sein, irrt sich in den meisten Fällen.
+Für rund **93% der Berufsunfähigkeitsfälle** leistet die Unfallversicherung also gar nichts. Wer glaubt, mit einer Unfallversicherung ausreichend abgesichert zu sein, irrt sich in den meisten Fällen.
 
 ## Unfallversicherung vs. Berufsunfähigkeitsversicherung
 
@@ -103,11 +103,11 @@ Es gibt Situationen, in denen die Unfallversicherung als **Ergänzung** Sinn erg
 
 Falls du eine Unfallversicherung abschließt oder hast:
 
-**Progression:** Viele Policen haben eine Progressionsklausel — bei höherer Invalidität steigt die Leistung überproportional. Eine 300%-Progression bedeutet: Bei 100% Invalidität zahlst du dreimal die vereinbarte Summe. Das ist wichtig, weil schwere Unfälle teuer sind.
+**Progression:** Viele Policen haben eine Progressionsklausel — bei höherer Invalidität steigt die Leistung überproportional. Eine 300%-Progression bedeutet: Bei 100% Invalidität bekommst du dreimal die vereinbarte Summe. Das ist wichtig, weil schwere Unfälle teuer sind.
 
 **Versicherungssumme:** Zu niedrige Summen sind häufig. 100.000 € klingen viel, aber bei schwerer dauerhafter Behinderung reichen sie nicht für eine lebenslange Absicherung.
 
-**Bergungskosten und Sofortleistungen:** Manche Policen zahlen Sofortleistungen bei bestimmten Diagnosen (z.B. nach Herzinfarkt) — das ist eine sinnvolle Ergänzung.
+**Bergungskosten und Sofortleistungen:** Manche Policen zahlen Sofortleistungen bei bestimmten Diagnosen (z.B. nach schweren Unfallverletzungen) — das ist eine sinnvolle Ergänzung.
 
 ## Fazit
 

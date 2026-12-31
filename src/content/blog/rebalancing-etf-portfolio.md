@@ -1,7 +1,8 @@
 ---
 title: 'Rebalancing: Warum und wie oft du dein Portfolio neu ausrichten solltest'
-description: 'Was ist Rebalancing, warum ist es wichtig — und wie oft sollte man es machen? Eine einfache Erklärung für ETF-Anleger.'
+description: 'Was Rebalancing ist, warum es dein Risiko stabil hält und wie oft es sinnvoll ist. Einfach erklärt für ETF-Anleger, mit Beispiel und Blick auf die Steuer.'
 pubDate: '2026-05-19'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Vermögensaufbau'
 tldr: 'Rebalancing bringt ein Multi-Asset-Portfolio auf die ursprüngliche Zielgewichtung zurück, etwa von 80/20 MSCI World zu Emerging Markets wieder auf geplante 70/30. Für Einzel-ETF-Anleger (MSCI World, FTSE All-World) nicht nötig — der Indexanbieter gewichtet automatisch. Empfohlene Frequenz: einmal jährlich oder bei ±5 % Abweichung. Steuerschonend: Neueinzahlungen in die untergewichtete Position lenken, statt zu verkaufen.'
@@ -13,7 +14,7 @@ faq:
   - question: 'Wie oft sollte ich rebalancen?'
     answer: 'Zwei etablierte Ansätze: zeitbasiert (einmal jährlich) oder schwellenwertbasiert (bei Abweichung von mehr als ±5 % von der Zielgewichtung). Für Privatanleger reicht jährlich — häufigere Anpassungen erhöhen Transaktionskosten und steuerpflichtige Realisierungen ohne nennenswerten Nutzen.'
   - question: 'Wie rebalance ich steuerschonend?'
-    answer: 'Neue Einzahlungen gezielt in die untergewichtete Position lenken, statt Anteile der übergewichteten Position zu verkaufen. Das vermeidet Abgeltungssteuer von 26,375 % auf realisierte Gewinne. In der Ansparphase reicht das meist aus; erst in der Entnahmephase oder bei starker Drift wird aktiv verkauft.'
+    answer: 'Neue Einzahlungen gezielt in die untergewichtete Position lenken, statt Anteile der übergewichteten Position zu verkaufen. Das vermeidet Abgeltungssteuer auf realisierte Gewinne (26,375 %, bei Aktien-ETFs wegen der Teilfreistellung effektiv rund 18,5 %). In der Ansparphase reicht das meist aus; erst in der Entnahmephase oder bei starker Drift wird aktiv verkauft.'
   - question: 'Verbessert Rebalancing die Rendite?'
     answer: 'Leicht — Studien zeigen, dass regelmäßiges Rebalancing die risikogewichtete Rendite über lange Zeiträume etwas verbessern kann (Vanguard Research: "Best Practices for Portfolio Rebalancing", 2010). Der Effekt ist gering, aber die Risikokontrolle und Disziplin (antizyklisches Handeln) sind der Hauptnutzen.'
 sources:

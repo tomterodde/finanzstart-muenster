@@ -2,19 +2,19 @@
 title: 'WWU-Absolvent: Dein Finanzcheck zum Berufsstart in Münster'
 description: 'Frisch von der WWU Münster und jetzt berufstätig? Diese 7 Finanzentscheidungen solltest du im ersten Jahr treffen — bevor es zu spät ist.'
 pubDate: '2026-04-08'
-updatedDate: '2026-10-28'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Vermögensaufbau'
-tldr: 'Sieben Finanzweichen für WWU-Absolventen im ersten Berufsjahr in Münster: (1) Notgroschen 3 Monatsausgaben auf Tagesgeldkonto (Stand 2025: 2,5–3,5 % Zins), (2) Privathaftpflicht (5–10 €/Monat, 10–15 Mio. € Versicherungssumme), (3) Berufsunfähigkeitsversicherung sofort beim ersten Job — Beiträge steigen jährlich mit Alter und Risiko, (4) ETF-Sparplan mit MSCI World oder FTSE All-World ab 50–100 €/Monat, (5) bAV nur mit Arbeitgeberzuschuss von mindestens 20 %, (6) Krankenversicherung gesetzlich oder privat — privat lohnt sich erst ab 65–70k Bruttojahresgehalt und ohne geplante Familie, (7) erste Steuererklärung mit Werbungskosten Berufsstart absetzen.'
+tldr: 'Sieben Finanzweichen für WWU-Absolventen im ersten Berufsjahr in Münster: (1) Notgroschen 3 Monatsausgaben auf Tagesgeldkonto (Dezember 2026: im Schnitt 2,24 % Zins, Spitze rund 4 %), (2) Privathaftpflicht (5–10 €/Monat, 10–15 Mio. € Versicherungssumme), (3) Berufsunfähigkeitsversicherung sofort beim ersten Job — Beiträge steigen jährlich mit Alter und Risiko, (4) ETF-Sparplan mit MSCI World oder FTSE All-World ab 50–100 €/Monat, (5) bAV nur mit Arbeitgeberzuschuss von mindestens 20 %, (6) Krankenversicherung gesetzlich oder privat — privat geht als Angestellter erst über 84.150 € Jahresgehalt (2027) und lohnt meist nur ohne geplante Familie, (7) erste Steuererklärung mit Werbungskosten Berufsstart absetzen.'
 faq:
   - question: 'Welche Versicherungen brauche ich als Berufseinsteiger sofort?'
     answer: 'Pflicht-Trio: Privathaftpflicht (5–10 €/Monat, 10–15 Mio. € Versicherungssumme), Berufsunfähigkeit (sofort abschließen — Gesundheitsprüfung wird mit Alter schwieriger und teurer), Krankenversicherung (gesetzlich oder privat). Optional je nach Lebenslage: Hausrat (ab eigener Wohnung), Risikolebensversicherung (bei Familie/Kredit), Rechtsschutz. Klar verzichtbar: Glasbruch, Handyversicherung, Brillenversicherung.'
   - question: 'Wie viel sollte ich monatlich sparen?'
     answer: 'Faustregel 50-30-20-Regel: 50 % Bedürfnisse (Miete, Lebensmittel), 30 % Wünsche (Ausgehen, Hobbys), 20 % Sparen/Investieren. Bei einem Münsteraner Berufseinsteiger-Netto von 2.500 € entspricht das 500 €/Monat fürs Sparen — aufgeteilt z. B. in 200 € Notgroschen, 200 € ETF-Sparplan, 100 € bAV. Realistischer Einstieg: 10 % des Nettos (250 €), schrittweise auf 20 % erhöhen mit jeder Gehaltserhöhung.'
   - question: 'Lohnt sich die betriebliche Altersvorsorge (bAV)?'
-    answer: 'Nur mit Arbeitgeberzuschuss ab 20 % über die gesetzlichen 15 % (BetrAVG § 1a Abs. 1a) hinaus — sonst ist ein ETF-Sparplan meist effizienter wegen niedrigerer Kosten und voller Auszahlungsflexibilität. Steuer- und SV-Ersparnis in der Einzahlphase wird durch volle Verbeitragung in der Auszahlphase teilweise aufgewogen. Wichtig: Beim Jobwechsel mitnehmen oder beitragsfrei stellen, nicht abschließen.'
+    answer: 'Vor allem mit einem Arbeitgeberzuschuss von mindestens 20 %, also mehr als den gesetzlichen 15 % (§ 1a Abs. 1a BetrAVG) — sonst ist ein ETF-Sparplan meist effizienter wegen niedrigerer Kosten und voller Auszahlungsflexibilität. Steuer- und SV-Ersparnis in der Einzahlphase wird durch volle Verbeitragung in der Auszahlphase teilweise aufgewogen. Wichtig: Beim Jobwechsel mitnehmen oder beitragsfrei stellen, nicht kündigen.'
   - question: 'Welche Bank/Depot ist für Berufseinsteiger sinnvoll?'
-    answer: 'Girokonto: Online-Banken (DKB, ING, Comdirect, C24) ohne Kontoführungsgebühren, kostenlose Visa Debit. Tagesgeldkonto: Trade Republic, Scalable Capital oder Direktbank-Tagesgeld (2,5–3,5 % Zins Stand 2025). Depot: Trade Republic oder Scalable Capital für ETF-Sparpläne ohne Ordergebühr ab 1 €. Bei größeren Summen ggf. Comdirect oder DKB für mehr Funktionsumfang. Keine Filialbanken — Konditionen sind schlechter.'
+    answer: 'Girokonto: Online-Banken (DKB, ING, Comdirect, C24) ohne Kontoführungsgebühren, kostenlose Visa Debit. Tagesgeldkonto: Trade Republic, Scalable Capital oder Direktbank-Tagesgeld (Dezember 2026: im Schnitt 2,24 %, Spitze rund 4 %). Depot: Trade Republic oder Scalable Capital für ETF-Sparpläne ohne Ordergebühr ab 1 €. Bei größeren Summen ggf. Comdirect oder DKB für mehr Funktionsumfang. Keine Filialbanken — Konditionen sind schlechter.'
   - question: 'Soll ich in Münster Eigentum kaufen?'
     answer: 'Münster hat hohe Kaufpreise (Median rund 5.500–7.000 €/m² Stand 2025) und entsprechend lange Amortisationszeiten. Faustregel: Kaufen lohnt sich bei mindestens 10 Jahren Wohnzeit am Ort, 20–30 % Eigenkapital plus Kaufnebenkosten (rund 10–12 %), sicheres Einkommen. Im ersten Berufsjahr meist zu früh — erst Notgroschen aufbauen, Karriere stabilisieren, dann in Jahr 3–5 Eigenkapital aufbauen und Markt beobachten.'
 sources:
@@ -40,13 +40,13 @@ Was viele vergessen: Du kannst ab dem ersten Jahr eine Steuererklärung machen �
 
 ## 2. Wähle deine Krankenkasse bewusst
 
-Als Student warst du oft familienversichert oder in einer günstigen studentischen Kasse. Jetzt bist du regulär pflichtversichert — und hast sechs Monate Zeit, die Kasse zu wechseln.
+Als Student warst du oft familienversichert oder in einer günstigen studentischen Kasse. Jetzt bist du regulär pflichtversichert — und kannst zum Jobstart neu wählen: Nenne deinem Arbeitgeber die Kasse innerhalb von zwei Wochen, danach bist du zwölf Monate gebunden.
 
-Der Unterschied zwischen teuersten und günstigsten Kassen liegt bei ca. 2–3 % Zusatzbeitrag. Bei 3.500 Euro Brutto sind das 70–100 Euro pro Monat — über ein Jahr fast 1.000 Euro Unterschied. [Was beim Kassenwechsel zu beachten ist, erklärt dieser Artikel.](/blog/krankenkasse-wechseln-berufseinsteiger/)
+Der Unterschied zwischen teuersten und günstigsten Kassen liegt bei rund 2 Prozentpunkten Zusatzbeitrag. Bei 3.500 Euro Brutto sind das rund 70 Euro pro Monat, wovon du die Hälfte trägst — für dich gut 400 Euro Unterschied im Jahr. [Was beim Kassenwechsel zu beachten ist, erklärt dieser Artikel.](/blog/krankenkasse-wechseln-berufseinsteiger/)
 
 ## 3. Baue einen Notgroschen auf — sofort
 
-Bevor du irgendwas investierst: 3 Monatsnettogehälter auf einem Tagesgeldkonto. Nicht in ETFs, nicht in Aktien. Liquide und sicher.
+Bevor du irgendwas investierst: 3 Monatsausgaben auf einem Tagesgeldkonto. Nicht in ETFs, nicht in Aktien. Liquide und sicher.
 
 Dieser Puffer fängt auf, was das Leben nicht ankündigt: kaputte Waschmaschine, unerwartete Tierarztrechnung, kurze Arbeitslosigkeit zwischen zwei Jobs. Wer keinen Puffer hat, landet bei teuren Dispokrediten oder muss Anlagen zum falschen Zeitpunkt verkaufen.
 
@@ -70,7 +70,7 @@ Wer noch keine 25 ist, hat ab 2027 einen zusätzlichen Grund, nicht zu warten: D
 
 ## 6. Prüfe die betriebliche Altersvorsorge deines Arbeitgebers
 
-Fast jeder Arbeitgeber bietet bAV an — aber längst nicht jeder erklärt sie proaktiv. Frag in der ersten Woche nach. Wenn dein Arbeitgeber mindestens 15 % Zuschuss gibt und du sowieso Steuern sparst, ist die bAV oft attraktiver als ein privater Sparplan.
+Fast jeder Arbeitgeber bietet bAV an — aber längst nicht jeder erklärt sie proaktiv. Frag in der ersten Woche nach. Wenn dein Arbeitgeber mindestens 20 % Zuschuss gibt und du sowieso Steuern sparst, ist die bAV oft attraktiver als ein privater Sparplan.
 
 [Was die bAV wirklich bringt und wann sie sich lohnt, erklärt dieser Artikel.](/blog/betriebliche-altersvorsorge-erklaert/)
 

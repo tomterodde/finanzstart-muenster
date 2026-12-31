@@ -2,7 +2,7 @@
 title: 'Network Marketing: Wie das System funktioniert — und woran du dubiose Anbieter erkennst'
 description: 'Network Marketing einfach erklärt: wie MLM-Systeme funktionieren, was nach § 16 UWG legal ist und was nicht, und was regulierten Finanzvertrieb unterscheidet.'
 pubDate: '2026-06-17'
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Karriere & Einkommen'
 tldr: 'Network Marketing (Multi-Level-Marketing, MLM) ist Direktvertrieb über selbstständige Partner, die Produkte verkaufen und neue Partner anwerben, an deren Umsätzen sie mitverdienen. Das Modell ist legal, solange das Einkommen primär aus echtem Produktverkauf an Endkunden stammt. Strafbar wird es als Schneeballsystem (§ 16 Abs. 2 UWG), wenn primär die Anwerbung neuer Mitglieder vergütet wird oder Einstiegszahlungen das System finanzieren. Wichtigster Unterschied zum Finanz-Strukturvertrieb: Network Marketing kennt keine Zulassungspflicht — Finanzvermittler brauchen dagegen eine staatliche Erlaubnis (§ 34d/f GewO), IHK-Sachkunde und unterliegen Dokumentationspflichten.'
@@ -72,7 +72,7 @@ Strafbar wird das Modell als **progressive Kundenwerbung** (§ 16 Abs. 2 UWG) �
 | Endkunden kaufen, die keine Partner sind | "Kunden" sind fast nur die Partner selbst |
 | Kann dauerhaft am Markt bestehen | Kollabiert mathematisch zwingend |
 
-Ein Schneeballsystem braucht exponentiell neue Teilnehmer, um Auszahlungen zu finanzieren — bei nur 13 Verdopplungsrunden wäre rechnerisch die gesamte deutsche Bevölkerung Mitglied. Deshalb kollabieren diese Systeme immer, und deshalb stehen sie unter Strafe.
+Ein Schneeballsystem braucht exponentiell neue Teilnehmer, um Auszahlungen zu finanzieren — nach nur 27 Verdopplungsrunden wäre rechnerisch die gesamte deutsche Bevölkerung Mitglied. Deshalb kollabieren diese Systeme immer, und deshalb stehen sie unter Strafe.
 
 ### Ist Network Marketing in der Schweiz legal?
 

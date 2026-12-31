@@ -1,8 +1,8 @@
 ---
 title: 'Erbschaftssteuer: Freibeträge, Steuerklassen und Steuersätze in der Tabelle'
-description: 'Erbschaftssteuer-Freibeträge 2026: 500.000 € für Ehepartner, 400.000 € pro Kind. Alle Steuerklassen, Steuersätze und die 10-Jahres-Regel bei Schenkungen.'
+description: 'Erbschaftssteuer-Freibeträge 2027: 500.000 € für Ehepartner, 400.000 € pro Kind. Alle Steuerklassen, Steuersätze und die 10-Jahres-Regel bei Schenkungen.'
 pubDate: '2026-07-28'
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Vermögensaufbau'
 tldr: 'Die Erbschaftssteuer greift erst oberhalb persönlicher Freibeträge: 500.000 € für Ehepartner, 400.000 € pro Kind und Elternteil, 200.000 € für Enkel, aber nur 20.000 € für Geschwister und Unverheiratete (§ 16 ErbStG). Der Steuersatz hängt von Steuerklasse und Betrag ab — von 7 % bis 50 %. Alle Freibeträge lassen sich per Schenkung alle 10 Jahre neu nutzen.'
@@ -27,7 +27,7 @@ sources:
     year: 2024
 ---
 
-In Deutschland werden jedes Jahr Vermögen in dreistelliger Milliardenhöhe vererbt und verschenkt — und die Finanzämter setzten dafür zuletzt Erbschaft- und Schenkungsteuer von knapp 12 Milliarden Euro fest (Destatis). Trotzdem zahlt die Mehrheit der Erben: nichts.
+In Deutschland werden jedes Jahr Vermögen in dreistelliger Milliardenhöhe vererbt und verschenkt — und die Finanzämter setzten dafür zuletzt Erbschaft- und Schenkungsteuer von 21,4 Milliarden Euro fest (Destatis, 2025). Trotzdem zahlt die Mehrheit der Erben: nichts.
 
 Der Grund sind die persönlichen Freibeträge. Wer sie kennt, weiß ziemlich genau, ob ihn das Thema betrifft — und wer früh plant, kann auch größere Vermögen legal steuerfrei übertragen.
 
@@ -63,6 +63,7 @@ Besteuert wird nur, was den Freibetrag übersteigt. Der Satz steigt mit der Höh
 | 600.000 € | 15 % | 25 % | 30 % |
 | 6.000.000 € | 19 % | 30 % | 30 % |
 | 13.000.000 € | 23 % | 35 % | 50 % |
+| 26.000.000 € | 27 % | 40 % | 50 % |
 | über 26.000.000 € | 30 % | 43 % | 50 % |
 
 Rechenbeispiel: Eine Tochter erbt 550.000 €. Nach Abzug des Freibetrags von 400.000 € bleiben 150.000 € steuerpflichtig — Steuersatz in Klasse I: 11 %, also **16.500 € Erbschaftssteuer**. Effektiv sind das 3 % des gesamten Erbes.

@@ -2,9 +2,10 @@
 title: 'Inflation und Geldanlage: Warum Tagesgeld allein nicht reicht'
 description: 'Wie Inflation dein Vermögen still auffrisst — und welche Anlagen wirklich Schutz bieten. Mit konkreten Zahlen zur Kaufkraftwirkung.'
 pubDate: '2026-05-04'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Vermögensaufbau'
-tldr: 'Inflation in Deutschland laut Destatis 2022: 7,9 %, 2023: 5,9 %, 2024: 2,2 % — langfristiger Durchschnitt 2000-2024: rund 2 %. Formel: Reale Rendite = Nominalrendite − Inflationsrate. Bei 3 % Inflation verlieren 10.000 € unverzinsten Bargelds in 20 Jahren 45 % Kaufkraft (noch 5.537 € wert). Tagesgeld 3 % − 25 % Abgeltungssteuer = 2,25 % netto, minus 3 % Inflation = −0,75 % real. Effektive Inflationsschutz-Klassen: Aktien-ETFs (MSCI World 2000-2024 nominal 7,8 % p.a. laut DAI = real 5,6 % nach 2 % Durchschnittsinflation), Immobilien (Wohnimmobilien-Preisindex Destatis +85 % von 2010-2024), inflationsindexierte Anleihen/Linker (kupon koppelt an HVPI). Gold und Rohstoffe als Beimischung 5-10 %, nicht als Kern. Bargeld und klassische Lebensversicherungen mit Garantieverzinsung verlieren real.'
+tldr: 'Inflation in Deutschland laut Destatis 2022: 6,9 %, 2023: 5,9 %, 2024: 2,2 % — langfristiger Durchschnitt 2000-2024: rund 2 %. Formel: Reale Rendite = Nominalrendite − Inflationsrate. Bei 3 % Inflation verlieren 10.000 € unverzinsten Bargelds in 20 Jahren 45 % Kaufkraft (noch 5.537 € wert). Tagesgeld 3 % − 25 % Abgeltungssteuer = 2,25 % netto, minus 3 % Inflation = −0,75 % real. Effektive Inflationsschutz-Klassen: Aktien-ETFs (MSCI World 2000-2024 nominal 7,8 % p.a. laut DAI = real 5,7 % nach 2 % Durchschnittsinflation), Immobilien (Wohnimmobilien-Preisindex Destatis +85 % von 2010-2024), inflationsindexierte Anleihen/Linker (kupon koppelt an HVPI). Gold und Rohstoffe als Beimischung 5-10 %, nicht als Kern. Bargeld und klassische Lebensversicherungen mit Garantieverzinsung verlieren real.'
 faq:
   - question: 'Wie berechnet sich der Kaufkraftverlust durch Inflation?'
     answer: 'Kaufkraftformel: Heutiger Wert × (1 / (1 + Inflationsrate)^Jahre). Bei 3 % Inflation und 20 Jahren: 10.000 × (1 / 1,03^20) = 10.000 × 0,5537 = 5.537 €. Das heißt: 10.000 € heute können in 20 Jahren bei 3 % Inflation nur Waren im heutigen Wert von 5.537 € kaufen. Bei 2 % Inflation: 6.730 € Kaufkraft. Bei 4 %: 4.564 €. Inflation ist exponentiell — kleine Unterschiede im Prozentsatz haben große Langzeitwirkung.'
@@ -13,7 +14,7 @@ faq:
   - question: 'Reicht Tagesgeld mit 3 % Zinsen gegen Inflation?'
     answer: 'Nur bedingt. Rechnung: 3 % Zinsen − 25 % Abgeltungssteuer (§ 32d EStG, + 5,5 % Soli = 26,375 %) = rund 2,2 % Netto-Rendite. Bei 3 % Inflation bleibt real −0,8 %. Tagesgeld verliert also auch bei guter Verzinsung real an Wert. Tagesgeld ist die richtige Wahl für Notgroschen und kurzfristige Planungen (Anschaffungen 1-3 Jahre), aber nicht für langfristigen Vermögensaufbau. Für Anlagehorizont >10 Jahre: breit diversifizierte Aktien-ETFs als Kern, Tagesgeld als Liquiditätspuffer.'
   - question: 'Was passiert in Hochinflationsphasen wie 2022?'
-    answer: '2022 Inflation in Deutschland: 7,9 % (höchster Wert seit 1951, Destatis). Auswirkungen: Tagesgeld mit 0-1 % Zinsen verlor real rund 7 %. Aktienmärkte reagierten zweigeteilt — MSCI World fiel 2022 nominal 13 % (Ende 2021 auf Ende 2022), aber in USD 18 %. Immobilienpreise stagnierten erstmals seit 2010 (Destatis −3,6 % 2023). Gold stieg 2022 rund 1 % in Euro. Fazit: Breit diversifiziertes Portfolio hielt sich deutlich besser als Cash. 2024 ist Inflation auf 2,2 % zurückgekommen, aber Kaufkraftverlust der Hochjahre bleibt dauerhaft.'
+    answer: '2022 Inflation in Deutschland: 6,9 % (höchster Wert seit der Wiedervereinigung, Destatis). Auswirkungen: Tagesgeld mit 0-1 % Zinsen verlor real rund 6 %. Aktienmärkte reagierten zweigeteilt — MSCI World fiel 2022 nominal 13 % (Ende 2021 auf Ende 2022), aber in USD 18 %. Die Wohnimmobilienpreise fielen 2023 deutlich (Destatis −8,4 %). Gold stieg 2022 rund 6 % in Euro. Fazit: Breit diversifiziertes Portfolio hielt sich deutlich besser als Cash. 2024 ist Inflation auf 2,2 % zurückgekommen, aber Kaufkraftverlust der Hochjahre bleibt dauerhaft.'
   - question: 'Wie schütze ich mein Erspartes vor Inflation?'
     answer: 'Dreistufige Strategie: 1) Notgroschen (3 Monatsausgaben) auf Tagesgeld — akzeptiert kleinen realen Verlust für jederzeitige Verfügbarkeit. 2) Mittel- bis langfristiges Vermögen (>5 Jahre Anlagehorizont) in breit diversifizierte Aktien-ETFs (FTSE All-World, MSCI World) — historisch beste Inflationsschutzklasse. 3) Ergänzungen bei größerem Vermögen: Immobilien (selbst genutzt oder REITs), inflationsindexierte Anleihen, Gold 5-10 % als Krisenabsicherung. Nicht empfohlen: hohe Bargeldbestände, klassische Kapitallebensversicherungen, deren Garantiezins für Neuverträge seit 2025 bei höchstens 1,0 % liegt.'
 sources:
@@ -54,7 +55,7 @@ MSCI World ETF (historisch ~7 % nominal): 7 % – 3 % = **~4 % real** → Kaufkr
 
 ## Das Inflationsparadox beim Tagesgeld
 
-Aktuell bieten Tagesgeldkonten 2–3 % Zinsen. Das klingt nach Inflationsschutz. Aber:
+Ende 2026 bieten Tagesgeldkonten im Schnitt rund 2,2 % Zinsen, in der Spitze rund 4 %. Das klingt nach Inflationsschutz. Aber:
 - Zinserträge werden mit 25 % Abgeltungssteuer besteuert
 - Realer Ertrag nach Steuer: bei 3 % Zins und 3 % Inflation: 3 % × (1 - 0,25) = 2,25 % netto → **-0,75 % real**
 

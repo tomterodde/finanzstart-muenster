@@ -1,15 +1,15 @@
 ---
-title: 'Was kostet eine Berufsunfähigkeitsversicherung im Monat? (Tabelle 2026)'
+title: 'Was kostet eine Berufsunfähigkeitsversicherung im Monat? (Tabelle 2027)'
 description: 'Was kostet eine BU im Monat? Konkrete Tabelle nach Alter, Beruf und Versicherungssumme — plus Hebel zur Beitragsoptimierung.'
 pubDate: '2026-06-05'
-updatedDate: '2026-10-13'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 heroImageAlt: 'Was kostet eine Berufsunfähigkeitsversicherung im Monat'
 category: 'Einkommenssicherung'
-tldr: 'Eine BU kostet typischerweise 50–250 € pro Monat — die Spanne hängt von vier Hauptfaktoren ab: Eintrittsalter, Beruf (Risikoklasse), Versicherungssumme und Gesundheitszustand. Bürotätige zahlen mit 25 J. rund 50–80 €/Monat für 1.500 € BU-Rente. Handwerker zahlen mit 25 J. rund 100–160 €/Monat für die gleiche Rente. Mit jedem Lebensjahr steigt der Beitrag um rund 8–12 %. Akademiker in IT, Banking, Beratung profitieren von günstigeren Risikoklassen (45–80 €/Monat). Optimierungs-Hebel: jüngeres Eintrittsalter (Halbierung des Beitrags pro 10 Jahre früher), Beitragsdynamik (statt fester Beitrag), Risikoklassen-Optimierung durch Berufswechsel-Anzeige, Steuerersparsnis (Sonderausgaben-Abzug bis 1.900 € jährlich).'
+tldr: 'Eine BU kostet typischerweise 50–250 € pro Monat — die Spanne hängt von vier Hauptfaktoren ab: Eintrittsalter, Beruf (Risikoklasse), Versicherungssumme und Gesundheitszustand. Bürotätige zahlen mit 25 J. rund 50–80 €/Monat für 1.500 € BU-Rente. Handwerker zahlen mit 25 J. rund 100–160 €/Monat für die gleiche Rente. Mit jedem Lebensjahr steigt der Beitrag um rund 5–8 %. Akademiker in IT, Banking, Beratung profitieren von günstigeren Risikoklassen (45–80 €/Monat). Optimierungs-Hebel: jüngeres Eintrittsalter (10 Jahre früher sparen rund 35–40 % Beitrag), Beitragsdynamik (statt fester Beitrag), Risikoklassen-Optimierung durch Berufswechsel-Anzeige, Steuerersparsnis (Sonderausgaben-Abzug bis 1.900 € jährlich).'
 faq:
   - question: 'Was kostet eine BU im Monat?'
-    answer: 'Faustregel 2026: 50–250 € pro Monat für eine BU mit 1.500 € Monatsrente bis Renteneintritt 67 — abhängig von Alter, Beruf und Gesundheit. Konkrete Spannen für 1.500 € BU-Rente: 25 J. Bürotätig 50–80 €, 25 J. Handwerker 100–160 €, 35 J. Bürotätig 80–120 €, 45 J. Bürotätig 130–200 €, 50 J. Bürotätig 200–320 €. IT-Akademiker und Beratungsberufe haben oft die niedrigsten Beiträge (Risikogruppe 1+). Körperliche Berufe wie Dachdecker, Maurer, Pflege fallen in höhere Risikogruppen (3-4) mit 2–3-fachem Beitrag. Bei der Versicherungssumme gilt: Doppelte Rente kostet ungefähr doppelten Beitrag — keine Skaleneffekte.'
+    answer: 'Faustregel 2027: 50–250 € pro Monat für eine BU mit 1.500 € Monatsrente bis Renteneintritt 67 — abhängig von Alter, Beruf und Gesundheit. Konkrete Spannen für 1.500 € BU-Rente: 25 J. Bürotätig 50–80 €, 25 J. Handwerker 100–160 €, 35 J. Bürotätig 80–120 €, 45 J. Bürotätig 130–200 €, 50 J. Bürotätig 200–320 €. IT-Akademiker und Beratungsberufe haben oft die niedrigsten Beiträge (Risikogruppe 1+). Körperliche Berufe wie Dachdecker, Maurer, Pflege fallen in höhere Risikogruppen (3-4) mit 2–3-fachem Beitrag. Bei der Versicherungssumme gilt: Doppelte Rente kostet ungefähr doppelten Beitrag — keine Skaleneffekte.'
   - question: 'Wie viel sollte man für eine Berufsunfähigkeitsversicherung zahlen?'
     answer: 'Faustregel: 1–2 % des Nettoeinkommens für die BU. Bei 3.000 € Netto entsprechend 30–60 €/Monat — was bei jungen Bürotätigen für 1.500 € BU-Rente meist passt. Bei höheren Berufsrisiken oder höherem Sicherungsbedarf können 2–4 % notwendig sein. Wichtig: Der Beitrag selbst ist nicht der Maßstab — die Versicherungssumme muss zur tatsächlichen Versorgungslücke passen. Empfehlung: 60–80 % des aktuellen Nettoeinkommens als BU-Rente, mindestens 1.000 €/Monat. Wer für die "richtige" BU 2 % seines Nettos zahlen muss, sollte das nicht durch Reduzierung der Rentenhöhe sparen, sondern andere Konsumposten prüfen.'
   - question: 'Wie viel kostet eine BU für 40-Jährige?'
@@ -17,9 +17,9 @@ faq:
   - question: 'Was kostet eine Berufsunfähigkeitsversicherung mit 50 Jahren?'
     answer: 'Konkrete Beitragsspannen 50-Jährige für 1.500 € Monatsrente bis Renteneintritt 67: Bürotätig (Akademiker) 200–320 €/Monat. Lehrer, Beamte 220–340 €/Monat. Pflegekräfte 280–420 €/Monat. Handwerker 320–500 €/Monat. Mit 50 J. liegt der Beitrag rund 4-fach so hoch wie mit 25 J. Bei guter Gesundheit oft noch sinnvoll, aber Annahmequote sinkt auf rund 60–70 %. Bei Vorerkrankungen: Risikovoranfrage essenziell, sonst Ablehnung im HIS-System hinterlegt und erschwert Folgeanträge bei anderen Versicherern. Alternativen mit 50+: Grundfähigkeitsversicherung (30–50 % günstiger), Erwerbsunfähigkeitsversicherung (leichter zu bekommen), Dread Disease (Einmalzahlung statt Rente).'
   - question: 'Sind Beiträge zur Berufsunfähigkeitsversicherung steuerlich absetzbar?'
-    answer: 'Ja, als Sonderausgaben nach § 10 Abs. 1 Nr. 3a EStG — aber innerhalb des Höchstbetrags für sonstige Vorsorgeaufwendungen von 1.900 € (Single) bzw. 2.800 € (Verheiratete) pro Jahr. Wichtig: Dieser Höchstbetrag wird oft schon durch Krankenversicherungs- und Pflegeversicherungsbeiträge ausgeschöpft, sodass BU-Beiträge effektiv nicht mehr abziehbar sind. Bei Selbstständigen mit privater KV oft komplette Auslastung des Höchstbetrags durch KV-Beitrag. Praktische Konsequenz: Die Steuerersparsnis ist meist gering oder null. Bei Selbstständigen mit Rürup-Rente und entsprechender Steueroptimierung kann der Effekt aber positiv sein. Eine sachgemäße Steuerberechnung gehört in die Beratung.'
+    answer: 'Ja, als Sonderausgaben nach § 10 Abs. 1 Nr. 3a EStG — aber innerhalb des Höchstbetrags für sonstige Vorsorgeaufwendungen von 1.900 € pro Jahr (mit Arbeitgeberzuschuss oder Beihilfe) bzw. 2.800 € (ohne Zuschuss, z. B. Selbstständige); bei Zusammenveranlagung werden die Beträge beider Partner addiert. Wichtig: Dieser Höchstbetrag wird oft schon durch Krankenversicherungs- und Pflegeversicherungsbeiträge ausgeschöpft, sodass BU-Beiträge effektiv nicht mehr abziehbar sind. Bei Selbstständigen mit privater KV oft komplette Auslastung des Höchstbetrags durch KV-Beitrag. Praktische Konsequenz: Die Steuerersparsnis ist meist gering oder null. Bei Selbstständigen mit Rürup-Rente und entsprechender Steueroptimierung kann der Effekt aber positiv sein. Eine sachgemäße Steuerberechnung gehört in die Beratung.'
   - question: 'Welche Faktoren beeinflussen den BU-Beitrag?'
-    answer: 'Sechs Hauptfaktoren: 1) Eintrittsalter — der wichtigste Faktor. Mit 25 abschließen kostet rund die Hälfte gegenüber 35. 2) Beruf und Risikoklasse — Akademiker/Bürojobs in Klasse 1+ haben günstigste Beiträge, Handwerker und körperliche Berufe in Klasse 3-4 zahlen das 2–3-fache. 3) Versicherungssumme — höhere Rente kostet proportional mehr Beitrag. 4) Vertragsdauer — bis Renteneintritt 67 ist Standard, kürzere Laufzeit nur scheinbar günstiger. 5) Gesundheitszustand — Vorerkrankungen führen zu Risikozuschlägen oder Ausschlüssen. 6) Tarifqualität — Tarife mit besseren Bedingungen (Verzicht auf abstrakte Verweisung, Nachversicherungsgarantie) sind 10–15 % teurer, aber im Leistungsfall deutlich besser. Beitragsdynamik (jährliche Anpassung) reduziert den Einstiegsbeitrag.'
+    answer: 'Sechs Hauptfaktoren: 1) Eintrittsalter — der wichtigste Faktor. Mit 25 abschließen kostet rund ein Drittel weniger als mit 35. 2) Beruf und Risikoklasse — Akademiker/Bürojobs in Klasse 1+ haben günstigste Beiträge, Handwerker und körperliche Berufe in Klasse 3-4 zahlen das 2–3-fache. 3) Versicherungssumme — höhere Rente kostet proportional mehr Beitrag. 4) Vertragsdauer — bis Renteneintritt 67 ist Standard, kürzere Laufzeit nur scheinbar günstiger. 5) Gesundheitszustand — Vorerkrankungen führen zu Risikozuschlägen oder Ausschlüssen. 6) Tarifqualität — Tarife mit besseren Bedingungen (Verzicht auf abstrakte Verweisung, Nachversicherungsgarantie) sind 10–15 % teurer, aber im Leistungsfall deutlich besser. Beitragsdynamik (jährliche Anpassung) reduziert den Einstiegsbeitrag.'
 sources:
   - title: 'Stiftung Warentest BU-Versicherung Beitragsanalyse 2024'
     publisher: 'Stiftung Warentest Finanztest'
@@ -58,7 +58,7 @@ Annahme: Bürotätigkeit (Akademiker oder Verwaltung), Nichtraucher, ohne Vorerk
 | 45 Jahre | 130–200 € | rund 38.000 € | 2,5× |
 | 50 Jahre | 200–320 € | rund 47.000 € | 4,0× |
 | 55 Jahre | 320–500 € | rund 55.000 € | 6,4× |
-| 60 Jahre | 450–700 € | rund 60.000 € | 9,0× |
+| 60 Jahre | 450–700 € | rund 48.000 € | 9,0× |
 
 **Klare Erkenntnis:** Wer 10 Jahre länger wartet, zahlt nicht 10 % mehr — sondern oft 60–100 % mehr. Frühstart ist mathematisch der wichtigste Hebel.
 
@@ -94,7 +94,7 @@ Risikoklassen je Beruf — die meisten Versicherer arbeiten mit 4–5 Klassen.
 | 1.000 € | 45–70 € | rund 22.000 € |
 | 1.500 € | 60–95 € | rund 27.000 € |
 | 2.000 € | 80–130 € | rund 35.000 € |
-| 2.500 € | 100–160 € | rund 43.000 € |
+| 2.500 € | 100–160 € | rund 44.000 € |
 | 3.000 € | 120–195 € | rund 53.000 € |
 
 **Erkenntnis:** Der Beitrag steigt linear mit der Versicherungssumme. Doppelte Rente = doppelter Beitrag.
@@ -151,8 +151,10 @@ Gute Tarife mit umfassenden Bedingungen (Verzicht auf abstrakte Verweisung, Nach
 
 **Theoretisch absetzbar** als Sonderausgaben nach § 10 Abs. 1 Nr. 3a EStG — innerhalb des Höchstbetrags für sonstige Vorsorgeaufwendungen:
 
-- **1.900 €/Jahr** (Single, gesetzlich krankenversichert)
-- **2.800 €/Jahr** (Verheiratet, gemeinsam veranlagt)
+- **1.900 €/Jahr** pro Person mit Arbeitgeberzuschuss oder Beihilfe (z. B. Angestellte)
+- **2.800 €/Jahr** pro Person ohne Zuschuss (z. B. Selbstständige)
+
+Bei Zusammenveranlagung werden die Höchstbeträge beider Partner addiert.
 
 **Realität:** Dieser Höchstbetrag ist bei den meisten **bereits durch KV/PV-Beiträge ausgeschöpft**. Die Steuerersparsnis durch BU-Beiträge ist daher oft **null**.
 
@@ -177,7 +179,7 @@ Anders bei einer BU über Rürup oder bAV: Dort gilt die nachgelagerte Besteueru
 
 **Realistisch wirksame Hebel:**
 
-1. **Früh abschließen** — Hauptfaktor #1. Mit 25 abschließen halbiert den Beitrag gegenüber 35.
+1. **Früh abschließen** — Hauptfaktor #1. Mit 25 abschließen spart rund ein Drittel Beitrag gegenüber 35.
 2. **Tarifvergleich bei mehreren Anbietern** — Beitragsunterschied bei identischer Leistung kann 30–50 % betragen.
 3. **Risikoklassifizierung optimieren** — bei körperlichen Berufen verschiedene Versicherer parallel anfragen.
 4. **Beitragsdynamik nutzen** — niedriger Einstieg, parallele Steigerung mit Karriereentwicklung.
@@ -222,11 +224,11 @@ Die richtige Tarifauswahl, die richtige Versicherungssumme und die optimale Vert
 
 ## Fazit
 
-Eine BU kostet typischerweise 50–250 € pro Monat — die konkrete Höhe hängt von Eintrittsalter, Beruf, Versicherungssumme und Gesundheit ab. Der wichtigste Optimierungs-Hebel ist **früher Abschluss** — mit 25 zahlst du oft die Hälfte des 35-Jährigen-Beitrags.
+Eine BU kostet typischerweise 50–250 € pro Monat — die konkrete Höhe hängt von Eintrittsalter, Beruf, Versicherungssumme und Gesundheit ab. Der wichtigste Optimierungs-Hebel ist **früher Abschluss** — mit 25 zahlst du oft rund ein Drittel weniger als mit 35.
 
 **Drei nüchterne Erkenntnisse:**
 
-1. **Frühstart halbiert die Lebensbeiträge.** Mit jedem Jahr Wartezeit wird BU rund 8–12 % teurer.
+1. **Frühstart senkt die Lebensbeiträge.** Mit jedem Jahr Wartezeit wird BU rund 5–8 % teurer.
 2. **Beitrag ≠ Wert der Police.** Eine günstige BU mit zu niedriger Versicherungssumme oder schwachen Bedingungen ist im Ernstfall nutzlos.
 3. **Tarifvergleich ist Pflicht.** Beitragsunterschied bei identischer Leistung 30–50 %.
 

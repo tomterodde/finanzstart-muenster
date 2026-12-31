@@ -2,6 +2,7 @@
 title: 'Provision versteuern: Lohnsteuer, Sozialabgaben und die Märzklausel'
 description: 'Wie wird Provision versteuert? Lohnsteuer und Sozialabgaben für Angestellte, Einkommensteuer für Selbstständige und warum Vermittlung umsatzsteuerfrei ist.'
 pubDate: '2026-09-26'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 heroImageAlt: 'Provision versteuern — Lohnsteuer und Sozialabgaben auf Provisionszahlungen'
 category: 'Karriere & Einkommen'
@@ -14,9 +15,9 @@ faq:
   - question: 'Was ist die Märzklausel?'
     answer: 'Eine Sonderregel in § 23a Abs. 4 SGB IV: Eine Einmalzahlung zwischen dem 1. Januar und 31. März wird beitragsrechtlich dem letzten Abrechnungszeitraum des Vorjahres zugeordnet, wenn sie zusammen mit dem laufenden Entgelt die anteilige Beitragsbemessungsgrenze übersteigt. Für Vermittler mit Jahresabrechnung im Februar ist das relevant: Die Provision fällt dann unter die Bemessungsgrenzen des Vorjahres, nicht des laufenden Jahres.'
   - question: 'Müssen selbstständige Versicherungsvermittler Umsatzsteuer auf Provision zahlen?'
-    answer: 'Nein. Umsätze aus der Vermittlung von Versicherungen sind nach § 4 Nr. 11 UStG umsatzsteuerfrei — ohne Höchstbetrag und ohne Umsatzgrenze. Die Befreiung erfasst auch typische Nebentätigkeiten wie Bestandspflege und Schadenabwicklung. Wichtig: Sie gilt nur für die Vermittlungstätigkeit selbst. Wer daneben umsatzsteuerpflichtige Leistungen erbringt — etwa Seminare, Gutachten oder allgemeine Finanzberatung ohne Vermittlungsbezug —, muss diese getrennt behandeln.'
+    answer: 'Nein. Umsätze aus der Vermittlung von Versicherungen sind nach § 4 Nr. 11 UStG umsatzsteuerfrei — ohne Höchstbetrag und ohne Umsatzgrenze. Die Befreiung erfasst auch die Bestandspflege, die Schadenregulierung für Versicherer dagegen nicht (EuGH C-40/15, Aspiro). Wichtig: Sie gilt nur für die Vermittlungstätigkeit selbst. Wer daneben umsatzsteuerpflichtige Leistungen erbringt — etwa Seminare, Gutachten oder allgemeine Finanzberatung ohne Vermittlungsbezug —, muss diese getrennt behandeln.'
   - question: 'Gibt es einen Freibetrag auf Provisionen?'
-    answer: 'Keinen eigenen. Es gelten die allgemeinen Regeln: Der Grundfreibetrag liegt 2026 bei 12.348 € zu versteuerndem Einkommen, bei Zusammenveranlagung bei 24.696 €. Für Selbstständige kommt der Gewerbesteuerfreibetrag von 24.500 € hinzu. Einen Provisionsfreibetrag, wie ihn manche Vertriebsunterlagen andeuten, gibt es im deutschen Steuerrecht nicht.'
+    answer: 'Keinen eigenen. Es gelten die allgemeinen Regeln: Der Grundfreibetrag liegt bei 12.348 € zu versteuerndem Einkommen (Tarif 2026, gilt vorerst auch 2027), bei Zusammenveranlagung bei 24.696 €. Für Selbstständige kommt der Gewerbesteuerfreibetrag von 24.500 € hinzu. Einen Provisionsfreibetrag, wie ihn manche Vertriebsunterlagen andeuten, gibt es im deutschen Steuerrecht nicht.'
 sources:
   - title: 'Umsatzsteuergesetz (UStG) § 4 Nr. 11 — Steuerbefreiung für Versicherungsvertreter'
     publisher: 'Bundesministerium der Justiz'
@@ -89,7 +90,7 @@ Drei Größen bestimmen, was von der Bruttoprovision übrig bleibt:
 | Faktor | Angestellt | Selbstständig |
 |---|---|---|
 | Steuer | Lohnsteuerabzug direkt | Vorauszahlung + Nachzahlung |
-| Sozialabgaben | rund 20 % Arbeitnehmeranteil | freiwillig/privat, volle Last |
+| Sozialabgaben | rund 21–22 % Arbeitnehmeranteil | freiwillig/privat, volle Last |
 | Umsatzsteuer | nicht relevant | befreit nach § 4 Nr. 11 UStG |
 | Stornorisiko | Rückforderung möglich | Rückforderung möglich |
 

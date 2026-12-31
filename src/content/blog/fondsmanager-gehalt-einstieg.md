@@ -2,7 +2,7 @@
 title: 'Fondsmanager: Gehalt, Einstieg und der Weg ins Asset Management'
 description: 'Was verdient ein Fondsmanager in Deutschland, wie gelingt der Einstieg ins Asset Management und welche Rolle spielt der CFA? Gehaltstabelle und Karrierewege.'
 pubDate: '2026-08-03'
-updatedDate: '2026-11-08'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Karriere & Einkommen'
 tldr: 'Fondsmanager in Deutschland verdienen als Einsteiger (Analyst) rund 55.000–75.000 €, als Portfoliomanager 90.000–150.000 € und in Senior-Positionen 150.000–300.000 € plus Bonus. Der Einstieg läuft über Trainee-Programme der großen Fondsgesellschaften, Research-Positionen und häufig den CFA-Abschluss — der Arbeitsmarkt ist klein und kompetitiv.'
@@ -19,9 +19,9 @@ sources:
   - title: 'Jahrbuch und Statistiken zur deutschen Fondsbranche'
     publisher: 'BVI Bundesverband Investment und Asset Management'
     year: 2025
-  - title: 'Gehaltsreport Banken und Finanzdienstleistungen'
+  - title: 'Verdienste nach Branchen und Berufen'
     publisher: 'Statistisches Bundesamt (Destatis)'
-    year: 2024
+    url: 'https://www.destatis.de/DE/Themen/Arbeit/Verdienste/_inhalt.html'
 ---
 
 Über 4 Billionen Euro verwaltet die deutsche Fondsbranche laut BVI — und irgendjemand muss entscheiden, wohin dieses Geld fließt. Genau das ist der Job des Fondsmanagers: einer der prestigeträchtigsten und zugleich am härtesten umkämpften Berufe der Finanzwelt.

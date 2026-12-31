@@ -2,12 +2,13 @@
 title: 'NV-Bescheinigung beantragen: Wann sie mehr bringt als der Freistellungsauftrag'
 description: 'Die NV-Bescheinigung befreit Kapitalerträge unbegrenzt vom Steuerabzug. Voraussetzungen, Formular NV 1 A, Gültigkeit und Unterschied zum Freistellungsauftrag.'
 pubDate: '2026-10-18'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Vermögensaufbau'
-tldr: 'Die Nichtveranlagungsbescheinigung (NV-Bescheinigung) setzt den Abzug von Abgeltungsteuer auf Kapitalerträge vollständig aus — anders als der Freistellungsauftrag, der nur bis zum Sparerpauschbetrag von 1.000 Euro (2.000 Euro bei Zusammenveranlagung) wirkt. Voraussetzung ist, dass das zu versteuernde Einkommen voraussichtlich unter dem Grundfreibetrag bleibt: 2026 sind das 12.348 Euro für Alleinstehende und 24.696 Euro bei Zusammenveranlagung. Beantragt wird sie mit dem Vordruck NV 1 A beim Finanzamt, ausgestellt wird sie für maximal drei Jahre. Pro Person und Bank gilt entweder Freistellungsauftrag oder NV-Bescheinigung, nicht beides.'
+tldr: 'Die Nichtveranlagungsbescheinigung (NV-Bescheinigung) setzt den Abzug von Abgeltungsteuer auf Kapitalerträge vollständig aus — anders als der Freistellungsauftrag, der nur bis zum Sparerpauschbetrag von 1.000 Euro (2.000 Euro bei Zusammenveranlagung) wirkt. Voraussetzung ist, dass das zu versteuernde Einkommen voraussichtlich unter dem Grundfreibetrag bleibt: 2026 und vorerst auch 2027 sind das 12.348 Euro für Alleinstehende und 24.696 Euro bei Zusammenveranlagung. Beantragt wird sie mit dem Vordruck NV 1 A beim Finanzamt, ausgestellt wird sie für maximal drei Jahre. Pro Person und Bank gilt entweder Freistellungsauftrag oder NV-Bescheinigung, nicht beides.'
 faq:
   - question: 'Wer bekommt eine NV-Bescheinigung?'
-    answer: 'Wer voraussichtlich keine Einkommensteuer zahlen wird, weil das zu versteuernde Einkommen unter dem Grundfreibetrag bleibt — 2026 also unter 12.348 Euro für Alleinstehende beziehungsweise 24.696 Euro bei Zusammenveranlagung. In der Praxis betrifft das vor allem Kinder mit eigenem Depot, Studierende, Rentnerinnen und Rentner mit kleiner Rente sowie Menschen mit geringem Einkommen und nennenswertem Kapitalvermögen.'
+    answer: 'Wer voraussichtlich keine Einkommensteuer zahlen wird, weil das zu versteuernde Einkommen unter dem Grundfreibetrag bleibt — 2026 und vorerst auch 2027 also unter 12.348 Euro für Alleinstehende beziehungsweise 24.696 Euro bei Zusammenveranlagung. In der Praxis betrifft das vor allem Kinder mit eigenem Depot, Studierende, Rentnerinnen und Rentner mit kleiner Rente sowie Menschen mit geringem Einkommen und nennenswertem Kapitalvermögen.'
   - question: 'Wie lange ist eine NV-Bescheinigung gültig?'
     answer: 'In der Regel drei Jahre. Danach muss sie neu beantragt werden, sofern die Voraussetzungen weiterhin vorliegen. Wichtig ist die umgekehrte Pflicht: Ändern sich die Verhältnisse und übersteigt das Einkommen den Grundfreibetrag, musst du das dem Finanzamt anzeigen — die Bescheinigung wird dann widerrufen und zu viel freigestellte Erträge werden im Rahmen der Veranlagung nachversteuert.'
   - question: 'Was ist der Unterschied zum Freistellungsauftrag?'
@@ -50,7 +51,7 @@ Der Grund ist systematisch einleuchtend: Wer ohnehin keine Einkommensteuer zahle
 
 ## Wer sie bekommt
 
-Die Voraussetzung ist eine Prognose: Das **zu versteuernde Einkommen** muss voraussichtlich unter dem Grundfreibetrag bleiben. Für 2026 sind das **12.348 Euro** für Alleinstehende und **24.696 Euro** bei Zusammenveranlagung.
+Die Voraussetzung ist eine Prognose: Das **zu versteuernde Einkommen** muss voraussichtlich unter dem Grundfreibetrag bleiben. Für 2026 und vorerst auch 2027 sind das **12.348 Euro** für Alleinstehende und **24.696 Euro** bei Zusammenveranlagung.
 
 Entscheidend ist dabei das gesamte Einkommen, nicht nur die Kapitalerträge. Typische Konstellationen:
 

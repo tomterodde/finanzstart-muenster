@@ -2,7 +2,7 @@
 title: 'Rentenlücke berechnen: Formel, Tabelle & kostenloser Rechner (2027)'
 description: 'Rentenlücke berechnen in 4 Schritten: Formel, Beispieltabelle nach Bruttogehalt und kostenloser Rechner. So weißt du schnell, wie viel du vorsorgen musst.'
 pubDate: '2026-04-30'
-updatedDate: '2026-12-30'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Altersvorsorge'
 tldr: 'Rentenlücke = Nettobedarf im Alter (70–80 % des heutigen Nettos) minus gesetzliche Nettorente. Bei 3.500 € Brutto / 2.330 € Netto heute liegt die typische Lücke 2027 bei rund 660 €/Monat — das entspricht rund 200.000 € Kapitalbedarf (4 %-Entnahme) oder rund 110 € Sparrate pro Monat bei 7 % Rendite über 35 Jahre, ohne Inflation gerechnet. Den kostenlosen Rechner findest du unter /rentenluecke-rechner.'
@@ -52,7 +52,7 @@ sources:
 
 „Du hast eine Rentenlücke." Diesen Satz hört fast jeder Berufseinsteiger irgendwann — meistens in einem Beratungsgespräch. Was er **konkret bedeutet** und **wie groß deine persönliche Lücke wirklich ist**, bleibt aber oft vage. Dabei ist die Rentenlücke der wichtigste Ausgangspunkt für jede Altersvorsorge-Entscheidung. Ohne diese Zahl planst du im Blindflug.
 
-In diesem Artikel zeigst du dir Schritt für Schritt, **wie du deine Rentenlücke selbst berechnest** — mit Formel, aktuellen Zahlen (Stand 2027) und Beispieltabellen für verschiedene Einkommen. Wenn du es schnell willst: Nutze den [kostenlosen Rentenlücken-Rechner](/rentenluecke-rechner/) — er liefert dir das Ergebnis in 60 Sekunden.
+In diesem Artikel siehst du Schritt für Schritt, **wie du deine Rentenlücke selbst berechnest** — mit Formel, aktuellen Zahlen (Stand 2027) und Beispieltabellen für verschiedene Einkommen. Wenn du es schnell willst: Nutze den [kostenlosen Rentenlücken-Rechner](/rentenluecke-rechner/) — er liefert dir das Ergebnis in 60 Sekunden.
 
 ## Schnellzugang: Rechner statt Rechnen
 
@@ -190,18 +190,18 @@ Das hängt von **Startalter, Renditeerwartung und Ansparzeit** ab. Beispiel-Tabe
 Die ehrliche Antwort: Mit einer **Kombination** aus mehreren Bausteinen — nicht mit einem einzelnen Produkt. Welche Bausteine in welcher Gewichtung passen, hängt von Steuersituation, Familienstand, Erwerbsstatus und Sicherheitsbedürfnis ab. Das gehört in ein Beratungsgespräch. Die fünf typischen Bausteine im Überblick:
 
 ### 1. Fondsgebundene Privatrente (Flex)
-Verbindet **Renditechance aus Fonds** mit **lebenslanger Rentengarantie**, garantiertem Rentenfaktor und steuerbegünstigter Auszahlung (Halbeinkünfteverfahren ab 62 Jahren bei mindestens 12 Jahren Vertragslaufzeit). Pfändungsschutz inklusive, Verbindlichkeit beim Sparen — ein wesentlicher Vorteil gegenüber dem freiwilligen ETF-Sparplan. Für nahezu jede Altersvorsorge-Strategie ein Standard-Baustein, weil **nur eine Rentenversicherung das Langlebigkeitsrisiko absichert**.
+Verbindet **Renditechance aus Fonds** mit **lebenslanger Rentengarantie**, garantiertem Rentenfaktor und steuerbegünstigter Auszahlung (Rente nur mit dem Ertragsanteil; Kapitalauszahlung zur Hälfte steuerfrei ab 62 Jahren bei mindestens 12 Jahren Laufzeit). Pfändungsschutz inklusive, Verbindlichkeit beim Sparen — ein wesentlicher Vorteil gegenüber dem freiwilligen ETF-Sparplan. Für nahezu jede Altersvorsorge-Strategie ein Standard-Baustein, weil **nur eine Rentenversicherung das Langlebigkeitsrisiko absichert**.
 
 ### 2. Riester-Rente
-Sehr stark unterschätzt. Vorteile: **Grund- und Kinderzulagen** (175 € bzw. 300 € pro Kind ab Geburtsjahr 2008), **Sonderausgaben-Abzug bis 2.100 €/Jahr**, **100 % Beitragsgarantie**, **Pfändungsschutz**, **Hartz-IV-Schutz**. Für nahezu alle sozialversicherungspflichtig Beschäftigten ein lohnender Baustein — Ausnahmen sind individuell zu prüfen. [Wann sich Riester lohnt →](/blog/riester-rente-lohnt-sich/)
+Seit 2027 nur noch für Bestandsverträge. Vorteile: **Grund- und Kinderzulagen** (175 € bzw. 300 € pro Kind ab Geburtsjahr 2008), **Sonderausgaben-Abzug bis 2.100 €/Jahr**, **100 % Beitragsgarantie**, **Pfändungsschutz**, **Schutz vor Anrechnung beim Grundsicherungsgeld**. Ob sich dein bestehender Vertrag lohnt, ist individuell zu prüfen. [Wann sich Riester lohnt →](/blog/riester-rente-lohnt-sich/)
 
-> **Riester ab 2027:** Neue Verträge nach dem bisherigen Riester-Modell sind nur bis zum 31. Dezember 2026 möglich. Danach treten geförderte Nachfolger an ihre Stelle: das [Altersvorsorgedepot](/blog/altersvorsorgedepot-2027-neue-foerderung/) ohne Garantie oder ein Garantieprodukt, das 80 % oder 100 % deiner Beiträge absichert. Hast du schon einen Riester-Vertrag, läuft er mit der bisherigen Förderung weiter, solange du keinen neuen geförderten Vertrag abschließt: Damit endet die alte Förderung [endgültig für alle deine Riester-Verträge](/blog/riester-jetzt-noch-abschliessen-vertragsschutz/). [Weiterlaufen lassen oder wechseln? →](/blog/riester-bestandsvertrag-altersvorsorgedepot-wechseln/)
+> **Riester ab 2027:** Neue Verträge nach dem bisherigen Riester-Modell waren nur bis zum 31. Dezember 2026 möglich. Seitdem treten geförderte Nachfolger an ihre Stelle: das [Altersvorsorgedepot](/blog/altersvorsorgedepot-2027-neue-foerderung/) ohne Garantie oder ein Garantieprodukt, das 80 % oder 100 % deiner Beiträge absichert. Hast du schon einen Riester-Vertrag, läuft er mit der bisherigen Förderung weiter, solange du keinen neuen geförderten Vertrag abschließt: Damit endet die alte Förderung [endgültig für alle deine Riester-Verträge](/blog/riester-jetzt-noch-abschliessen-vertragsschutz/). [Weiterlaufen lassen oder wechseln? →](/blog/riester-bestandsvertrag-altersvorsorgedepot-wechseln/)
 
 ### 3. Betriebliche Altersvorsorge (bAV)
 Steuer- und sozialversicherungsfrei in der Ansparphase. Lohnt sich besonders bei **adäquatem Arbeitgeberzuschuss**. [Lohnt sich die bAV mit Arbeitgeberzuschuss? →](/blog/bav-lohnt-sich-arbeitgeberzuschuss/) · [Wann lohnt sich die bAV NICHT? →](/blog/bav-nachteile-fuer-wen-lohnt-es-nicht/)
 
 ### 4. Rürup-Rente / Basisrente
-Vor allem für **Selbstständige** (die keinen Zugang zu Riester haben) und **Spitzenverdiener** interessant — bis zu 32.308 € (2027) jährlich steuerlich absetzbar. [Rürup-Rente: Für wen lohnt sie sich? →](/blog/privatrente-rurup-fuer-wen/)
+Vor allem für **Selbstständige** (für die es neben dem Altersvorsorgedepot ab 2027 eine zweite geförderte Option ist) und **Spitzenverdiener** interessant — bis zu 32.308 € (2027) jährlich steuerlich absetzbar. [Rürup-Rente: Für wen lohnt sie sich? →](/blog/privatrente-rurup-fuer-wen/)
 
 ### 5. ETF-Sparplan
 Maximale Flexibilität und niedrige Kosten — aber **ein Anlageinstrument, keine Altersvorsorgelösung mit Rentengarantie**. Eignet sich gut **als Ergänzung** zur rentenversicherungsbasierten Grundstruktur, nicht als Ersatz. Der häufige Renditevergleich „ETF vs. Privatrente" ist methodisch unfair, weil er Verrentungsoption, Garantien und Steuervorteile ausblendet. [Private Rentenversicherung vs. ETF — sauberer Vergleich →](/blog/private-rentenversicherung-vs-etf/)

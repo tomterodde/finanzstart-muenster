@@ -2,20 +2,20 @@
 title: 'Private Equity einfach erklärt: Was hinter PE-Firmen steckt'
 description: 'Was Private Equity macht, wie ein typischer Buyout funktioniert und warum PE-Firmen die Wirtschaft prägen: Grundlagen für BWL-Studenten und Berufseinsteiger.'
 pubDate: '2026-06-03'
-updatedDate: '2026-08-25'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 heroImageAlt: 'Private Equity Grundlagen — Symbolbild Finanzwelt'
 category: 'Private Equity'
 tldr: 'Private Equity (PE) bezeichnet Eigenkapital-Beteiligungen an nicht-börsennotierten Unternehmen. PE-Firmen sammeln Kapital von institutionellen Investoren in geschlossenen Fonds, kaufen Unternehmen mehrheitlich (oft kreditfinanziert als "Leveraged Buyout"), optimieren sie operativ und verkaufen sie nach 4–7 Jahren wieder. Globales PE-Volumen 2025: rund 8,5 Billionen US-Dollar Assets under Management laut Preqin.'
 faq:
   - question: 'Was unterscheidet Private Equity von einer normalen Aktien-Investition?'
-    answer: 'Aktien (Public Equity) werden an der Börse gehandelt — täglich liquide, Kursbildung in Echtzeit, jeder kann ab 1 € kaufen. Private Equity ist Eigenkapital an nicht-börsennotierten Firmen. Geld ist 7–10 Jahre gebunden, keine tägliche Bewertung, Mindestanlage typisch ab 200.000 € (institutionell) oder 10.000 € (über ELTIF-Vehikel). Dafür höhere Renditeerwartung: PE-Fonds erreichten laut Cambridge Associates langfristig rund 13–15 % p.a. netto, der MSCI World rund 8 % p.a.'
+    answer: 'Aktien (Public Equity) werden an der Börse gehandelt — täglich liquide, Kursbildung in Echtzeit, jeder kann ab 1 € kaufen. Private Equity ist Eigenkapital an nicht-börsennotierten Firmen. Geld ist 7–10 Jahre gebunden, keine tägliche Bewertung, Mindestanlage typisch ab 200.000 € (institutionell); über ELTIF-Vehikel je nach Anbieter schon ab 1 €. Dafür höhere Renditeerwartung: PE-Fonds erreichten laut Cambridge Associates über 20 bis 25 Jahre rund 11 bis 14 % p.a. netto (in US-Dollar), ein vergleichbares Investment in den MSCI ACWI rund 9 bis 9,5 % p.a. (Stand 30.06.2026).'
   - question: 'Wie verdient eine PE-Firma Geld?'
     answer: 'Zwei Einnahmequellen: 1) Management Fee von rund 2 % auf das verwaltete Kapital pro Jahr — laufende Vergütung für Verwaltung und Personal. 2) Carried Interest, meist 20 % der Gewinne oberhalb einer Hurdle Rate von 8 %. Dieses Modell heißt "2 and 20". Bei einem 1-Mrd.-Fonds mit Verdopplung verdient die PE-Firma allein durch den Carry rund 200 Mio. € — verteilt auf wenige Partner extrem lukrativ.'
   - question: 'Was ist ein Leveraged Buyout (LBO)?'
-    answer: 'Der klassische PE-Deal. Beispiel: Eine PE-Firma kauft ein Unternehmen für 1 Mrd. € — finanziert durch 300 Mio. € Eigenkapital aus dem Fonds und 700 Mio. € Bankkredit (Leverage). Die Schulden landen am Zielunternehmen, das sie aus seinem Cashflow tilgt. Steigt der Unternehmenswert in 5 Jahren auf 1,5 Mrd. €, gehen 800 Mio. € Wertzuwachs (1,5 Mrd. minus Restschulden) an den Eigenkapitalgeber — bei nur 300 Mio. € Einsatz. Das ist die Hebelwirkung, die PE-Renditen treibt.'
+    answer: 'Der klassische PE-Deal. Beispiel: Eine PE-Firma kauft ein Unternehmen für 1 Mrd. € — finanziert durch 300 Mio. € Eigenkapital aus dem Fonds und 700 Mio. € Bankkredit (Leverage). Die Schulden landen am Zielunternehmen, das sie aus seinem Cashflow tilgt. Steigt der Unternehmenswert in 5 Jahren auf 1,5 Mrd. €, und sind bis dahin 200 Mio. € Schulden getilgt, ist das Eigenkapital 1 Mrd. € wert (1,5 Mrd. minus 500 Mio. € Restschuld) — bei nur 300 Mio. € Einsatz. Das ist die Hebelwirkung, die PE-Renditen treibt.'
   - question: 'Warum ist Private Equity für BWL-Studenten interessant?'
-    answer: 'Drei Gründe: 1) Karriere-Prestige — PE gilt als finanzielle Königsdisziplin nach Investment Banking, mit Einstiegsgehältern von 100.000–150.000 € plus Bonus für Associates in München, Frankfurt und London. 2) Themen-Mix — operatives Verständnis, Finanzanalyse, M&A, Strategie kommen in jedem Deal zusammen. 3) Hebel-Effekt im Lebenslauf — wer 2–3 Jahre PE macht, hat Türen zu Hedgefonds, Family Offices und C-Level-Positionen offen.'
+    answer: 'Drei Gründe: 1) Karriere-Prestige — PE gilt als finanzielle Königsdisziplin nach Investment Banking, mit einer Gesamtvergütung von rund 150.000–250.000 € inklusive Bonus für Associates in München, Frankfurt und London. 2) Themen-Mix — operatives Verständnis, Finanzanalyse, M&A, Strategie kommen in jedem Deal zusammen. 3) Hebel-Effekt im Lebenslauf — wer 2–3 Jahre PE macht, hat Türen zu Hedgefonds, Family Offices und C-Level-Positionen offen.'
 sources:
   - title: 'Private Capital Industry Report 2025'
     publisher: 'Preqin'
@@ -64,7 +64,7 @@ Steigt der Unternehmenswert in 5 Jahren auf **1.500 Mio. €** und sind 200 Mio.
 - Verkaufserlös minus Restschulden: 1.500 − 500 = **1.000 Mio. € Eigenkapitalwert**
 - Auf 300 Mio. € Einsatz = **3,3x Money Multiple, ca. 27 % IRR**
 
-Ohne Fremdkapital wäre dieselbe Wertsteigerung nur eine 1,5x-Verdopplung gewesen. Genau diese Hebelwirkung ist es, die PE-Renditen historisch über dem Aktienmarkt hält.
+Ohne Fremdkapital wäre dieselbe Wertsteigerung nur ein Money Multiple von 1,5x gewesen. Genau diese Hebelwirkung ist es, die PE-Renditen historisch über dem Aktienmarkt hält.
 
 ## Die "2 and 20"-Vergütung
 
@@ -77,9 +77,9 @@ Dieses Modell ist der Grund, warum PE-Partner zu den bestverdienenden Berufsgrup
 
 ## Was PE für die deutsche Wirtschaft bedeutet
 
-PE-Firmen sind in Deutschland inzwischen ein zentraler Eigentümer-Typ. Laut **Bundesverband Beteiligungskapital (BVK)** waren 2024 rund 11.000 deutsche Unternehmen mit über 1,5 Millionen Beschäftigten in PE-Hand — vom Mittelständler bis zum DAX-Unternehmen.
+PE-Firmen sind in Deutschland inzwischen ein zentraler Eigentümer-Typ. Laut **Bundesverband Beteiligungskapital (BVK)** halten Beteiligungsgesellschaften in Deutschland mehr als 6.500 Portfoliounternehmen mit rund 1,6 Millionen Beschäftigten (Stand März 2026) — vom Start-up bis zum großen Mittelständler.
 
-Bekannte Beispiele: TK Maxx, Birkenstock (vor IPO), Springer Verlag, Stada, Techem. Wenn du in Münster im Supermarkt einkaufst, einen Handwerker bestellst oder ein Mittelstandsunternehmen besuchst — die Wahrscheinlichkeit ist hoch, dass irgendwo im Eigentümerstamm eine PE-Firma sitzt.
+Bekannte Beispiele: Birkenstock, Springer Nature, Stada, Techem. Wenn du in Münster im Supermarkt einkaufst, einen Handwerker bestellst oder ein Mittelstandsunternehmen besuchst — die Wahrscheinlichkeit ist hoch, dass irgendwo im Eigentümerstamm eine PE-Firma sitzt.
 
 ## Kritik und Risiken
 

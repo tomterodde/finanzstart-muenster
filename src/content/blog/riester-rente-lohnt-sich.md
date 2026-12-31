@@ -2,7 +2,7 @@
 title: 'Riester-Rente: Lohnt sie sich 2027 noch?'
 description: 'Neue Riester-Verträge gibt es ab 2027 nicht mehr. Wann sich dein bestehender Vertrag weiter lohnt: alte und neue Zulagen im Vergleich, mit Rechenbeispielen.'
 pubDate: '2026-04-08'
-updatedDate: '2026-12-30'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Altersvorsorge'
 tldr: 'Ein bestehender Riester-Vertrag lohnt sich 2027 für viele weiter: Zulagen, Steuervorteil, 100 % Beitragsgarantie und lebenslange Rente bleiben erhalten. Besonders stark ist die alte Förderung für Eltern mit kleinem Einkommen, denen 60 € Eigenbeitrag im Jahr für die vollen Zulagen reichen. Bei mittleren Einkommen sind die neuen Zulagen oft höher. Du kannst sie ab 2027 auch im alten Vertrag bekommen, ohne ihn zu wechseln, aber nicht mehr zurück. Neue Verträge nach dem bisherigen Modell sind nur bis zum 31. Dezember 2026 möglich.'
@@ -83,7 +83,7 @@ Zwei Punkte solltest du vorher kennen:
 Dein Vertrag besteht nicht nur aus Förderung. Drei Eigenschaften bietet ein normaler ETF-Sparplan nicht:
 
 - **100 % Beitragsgarantie:** Zu Rentenbeginn sind mindestens deine Einzahlungen und die Zulagen da. Fondsgebundene Tarife sichern das oft über ein Wertsicherungsverfahren ab, [zum Beispiel iCPPI](/blog/icppi-einfach-erklaert/).
-- **Schutz in der Ansparphase:** Gefördertes Riester-Guthaben ist vor Pfändung geschützt und zählt bei der Grundsicherung für Arbeitsuchende (Bürgergeld) nicht als verwertbares Vermögen.
+- **Schutz in der Ansparphase:** Gefördertes Riester-Guthaben ist vor Pfändung geschützt und zählt beim Grundsicherungsgeld nicht als verwertbares Vermögen.
 - **Lebenslange Rente:** Das Geld kann nicht ausgehen, egal wie alt du wirst. Bei einem Entnahmeplan trägst du dieses Risiko selbst.
 
 Dazu kommen die Zusagen aus deinem Vertrag. Ein hoher Garantiezins oder Rentenfaktor kann mehr wert sein als ein paar Hundert Euro Zulage im Jahr, und beides verlierst du bei einem Wechsel.

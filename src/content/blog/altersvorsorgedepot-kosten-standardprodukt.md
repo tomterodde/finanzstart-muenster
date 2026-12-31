@@ -2,7 +2,7 @@
 title: 'Altersvorsorgedepot Kosten: Was der 1-%-Kostendeckel wirklich bedeutet'
 description: 'Das Standardprodukt beim Altersvorsorgedepot ist auf 1,0 % Kosten pro Jahr gedeckelt. Was das gegenüber Riester-Altverträgen und ETF-Sparplänen bedeutet.'
 pubDate: '2026-08-31'
-updatedDate: '2026-09-22'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Altersvorsorge'
 tldr: 'Das staatliche Standardprodukt beim Altersvorsorgedepot ist gesetzlich auf maximal 1,0 % p.a. Gesamtkosten gedeckelt — reduziert gegenüber dem ursprünglichen Entwurf von 1,5 %. Zum Vergleich: klassische Riester-Versicherungsverträge liegen häufig bei 1,5–3 % effektiven Kosten, ein reiner ETF-Sparplan bei einem günstigen Broker dagegen oft nur bei 0,1–0,3 % (Fonds-TER), allerdings ohne jede staatliche Förderung. Stand September 2026: Das Altersvorsorgereformgesetz ist verkündet (BGBl. 2026 I Nr. 156 vom 29.5.2026) und der 1,0-%-Deckel steht damit im Gesetz. Das Zertifizierungsverfahren beim Bundeszentralamt für Steuern läuft, öffentlich bestätigte Produktfreigaben gibt es noch nicht. Erste Anbieter nennen bereits konkrete Zahlen deutlich unterhalb des Deckels — Scalable Capital 0,15 % p.a. für die ETF-Kosten (Startjahr 0 %), quirion 0,07–0,08 %.'
@@ -27,7 +27,7 @@ Eine gute Förderung nützt wenig, wenn hohe laufende Kosten sie auffressen — 
 
 Jeder zertifizierte Anbieter muss ein staatlich definiertes **Standardprodukt** anbieten, dessen Gesamtkosten auf maximal **1,0 % pro Jahr** begrenzt sind. Ursprünglich hatte der Gesetzentwurf 1,5 % vorgesehen — der Finanzausschuss des Bundestags hat den Deckel kurz vor der finalen Abstimmung im März 2026 weiter abgesenkt.
 
-Wichtig: Der Deckel gilt für das **Standardprodukt**. Anbieter können daneben eigene, individuellere Varianten mit abweichender Kostenstruktur anbieten — etwa mit unterschiedlichen Garantie-Bausteinen oder aktiverer Fondsauswahl. Wer sich nicht aktiv für ein anderes Produkt entscheidet, landet automatisch im kostengünstigen Standardprodukt — ähnlich wie beim schwedischen PPM-System, das als Vorbild diente.
+Wichtig: Der Deckel gilt für das **Standardprodukt**. Anbieter können daneben eigene, individuellere Varianten mit abweichender Kostenstruktur anbieten — etwa mit unterschiedlichen Garantie-Bausteinen oder aktiverer Fondsauswahl. Automatisch landet darin aber niemand: Auch für das Standardprodukt schließt du selbst einen Vertrag ab. Es soll, ähnlich dem schwedischen Vorbild, eine einfache Basiswahl ohne großen Vergleichsaufwand sein.
 
 ## Einordnung: teuer oder günstig?
 

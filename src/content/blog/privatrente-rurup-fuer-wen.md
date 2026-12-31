@@ -2,21 +2,21 @@
 title: 'Rürup vs. ETF-Sparplan: Die Steuerrechnung im Vergleich'
 description: 'Rürup oder ETF-Sparplan? Steuerrechnung über 30 Jahre — und warum die beiden unterschiedliche Aufgaben erfüllen und ein reiner Renditevergleich zu kurz greift.'
 pubDate: '2026-05-08'
-updatedDate: '2026-06-17'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Altersvorsorge'
-tldr: 'Rürup und ETF-Sparplan lösen unterschiedliche Aufgaben: Der ETF-Sparplan ist flexibler, kostengünstiger Vermögensaufbau (Erträge mit ~18,5 % belastet, jederzeit verfügbar, vererbbar). Die Rürup-Rente ist ein Verrentungsinstrument mit lebenslanger Rentengarantie, hoher Absetzbarkeit (2025 bis 29.344 € Single, § 10 EStG) und Pfändungsschutz (§ 851c ZPO). Ein reiner Rendite- oder Endkapitalvergleich greift zu kurz, weil er die lebenslange Absicherung des Langlebigkeitsrisikos ausblendet — ein ETF-Topf kann sich erschöpfen, die Rürup-Rente nie. Welche Gewichtung oder Kombination passt, hängt von Steuersatz, Produktkosten, Liquiditätsbedarf und Sicherheitsbedürfnis ab und gehört in eine individuelle Beratung.'
+tldr: 'Rürup und ETF-Sparplan lösen unterschiedliche Aufgaben: Der ETF-Sparplan ist flexibler, kostengünstiger Vermögensaufbau (Erträge mit ~18,5 % belastet, jederzeit verfügbar, vererbbar). Die Rürup-Rente ist ein Verrentungsinstrument mit lebenslanger Rentengarantie, hoher Absetzbarkeit (2027 bis 32.308 € Single, § 10 EStG) und Pfändungsschutz (§ 851c ZPO). Ein reiner Rendite- oder Endkapitalvergleich greift zu kurz, weil er die lebenslange Absicherung des Langlebigkeitsrisikos ausblendet — ein ETF-Topf kann sich erschöpfen, die Rürup-Rente nie. Welche Gewichtung oder Kombination passt, hängt von Steuersatz, Produktkosten, Liquiditätsbedarf und Sicherheitsbedürfnis ab und gehört in eine individuelle Beratung.'
 faq:
   - question: 'Wie hoch ist der Steuervorteil bei Rürup pro 1.000 € Beitrag?'
-    answer: 'Reine Steuerersparnis im Einzahlungsjahr: 1.000 € × persönlicher Grenzsteuersatz. Bei Grenzsteuersatz 42 % (Single über 68.480 € zvE 2025) sind das 420 €. Bei 33 % (mittleres Einkommen 40.000–55.000 € zvE) 330 €. Bei 25 % (junge Berufseinsteiger) nur 250 €. Wichtig: Der Effektiv-Vorteil sinkt durch nachgelagerte Besteuerung in der Rentenphase. Bei Rentenbeginn 2025 sind 83,5 % der Rürup-Rente steuerpflichtig (§ 22 Nr. 1 Buchst. a EStG), ab 2058 100 %. Wenn der Grenzsteuersatz im Alter 30 % beträgt, werden 25 % der Auszahlung nachversteuert — Netto-Steuervorteil über die Lebenszeit nur etwa 17 Prozentpunkte (42 % − 25 %), nicht volle 42 %.'
+    answer: 'Reine Steuerersparnis im Einzahlungsjahr: 1.000 € × persönlicher Grenzsteuersatz. Bei Grenzsteuersatz 42 % (Single ab 69.879 € zvE) sind das 420 €. Bei 33 % (mittleres Einkommen 40.000–55.000 € zvE) 330 €. Bei 25 % (junge Berufseinsteiger) nur 250 €. Wichtig: Der Effektiv-Vorteil sinkt durch nachgelagerte Besteuerung in der Rentenphase. Bei Rentenbeginn 2027 sind 84,5 % der Rürup-Rente steuerpflichtig (§ 22 Nr. 1 Buchst. a EStG), ab 2058 100 %. Wenn der Grenzsteuersatz im Alter 30 % beträgt, werden 25 % der Auszahlung nachversteuert — Netto-Steuervorteil über die Lebenszeit nur etwa 17 Prozentpunkte (42 % − 25 %), nicht volle 42 %.'
   - question: 'Was ist der größte Nachteil von Rürup gegenüber ETF?'
     answer: 'Inflexibilität. Rürup-Vermögen ist gesetzlich gebunden: keine Kapitalauszahlung, kein Zugriff vor 62, nicht beleihbar, nicht frei vererbbar (§ 10 Abs. 1 Nr. 2 EStG, § 851c ZPO). Wer in 10 Jahren eine Immobilie kaufen will oder ein Sabbatical plant, kommt nicht ans Geld — der ETF-Sparplan ist hier jederzeit verfügbar und vererbbar. Diese Flexibilität ist der zentrale Vorteil des ETF. Umgekehrt ist genau die Bindung der Preis für Rürups Stärken: lebenslange Rentengarantie, Pfändungsschutz und der hohe Steuervorteil in der Ansparphase. Es ist also kein Nachteil im Sinne von "schlechter", sondern ein anderer Zweck.'
   - question: 'Wie viel kostet eine Rürup-Police pro Jahr?'
-    answer: 'Klassische Fondsgebundene Rürup-Police: Abschlusskosten 2,5–4 % der Beitragssumme (verteilt auf 5 Jahre), Verwaltungskosten 1,5–3 % p. a. auf den Fondswert, Fondskosten 0,5–2 % p. a. (TER der enthaltenen Fonds). Gesamtkostenquote häufig 2,5–4 % p. a. Vergleich: ETF-Sparplan bei Direktbank kostet 0,1–0,3 % TER + 0–1,50 € Ausführungsgebühr. Auf 30 Jahre macht der Kostenunterschied bei 5 % Bruttorendite ca. 25–35 % weniger Endkapital aus. Bei Rürup-Banksparplan oder Rürup-Honorartarif (Nettotarif ohne Provision) sinken die Kosten auf 0,5–1 % — diese Varianten sind selten und nur bei Honorarberatern erhältlich.'
+    answer: 'Klassische Fondsgebundene Rürup-Police: Abschlusskosten 2,5–4 % der Beitragssumme (verteilt auf 5 Jahre), Verwaltungskosten 1,5–3 % p. a. auf den Fondswert, Fondskosten 0,5–2 % p. a. (TER der enthaltenen Fonds). Gesamtkostenquote häufig 2,5–4 % p. a. Vergleich: ETF-Sparplan bei Direktbank kostet 0,1–0,3 % TER + 0–1,50 € Ausführungsgebühr. Auf 30 Jahre macht der Kostenunterschied bei 5 % Bruttorendite ca. 25–35 % weniger Endkapital aus. Bei einzelnen Tarifen und Banksparplänen liegen die Kosten niedriger — ein Vergleich der Effektivkosten lohnt sich.'
   - question: 'Wann gewinnt Rürup im Steuervergleich gegen ETF?'
-    answer: 'Drei Bedingungen müssen gleichzeitig erfüllt sein: (1) Grenzsteuersatz heute mindestens 42 % und sicher dauerhaft auf diesem Niveau (z. B. etablierter Selbstständiger mit konstantem Hochlohn, Beamter A14+). (2) Erwarteter Grenzsteuersatz im Alter unter 30 %, ideal unter 25 % (z. B. niedrige zusätzliche Renten, kein Mieteinkommen). (3) Rürup-Produkt mit Gesamtkosten unter 1,5 % p. a. (Honorartarif oder günstige Direktversicherer-Police). Sind alle drei erfüllt, liegt der Nettoertrag der Rürup-Strategie über 30 Jahre 5–10 % über dem reinen ETF-Sparplan. Fehlt eine Bedingung — meist die Kostenquote — dreht der Vergleich. Faustregel: Rürup nur nach Vollkostenrechnung über die individuelle Lebensbiografie.'
+    answer: 'Drei Bedingungen müssen gleichzeitig erfüllt sein: (1) Grenzsteuersatz heute mindestens 42 % und sicher dauerhaft auf diesem Niveau (z. B. etablierter Selbstständiger mit konstantem Hochlohn, Beamter A14+). (2) Erwarteter Grenzsteuersatz im Alter unter 30 %, ideal unter 25 % (z. B. niedrige zusätzliche Renten, kein Mieteinkommen). (3) Rürup-Produkt mit Gesamtkosten unter 1,5 % p. a. Sind alle drei erfüllt, liegt der Nettoertrag der Rürup-Strategie über 30 Jahre 5–10 % über dem reinen ETF-Sparplan. Fehlt eine Bedingung — meist die Kostenquote — dreht der Vergleich. Faustregel: Rürup nur nach Vollkostenrechnung über die individuelle Lebensbiografie.'
   - question: 'Lohnt eine Kombination aus Rürup und ETF?'
-    answer: 'Häufig sinnvoll für Selbstständige mit Grenzsteuersatz 42 %+: Rürup bis zu einem Beitrag, der die Liquidität nicht einschränkt (typisch 5.000–15.000 €/Jahr, deutlich unter dem 29.344-€-Höchstbetrag) — für die garantierte Sockel-Rente und den § 851c ZPO Pfändungsschutz. ETF-Sparplan zusätzlich für den freien Vermögensaufbau, Notgroschen, mittelfristige Ziele (Immobilie, Kindererziehung, Sabbatical). Die Aufteilung 30 % Rürup / 70 % ETF ist für viele Selbstständige ein vernünftiger Ausgangspunkt — ersetzt aber keine individuelle Berechnung mit echten Steuersätzen, Berufslebensplan und Liquiditätsbedarf.'
+    answer: 'Häufig sinnvoll für Selbstständige mit Grenzsteuersatz 42 %+: Rürup bis zu einem Beitrag, der die Liquidität nicht einschränkt (typisch 5.000–15.000 €/Jahr, deutlich unter dem Höchstbetrag von 32.308 €) — für die garantierte Sockel-Rente und den § 851c ZPO Pfändungsschutz. ETF-Sparplan zusätzlich für den freien Vermögensaufbau, Notgroschen, mittelfristige Ziele (Immobilie, Kindererziehung, Sabbatical). Die Aufteilung 30 % Rürup / 70 % ETF ist für viele Selbstständige ein vernünftiger Ausgangspunkt — ersetzt aber keine individuelle Berechnung mit echten Steuersätzen, Berufslebensplan und Liquiditätsbedarf.'
 sources:
   - title: '§ 10 EStG — Sonderausgaben (gesetze-im-internet.de)'
     url: 'https://www.gesetze-im-internet.de/estg/__10.html'
@@ -62,17 +62,17 @@ Zwei Wege werden verglichen:
 ## Was bleibt nach Steuern?
 
 **Weg A — Rürup-Rente:**
-- 8.800 Euro Bruttorente, 100 % steuerpflichtig (Rentenbeginn nach 2058)
+- 8.800 Euro Bruttorente, nahezu voll steuerpflichtig (Rentenbeginn um 2056: 99 %, hier vereinfacht 100 %)
 - Grenzsteuersatz im Alter 30 % → Steuerlast 2.640 Euro
 - Nettorente: **6.160 Euro/Jahr** lebenslang
 
 **Weg B — ETF-Auszahlung:**
 - 194.000 Euro Kapital frei verfügbar
 - Bei Entnahme über 25 Jahre (Verbrauch bis 90): ca. 12.500 Euro/Jahr brutto
-- Davon Kapitalertragsanteil ca. 50 % (50 % sind Eigenkapital, steuerfrei)
+- Davon Kapitalertragsanteil im Schnitt ca. 70 % (eingezahlt 87.000 von rund 312.000 Euro Gesamtauszahlung)
 - Auf den Ertragsanteil 25 % Abgeltungsteuer + Soli + Teilfreistellung 30 %, effektiv ca. 18,5 %
-- Steuerlast: ca. 1.150 Euro
-- Nettoauszahlung: **ca. 11.350 Euro/Jahr** über 25 Jahre
+- Steuerlast: ca. 1.650 Euro (ohne Sparerpauschbetrag)
+- Nettoauszahlung: **ca. 10.850 Euro/Jahr** über 25 Jahre
 
 ## Der Vergleich
 
@@ -80,12 +80,12 @@ Zwei Wege werden verglichen:
 |---|---|---|
 | Eigenaufwand/Jahr | 2.900 € | 2.900 € |
 | Endkapital | 265.000 € | 194.000 € |
-| Auszahlung/Jahr | 6.160 € lebenslang | 11.350 € für 25 Jahre |
+| Auszahlung/Jahr | 6.160 € lebenslang | 10.850 € für 25 Jahre |
 | Verfügbarkeit | gebunden | jederzeit |
 | Vererbbar | nein | ja |
 | Pfändungsschutz | ja (§ 851c ZPO) | nein |
 
-Nach 25 Jahren ist die Rürup-Rente weiter da, der ETF-Topf leer. Bei einem Lebensalter von 90 liegt die ETF-Gesamtsumme höher (ETF ca. 284.000 Euro netto, Rürup ca. 154.000 Euro über 25 Jahre), ab 95 dreht der Hebel zugunsten der Rürup-Rente.
+Nach 25 Jahren ist die Rürup-Rente weiter da, der ETF-Topf leer. Bei einem Lebensalter von 90 liegt die ETF-Gesamtsumme höher (ETF ca. 271.000 Euro netto, Rürup ca. 154.000 Euro über 25 Jahre). Nach reinen Summen holt die Rürup-Rente den ETF erst nach rund 44 Bezugsjahren ein — ab 90 liefert aber nur noch sie laufend Geld.
 
 Genau hier zeigt sich, warum der reine Summenvergleich in die Irre führt: Die Rürup-Rente ist keine Geldanlage, sondern eine Versicherung gegen das Risiko, sehr alt zu werden und das Ersparte aufzubrauchen. Ihr Wert liegt nicht in der erwarteten Gesamtsumme, sondern in der Garantie — sie zahlt, egal wie alt du wirst. Ein ETF-Depot trägt dieses Risiko nicht ab.
 

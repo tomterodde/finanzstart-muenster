@@ -1,8 +1,8 @@
 ---
 title: 'Private Banking & Wealth Management: Gehalt, Einstieg und Karrierepfad'
-description: 'Private-Banking-Gehalt 2026: was Junior-Berater und erfahrene Private Banker verdienen, wie der Einstieg gelingt und wie sich der Beruf abgrenzt.'
+description: 'Private-Banking-Gehalt: was Junior-Berater und erfahrene Private Banker verdienen, wie der Einstieg gelingt und wie sich der Beruf abgrenzt.'
 pubDate: '2026-08-13'
-updatedDate: '2026-11-08'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Karriere & Einkommen'
 tldr: 'Private Banking und Wealth Management betreuen vermögende Privatkunden (meist ab 500.000 € liquidem Vermögen) rund um Geldanlage, Nachfolge und Vermögensstrukturierung. Der Einstieg läuft über Bankausbildung oder BWL-Studium plus Beraterzertifizierung, oft zunächst im Retail-Geschäft. Junior-Berater verdienen 45.000–60.000 €, erfahrene Private Banker 80.000–130.000 € inklusive AUM-abhängigem Bonus, Team- und Marktleiter deutlich sechsstellig. Vergütet wird meist über Fixgehalt plus Bonus auf verwaltetes Vermögen — ein anderes Modell als die Provisionsberatung im Strukturvertrieb.'
@@ -40,7 +40,7 @@ Der Unterschied zum Massengeschäft liegt in der Beratungstiefe und im Produktzu
 
 Zwei Wege sind üblich. Der klassische Weg führt über eine **Bankausbildung** mit anschließender fachlicher Spezialisierung. Der akademische Weg führt über ein **wirtschaftswissenschaftliches Studium** mit Berufseinstieg im Retail- oder Firmenkundengeschäft einer Bank.
 
-In beiden Fällen folgt meist eine Zusatzzertifizierung — etwa **Certified Financial Planner (CFP)** oder die Ausbildung zum Europäischen Finanzanalysten/-planer (EFA/EFP) — bevor der interne Wechsel in die Private-Banking-Sparte erfolgt. Wer bereits erste Erfahrung mit Anlageberatung mitbringt, hat dabei den einfacheren Zugang.
+In beiden Fällen folgt meist eine Zusatzzertifizierung — etwa **Certified Financial Planner (CFP)** oder die Qualifikation als European Financial Advisor (EFA) oder European Financial Planner (EFP) — bevor der interne Wechsel in die Private-Banking-Sparte erfolgt. Wer bereits erste Erfahrung mit Anlageberatung mitbringt, hat dabei den einfacheren Zugang.
 
 ## Wealth-Management-Gehalt nach Karrierestufe
 

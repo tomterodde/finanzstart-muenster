@@ -2,7 +2,7 @@
 title: 'Berufsunfähigkeitsversicherung mit 40, 50 oder 60: Noch sinnvoll?'
 description: 'Lohnt sich eine BU mit 40, 50 oder 60 noch? Beitragstabellen je Eintrittsalter, Annahmequoten, sinnvolle Alternativen und wann der Zug abgefahren ist.'
 pubDate: '2026-06-03'
-updatedDate: '2026-11-08'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 heroImageAlt: 'BU mit 40, 50 oder 60 Jahren noch sinnvoll'
 category: 'Einkommenssicherung'
@@ -44,8 +44,8 @@ BU rechnet sich, wenn die **erwartete Versorgungslücke** im Falle von Berufsunf
 
 **Versorgungslücke bei BU-Eintritt mit 50 Jahren:**
 - Aktives Netto: 3.500 €/Monat
-- Erwerbsminderungsrente (DRV): rund 850 €/Monat
-- **Lücke: 2.650 €/Monat × 17 Jahre Restberufsleben = rund 540.000 €**
+- Erwerbsminderungsrente (DRV): rund 1.000 €/Monat
+- **Lücke: 2.500 €/Monat × 17 Jahre Restberufsleben = rund 510.000 €**
 
 Selbst bei einem Beitrag von 250 €/Monat über 17 Jahre (51.000 € Gesamtbeitrag) ist die Versicherung wirtschaftlich klar im Plus — wenn der Versicherungsfall eintritt.
 
@@ -68,7 +68,7 @@ Selbst bei einem Beitrag von 250 €/Monat über 17 Jahre (51.000 € Gesamtbeit
 
 \*Annahmequote bei Antrag auf BU ohne erhebliche Vorerkrankungen, laut Map-Report 2024.
 
-**Klare Erkenntnis:** Pro 5 Jahre Wartezeit verdoppelt sich die Beitragshöhe — und die Annahmequote sinkt deutlich. Der Hebel "früh abschließen" ist real und mathematisch.
+**Klare Erkenntnis:** Ab 40 steigt der Beitrag alle zehn Jahre auf mehr als das Doppelte — und die Annahmequote sinkt deutlich. Der Hebel "früh abschließen" ist real und mathematisch.
 
 [Detaillierte Beitragsfaktoren und Optimierungs-Hebel stehen hier.](/blog/was-kostet-bu-im-monat-tabelle/)
 
@@ -122,7 +122,7 @@ Mit 50 sind Vorerkrankungen häufiger. Was bei der Gesundheitsprüfung problemat
 
 Wer mit 50 bereits **300.000 € vorsorgliche Rücklagen** hat, kann eine BU-Rente von 1.500 € notfalls aus dem Kapital finanzieren — das senkt die Notwendigkeit der Versicherung.
 
-**Beispielrechnung:** 300.000 € bei 4 % Entnahme = 12.000 €/Jahr = 1.000 €/Monat. Plus Erwerbsminderungsrente 850 € = 1.850 €/Monat — das deckt den Lebensstandard der meisten 50-Jährigen.
+**Beispielrechnung:** 300.000 € bei 4 % Entnahme = 12.000 €/Jahr = 1.000 €/Monat. Plus Erwerbsminderungsrente 1.000 € = 2.000 €/Monat — das deckt den Lebensstandard der meisten 50-Jährigen.
 
 In dieser Konstellation lohnt sich BU oft nicht mehr — aber sie ist auch nicht unbedingt nötig.
 
@@ -209,7 +209,7 @@ BU mit 40, 50 oder 60 — die ehrliche Antwort hängt von Restbeitragszeit, Gesu
 
 **Drei nüchterne Erkenntnisse:**
 
-1. **Pro 5 Jahre Wartezeit verdoppelt sich der Beitrag.** Wer früh abschließt, spart langfristig sechsstellige Beträge.
+1. **Warten macht teuer.** Mit 35 kostet der Schutz rund das Anderthalbfache, mit 45 das Zweieinhalbfache von dem, was du mit 25 zahlst.
 2. **Mit 50 ist die BU-Rechnung individuell — nicht pauschal.** Beratung mit Risikovoranfrage ist Pflicht.
 3. **BU-Alternativen (Grundfähigkeit, Dread Disease, Erwerbsunfähigkeit) sind kein gleichwertiger Ersatz, aber valider Schutz** wenn BU nicht mehr passt.
 

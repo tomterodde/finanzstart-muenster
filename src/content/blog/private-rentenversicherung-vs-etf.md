@@ -2,16 +2,17 @@
 title: 'Private Rentenversicherung vs. ETF-Sparplan: Was ist besser?'
 description: 'Private Rentenversicherung oder ETF-Sparplan? Ein ehrlicher Vergleich für Berufseinsteiger: Kosten, Rendite, Flexibilität und wann welches Produkt Sinn macht.'
 pubDate: '2026-04-08'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Altersvorsorge'
-tldr: 'Beide Produkte lösen unterschiedliche Probleme: Die private Rentenversicherung bietet lebenslangen Langlebigkeitsschutz, der ETF-Sparplan niedrige Kosten und volle Flexibilität. Bei 500 € Monatsbeitrag über 30 Jahre und 7 % Bruttorendite entstehen durch den Kostenunterschied (0,2 % vs. 2,0 % p.a.) rund 139.000 € Endvermögen-Differenz zugunsten des ETFs. Entscheidend ist die individuelle Situation, nicht eine pauschale Empfehlung.'
+tldr: 'Beide Produkte lösen unterschiedliche Probleme: Die private Rentenversicherung bietet lebenslangen Langlebigkeitsschutz, der ETF-Sparplan niedrige Kosten und volle Flexibilität. Bei 500 € Monatsbeitrag über 30 Jahre und 7 % Bruttorendite entstehen durch den Kostenunterschied (0,2 % vs. 2,0 % p.a.) rund 170.000 € Endvermögen-Differenz zugunsten des ETFs. Entscheidend ist die individuelle Situation, nicht eine pauschale Empfehlung.'
 faq:
   - question: 'Was kostet eine private Rentenversicherung im Vergleich zu einem ETF-Sparplan?'
-    answer: 'Fondsgebundene Rentenversicherungen haben typischerweise 1,5–3 % Gesamtkosten pro Jahr (Abschluss + Verwaltung). Ein ETF-Sparplan liegt bei 0,1–0,3 % TER. Auf 30 Jahre mit 500 € monatlich summiert sich die Differenz auf rund 139.000 € Endvermögen (566.000 € vs. 427.000 € bei 7 % Bruttorendite).'
+    answer: 'Fondsgebundene Rentenversicherungen haben typischerweise 1,5–3 % Gesamtkosten pro Jahr (Abschluss + Verwaltung). Ein ETF-Sparplan liegt bei 0,1–0,3 % TER. Auf 30 Jahre mit 500 € monatlich summiert sich die Differenz auf rund 170.000 € Endvermögen (586.000 € vs. 416.000 € bei 7 % Bruttorendite).'
   - question: 'Wann ist eine private Rentenversicherung sinnvoller als ein ETF?'
-    answer: 'Wenn du echten Langlebigkeitsschutz brauchst (lebenslange Auszahlung, egal wie alt du wirst), von der günstigeren Ertragsanteilbesteuerung bei langer Laufzeit profitierst oder als Selbstständige/r den Pfändungsschutz schätzt. Für reine Renditeoptimierung ist der ETF-Sparplan meist überlegen.'
+    answer: 'Wenn du echten Langlebigkeitsschutz brauchst (lebenslange Auszahlung, egal wie alt du wirst), von der günstigeren Ertragsanteilbesteuerung bei langer Laufzeit profitierst oder als Selbstständige/r den Pfändungsschutz schätzt. Geht es allein um niedrige Kosten, liegt der ETF-Sparplan meist vorn — Rendite ist aber nur eine Bewertungsdimension.'
   - question: 'Wie wird die private Rentenversicherung im Alter besteuert?'
-    answer: 'Bei Laufzeiten ab 12 Jahren und Auszahlung ab 62 wird nur der Ertragsanteil besteuert — je nach Renteneintrittsalter deutlich günstiger als die Abgeltungssteuer von 25 % auf ETF-Kursgewinne. Wer stattdessen eine Einmalauszahlung wählt, zahlt die Halbeinkünfteregelung.'
+    answer: 'Eine lebenslange Rente wird nur mit dem Ertragsanteil besteuert (bei Rentenbeginn mit 67: 17 %) — oft deutlich günstiger als die Abgeltungsteuer von 25 % auf ETF-Kursgewinne. Wer eine Einmalauszahlung wählt und mindestens 12 Jahre Laufzeit sowie das 62. Lebensjahr erreicht hat, versteuert nur die Hälfte des Ertrags mit dem persönlichen Steuersatz.'
   - question: 'Kann man eine private Rentenversicherung vorzeitig kündigen?'
     answer: 'Ja, aber meist mit deutlichen Verlusten. Abschlusskosten werden in den ersten Jahren verrechnet, der Rückkaufswert liegt oft unter den eingezahlten Beiträgen. ETF-Depots dagegen kannst du jederzeit verkaufen — zum aktuellen Marktwert.'
   - question: 'Was ist Langlebigkeitsschutz und warum ist er relevant?'
@@ -65,10 +66,10 @@ Der größte Unterschied zwischen beiden Optionen ist nicht die Rendite des Mark
 
 Ein Beispiel über 30 Jahre, bei 500 € monatlicher Einzahlung und 7% Bruttorendite:
 
-- ETF-Sparplan (0,2% Kosten): **~566.000 €**
-- Fondsgebundene Rentenversicherung (2,0% Kosten): **~427.000 €**
+- ETF-Sparplan (0,2% Kosten): **~586.000 €**
+- Fondsgebundene Rentenversicherung (2,0% Kosten): **~416.000 €**
 
-**Kostendifferenz: ~139.000 €** — allein durch den Kostenunterschied. Das ist real. Das ist Geld, das du im Alter nicht hast, weil Gebühren es über die Jahre aufgefressen haben.
+**Kostendifferenz: ~170.000 €** — allein durch den Kostenunterschied. Das ist real. Das ist Geld, das du im Alter nicht hast, weil Gebühren es über die Jahre aufgefressen haben.
 
 ## Wann ist eine Rentenversicherung trotzdem sinnvoll?
 

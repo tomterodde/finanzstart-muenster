@@ -1,19 +1,20 @@
 ---
 title: 'Kinderkrankengeld: Wie viele Tage, wie hoch und wie beantragen?'
-description: 'Wie viele Kinderkrankentage stehen dir 2026 pro Kind zu, wie hoch ist das Kinderkrankengeld und was brauchst du für die Beantragung bei der Krankenkasse?'
+description: 'Wie viele Kinderkrankentage stehen dir 2027 pro Kind zu, wie hoch ist das Kinderkrankengeld und was brauchst du für die Beantragung bei der Krankenkasse?'
 pubDate: '2026-09-08'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Einkommenssicherung'
-tldr: 'Gesetzlich versicherte Eltern mit gesetzlich versichertem Kind unter 12 Jahren haben Anspruch auf 15 Arbeitstage Kinderkrankengeld pro Kind und Elternteil im Jahr (Alleinerziehende: 30 Tage), gedeckelt auf maximal 35 Tage insgesamt pro Elternteil (Alleinerziehende: 70 Tage) unabhängig von der Kinderzahl (§ 45 SGB V). Die Höhe entspricht dem normalen Krankengeld: 90 % des Nettoeinkommens, gedeckelt bei 70 % des Bruttos. Nötig ist eine ärztliche Bescheinigung, dass die Beaufsichtigung des erkrankten Kindes erforderlich ist und niemand anderes im Haushalt sie übernehmen kann.'
+tldr: 'Gesetzlich versicherte Eltern mit gesetzlich versichertem Kind unter 12 Jahren haben 2027 Anspruch auf 10 Arbeitstage Kinderkrankengeld pro Kind und Elternteil (Alleinerziehende: 20 Tage), gedeckelt auf maximal 25 Tage insgesamt pro Elternteil (Alleinerziehende: 50 Tage) unabhängig von der Kinderzahl (§ 45 SGB V). Die Höhe: 90 % des ausgefallenen Nettoentgelts (100 % bei Einmalzahlungen in den letzten zwölf Monaten), höchstens 148,75 € pro Tag. Nötig ist eine ärztliche Bescheinigung, dass die Beaufsichtigung des erkrankten Kindes erforderlich ist und niemand anderes im Haushalt sie übernehmen kann.'
 faq:
   - question: 'Wie viele Kinderkrankentage stehen mir pro Jahr zu?'
-    answer: '15 Arbeitstage pro Kind und Elternteil im Kalenderjahr, bei Alleinerziehenden 30 Tage pro Kind. Bei mehreren Kindern gilt ein Gesamtdeckel: maximal 35 Arbeitstage pro Elternteil im Jahr (Alleinerziehende: 70 Tage), unabhängig davon, wie viele Kinder betroffen sind.'
+    answer: '2027 sind es 10 Arbeitstage pro Kind und Elternteil, bei Alleinerziehenden 20 Tage pro Kind. Bei mehreren Kindern gilt ein Gesamtdeckel: maximal 25 Arbeitstage pro Elternteil im Jahr (Alleinerziehende: 50 Tage), unabhängig davon, wie viele Kinder betroffen sind.'
   - question: 'Wie hoch ist das Kinderkrankengeld?'
-    answer: 'Die Berechnung folgt der gleichen Formel wie das reguläre Krankengeld: 90 % des Nettoarbeitsentgelts, gedeckelt bei 70 % des Bruttoarbeitsentgelts. Bei 3.000 € Netto/Monat entspricht das grob 2.700 € (90 %) — sofern das nicht über dem 70-%-Bruttodeckel liegt.'
+    answer: '90 % des ausgefallenen Nettoarbeitsentgelts, bei Einmalzahlungen wie Weihnachtsgeld in den letzten zwölf Monaten 100 %. Gedeckelt ist es bei 70 % der Beitragsbemessungsgrenze, 2027 also 148,75 € pro Tag. Bei 100 € ausgefallenem Netto pro Tag sind das 90 €.'
   - question: 'Was brauche ich, um Kinderkrankengeld zu beantragen?'
     answer: 'Eine ärztliche Bescheinigung vom Kinderarzt, dass die Beaufsichtigung, Betreuung oder Pflege des erkrankten Kindes medizinisch erforderlich ist. Zusätzlich muss glaubhaft sein, dass keine andere im Haushalt lebende Person die Betreuung übernehmen kann. Die Bescheinigung reichst du bei deiner Krankenkasse ein.'
   - question: 'Gilt Kinderkrankengeld auch für privat Versicherte?'
-    answer: 'Nein, § 45 SGB V gilt nur für gesetzlich Versicherte. Privat versicherte Eltern haben in der Regel keinen Anspruch auf Kinderkrankengeld, es sei denn, der Tarif sieht explizit eine vergleichbare Leistung vor. Ein kurzer, unbezahlter Freistellungsanspruch gegenüber dem Arbeitgeber kann sich aus § 616 BGB ergeben — dieser wird aber in vielen Arbeitsverträgen ausgeschlossen.'
+    answer: 'Nein, § 45 SGB V gilt nur für gesetzlich Versicherte. Privat versicherte Eltern haben in der Regel keinen Anspruch auf Kinderkrankengeld, es sei denn, der Tarif sieht explizit eine vergleichbare Leistung vor. Ein Anspruch auf kurze bezahlte Freistellung kann sich aus § 616 BGB ergeben — dieser wird aber in vielen Arbeitsverträgen ausgeschlossen.'
   - question: 'Muss mein Arbeitgeber mich für die Kinderbetreuung freistellen?'
     answer: 'Ja, § 45 SGB V gibt gesetzlich versicherten Eltern einen Freistellungsanspruch gegenüber dem Arbeitgeber für die Tage, an denen Kinderkrankengeld bezogen wird. Diese Freistellung ist unbezahlt, weil währenddessen Kinderkrankengeld statt Gehalt gezahlt wird — es sei denn, Tarifvertrag oder Arbeitsvertrag regeln eine bezahlte Freistellung.'
 sources:
@@ -40,18 +41,18 @@ Die Kinderkrankentage werden pro Kalenderjahr, pro Kind und pro Elternteil gezä
 
 | Situation | Tage pro Kind und Jahr | Maximale Gesamttage pro Jahr |
 |---|---|---|
-| Ein Elternteil (in Partnerschaft) | 15 Arbeitstage | max. 35 Arbeitstage |
-| Alleinerziehend | 30 Arbeitstage | max. 70 Arbeitstage |
+| Ein Elternteil (in Partnerschaft) | 10 Arbeitstage | max. 25 Arbeitstage |
+| Alleinerziehend | 20 Arbeitstage | max. 50 Arbeitstage |
 
-Der Gesamtdeckel greift, wenn du mehrere Kinder hast: Auch mit drei oder vier Kindern bekommst du als Elternteil in Partnerschaft nicht mehr als 35 Arbeitstage Kinderkrankengeld im Jahr — bei Alleinerziehenden liegt die Obergrenze bei 70 Tagen.
+Der Gesamtdeckel greift, wenn du mehrere Kinder hast: Auch mit drei oder vier Kindern bekommst du als Elternteil in Partnerschaft nicht mehr als 25 Arbeitstage Kinderkrankengeld im Jahr — bei Alleinerziehenden liegt die Obergrenze bei 50 Tagen. 2026 waren es vorübergehend 15 Tage je Kind und höchstens 35 (Alleinerziehende 30 und 70).
 
 **Wichtig:** Die Tage lassen sich zwischen den Elternteilen nicht übertragen. Jeder Elternteil hat seinen eigenen Anspruch, unabhängig davon, ob der andere Elternteil seine Tage bereits aufgebraucht hat.
 
 ## Wie hoch ist das Kinderkrankengeld?
 
-Die Berechnung folgt exakt der Formel des regulären Krankengelds: **90 % des Nettoarbeitsentgelts**, gedeckelt bei **70 % des Bruttoarbeitsentgelts** — je nachdem, welcher Wert niedriger ausfällt.
+Anders als beim regulären Krankengeld zählen **90 % des ausgefallenen Nettoarbeitsentgelts** (100 % bei Einmalzahlungen in den letzten zwölf Monaten), höchstens **148,75 € pro Tag** (70 % der Beitragsbemessungsgrenze 2027).
 
-**Beispiel:** Bei 3.000 € Netto/Monat entspricht ein Arbeitstag Kinderkrankengeld grob 90 € (90 % von 100 €/Tag bei 30 Kalendertagen), sofern das nicht über dem 70-%-Bruttodeckel liegt. Die genaue Berechnung nimmt die Krankenkasse anhand deiner tatsächlichen Entgeltabrechnung vor.
+**Beispiel:** Bei 3.000 € Netto/Monat entspricht ein Arbeitstag Kinderkrankengeld grob 90 € (90 % von 100 €/Tag bei 30 Kalendertagen), und damit unter dem Höchstbetrag von 148,75 €. Die genaue Berechnung nimmt die Krankenkasse anhand deiner tatsächlichen Entgeltabrechnung vor.
 
 ## So läuft die Beantragung ab
 
@@ -62,7 +63,7 @@ Die Berechnung folgt exakt der Formel des regulären Krankengelds: **90 % des Ne
 
 ## Was für privat Versicherte gilt
 
-Für privat krankenversicherte Eltern gibt es **keinen** gesetzlichen Anspruch auf Kinderkrankengeld nach § 45 SGB V — diese Regelung gilt ausschließlich für die gesetzliche Krankenversicherung. Ein kurzfristiger, unbezahlter Freistellungsanspruch kann sich theoretisch aus § 616 BGB ergeben (vorübergehende Verhinderung ohne eigenes Verschulden), wird aber in vielen Arbeitsverträgen ausdrücklich ausgeschlossen. Wer privat versichert ist und häufiger mit kranken Kindern rechnet, sollte das beim Abschluss oder bei der Verhandlung des Arbeitsvertrags im Blick haben.
+Für privat krankenversicherte Eltern gibt es **keinen** gesetzlichen Anspruch auf Kinderkrankengeld nach § 45 SGB V — diese Regelung gilt ausschließlich für die gesetzliche Krankenversicherung. Ein Anspruch auf kurze bezahlte Freistellung kann sich aus § 616 BGB ergeben (vorübergehende Verhinderung ohne eigenes Verschulden), wird aber in vielen Arbeitsverträgen ausdrücklich ausgeschlossen. Wer privat versichert ist und häufiger mit kranken Kindern rechnet, sollte das beim Abschluss oder bei der Verhandlung des Arbeitsvertrags im Blick haben.
 
 ## Fazit
 

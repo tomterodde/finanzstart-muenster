@@ -2,7 +2,7 @@
 title: 'BU Nachteile: Was kritisch ist (und für wen sie nicht sinnvoll ist)'
 description: 'Welche Nachteile hat eine Berufsunfähigkeitsversicherung? Hohe Beiträge, Gesundheitsfragen, Ausschlüsse — die ehrliche Analyse plus klare Lösungswege.'
 pubDate: '2026-06-06'
-updatedDate: '2026-10-13'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 heroImageAlt: 'Nachteile der Berufsunfähigkeitsversicherung — kritische Analyse'
 category: 'Einkommenssicherung'
@@ -11,9 +11,9 @@ faq:
   - question: 'Was sind die Nachteile einer Berufsunfähigkeitsversicherung?'
     answer: 'Sechs zentrale Nachteile: 1) Hohe Beiträge — typisch 50–250 €/Monat über 30+ Jahre, ergibt 25.000–60.000 € Lebensbeitrag. 2) Strenge Gesundheitsfragen — Vorerkrankungen führen häufig zu Risikozuschlägen (15–100 % Aufschlag) oder Ausschlüssen. 3) Ablehnungsrisiko — rund 10–25 % aller Anträge werden ohne Annahme zurückgewiesen, vor allem bei psychischen Diagnosen. 4) Komplexe Bedingungen — Tarifqualität variiert erheblich, viele Klauseln im Kleingedruckten. 5) Keine Beitragsrückerstattung bei Nicht-Inanspruchnahme — wer gesund bleibt, sieht das Geld nicht zurück. 6) Lange Vertragsbindung mit hohem Stornoschaden bei Kündigung. Trotzdem: Für die meisten Erwerbstätigen ist die BU die wichtigste Versicherung, weil das Risiko Berufsunfähigkeit existenziell ist (rund 25 % aller Erwerbstätigen werden vor Rente betroffen).'
   - question: 'Wann ist eine Berufsunfähigkeitsversicherung nicht sinnvoll?'
-    answer: 'Sieben Profile, bei denen BU oft nicht oder nicht mehr sinnvoll ist: 1) Sehr hohes vorhandenes Vermögen — wer mit 50 bereits 500.000 €+ Rücklagen hat, kann Einkommensverlust selbst kompensieren. 2) Renteneintritt unter 8 Jahren entfernt — Restbeitragszeit zu kurz für wirtschaftliche Rechnung. 3) Erhebliche Vorerkrankungen mit hohen Risikozuschlägen (über 100 %) — dann oft Alternativen sinnvoller. 4) Beamte mit echter Dienstunfähigkeitsklausel im Versorgungsrecht — Schutz oft schon durch Dienstherrn. 5) Sehr niedriges Einkommen mit Anspruch auf Grundsicherung im Alter — BU-Rente würde angerechnet, Anreiz wäre weg. 6) Kurze geplante Erwerbsphase (z. B. Auszeit, Sabbatical mit Vermögensentnahme). 7) Stark schwankendes Einkommen ohne Kontinuität (manche Selbstständige, Künstler). Für die übrigen 90 % der Erwerbstätigen lohnt BU.'
+    answer: 'Sieben Profile, bei denen BU oft nicht oder nicht mehr sinnvoll ist: 1) Sehr hohes vorhandenes Vermögen — wer mit 50 bereits 500.000 €+ Rücklagen hat, kann Einkommensverlust selbst kompensieren. 2) Renteneintritt unter 8 Jahren entfernt — Restbeitragszeit zu kurz für wirtschaftliche Rechnung. 3) Erhebliche Vorerkrankungen mit hohen Risikozuschlägen (über 100 %) — dann oft Alternativen sinnvoller. 4) Beamte mit echter Dienstunfähigkeitsklausel im Versorgungsrecht — Schutz oft schon durch Dienstherrn. 5) Sehr niedriges Einkommen nahe der Grundsicherung — eine kleine BU-Rente würde auf die Grundsicherung angerechnet. 6) Kurze geplante Erwerbsphase (z. B. Auszeit, Sabbatical mit Vermögensentnahme). 7) Stark schwankendes Einkommen ohne Kontinuität (manche Selbstständige, Künstler). Für die übrigen 90 % der Erwerbstätigen lohnt BU.'
   - question: 'Ist eine Berufsunfähigkeitsversicherung sinnlos?'
-    answer: 'Klares Nein — für die überwiegende Mehrheit der Erwerbstätigen ist BU die wichtigste private Versicherung. Begründung: Etwa 25 % aller Erwerbstätigen werden vor dem Rentenalter berufsunfähig (DRV/Morgen & Morgen 2024). Die durchschnittliche Versorgungslücke bei BU liegt bei rund 800.000 € Lebenseinkommen (Differenz Erwerbsminderungsrente vs. erwartetes Einkommen). Pauschale Aussagen "BU ist sinnlos" basieren meist auf: 1) Pauschalisierungen über schlechte Tarife der Vergangenheit (vor 2010 oft mit abstrakter Verweisung problematisch). 2) Falscher Annahme, dass die gesetzliche Erwerbsminderungsrente reicht (sie liegt im Schnitt bei 850 €/Monat). 3) Unterschätzung des realen BU-Risikos. Die richtige Antwort: BU mit gutem Tarif, ausreichender Rente und ehrlicher Anzeige ist für die meisten essenziell.'
+    answer: 'Klares Nein — für die überwiegende Mehrheit der Erwerbstätigen ist BU die wichtigste private Versicherung. Begründung: Etwa 25 % aller Erwerbstätigen werden vor dem Rentenalter berufsunfähig (DRV/Morgen & Morgen 2024). Die durchschnittliche Versorgungslücke bei BU liegt bei rund 800.000 € Lebenseinkommen (Differenz Erwerbsminderungsrente vs. erwartetes Einkommen). Pauschale Aussagen "BU ist sinnlos" basieren meist auf: 1) Pauschalisierungen über schlechte Tarife der Vergangenheit (vor 2010 oft mit abstrakter Verweisung problematisch). 2) Falscher Annahme, dass die gesetzliche Erwerbsminderungsrente reicht (sie liegt im Schnitt bei nur rund 1.000 €/Monat). 3) Unterschätzung des realen BU-Risikos. Die richtige Antwort: BU mit gutem Tarif, ausreichender Rente und ehrlicher Anzeige ist für die meisten essenziell.'
   - question: 'Welche Nachteile hat eine Berufsunfähigkeitsversicherung im Vergleich zu Alternativen?'
     answer: 'Im Vergleich zu Alternativen hat BU vor allem höhere Beiträge — aber auch deutlich umfassenderen Schutz. Konkret: 1) BU vs. Unfallversicherung: BU rund 5× teurer, deckt aber auch die rund 91 % nicht-unfallbedingten BU-Ursachen ab. 2) BU vs. Grundfähigkeitsversicherung: BU rund 30–50 % teurer, deckt auch psychische Erkrankungen (rund 32 % der BU-Fälle), die GF meist ausschließt. 3) BU vs. Erwerbsunfähigkeitsversicherung: BU rund 30 % teurer, hat aber leichteren Leistungsbegriff (50 % im konkreten Beruf statt komplette Arbeitsunfähigkeit). 4) BU vs. Dread Disease: BU 2–3× teurer, zahlt aber laufende Rente statt Einmalsumme und deckt mehr Ursachen ab. Faustregel: BU ist das Premiumprodukt des Einkommensschutzes — höchster Beitrag für umfassendsten Schutz.'
   - question: 'Wann lohnt sich eine BU nicht mehr?'
@@ -62,11 +62,11 @@ BU ist **teuer** im Vergleich zu anderen Versicherungen. Typische Beiträge:
 |---|---:|---:|
 | 30 J. Bürotätig, 1.500 € BU-Rente | 60–95 € | rund 27.000 € |
 | 30 J. Handwerker, 1.500 € BU-Rente | 130–200 € | rund 60.000 € |
-| 40 J. Bürotätig, 1.500 € BU-Rente | 90–130 € | rund 32.000 € |
+| 40 J. Bürotätig, 1.500 € BU-Rente | 90–130 € | rund 36.000 € (27 J.) |
 
 **Lösungswege:**
 
-- **Frühstart:** Mit 25 abschließen halbiert den Lebensbeitrag gegenüber 35.
+- **Frühstart:** Mit 25 abschließen senkt den Monatsbeitrag gegenüber 35 um rund ein Drittel.
 - **Beitragsdynamik:** Niedrigerer Einstieg, parallele Anpassung an Karriereentwicklung.
 - **Tarifvergleich:** Beitragsunterschied bei identischer Leistung kann 30–50 % betragen.
 
@@ -74,7 +74,7 @@ BU ist **teuer** im Vergleich zu anderen Versicherungen. Typische Beiträge:
 
 ### Nachteil 2: Strenge Gesundheitsfragen
 
-Bei Antragstellung musst du **alle Vorerkrankungen, Arzttermine und Krankheitstage der letzten 5–10 Jahre** angeben. Verschwiegene Diagnosen führen zu Vertragsrücktritt nach § 19 VVG — bis zu 5 Jahre rückwirkend.
+Bei Antragstellung musst du **alle Vorerkrankungen, Arzttermine und Krankheitstage der letzten 5–10 Jahre** angeben. Verschwiegene Diagnosen können zum Rücktritt nach § 19 VVG führen — innerhalb von fünf Jahren nach Vertragsschluss, bei Vorsatz oder Arglist zehn Jahre lang (§ 21 VVG).
 
 **Folgen typischer Vorerkrankungen:**
 
@@ -171,9 +171,9 @@ Trotz der Nachteile bleibt BU für die meisten Erwerbstätigen die richtige Wahl
 
 Wer mit 50 bereits **500.000 €+ liquide Rücklagen** hat, kann einen Einkommensverlust durch BU rechnerisch selbst kompensieren.
 
-**Beispielrechnung:** 500.000 € bei 4 % Entnahme = 20.000 €/Jahr = 1.667 €/Monat. Plus Erwerbsminderungsrente 850 € = 2.517 €/Monat — deckt den Lebensstandard der meisten 50-Jährigen.
+**Beispielrechnung:** 500.000 € bei 4 % Entnahme = 20.000 €/Jahr = 1.667 €/Monat. Plus Erwerbsminderungsrente 1.000 € = 2.667 €/Monat — deckt den Lebensstandard der meisten 50-Jährigen.
 
-**Wichtig:** Diese Rechnung lohnt erst ab klar siebenstelligem Vermögen. Wer 200.000 € hat, kann das Risiko BU **nicht** selbst tragen.
+**Wichtig:** Diese Rechnung trägt erst bei Vermögen in dieser Größenordnung. Wer 200.000 € hat, kann das Risiko BU **nicht** selbst tragen.
 
 ### Profil 2: Renteneintritt unter 8 Jahre entfernt
 
@@ -187,7 +187,7 @@ Wer bereits Erwerbsminderungsrente bezieht, hat kein Erwerbseinkommen mehr — d
 
 ### Profil 4: Beamte mit voller Dienstunfähigkeitsklausel
 
-Bei Beamten greift bei Dienstunfähigkeit die **Beamtenversorgung** des Dienstherrn — oft mit 75 % der letzten Bezüge. Eine zusätzliche private BU ist trotzdem oft sinnvoll als Aufstockung, aber nicht zwingend.
+Bei Beamten greift bei Dienstunfähigkeit die **Beamtenversorgung** des Dienstherrn — je nach Dienstzeit mit höchstens 71,75 % der ruhegehaltfähigen Bezüge. Eine zusätzliche private BU ist trotzdem oft sinnvoll als Aufstockung, aber nicht zwingend.
 
 [Detaillierte Empfehlungen für Beamte stehen hier.](/blog/bu-oeffentlicher-dienst-beamte/)
 
@@ -203,7 +203,7 @@ Bei Risikozuschlägen über 100 % wird die BU oft unwirtschaftlich. **Alternativ
 
 ### Profil 6: Sehr niedriges Einkommen mit Anspruch auf Grundsicherung
 
-Wer im Alter voraussichtlich Grundsicherung bezieht, würde eine BU-Rente **angerechnet** bekommen. Die Versicherung würde wirtschaftlich nicht greifen.
+Wer im Fall einer Berufsunfähigkeit ohnehin auf Grundsicherung angewiesen wäre, bekäme eine kleine BU-Rente darauf **angerechnet**. Die Versicherung würde wirtschaftlich nicht greifen.
 
 **Wichtig:** Dieses Profil ist statistisch selten und betrifft vor allem dauerhaft sehr Geringverdienende.
 

@@ -2,6 +2,7 @@
 title: 'Provisionsvorschuss zurückzahlen: Wann die Rückforderung wirklich greift'
 description: 'Provisionsvorschuss erklärt: warum Vermittler Vorschüsse zurückzahlen müssen, was das Verrechnungskonto ist und woran Rückforderungen häufig scheitern.'
 pubDate: '2026-09-30'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 heroImageAlt: 'Provisionsvorschuss und Rückforderung über das Verrechnungskonto'
 category: 'Karriere & Einkommen'
@@ -84,7 +85,7 @@ Pauschale Standardschreiben genügen dafür regelmäßig nicht. Die Darlegungs- 
 Zwei weitere Ansatzpunkte hat die Rechtsprechung entwickelt:
 
 - **Intransparente Rückzahlungsklauseln** in Vertriebsverträgen sind unwirksam. Wer aus einer unklaren Klausel zurückfordert, verliert den Anspruch.
-- **Übersicherung ist unzulässig.** Das Bundesarbeitsgericht hat eine Klausel beanstandet, nach der das Sicherungskonto erst nach Ausgleich sämtlicher Forderungen aufgelöst wird. Das Guthaben ist als Gegenforderung gegen die Rückforderung zu verrechnen.
+- **Übersicherung ist unzulässig.** Das OLG Düsseldorf hat (26.10.2012, I-16 U 134/11) eine Klausel für unwirksam erklärt, nach der das Sicherungskonto erst nach Ausgleich sämtlicher Forderungen aufgelöst wird. Das Guthaben ist als Gegenforderung gegen die Rückforderung zu verrechnen.
 
 Wer eine größere Rückforderung erhält, sollte deshalb nicht reflexhaft zahlen, sondern die Einzelfallnachbearbeitung dokumentiert verlangen.
 

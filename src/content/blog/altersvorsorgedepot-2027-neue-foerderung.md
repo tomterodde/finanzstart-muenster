@@ -14,7 +14,7 @@ faq:
   - question: 'Kann ich ab 2027 noch einen Riester-Vertrag abschließen?'
     answer: 'Nein. Neue Verträge nach dem bisherigen Riester-Modell gibt es ab dem 1. Januar 2027 nicht mehr. An ihre Stelle treten das Altersvorsorgedepot ohne Garantie und Garantieprodukte, die 80 % oder 100 % der Beiträge absichern. Bestehende Riester-Verträge laufen mit der bisherigen Förderung weiter, solange du nicht in die neue Förderung wechselst oder einen neuen geförderten Vertrag abschließt.'
   - question: 'Können Selbstständige das Altersvorsorgedepot nutzen?'
-    answer: 'Ja, das ist eine der wichtigsten Neuerungen. Riester war für Selbstständige faktisch geschlossen — nur mittelbar förderberechtigt über einen riesterfähigen Ehepartner. Das Altersvorsorgedepot öffnet staatliche Zulagen-Förderung erstmals auch für Selbstständige, Freiberufler und Gewerbetreibende, unabhängig von Pflichtversicherung in der GRV. Damit wird das Altersvorsorgedepot ein universelles Instrument — neben der weiter bestehenden Rürup-Rente mit Sonderausgabenabzug (§ 10 EStG) für Hochverdiener.'
+    answer: 'Ja, das ist eine der wichtigsten Neuerungen. Riester war für Selbstständige faktisch geschlossen — nur mittelbar förderberechtigt über einen riesterfähigen Ehepartner. Das Altersvorsorgedepot öffnet staatliche Zulagen-Förderung erstmals auch für Selbstständige, Freiberufler und Gewerbetreibende, unabhängig von Pflichtversicherung in der GRV, sofern Einkünfte nach § 15 oder § 18 EStG vorliegen und eine Steuererklärung abgegeben wird. Das Altersvorsorgedepot wird damit deutlich breiter nutzbar — neben der weiter bestehenden Rürup-Rente mit Sonderausgabenabzug (§ 10 EStG) für Hochverdiener.'
   - question: 'Was passiert mit bestehenden Riester-Verträgen?'
     answer: 'Bestandsschutz: Alle bis zum 31.12.2026 abgeschlossenen Riester-Verträge laufen unverändert weiter — Zulagen, Steuervorteile, Produktmerkmale (Beitragsgarantie, Rentenpflicht) bleiben gemäß AltZertG bestehen. Kein Zwang zum Wechsel. Ab 1.1.2027 ist die Übertragung ins Altersvorsorgedepot förderunschädlich möglich: Zulagen und Steuervorteile aus der Ansparphase gehen dabei nicht verloren. Die alte Förderung endet damit aber endgültig für alle deine Riester-Verträge. Die Gebühren sind gesetzlich gedeckelt: Der neue Anbieter darf einmalig höchstens 150 € verlangen, der bisherige bei Altverträgen je nach Vertragsbedingungen ebenfalls bis zu 150 €, auch nach mehr als fünf Vertragsjahren. Sinnvoll wäre ein Wechsel bei stark kostenbelasteten Riester-Versicherungen, weniger sinnvoll bei schon angesparten Fondssparplänen mit niedrigen Kosten.'
   - question: 'Ist die Reform schon final beschlossen oder kann sich noch etwas ändern?'
@@ -61,7 +61,7 @@ Das ist deutlich mehr als die bisherige Riester-Grundzulage von 175 Euro.
 
 Das ist eine der wichtigsten Neuerungen: Nicht nur Arbeitnehmer, sondern auch **Selbstständige, Freiberufler und Gewerbetreibende** können die staatliche Förderung in Anspruch nehmen. Riester war für Selbstständige praktisch geschlossen.
 
-Damit wird das Altersvorsorgedepot erstmals ein universelles gefördertes Sparinstrument — unabhängig vom Beschäftigungsstatus.
+Damit reicht die Förderung deutlich weiter als bisher. Für alle gilt sie aber nicht: Gefördert werden vor allem Rentenversicherungspflichtige, Beamte sowie Selbstständige mit Einkünften nach § 15 oder § 18 EStG, die eine Steuererklärung abgeben.
 
 ## Das Standardprodukt: Günstig, simpel, staatlich definiert
 
@@ -109,11 +109,11 @@ Damit steht auch die Wechseloption für bestehende Riester-Verträge fest — si
 
 **Was im September 2026 noch aussteht:** Die Zertifizierungsstelle beim **Bundeszentralamt für Steuern** prüft derzeit die einzelnen Anbieterprodukte nach dem Altersvorsorgeverträge-Zertifizierungsgesetz; öffentlich bestätigte Freigaben gibt es noch keine. Ebenfalls offen ist die Verordnung, mit der die Bundesregierung einen **öffentlichen Träger** mit einem eigenen Standarddepot beauftragen könnte — sie liegt laut Bundesfinanzministerium derzeit nicht vor. An den Kernparametern des Gesetzes — Starttermin, Zulagenmodell, 1,0-%-Kostendeckel, Wechselgebühren — ändert das nichts.
 
-## Wann kommt es — was man jetzt tun sollte
+## Seit 2027 — was du jetzt tun kannst
 
-**Start: 1. Januar 2027.** Bis dahin gibt es noch keine neuen Verträge. Wer jetzt handelt, hat folgende Optionen:
+**Start war der 1. Januar 2027.** Seitdem sind neue Verträge möglich. Du hast folgende Optionen:
 
-1. **Warten** bis 2027 und dann direkt ins neue System einsteigen
+1. **Ins neue System einsteigen**, sobald ein passendes zertifiziertes Produkt vorliegt
 2. **Bestehenden Riester-Vertrag weiterführen** — der läuft unverändert weiter. [Was der Bestandsschutz umfasst und wodurch er endet](/blog/riester-jetzt-noch-abschliessen-vertragsschutz/)
 
 **Zwei Sonderfälle im Detail:**
@@ -128,7 +128,7 @@ Wie hoch deine Zulage, dein Steuervorteil und dein Endkapital konkret ausfallen,
 
 ## Fazit
 
-Das Altersvorsorgedepot ist ein echter Fortschritt: ETFs ohne Garantiezwang, höhere Zulagen, günstigeres Standardprodukt, offen für Selbstständige. Es macht staatlich geförderte Altersvorsorge erstmals attraktiv für Berufseinsteiger, die renditeorientiert anlegen wollen. Der entscheidende Schritt: 2027 abwarten und dann handeln — oder bereits jetzt mit einem provisorischen ETF-Sparplan die Basis legen, die dann ins geförderte System überführt werden kann.
+Das Altersvorsorgedepot ist ein echter Fortschritt: ETFs ohne Garantiezwang, höhere Zulagen, günstigeres Standardprodukt, offen für Selbstständige. Es macht staatlich geförderte Altersvorsorge erstmals attraktiv für Berufseinsteiger, die renditeorientiert anlegen wollen. Der entscheidende Schritt: zertifizierte Angebote vergleichen und dann handeln. Wer bereits einen ETF-Sparplan hat, kann seine Anteile nicht direkt ins geförderte Depot übertragen, aber entscheiden, wohin künftige Beiträge fließen.
 
 Ob der Wechsel vom freien Sparplan ins geförderte Depot für dich aufgeht, ist damit aber nicht beantwortet: Förderquote auf der einen, Bindung bis zur Rente auf der anderen Seite. [Altersvorsorgedepot oder normaler ETF-Sparplan — die Entscheidung im Detail](/blog/altersvorsorgedepot-vs-etf-sparplan/).
 

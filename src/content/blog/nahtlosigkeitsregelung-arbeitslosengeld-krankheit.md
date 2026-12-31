@@ -2,6 +2,7 @@
 title: 'Nahtlosigkeitsregelung: Arbeitslosengeld trotz Krankheit nach § 145 SGB III'
 description: 'Nahtlosigkeitsregelung erklärt: wann du nach dem Krankengeld Arbeitslosengeld bekommst, obwohl du nicht arbeiten kannst, und welche Fristen gelten.'
 pubDate: '2026-11-17'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Einkommenssicherung'
 tldr: 'Die Nahtlosigkeitsregelung (§ 145 SGB III) zahlt Arbeitslosengeld an Menschen, die gesundheitlich voraussichtlich länger als sechs Monate keine 15 Wochenstunden arbeiten können, solange die Rentenversicherung noch nicht über eine Erwerbsminderung entschieden hat. Sie überbrückt typischerweise die Zeit nach dem Ende des Krankengelds. Voraussetzung sind Arbeitslosmeldung und Anwartschaftszeit, außerdem musst du nach Aufforderung binnen eines Monats einen Reha-Antrag stellen.'
@@ -65,7 +66,7 @@ Häufig stellt der Ärztliche Dienst übrigens fest, dass du deinen alten Job zw
 
 ## Wie viel und wie lange
 
-Gezahlt wird reguläres Arbeitslosengeld: 60 Prozent des pauschalierten Nettoentgelts, mit mindestens einem Kind 67 Prozent. Das ist meist weniger als das Krankengeld, das 70 Prozent des Bruttoentgelts beträgt, höchstens aber 90 Prozent des Nettos. Mit welchem Betrag du konkret rechnen kannst, zeigt der [Arbeitslosengeld-Rechner](/blog/alg1-rechner-wie-viel-arbeitslosengeld/).
+Gezahlt wird reguläres Arbeitslosengeld: 60 Prozent des pauschalierten Nettoentgelts, mit mindestens einem Kind 67 Prozent. Das ist meist weniger als das Krankengeld, das 70 Prozent des Bruttoentgelts beträgt, höchstens aber 90 Prozent des Nettos. Endet dein Job während der Krankheit, beträgt das Krankengeld allerdings seit 2027 selbst nur noch 60 Prozent (mit Kind 67 Prozent) vom Netto. Mit welchem Betrag du konkret rechnen kannst, zeigt der [Arbeitslosengeld-Rechner](/blog/alg1-rechner-wie-viel-arbeitslosengeld/).
 
 Die Dauer richtet sich nach Versicherungszeit und Alter, von 6 Monaten bei 12 Monaten Versicherung bis 24 Monate ab 58 Jahren. Die Nahtlosigkeitsregelung verlängert nichts. Wie sich die Bezugsdauer genau berechnet, steht in der [Tabelle zur ALG-Bezugsdauer](/blog/alg1-bezugsdauer-tabelle-alter-versicherungszeit/).
 

@@ -2,7 +2,7 @@
 title: 'ETF-Sparplan pausieren: Was passiert? (Trade Republic, Scalable, Comdirect & Co.)'
 description: 'Was passiert, wenn du deinen ETF-Sparplan pausierst? Schritt für Schritt bei Trade Republic, Scalable, ING, Comdirect und DKB, und wann eine Pause sinnvoll ist.'
 pubDate: '2026-04-18'
-updatedDate: '2026-11-08'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Vermögensaufbau'
 tldr: 'Einen ETF-Sparplan zu pausieren ist bei allen großen Brokern (Trade Republic, Scalable, ING, Comdirect, DKB) jederzeit kostenlos möglich. Es entstehen keine Gebühren, keine Steuern, keine Strafen — die vorhandenen Anteile bleiben im Depot und entwickeln sich weiter. Sinnvoll bei kurzfristigen Engpässen (Notgroschen geht zur Neige) oder wirklich notwendigen Kürzungen. Nicht sinnvoll: aus Angst bei Markteinbrüchen pausieren — gerade bei fallenden Kursen kauft der Sparplan günstiger ein (Cost-Average-Effekt). Wer pausiert, sollte ein klares Re-Aktivierungsdatum oder Trigger-Ereignis festlegen.'
@@ -14,7 +14,7 @@ faq:
   - question: 'Wann ist Pausieren wirklich gerechtfertigt?'
     answer: 'Bei echten finanziellen Engpässen: Notgroschen aufgebraucht, Jobverlust, längere Krankheit, hohe ungeplante Ausgaben. In diesen Fällen ist Pausieren besser als Schulden auf der Kreditkarte aufzubauen. Auch sinnvoll: Sparplan kurzfristig reduzieren statt komplett pausieren — z. B. von 300 € auf 50 € — das hält die Sparroutine.'
   - question: 'Gibt es steuerliche Folgen?'
-    answer: 'Nein. Pausieren ist kein steuerliches Ereignis, weil keine Anteile verkauft werden. Vorabpauschale auf thesaurierende ETFs läuft normal weiter (basierend auf Bestand und Basiszins). Erst beim tatsächlichen Verkauf greift die Abgeltungsteuer (25 % + Soli + ggf. KiSt., reduziert um Teilfreistellung 30 % bei Aktien-ETFs nach § 20 Abs. 1 Nr. 3 InvStG). Sparerpauschbetrag 1.000 € (Single) bzw. 2.000 € (Verheiratete) bleibt nutzbar.'
+    answer: 'Nein. Pausieren ist kein steuerliches Ereignis, weil keine Anteile verkauft werden. Vorabpauschale auf thesaurierende ETFs läuft normal weiter (basierend auf Bestand und Basiszins). Erst beim tatsächlichen Verkauf greift die Abgeltungsteuer (25 % + Soli + ggf. KiSt., reduziert um Teilfreistellung 30 % bei Aktien-ETFs nach § 20 Abs. 1 InvStG). Sparerpauschbetrag 1.000 € (Single) bzw. 2.000 € (Verheiratete) bleibt nutzbar.'
   - question: 'Wie verhindere ich, dass aus einer Pause eine Dauer-Unterbrechung wird?'
     answer: 'Drei Strategien: (1) Festes Re-Aktivierungsdatum im Kalender vermerken (z. B. 6 Monate später), (2) An ein Trigger-Ereignis koppeln (z. B. "Wenn Notgroschen wieder bei 3 Monatsgehältern, reaktiviere ich"), (3) Mini-Sparplan beibehalten (25 oder 50 €/Monat), um die Routine nicht zu verlieren. Studien zeigen: Wer komplett pausiert, kommt oft erst Jahre später zurück — das kostet Zinseszins-Jahre.'
 sources:

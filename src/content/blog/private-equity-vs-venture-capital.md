@@ -2,26 +2,27 @@
 title: 'Private Equity vs. Venture Capital: Wo liegt der Unterschied?'
 description: 'Private Equity vs. Venture Capital: beide investieren Eigenkapital, aber in ganz anderen Unternehmensphasen. Strategien, Renditen und Risiken im Vergleich.'
 pubDate: '2026-06-05'
-updatedDate: '2026-08-25'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 heroImageAlt: 'Private Equity vs Venture Capital — Symbolbild Unternehmenswachstum'
 category: 'Private Equity'
-tldr: 'Venture Capital (VC) investiert in junge Startups mit hohem Wachstumspotenzial — meist Verlust-machend, häufig Tech-fokussiert. Private Equity (PE) kauft etablierte Unternehmen mit stabilem Cashflow, oft mit hoher Verschuldung (Leveraged Buyout). VC erwartet, dass 80 % der Investments scheitern und 1–2 Mega-Treffer den Fonds tragen. PE erwartet, dass nahezu jedes Investment 2–3x Money Multiple erreicht. Renditeprofile und Strategien sind grundverschieden.'
+tldr: 'Venture Capital (VC) investiert in junge Startups mit hohem Wachstumspotenzial — meist Verlust-machend, häufig Tech-fokussiert. Private Equity (PE) kauft etablierte Unternehmen mit stabilem Cashflow, oft mit hoher Verschuldung (Leveraged Buyout). VC rechnet damit, dass die meisten Investments scheitern oder wenig einbringen und 1–2 Mega-Treffer den Fonds tragen. PE zielt bei jedem Investment auf mindestens eine Verdopplung des Einsatzes. Renditeprofile und Strategien sind grundverschieden.'
 faq:
   - question: 'Ist Venture Capital eine Form von Private Equity?'
     answer: 'Definitorisch ja — beide sind Eigenkapital-Investments in nicht-börsennotierte Unternehmen. In der Praxis und Branchensprache werden VC und PE aber als getrennte Asset-Klassen behandelt. Mit "Private Equity" ist meist Buyout-PE gemeint (Mehrheitsbeteiligungen an reifen Unternehmen mit Leverage), mit "Venture Capital" Minderheitsbeteiligungen an wachstumsstarken Startups. Beide haben unterschiedliche Investoren, Karrierepfade, Renditeerwartungen und Risikoprofile.'
   - question: 'Welche Renditen bringen VC- und PE-Fonds historisch?'
-    answer: 'Top-Quartil-VC-Fonds erreichen laut Cambridge Associates über 25 % IRR — getrieben von wenigen Mega-Treffern (Facebook, Uber, Zoom). Median-VC-Fonds liegt aber nur bei 8–12 % IRR. Buyout-PE liegt im Median bei 13–15 % IRR, Top-Quartil bei rund 20 %. PE-Fonds haben deutlich konsistentere Performance — VC ist eine "Power-Law-Asset-Klasse", in der die Streuung zwischen Top und Median massiv ist. Beide schlagen historisch den S&P 500 (rund 10 % p.a.) — auf Top-Quartil-Niveau deutlich, auf Median-Niveau marginal.'
+    answer: 'Über 20 bis 25 Jahre erzielte Private Equity laut Cambridge Associates rund 11 bis 14 % p.a. netto (in US-Dollar), ein vergleichbares Investment in den weltweiten Aktienindex MSCI ACWI rund 9 bis 9,5 % p.a. (Stand 30.06.2026). Auf 5 Jahre lag US-Private-Equity dagegen hinter dem Aktienmarkt (rund 7 % gegen 12 % p.a.). Bei Venture Capital streuen die Ergebnisse noch stärker: Wenige sehr erfolgreiche Fonds mit Mega-Treffern (Facebook, Uber, Zoom) ziehen den Durchschnitt nach oben, viele Fonds bleiben hinter dem Aktienmarkt zurück. Feste Renditen kannst du bei beiden nicht erwarten.'
   - question: 'Wer investiert in VC- und PE-Fonds?'
-    answer: 'Beide sind klassisch institutionell. Limited Partner (LP) sind Pensionskassen, Versicherer (z. B. Allianz, Munich Re), Stiftungen (Harvard, Yale, MPG), Staatsfonds (Norwegen, Singapur GIC) und Family Offices. Mindestanlagen typisch 5–25 Mio. € pro LP. Für Privatanleger gibt es seit 2024 ELTIF-Vehikel ab 10.000 €. Bei VC ist auch Direct Investing über Crowdfunding-Plattformen wie Crowdcube oder Companisto möglich — mit deutlich höherem Risiko und ohne Diversifikation.'
+    answer: 'Beide sind klassisch institutionell. Limited Partner (LP) sind Pensionskassen, Versicherer (z. B. Allianz, Munich Re), Stiftungen (Harvard, Yale, MPG), Staatsfonds (Norwegen, Singapur GIC) und Family Offices. Mindestanlagen typisch 5–25 Mio. € pro LP. Für Privatanleger gibt es seit der Reform 2024 ELTIF-Vehikel, je nach Anbieter schon ab 1 €. Bei VC ist auch Direct Investing über Crowdfunding-Plattformen wie Crowdcube oder Companisto möglich — mit deutlich höherem Risiko und ohne Diversifikation.'
   - question: 'Was sind typische Beispiel-Deals für PE und VC?'
-    answer: 'PE-Buyout-Beispiele: KKR übernimmt Axel Springer (2019, 7 Mrd. €), Blackstone kauft Refinitiv (2018, 17 Mrd. $), Hellman & Friedman beteiligt sich an Allfunds. VC-Beispiele: Sequoia Capital frühe Investments in WhatsApp (60 Mio. $ → 3 Mrd. $), Index Ventures bei Adyen (50 Mio. € → 50 Mrd. €), Holtzbrinck Ventures bei Delivery Hero. Bei VC sind Rückflüsse zeitlich konzentriert (1–2 Riesen-Exits am Ende), bei PE gleichmäßig über die Fondslaufzeit.'
+    answer: 'PE-Buyout-Beispiele: KKR übernimmt Axel Springer (2019, 7 Mrd. €), Blackstone kauft Refinitiv (2018, 17 Mrd. $), Hellman & Friedman beteiligt sich an Allfunds. VC-Beispiele: Sequoia Capital frühe Investments in WhatsApp (60 Mio. $ → 3 Mrd. $), Index Ventures als früher Geldgeber von Adyen, Holtzbrinck Ventures bei Delivery Hero. Bei VC sind Rückflüsse zeitlich konzentriert (1–2 Riesen-Exits am Ende), bei PE gleichmäßig über die Fondslaufzeit.'
   - question: 'Welche Karriere passt zu welchem Bereich?'
     answer: 'PE-Karrieren erfordern starke Modeling-Skills, M&A-Erfahrung und operative Affinität — typischer Pfad: Investment Banking → PE-Associate. VC-Karrieren erfordern Branchen-Tiefe (besonders Tech, BioTech), Netzwerk und Pattern-Recognition für Gründer und Geschäftsmodelle. Typische VC-Pfade: Tech-Gründer-Erfahrung (z. B. Y Combinator) → VC-Partner, Strategy Consulting (BCG, Bain) → VC, oder Top-Tech-Operator (Google, Meta) → VC. PE wird oft als "konservativer" gewertet, VC als "kreativer und Netzwerk-getriebener".'
 sources:
-  - title: 'Cambridge Associates Private Equity & Venture Capital Benchmarks'
+  - title: 'US Private Equity Index und Benchmark Statistics, 2. Quartal 2026'
     publisher: 'Cambridge Associates'
-    year: 2024
+    year: 2026
+    url: 'https://www.cambridgeassociates.com/wp-content/uploads/2026/11/WEB-2026-Q2-USPE-Benchmark-Book.pdf'
   - title: 'Bain & Company Global Private Equity Report 2025'
     publisher: 'Bain & Company'
     year: 2025
@@ -56,22 +57,23 @@ Konsequenz: Bei VC entsteht Rendite **fast ausschließlich durch Wertsteigerung*
 
 ## Risikoprofile: Hits vs. Konsistenz
 
-**VC ist eine Power-Law-Asset-Klasse.** Laut Daten von Pitchbook und Cambridge Associates scheitern **rund 75 % der VC-Investments** komplett oder bringen das Eigenkapital nur gerade zurück. Die Rendite eines guten VC-Fonds wird durch **1–2 Mega-Hits** getrieben — Facebook für Accel, Google für Sequoia, Adyen für Index Ventures.
+**VC ist eine Power-Law-Asset-Klasse.** Nach einer viel zitierten Auswertung von Shikhar Ghosh (Harvard Business School) geben **rund 75 % der mit VC finanzierten Unternehmen** ihren Investoren das Kapital nicht vollständig zurück. Die Rendite eines guten VC-Fonds wird durch **1–2 Mega-Hits** getrieben — Facebook für Accel, Google für Sequoia, Adyen für Index Ventures.
 
-**PE ist eine Konsistenz-Asset-Klasse.** Top-PE-Firmen erwarten, dass **80–90 % ihrer Investments mindestens 2x Money Multiple bringen**. Totalausfälle sind selten — typische Quote 5–10 %. Die Rendite kommt aus dem Durchschnitt vieler ordentlicher Deals, nicht aus wenigen Sternstunden.
+**PE ist eine Konsistenz-Asset-Klasse.** Viele PE-Firmen **zielen** bei jedem Investment auf mindestens das Doppelte des eingesetzten Kapitals. Totalausfälle sind seltener als bei Venture Capital, kommen aber vor. Die Rendite kommt aus dem Durchschnitt vieler ordentlicher Deals, nicht aus wenigen Sternstunden.
 
 Diese Risiko-Strukturen erklären, warum **VC-Fonds typischerweise 20–40 Investments pro Fonds machen** (Diversifikation gegen Power-Law-Risiko), während **PE-Fonds nur 8–15 Deals** pro Fonds halten (jeder muss sitzen).
 
 ## Renditen im Vergleich
 
-Laut **Cambridge Associates 2024**:
+| | Private Equity (Buyout) | Venture Capital |
+|---|---|---|
+| Langfristige Rendite | rund 11–14 % p.a. netto über 20–25 Jahre | stark abhängig von wenigen Spitzenfonds |
+| Streuung zwischen den Fonds | groß | sehr groß |
+| Woher die Rendite kommt | viele ordentliche Deals | wenige Mega-Treffer |
 
-| Asset-Klasse | Median IRR | Top Quartile IRR | S&P 500 Vergleich |
-|---|---|---|---|
-| Venture Capital | 8–12 % | 25 %+ | 10 % p.a. (langfristig) |
-| Buyout PE | 13–15 % | ~20 % | 10 % p.a. (langfristig) |
+Über 20 bis 25 Jahre erzielte Private Equity laut Cambridge Associates rund 11 bis 14 % p.a. netto (in US-Dollar), ein vergleichbares Investment in den weltweiten Aktienindex MSCI ACWI rund 9 bis 9,5 % p.a. (Stand 30.06.2026). Auf 5 Jahre lag US-Private-Equity dagegen hinter dem Aktienmarkt (rund 7 % gegen 12 % p.a.).
 
-VC outperformt PE im Top-Quartil deutlich — verlangt aber, dass du in einem **Top-VC-Fonds** investiert bist. Im Median ist PE die **stabilere und besser planbare** Rendite.
+Bei VC kommt es noch stärker darauf an, in einem **Top-Fonds** investiert zu sein. PE ist über viele Fonds hinweg die **besser planbare** Anlage, sicher ist die Rendite aber auch dort nicht.
 
 ## Karrieren: Modeling vs. Pattern-Recognition
 
@@ -107,7 +109,7 @@ Wer nicht beim Fonds, sondern bei einem der finanzierten Startups anfängt, wird
 
 ## Was das für dich als Anleger bedeutet
 
-Über **ELTIF-Vehikel** (European Long Term Investment Fund) gibt es seit 2024 Zugang zu PE und VC für Privatanleger ab rund 10.000 €. Wichtig: Beide Asset-Klassen sind **illiquide** (Geldbindung 7–10 Jahre) und volatil im Bewertungsverlauf.
+Über **ELTIF-Vehikel** (European Long Term Investment Fund) gibt es seit 2024 Zugang zu PE und VC für Privatanleger, je nach Anbieter schon ab 1 €. Wichtig: Beide Asset-Klassen sind **illiquide** (Geldbindung 7–10 Jahre) und volatil im Bewertungsverlauf.
 
 Für die meisten Privatanleger ist das kein Ersatz für ein **breit gestreutes ETF-Depot**, sondern bestenfalls eine **Beimischung** für 5–15 % des liquiden Vermögens — und nur, wenn du die Bindungsdauer und das Risiko trägst. Das gehört in die individuelle Beratungs-Diskussion, nicht in pauschale Empfehlungen.
 

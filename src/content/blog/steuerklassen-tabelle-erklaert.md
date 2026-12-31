@@ -2,6 +2,7 @@
 title: 'Steuerklassen-Tabelle: Alle 6 Klassen erklärt — und wann sich der Wechsel lohnt'
 description: 'Steuerklassen 1 bis 6 in der Tabelle: Wer welche Klasse hat, welche Freibeträge gelten und wann sich der Steuerklassenwechsel lohnt — etwa vor dem Elterngeld.'
 pubDate: '2026-07-20'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Vermögensaufbau'
 tldr: 'Deutschland hat sechs Lohnsteuerklassen: I (ledig), II (alleinerziehend), III/V und IV/IV bzw. IV mit Faktor (verheiratet) sowie VI (Zweitjob). Die Steuerklasse ändert nicht deine Jahressteuer, aber dein monatliches Netto — und damit Lohnersatzleistungen wie Elterngeld oder ALG 1. Ein Wechsel ist mehrmals pro Jahr möglich und vor allem vor der Geburt eines Kindes bares Geld wert.'
@@ -39,7 +40,7 @@ Dieser Artikel zeigt alle sechs Steuerklassen in der Tabelle, erklärt die Kombi
 | **V** | Verheiratete (Partner in III) | Kein Grundfreibetrag → hoher Abzug |
 | **VI** | Zweit- und Nebenjobs | Höchster Abzug, keine Freibeträge |
 
-In den Klassen I und IV wird der **Grundfreibetrag** (12.348 € im Jahr 2026) beim Lohnsteuerabzug berücksichtigt, in Klasse III doppelt, in V und VI gar nicht — daher die großen Netto-Unterschiede bei gleichem Brutto.
+In den Klassen I und IV wird der **Grundfreibetrag** (12.348 € im Jahr, Stand Januar 2027) beim Lohnsteuerabzug berücksichtigt, in Klasse III doppelt, in V und VI gar nicht — daher die großen Netto-Unterschiede bei gleichem Brutto.
 
 ## Der wichtigste Punkt: Die Steuerklasse ändert nicht deine Jahressteuer
 
@@ -57,7 +58,7 @@ Für Ehepaare und eingetragene Lebenspartner gibt es drei Modelle:
 - **III/V:** Lohnt sich als Liquiditätsvorteil, wenn ein Partner deutlich mehr verdient (Faustregel: ab etwa 60/40-Verteilung). Der Preis: Partner in V hat ein spürbar niedrigeres Netto, und es drohen Nachzahlungen.
 - **IV mit Faktor:** Verteilt die Lohnsteuer nach dem tatsächlichen Splitting-Vorteil — genauer als III/V, ohne böse Überraschung beim Bescheid.
 
-Politisch ist die Abschaffung von III/V zugunsten des Faktorverfahrens beschlossen worden, die Umsetzung ist aber mehrfach verschoben — aktuell gilt die Kombination weiter. Wer heiratet, sollte die Wahl bewusst treffen statt beim Standard zu bleiben: Wie sich die Hochzeit insgesamt auf die Finanzen auswirkt, zeigt der [Finanzplanungs-Guide zur Heirat](/blog/finanzplanung-heirat-muenster/).
+Die Abschaffung von III/V zugunsten des Faktorverfahrens ist politisch seit Jahren geplant, aber noch nicht als Gesetz beschlossen (im Gespräch ist 2030) — aktuell gilt die Kombination weiter. Wer heiratet, sollte die Wahl bewusst treffen statt beim Standard zu bleiben: Wie sich die Hochzeit insgesamt auf die Finanzen auswirkt, zeigt der [Finanzplanungs-Guide zur Heirat](/blog/finanzplanung-heirat-muenster/).
 
 ## Wann sich der Wechsel wirklich lohnt
 

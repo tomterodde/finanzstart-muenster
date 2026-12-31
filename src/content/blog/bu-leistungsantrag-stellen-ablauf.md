@@ -2,9 +2,10 @@
 title: 'BU-Leistungsantrag stellen: Ablauf, Unterlagen und typische Fehler'
 description: 'Leistungsantrag bei der Berufsunfähigkeitsversicherung: welche Unterlagen nötig sind, wie lange die Prüfung dauert und welche Fehler die Anerkennung kosten.'
 pubDate: '2026-10-02'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Einkommenssicherung'
-tldr: 'Der BU-Leistungsantrag besteht aus drei Blöcken: Selbstauskunft zur Erkrankung, detaillierte Tätigkeitsbeschreibung des zuletzt ausgeübten Berufs und ärztliche Berichte. Die Versicherer entscheiden im Schnitt nach 201 Tagen, rund 78 % der Anträge werden anerkannt (Franke und Bornberg, BU-Leistungspraxisstudie 2026, Basis 36.128 Leistungsfälle). Der häufigste Ablehnungsgrund ist nicht Unwilligkeit des Versicherers, sondern eine zu ungenaue Tätigkeitsbeschreibung — ohne sie lässt sich der geforderte BU-Grad von 50 % nach § 172 VVG gar nicht nachweisen.'
+tldr: 'Der BU-Leistungsantrag besteht aus drei Blöcken: Selbstauskunft zur Erkrankung, detaillierte Tätigkeitsbeschreibung des zuletzt ausgeübten Berufs und ärztliche Berichte. Die Versicherer entscheiden im Schnitt nach 201 Tagen, rund 78 % der Anträge werden anerkannt (Franke und Bornberg, BU-Leistungspraxisstudie 2026, Basis 36.128 Leistungsfälle). Der häufigste Ablehnungsgrund ist nicht Unwilligkeit des Versicherers, sondern eine zu ungenaue Tätigkeitsbeschreibung — ohne sie lässt sich der vertraglich geforderte BU-Grad von meist 50 % gar nicht nachweisen.'
 faq:
   - question: 'Welche Unterlagen brauche ich für den BU-Leistungsantrag?'
     answer: 'Drei Blöcke: 1) Das Antragsformular des Versicherers mit Selbstauskunft zur Erkrankung. 2) Eine detaillierte Tätigkeitsbeschreibung deines zuletzt ausgeübten Berufs — aufgeschlüsselt nach einzelnen Tätigkeiten und deren prozentualem Zeitanteil. 3) Ärztliche Unterlagen: Befunde, Arztberichte, Entlassungsbriefe, oft eine gesonderte ärztliche Bescheinigung auf Formular des Versicherers. Zusätzlich verlangen viele Versicherer eine Schweigepflichtentbindung und Angaben zu behandelnden Ärzten der letzten fünf bis zehn Jahre.'
@@ -13,7 +14,7 @@ faq:
   - question: 'Ab wann zahlt die BU rückwirkend?'
     answer: 'Grundsätzlich ab dem Zeitpunkt, zu dem die Berufsunfähigkeit im Sinne des Vertrags eingetreten ist — nicht erst ab Antragstellung. Da die Prüfung im Schnitt 201 Tage dauert, sind Nachzahlungen über mehrere Monate der Normalfall. Voraussetzung ist, dass sich der BU-Eintritt medizinisch auf einen Zeitpunkt datieren lässt; auch deshalb sind lückenlose Arztberichte so wichtig.'
   - question: 'Kann ich den BU-Antrag auch ohne Anwalt stellen?'
-    answer: 'Ja, der Erstantrag ist ein normales Verwaltungsverfahren gegenüber dem Versicherer und erfordert keinen Anwalt. Sinnvoll ist fachliche Unterstützung vor allem bei der Tätigkeitsbeschreibung, bei Vorerkrankungen in der Gesundheitshistorie oder wenn bereits ein Ablehnungsbescheid vorliegt. Der Versicherungsmakler, über den der Vertrag läuft, begleitet den Leistungsfall in der Regel ohne Zusatzkosten.'
+    answer: 'Ja, der Erstantrag ist eine normale Leistungsmeldung gegenüber dem Versicherer und erfordert keinen Anwalt. Sinnvoll ist fachliche Unterstützung vor allem bei der Tätigkeitsbeschreibung, bei Vorerkrankungen in der Gesundheitshistorie oder wenn bereits ein Ablehnungsbescheid vorliegt. Der Versicherungsmakler, über den der Vertrag läuft, begleitet den Leistungsfall in der Regel ohne Zusatzkosten.'
 sources:
   - title: 'BU-Leistungspraxisstudie 2026 (Basis: 36.128 Leistungsfälle aus 2024, 16 Versicherer)'
     publisher: 'Franke und Bornberg'
@@ -29,7 +30,7 @@ sources:
 
 Über die Berufsunfähigkeitsversicherung wird fast immer aus der Abschluss-Perspektive geschrieben: Welcher Tarif, welche Rentenhöhe, welche Klauseln. Was im Ernstfall passiert, bleibt meist unerwähnt — obwohl genau dort entschieden wird, ob der Vertrag sein Geld wert war.
 
-Der Leistungsfall ist kein Formular, das man ausfüllt und abschickt. Er ist ein Nachweisverfahren. Du musst belegen, dass du deinen zuletzt ausgeübten Beruf zu mindestens 50 % nicht mehr ausüben kannst — und zwar voraussichtlich für mindestens sechs Monate (§ 172 VVG).
+Der Leistungsfall ist kein Formular, das man ausfüllt und abschickt. Er ist ein Nachweisverfahren. Du musst belegen, dass du deinen zuletzt ausgeübten Beruf zu mindestens 50 % nicht mehr ausüben kannst — und zwar in den meisten Verträgen voraussichtlich für mindestens sechs Monate. Das Gesetz selbst stellt auf eine voraussichtlich dauerhafte Einschränkung ab (§ 172 VVG).
 
 Dieser Artikel beschreibt den Ablauf von der Meldung bis zur Entscheidung, welche Unterlagen wirklich zählen und wo die meisten Anträge scheitern.
 

@@ -2,14 +2,15 @@
 title: 'Depot eröffnen: Welche Bank für Berufseinsteiger wirklich passt'
 description: 'Welches Depot ist für Berufseinsteiger am besten? Ein ehrlicher Vergleich von Neobroker und klassischen Direktbanken — Kosten, Sparplan, Sicherheit.'
 pubDate: '2026-05-08'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 category: 'Vermögensaufbau'
-tldr: 'Für einen ETF-Sparplan als Berufseinsteiger sind Neobroker (Trade Republic, Scalable Capital) mit kostenlosen Sparplänen und rund 2.000 ETF-Auswahlmöglichkeiten die günstigste Option. Klassische Direktbanken (ING, DKB, Comdirect) kosten minimal mehr, bieten dafür zuverlässigeres Steuerreporting und Kombination mit Girokonto. Filialbanken (Sparkasse, Volksbank) sind mit 30–60 € Jahresdepotgebühr und Orderkosten über 30 Jahre Sparphase um mehrere tausend Euro teurer. Wertpapiere sind als Sondervermögen nach KAGB insolvenzgeschützt; Einlagensicherung auf Verrechnungskonto bis 100.000 € (EU-Richtlinie 2014/49/EU).'
+tldr: 'Für einen ETF-Sparplan als Berufseinsteiger sind Neobroker (Trade Republic, Scalable Capital) mit kostenlosen Sparplänen und rund 2.000 ETF-Auswahlmöglichkeiten die günstigste Option. Klassische Direktbanken (ING, DKB, Comdirect) kosten minimal mehr, bieten dafür zuverlässigeres Steuerreporting und Kombination mit Girokonto. Filialbanken (Sparkasse, Volksbank) sind mit 30–60 € Jahresdepotgebühr und Orderkosten über 30 Jahre Sparphase um mehrere tausend Euro teurer. Wertpapiere im Depot gehören dir und sind bei einer Pleite der Bank geschützt (Fonds und ETFs zusätzlich als Sondervermögen); Einlagensicherung auf Verrechnungskonto bis 100.000 € (EU-Richtlinie 2014/49/EU).'
 faq:
   - question: 'Welches Depot ist für ETF-Sparpläne am günstigsten?'
     answer: 'Trade Republic und Scalable Capital (Free-Tarif) bieten ETF-Sparpläne aktuell komplett kostenlos an, ohne Depotgebühr und ohne Ausführungsgebühr. Bei Direktbanken wie ING und DKB laufen Sparpläne oft über Aktionstarife ebenfalls bei 0 €; regulär fallen 0,75–1,75 % pro Ausführung an. Bei 100 € Sparrate summieren sich diese Kosten über 30 Jahre auf mehrere hundert bis tausend Euro.'
   - question: 'Wie sicher ist ein Depot bei Neobrokern?'
-    answer: 'Genauso sicher wie bei klassischen Banken. Trade Republic und Scalable Capital sind BaFin-reguliert und Teil der gesetzlichen Einlagensicherung (bis 100.000 € Cash auf dem Verrechnungskonto, EU-Richtlinie 2014/49/EU). Wertpapiere selbst sind als Sondervermögen nach KAGB getrennt vom Bankvermögen verwahrt — bei Insolvenz bekommst du dein Depot zu einer anderen Bank übertragen, unabhängig vom Anbieter.'
+    answer: 'Genauso sicher wie bei klassischen Banken. Trade Republic und Scalable Capital sind BaFin-reguliert und Teil der gesetzlichen Einlagensicherung (bis 100.000 € Cash auf dem Verrechnungskonto, EU-Richtlinie 2014/49/EU). Wertpapiere selbst werden getrennt vom Bankvermögen verwahrt und gehören dir (Fonds und ETFs sind zusätzlich Sondervermögen) — bei Insolvenz bekommst du dein Depot zu einer anderen Bank übertragen, unabhängig vom Anbieter.'
   - question: 'Neobroker oder Direktbank — was ist für Einsteiger besser?'
     answer: 'Bei reinem ETF-Sparplan-Nutzen sind Neobroker günstiger und bedienerfreundlicher. Direktbanken (ING, DKB) eignen sich besser, wenn du Depot plus Girokonto plus Tagesgeld aus einer Hand möchtest und zuverlässiges Steuerreporting (Bescheinigungen, Verlustverrechnungstopf) brauchst. Für Ausländische Dividenden-ETFs oder Quellensteuererstattung sind etablierte Direktbanken oft erfahrener.'
   - question: 'Wie viele ETFs sollte ein Depot im Sparplan anbieten?'
@@ -42,7 +43,7 @@ Ein Depot ist das Konto, auf dem Wertpapiere (Aktien, ETFs, Fonds, Anleihen) ver
 
 **ETF-Auswahl im Sparplan:** Wie viele ETFs sind als Sparplan verfügbar? Typisch sind 300–2.000 ETFs.
 
-**Regulierung:** Einlagensicherung gilt für Geld auf dem Verrechnungskonto (bis 100.000 Euro). Wertpapiere im Depot sind Sondervermögen — sie sind selbst bei Insolvenz der Depotbank geschützt.
+**Regulierung:** Einlagensicherung gilt für Geld auf dem Verrechnungskonto (bis 100.000 Euro). Wertpapiere im Depot gehören dir — sie sind selbst bei Insolvenz der Depotbank geschützt.
 
 **Benutzerfreundlichkeit:** App, Übersichtlichkeit, Steuerreporting.
 
@@ -50,7 +51,7 @@ Ein Depot ist das Konto, auf dem Wertpapiere (Aktien, ETFs, Fonds, Anleihen) ver
 
 | Anbieter | Sparplangebühr | Depotgebühr | ETF-Sparplan-Auswahl | Besonderheiten |
 |---|---|---|---|---|
-| Trade Republic | kostenlos | kostenlos | ~1.900 ETFs | 4 % Zinsen auf Verrechnungskonto |
+| Trade Republic | kostenlos | kostenlos | ~1.900 ETFs | 2,75 % Zinsen aufs Guthaben (seit 23.12.2026) |
 | Scalable Capital | kostenlos (Free) | kostenlos | ~2.100 ETFs | Robo-Option, Prime-Abo für mehr |
 | ING | kostenlos (Aktionssparpl.) | kostenlos | ~800 ETFs | Klassische Direktbank, stabil |
 | DKB | kostenlos | kostenlos | ~600 ETFs | Girokonto + Depot gut kombinierbar |
@@ -69,7 +70,7 @@ Für einen einfachen ETF-Sparplan ohne großes Handeln: **Trade Republic oder Sc
 
 Wer ein verlässliches Paket mit Girokonto kombinieren will: **ING oder DKB** — stabile Direktbanken mit gutem Ruf und kostenlosem Girokonto + Depot.
 
-Filialbanken sind für ETF-Sparpläne in der Regel zu teuer — die Kostenunterschiede über 30 Jahre können Zehntausende Euro ausmachen.
+Filialbanken sind für ETF-Sparpläne in der Regel zu teuer — die Kostenunterschiede über 30 Jahre können mehrere tausend Euro ausmachen.
 
 ## Fazit
 

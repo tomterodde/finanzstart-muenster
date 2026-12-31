@@ -2,21 +2,21 @@
 title: 'ETF-Sparplan: Der einfachste Einstieg in den Vermögensaufbau'
 description: 'ETF-Sparplan für Einsteiger erklärt: Was ein ETF ist, wie ein Sparplan funktioniert und warum er für Berufseinsteiger in Münster die naheliegendste Wahl ist.'
 pubDate: '2026-04-08'
-updatedDate: '2026-10-28'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Vermögensaufbau'
 tldr: 'Ein ETF-Sparplan ist ein automatischer monatlicher Kauf eines börsengehandelten Indexfonds, oft ab 25–50 € pro Monat. Typische TER liegen bei 0,1–0,3 % gegenüber 1,5–2,5 % bei aktiv gemanagten Fonds. Vor dem ETF sollten Notgroschen (3 Monatsgehälter) und wichtige Versicherungen (Haftpflicht, BU) stehen. Der Sparerpauschbetrag beträgt 1.000 € pro Jahr (mit Freistellungsauftrag).'
 faq:
   - question: 'Was ist ein ETF-Sparplan?'
-    answer: 'Ein ETF-Sparplan ist ein automatisierter monatlicher Kauf eines börsengehandelten Indexfonds (Exchange Traded Fund). Viele Broker bieten ETF-Sparpläne schon ab 25 € monatlich an. Ein MSCI-World-ETF investiert mit einer Einzahlung automatisch in rund 1.500 Unternehmen aus 23 Industrieländern.'
+    answer: 'Ein ETF-Sparplan ist ein automatisierter monatlicher Kauf eines börsengehandelten Indexfonds (Exchange Traded Fund). Viele Broker bieten ETF-Sparpläne schon ab 25 € monatlich an. Ein MSCI-World-ETF investiert mit einer Einzahlung automatisch in rund 1.300 Unternehmen aus 23 Industrieländern.'
   - question: 'Wie hoch sind die Kosten eines ETF-Sparplans?'
     answer: 'Die TER (Total Expense Ratio) liegt typischerweise bei 0,1–0,3 % pro Jahr. Aktiv gemanagte Fonds kosten im Vergleich 1,5–2,5 % — über 30 Jahre macht das einen erheblichen Unterschied im Endvermögen. Viele Neobroker (Trade Republic, Scalable Capital, ING) bieten Sparpläne kostenlos an.'
   - question: 'Was ist der Cost-Average-Effekt?'
     answer: 'Beim monatlichen Sparplan kaufst du ETF-Anteile zu unterschiedlichen Kursen — manchmal teurer, manchmal günstiger. Über die Zeit ergibt sich ein Durchschnittspreis, der das Risiko reduziert, zum ungünstigsten Zeitpunkt einzusteigen.'
-  - question: 'Wie viel Sparerpauschbetrag gibt es 2025?'
-    answer: '1.000 € pro Jahr für Ledige, 2.000 € für Zusammenveranlagte (Stand 2025). Kapitalerträge (Dividenden, Zinsen, Veräußerungsgewinne) bis zu dieser Grenze sind steuerfrei — vorausgesetzt, du erteilst deinem Broker einen Freistellungsauftrag.'
+  - question: 'Wie viel Sparerpauschbetrag gibt es 2027?'
+    answer: '1.000 € pro Jahr für Ledige, 2.000 € für Zusammenveranlagte (Stand 2027). Kapitalerträge (Dividenden, Zinsen, Veräußerungsgewinne) bis zu dieser Grenze sind steuerfrei — vorausgesetzt, du erteilst deinem Broker einen Freistellungsauftrag.'
   - question: 'Was sollte vor einem ETF-Sparplan geklärt sein?'
-    answer: 'Erstens ein Notgroschen von rund 3 Monatsgehältern auf Tagesgeld — das Geld ist für Notfälle, nicht für den Markt. Zweitens die wichtigsten Versicherungen: Privathaftpflicht (Pflicht) und Berufsunfähigkeit (dringend empfohlen). Erst danach fließt überschüssiges Geld in den ETF.'
+    answer: 'Erstens ein Notgroschen von rund 3 Monatsgehältern auf Tagesgeld — das Geld ist für Notfälle, nicht für den Markt. Zweitens die wichtigsten Versicherungen: Privathaftpflicht (freiwillig, aber unverzichtbar) und Berufsunfähigkeit (dringend empfohlen). Erst danach fließt überschüssiges Geld in den ETF.'
   - question: 'Welcher ETF ist für Einsteiger geeignet?'
     answer: 'Für die meisten Einsteiger reicht ein ETF auf den MSCI World (Industrieländer) oder MSCI ACWI/FTSE All-World (inklusive Schwellenländer). Ein einzelner breit gestreuter ETF genügt — keine Komplikation durch mehrere Produkte.'
 sources:
@@ -39,7 +39,7 @@ Dieser Artikel macht genau das. Kein Fachjargon, keine Werbung für ein bestimmt
 
 ETF steht für *Exchange Traded Fund* — auf Deutsch: börsengehandelter Indexfonds.
 
-Ein ETF bildet einen Index nach. Der bekannteste Index weltweit ist der **MSCI World** — er enthält rund 1.500 Unternehmen aus 23 Industrieländern. Wer einen ETF auf den MSCI World kauft, investiert damit automatisch in alle diese Unternehmen gleichzeitig.
+Ein ETF bildet einen Index nach. Der bekannteste Index weltweit ist der **MSCI World** — er enthält rund 1.300 Unternehmen aus 23 Industrieländern. Wer einen ETF auf den MSCI World kauft, investiert damit automatisch in alle diese Unternehmen gleichzeitig.
 
 Das ist der entscheidende Unterschied zu Einzelaktien: Statt auf ein Unternehmen zu setzen, setzt du auf Hunderte oder Tausende — und verteilst damit das Risiko breit.
 
@@ -68,11 +68,11 @@ Die Grundlage hinter passivem Investieren ist gut erforscht: Über lange Zeiträ
 
 ## ETF oder staatlich gefördertes Produkt — was passt zu dir?
 
-Ein ETF-Sparplan ist nicht für jeden die erste Wahl. Je nach Lebenssituation können staatlich geförderte Produkte wie Riester, die betriebliche Altersvorsorge oder Rürup erhebliche Vorteile bieten — etwa durch Steuerersparnis, Arbeitgeberzuschüsse oder Zulagen für Kinder.
+Ein ETF-Sparplan ist nicht für jeden die erste Wahl. Je nach Lebenssituation können staatlich geförderte Produkte wie das Altersvorsorgedepot, die betriebliche Altersvorsorge oder Rürup erhebliche Vorteile bieten — etwa durch Steuerersparnis, Arbeitgeberzuschüsse oder Zulagen für Kinder.
 
 Wer beispielsweise Kinder hat, einen Arbeitgeber mit hohem bAV-Zuschuss oder ein sehr hohes Einkommen, für den kann ein anderer Weg finanziell deutlich vorteilhafter sein als ein reiner ETF-Sparplan.
 
-Ab 2027 kommt mit dem Altersvorsorgedepot eine Variante dazu, die beides verbindet: ETF-Anlage ohne Garantiezwang, dafür mit staatlicher Zulage und Bindung bis zur Rente. [Altersvorsorgedepot oder normaler ETF-Sparplan?](/blog/altersvorsorgedepot-vs-etf-sparplan/) vergleicht Förderquote, Flexibilität und Kosten gegeneinander. Wie das Angebot in Münster aussehen wird — vom Neobroker bis zur Sparkasse — und wer vom Berufseinsteigerbonus profitiert, steht im Artikel [Altersvorsorgedepot in Münster](/blog/altersvorsorgedepot-muenster/).
+Seit 2027 gibt es mit dem Altersvorsorgedepot eine Variante, die beides verbindet: ETF-Anlage ohne Garantiezwang, dafür mit staatlicher Zulage und Bindung bis zur Rente. [Altersvorsorgedepot oder normaler ETF-Sparplan?](/blog/altersvorsorgedepot-vs-etf-sparplan/) vergleicht Förderquote, Flexibilität und Kosten gegeneinander. Wie das Angebot in Münster aussehen wird — vom Neobroker bis zur Sparkasse — und wer vom Berufseinsteigerbonus profitiert, steht im Artikel [Altersvorsorgedepot in Münster](/blog/altersvorsorgedepot-muenster/).
 
 **Was das für dich konkret bedeutet, hängt von deiner persönlichen Situation ab** — Steuerklasse, Familienstand, Arbeitgeber, Einkommen. Das lässt sich pauschal nicht beantworten. Ein Gespräch mit einem Finanzberater hilft, die Optionen gegeneinander abzuwägen.
 
@@ -80,7 +80,7 @@ Ab 2027 kommt mit dem Altersvorsorgedepot eine Variante dazu, die beides verbind
 
 Ohne konkrete Produktempfehlung zu machen — hier sind die Kategorien, mit denen sich die meisten Einsteiger beschäftigen:
 
-**MSCI World** — rund 1.500 Unternehmen aus 23 Industrieländern. Breit diversifiziert, aber USA-lastig (ca. 70%).
+**MSCI World** — rund 1.300 Unternehmen aus 23 Industrieländern. Breit diversifiziert, aber USA-lastig (ca. 70%).
 
 **MSCI ACWI** — wie MSCI World, aber zusätzlich mit Schwellenländern (Emerging Markets). Noch breiter gestreut.
 
@@ -92,7 +92,7 @@ Für die meisten Einsteiger reicht **ein ETF auf den MSCI World oder ACWI**. Kei
 
 **Broker:** Es gibt Neobroker wie Trade Republic, Scalable Capital oder Smartbroker. Dort sind ETF-Sparpläne oft kostenlos oder sehr günstig. Für Einsteiger mit kleinen Beträgen sind Neobroker in der Regel eine gute Wahl.
 
-**Steuern:** In Deutschland wird auf Kapitalerträge die Abgeltungssteuer fällig (25% + Solidaritätszuschlag). Es gibt aber einen **Sparerpauschbetrag von 1.000 € pro Jahr** (Stand 2024) — bis zu dieser Summe sind Erträge steuerfrei. Für Einsteiger mit kleinen Beträgen ist das oft kein akutes Thema.
+**Steuern:** In Deutschland wird auf Kapitalerträge die Abgeltungssteuer fällig (25% + Solidaritätszuschlag). Es gibt aber einen **Sparerpauschbetrag von 1.000 € pro Jahr** (Stand 2027) — bis zu dieser Summe sind Erträge steuerfrei. Für Einsteiger mit kleinen Beträgen ist das oft kein akutes Thema.
 
 **Freistellungsauftrag:** Damit der Pauschbetrag auch greift, musst du beim Broker einen Freistellungsauftrag einrichten. Das geht online in wenigen Minuten — und lohnt sich immer.
 

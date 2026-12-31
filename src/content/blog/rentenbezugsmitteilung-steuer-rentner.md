@@ -2,6 +2,7 @@
 title: 'Rentenbezugsmitteilung: Was das Finanzamt von der Rente weiß'
 description: 'Rentenbezugsmitteilung einfach erklärt: wer Renten ans Finanzamt meldet, was drinsteht, wann Rentner eine Steuererklärung brauchen und was bei Fehlern hilft.'
 pubDate: '2026-12-29'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 heroImageAlt: 'Rentenbezugsmitteilung — wie Renten an das Finanzamt gemeldet werden'
 category: 'Altersvorsorge'
@@ -82,7 +83,7 @@ Ja, wenn deine Einkünfte über dem **Grundfreibetrag** liegen — 2026 sind das
 
 Als Faustregel gilt für einen Rentenbeginn 2026: Bis rund **1.450 € Bruttorente im Monat** fällt ohne weitere Einkünfte keine Steuer an. Die genaue Rechnung nach Rentenbeginn zeigt die [Steuertabelle für Rentner](/blog/rentenbesteuerung-wie-viel-steuern-auf-rente/), schneller geht es mit dem [Rentensteuer-Rechner](/rentensteuer-rechner/).
 
-Wer keine Erklärung abgibt, obwohl er müsste, fällt durch die Rentenbezugsmitteilung früher oder später auf. Das Finanzamt fordert dann zur Abgabe auf, auch für zurückliegende Jahre. Zur Nachzahlung kommen Zinsen von 0,15 % pro Monat (§ 233a AO). Die reguläre Frist für die Erklärung 2026 ist der **31. Juli 2027**.
+Wer keine Erklärung abgibt, obwohl er müsste, fällt durch die Rentenbezugsmitteilung früher oder später auf. Das Finanzamt fordert dann zur Abgabe auf, auch für zurückliegende Jahre. Zur Nachzahlung kommen Zinsen von 0,15 % pro Monat (§ 233a AO). Die reguläre Frist für die Erklärung 2026 ist der **2. August 2027** (der 31. Juli ist ein Samstag).
 
 Wer nach der Regelaltersgrenze angestellt weiterarbeitet, profitiert seit 2026 von der Aktivrente: Bis zu 2.000 € Lohn im Monat bleiben steuerfrei und erhöhen auch den Steuersatz auf die Rente nicht. [Wie die Aktivrente funktioniert, steht hier.](/blog/aktivrente-steuerfrei-arbeiten-rente/)
 

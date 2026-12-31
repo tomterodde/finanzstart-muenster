@@ -2,6 +2,7 @@
 title: 'Versicherungsverlauf der Rentenversicherung lesen: Zeitenarten und Lücken'
 description: 'Versicherungsverlauf richtig lesen: welche Zeitenarten es gibt, woran du Lücken erkennst und welche Sechs-Monats-Frist du nicht verstreichen lassen solltest.'
 pubDate: '2026-10-14'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 category: 'Altersvorsorge'
 tldr: 'Der Versicherungsverlauf listet chronologisch jede Zeit auf, die die Deutsche Rentenversicherung zu dir gespeichert hat. Unterschieden werden Beitragszeiten, beitragsfreie Zeiten (Anrechnungs-, Zurechnungs- und Ersatzzeiten) und Berücksichtigungszeiten — letztere sind eine eigene dritte Kategorie, kein Unterfall der beitragsfreien Zeiten. Entscheidend ist die Frist: Widersprichst du dem zugeschickten Verlauf nicht innerhalb von sechs Kalendermonaten nach Versand, werden alle Zeiten, die länger als sechs Kalenderjahre zurückliegen, nach § 149 Abs. 5 SGB VI verbindlich festgestellt.'
@@ -9,7 +10,7 @@ faq:
   - question: 'Was ist der Unterschied zwischen Beitragszeiten und beitragsfreien Zeiten?'
     answer: 'Beitragszeiten sind Zeiträume, für die tatsächlich Beiträge gezahlt wurden — durch Arbeitgeber und Arbeitnehmer, durch Sozialleistungsträger oder freiwillig. Beitragsfreie Zeiten sind Zeiträume ohne Beitragszahlung, die trotzdem rentenrechtlich berücksichtigt werden: Anrechnungszeiten (etwa Schule ab 17, Krankheit, Arbeitslosigkeit), Zurechnungszeiten (bei Erwerbsminderung und Hinterbliebenenrenten) und Ersatzzeiten (historische Tatbestände wie Kriegsdienst oder politische Haft in der DDR).'
   - question: 'Sind Berücksichtigungszeiten dasselbe wie beitragsfreie Zeiten?'
-    answer: 'Nein, und diese Verwechslung ist verbreitet. Berücksichtigungszeiten sind eine eigenständige dritte Kategorie neben Beitragszeiten und beitragsfreien Zeiten. Erfasst werden Kindererziehung bis zum zehnten Geburtstag des Kindes und nicht erwerbsmäßige Pflege. Sie erhöhen die Rente nicht direkt durch eigene Entgeltpunkte, zählen aber für die Wartezeiten von 35 und 45 Jahren — und sind damit für den Zugang zu bestimmten Altersrenten oft entscheidend.'
+    answer: 'Nein, und diese Verwechslung ist verbreitet. Berücksichtigungszeiten sind eine eigenständige dritte Kategorie neben Beitragszeiten und beitragsfreien Zeiten. Erfasst werden Kindererziehung bis zum zehnten Geburtstag des Kindes und nicht erwerbsmäßige Pflege in der Zeit von 1992 bis März 1995. Sie erhöhen die Rente nicht direkt durch eigene Entgeltpunkte, zählen aber für die Wartezeiten von 35 und 45 Jahren — und sind damit für den Zugang zu bestimmten Altersrenten oft entscheidend.'
   - question: 'Woran erkenne ich eine Lücke im Versicherungsverlauf?'
     answer: 'An Zeiträumen, für die schlicht keine Zeile existiert, und an Einträgen mit dem Vermerk, dass eine Zeit nicht angerechnet oder noch nicht geklärt ist. Gehe deinen Lebenslauf chronologisch ab dem 16. Geburtstag durch und vergleiche ihn Monat für Monat mit dem Verlauf. Typische Fundstellen sind Schulzeit ab 17, Studium, Auslandsaufenthalte, Minijobs, Zeiten zwischen Ausbildung und erster Stelle sowie Arbeitslosigkeit ohne Leistungsbezug.'
   - question: 'Was passiert, wenn ich der Rentenversicherung nicht widerspreche?'
@@ -49,7 +50,7 @@ Hier liegt die häufigste Fehlvorstellung — auch in vielen Ratgebern. Es sind 
 |---|---|---|
 | **Beitragszeiten** | Pflichtbeiträge aus Beschäftigung, Beiträge von Sozialleistungsträgern, freiwillige Beiträge, Kindererziehungszeiten | Entgeltpunkte **und** Wartezeit |
 | **Beitragsfreie Zeiten** | Anrechnungszeiten (Schule ab 17, Krankheit, Arbeitslosigkeit, Schwangerschaft), Zurechnungszeiten (bei Erwerbsminderung/Hinterbliebenenrente), Ersatzzeiten (historische Tatbestände) | teils Entgeltpunkte über die Gesamtleistungsbewertung, zählen für Wartezeiten |
-| **Berücksichtigungszeiten** | Kindererziehung bis zum 10. Geburtstag des Kindes, nicht erwerbsmäßige Pflege | **keine** eigenen Entgeltpunkte, zählen aber für die Wartezeiten 35 und 45 Jahre |
+| **Berücksichtigungszeiten** | Kindererziehung bis zum 10. Geburtstag des Kindes, nicht erwerbsmäßige Pflege nur 1992 bis März 1995 (seit April 1995 sind Pflegezeiten Beitragszeiten) | **keine** eigenen Entgeltpunkte, zählen aber für die Wartezeiten 35 und 45 Jahre |
 
 **Berücksichtigungszeiten sind eine eigene dritte Kategorie**, kein Unterpunkt der beitragsfreien Zeiten. Das klingt nach Haarspalterei, ist aber praktisch relevant: Sie bringen keine Rentenpunkte, können aber darüber entscheiden, ob jemand die 35 oder 45 Jahre Wartezeit erreicht — und damit über den Zugang zu einer Altersrente mit geringeren oder ohne Abschläge.
 

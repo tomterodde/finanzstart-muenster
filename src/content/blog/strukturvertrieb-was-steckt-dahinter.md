@@ -2,17 +2,17 @@
 title: 'Strukturvertrieb: Was steckt dahinter — und wie erkenne ich seriöse Anbieter?'
 description: 'Strukturvertrieb hat einen schlechten Ruf, aber warum? Wie Modell, Karrierestufen und Einkommen funktionieren und woran du seriöse Anbieter erkennst.'
 pubDate: '2026-04-21'
-updatedDate: '2026-10-05'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 category: 'Karriere & Einkommen'
-tldr: 'Strukturvertrieb ist ein Vertriebsmodell, in dem selbstständige Vermittler nicht nur Produkte verkaufen, sondern auch eigene Vertriebsteams aufbauen und an deren Umsätzen anteilig verdienen. In der Finanzbranche typisch bei Versicherungs- und Anlagevermittlern (DVAG, OVB, MLP, tecis, Swiss Life Select). Seriöse Strukturvertriebe haben BaFin-Lizenz (§ 34d/§ 34f GewO), bieten Produkte mehrerer Anbieter (Mehrfachagent), keine Eintrittsgebühren, klare Provisionsoffenlegung und transparente Karrierepfade. Schwarze Schafe: Pyramidensysteme ohne echte Produkte, Eintrittsgelder, Druck zum Eigenkauf — diese sind nach § 16 UWG bzw. § 16 SchwarzArbG verboten.'
+tldr: 'Strukturvertrieb ist ein Vertriebsmodell, in dem selbstständige Vermittler nicht nur Produkte verkaufen, sondern auch eigene Vertriebsteams aufbauen und an deren Umsätzen anteilig verdienen. In der Finanzbranche typisch bei Versicherungs- und Anlagevermittlern (DVAG, OVB, MLP, tecis, Swiss Life Select). Seriöse Strukturvertriebe haben eine Gewerbeerlaubnis (§ 34d/§ 34f GewO, erteilt von IHK bzw. Gewerbeamt), bieten Produkte mehrerer Anbieter (Mehrfachagent), keine Eintrittsgebühren, klare Provisionsoffenlegung und transparente Karrierepfade. Schwarze Schafe: Pyramidensysteme ohne echte Produkte, Eintrittsgelder, Druck zum Eigenkauf — diese sind nach § 16 Abs. 2 UWG strafbar.'
 faq:
   - question: 'Was unterscheidet seriösen Strukturvertrieb von einem Pyramidensystem?'
     answer: 'Drei Merkmale machen den Unterschied: (1) Echte Produkte mit eigenständigem Marktwert (Versicherungen, Investmentfonds), (2) Hauptverdienst aus Produktverkauf an Endkunden — nicht aus Anwerbung neuer Vermittler, (3) Keine Eintrittsgebühren, kein Zwang zum Eigenkauf. Pyramidensysteme verlangen Geld für den Einstieg, haben keine echten Produkte oder bezahlen primär für die Anwerbung. Solche Systeme sind nach § 16 UWG strafbar.'
   - question: 'Welche Lizenzen brauchen Strukturvertriebe?'
     answer: 'Versicherungsvermittler benötigen § 34d GewO Erlaubnis (Versicherungsvermittler-Register, IHK-Sachkundeprüfung "Geprüfte/r Versicherungsfachmann/-frau IHK"). Vermittler von Investmentfonds und geschlossenen AIF: § 34f GewO (Finanzanlagenvermittler). Honorarberater: § 34h GewO. BaFin-Aufsicht für direkt regulierte Anbieter, IHK-Aufsicht für 34d/f-Vermittler. Online-Prüfung: vermittlerregister.info (DIHK).'
   - question: 'Wie wird im Strukturvertrieb verdient?'
-    answer: 'Zwei Einkommensströme: (1) Eigene Provisionen aus dem Verkauf (Abschluss- und Bestandsprovisionen; einen gesetzlichen Provisionsdeckel gibt es bei Lebensversicherungen nicht, das LVRG hat 2015 nur den Höchstzillmersatz auf 25 ‰ gesenkt), (2) Override-/Differenzprovisionen aus den Verkäufen der eigenen Struktur (Karrierestufen mit jeweils höheren Provisionssätzen). Neue Vermittler verdienen meist 30–50 % des Verkaufsvolumens, Führungsstufen kumulieren bis 80–100 % über alle Strukturlinien.'
+    answer: 'Zwei Einkommensströme: (1) Eigene Provisionen aus dem Verkauf (Abschluss- und Bestandsprovisionen; einen gesetzlichen Provisionsdeckel gibt es bei Lebensversicherungen nicht, das LVRG hat 2015 nur den Höchstzillmersatz auf 25 ‰ gesenkt), (2) Override-/Differenzprovisionen aus den Verkäufen der eigenen Struktur (Karrierestufen mit jeweils höheren Provisionssätzen). In branchenüblichen Modellen liegt der Satz für Einsteiger bei rund 7 ‰ des Bewertungsvolumens, höhere Führungsstufen erreichen 20 bis 30 ‰.'
   - question: 'Was verdient man im Strukturvertrieb wirklich?'
     answer: 'Realistisch: In den ersten 6–12 Monaten wenig — der Einstieg ist eine Investitionsphase. Der Provisionssatz steigt mit der Karrierestufe: In branchenüblichen Modellen verdreifacht sich der Verdienst pro vermitteltem Volumen vom Einsteiger zur ersten Führungsstufe. Ab Führungsverantwortung kommt anteiliges Einkommen aus dem Teamumsatz dazu. Wer Einkommensversprechen ohne diese Aufbauphase hört, sollte skeptisch werden.'
   - question: 'Ist Strukturvertrieb dasselbe wie Network Marketing (MLM)?'
@@ -24,7 +24,7 @@ faq:
   - question: 'Worauf sollte ich beim Einstieg achten?'
     answer: 'Checkliste: (1) Gewerbeanmeldung als selbstständiger Vermittler (§ 14 GewO), eigene § 34d/f-Erlaubnis, (2) Vertrag prüfen — keine Eintrittsgebühren, faire Stornohaftung (max. 5 Jahre üblich), klare Karrierebedingungen, (3) Produktportfolio — Mehrfachagent ist meist objektiver als Ausschließlichkeitsvermittler, (4) Ausbildungsangebot — IHK-Sachkundeprüfung sollte angeboten werden, (5) Erfahrungsberichte aktiver und ehemaliger Vermittler einholen.'
   - question: 'Welche Strukturvertriebe gibt es in Deutschland?'
-    answer: 'Größte Anbieter (geordnet nach Vermittlerzahl): DVAG (Deutsche Vermögensberatung), OVB Holding, MLP (Akademiker-Fokus), tecis, Swiss Life Select (ehem. AWD), Bonnfinanz, Allfinanz Aktien-Gesellschaft. Unterschiede in Provisionsstrukturen, Produktpartnern und Karrierepfaden teils erheblich. Branchenverband: Bundesverband Deutscher Vermögensberater (BVK) und AfW (Bundesverband Finanzdienstleistung).'
+    answer: 'Größte Anbieter (geordnet nach Vermittlerzahl): DVAG (Deutsche Vermögensberatung), OVB Holding, MLP (Akademiker-Fokus), tecis, Swiss Life Select (ehem. AWD), Bonnfinanz, Allfinanz Aktien-Gesellschaft. Unterschiede in Provisionsstrukturen, Produktpartnern und Karrierepfaden teils erheblich. Branchenverbände: BVK (Bundesverband Deutscher Versicherungskaufleute) und AfW (Bundesverband Finanzdienstleistung).'
 sources:
   - title: 'BaFin — Vermittler von Versicherungen und Finanzanlagen'
     url: 'https://www.bafin.de/DE/Aufsicht/Versicherer-Pensionsfonds/Vermittler/vermittler_node.html'
@@ -99,7 +99,7 @@ Die Promillesätze beziehen sich auf das vermittelte Bewertungsvolumen. Konkret 
 Zwei Mechanismen sorgen in seriösen Modellen dafür, dass niemand allein durch einen einzigen starken Umsatzbringer aufsteigt:
 
 - **40/70-Regel:** Beim Beförderungsvolumen zählt der stärkste Teambereich maximal 40 %, die zwei stärksten zusammen maximal 70 %. Wer Teamleiter werden will, braucht also mindestens drei produktive Bereiche — echte Teamleistung statt Einzelkämpfer mit Anhang.
-- **40/70/90-Regel:** Ab höheren Führungsstufen wird zusätzlich der dritte Bereich auf 90 % gedeckelt — es braucht mindestens vier produktive Linien.
+- **40/70/90-Regel:** Ab höheren Führungsstufen zählen zusätzlich die drei stärksten Bereiche zusammen maximal 90 % — es braucht mindestens vier produktive Linien.
 
 Dazu kommen Qualitätshürden: Beförderungen setzen üblicherweise eine niedrige Stornoquote voraus. Wer Verträge "drückt", die nach einem Jahr platzen, steigt nicht auf — das Modell bestraft schlechte Beratung wirtschaftlich.
 
@@ -109,7 +109,7 @@ Realistische Einordnung: [Was Finanzberater im Anstellungsverhältnis und in der
 
 Die drei häufigsten Vorwürfe gegen Strukturvertriebe verdienen ehrliche Antworten statt Abwehrreflexe:
 
-**"Das sind doch Drückerkolonnen."** Die Drückerkolonnen der 80er- und 90er-Jahre — Haustürgeschäfte, Abschlussdruck, null Dokumentation — gab es wirklich, und sie haben den Ruf der Branche nachhaltig beschädigt. Seitdem hat der Gesetzgeber nachgeschärft: Beratungs- und Dokumentationspflicht nach § 6 VVG, Widerrufsrechte, Sachkundepflicht, Vermittlerregister. Das schließt schwarze Schafe nicht aus — aber es macht sie identifizierbar: Wer ohne Beratungsprotokoll, ohne Registernummer und mit Zeitdruck arbeitet, verstößt gegen geltendes Recht. Genau daran erkennst du sie.
+**"Das sind doch Drückerkolonnen."** Die Drückerkolonnen der 80er- und 90er-Jahre — Haustürgeschäfte, Abschlussdruck, null Dokumentation — gab es wirklich, und sie haben den Ruf der Branche nachhaltig beschädigt. Seitdem hat der Gesetzgeber nachgeschärft: Beratungs- und Dokumentationspflicht nach §§ 61, 62 VVG, Widerrufsrechte, Sachkundepflicht, Vermittlerregister. Das schließt schwarze Schafe nicht aus — aber es macht sie identifizierbar: Wer ohne Beratungsprotokoll, ohne Registernummer und mit Zeitdruck arbeitet, verstößt gegen geltendes Recht. Genau daran erkennst du sie.
 
 **"Das ist doch ein Pyramidensystem."** Die Hierarchie-Optik täuscht. Strafbar nach § 16 UWG ist ein System, in dem Einkommen primär aus der Anwerbung neuer Mitglieder entsteht — nicht eines, in dem Führungskräfte an der Produktion ihres Teams beteiligt sind. Der Test ist einfach: Fließt Geld, wenn ein neuer Berater unterschreibt (kritisch), oder erst, wenn ein echter Kunde ein echtes Produkt abschließt (legitim)? In regulierten Finanzvertrieben gilt das Zweite — ohne Kundengeschäft verdient auch die größte Struktur nichts.
 

@@ -1,29 +1,29 @@
 ---
-title: 'Die 3 Säulen der Altersvorsorge: Was Berufstätige 2026 wissen müssen'
+title: 'Die 3 Säulen der Altersvorsorge: Was Berufstätige 2027 wissen müssen'
 description: 'Was sind die 3 Säulen der Altersvorsorge in Deutschland? Gesetzliche Rente, betriebliche und private Vorsorge — plus Unterschied zum Schichten-Modell.'
 pubDate: '2026-05-15'
-updatedDate: '2026-12-30'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 heroImageAlt: 'Drei Säulen der Altersvorsorge — Modell und Erklärung'
 category: 'Altersvorsorge'
 tldr: 'Das deutsche Altersvorsorgesystem ruht auf drei Säulen: Säule 1 ist die gesetzliche Rente (Pflicht für alle Angestellten, 18,6 % Beitragssatz vom Brutto, hälftig vom Arbeitgeber), Säule 2 die betriebliche Altersvorsorge (bAV) über den Arbeitgeber (Pflichtangebot seit 2002, Arbeitgeberzuschuss seit 2019), Säule 3 die private Altersvorsorge (ETF, Rentenversicherung, Riester, Rürup, Immobilie). Riester-Neuverträge nur bis 31.12.2026, danach folgen Altersvorsorgedepot und Garantieprodukte. Das Bundesfinanzministerium nutzt zusätzlich das 3-Schichten-Modell: Schicht 1 Basisvorsorge (gesetzliche Rente + Rürup), Schicht 2 Zusatzvorsorge (Riester + bAV), Schicht 3 Kapitalanlage (private Rentenversicherung, ETF, Immobilie). Schichten und Säulen meinen nicht dasselbe — die Schichten ordnen nach steuerlicher Behandlung, die Säulen nach Träger.'
 faq:
   - question: 'Was sind die 3 Säulen der Altersvorsorge?'
-    answer: 'Die deutsche Altersvorsorge ruht auf drei Säulen: Säule 1 — gesetzliche Rentenversicherung als Pflichtsystem für Angestellte (18,6 % Beitragssatz auf das Brutto bis zur Beitragsbemessungsgrenze 8.050 €/Monat 2025, paritätisch). Säule 2 — betriebliche Altersvorsorge (bAV) über den Arbeitgeber, seit 2002 Anspruch auf Entgeltumwandlung, seit 2019 verpflichtender Arbeitgeberzuschuss von 15 % bei neuen Verträgen. Säule 3 — private Altersvorsorge: ETF-Sparpläne, Rentenversicherungen, Riester (für Angestellte), Rürup (für Selbstständige), Immobilien. Wichtig: Säule 1 reicht für die meisten nicht, Säule 2 nur mit Arbeitgeberzuschuss attraktiv, Säule 3 ist meist die Hauptsäule der Vermögensbildung.'
+    answer: 'Die deutsche Altersvorsorge ruht auf drei Säulen: Säule 1 — gesetzliche Rentenversicherung als Pflichtsystem für Angestellte (18,6 % Beitragssatz auf das Brutto bis zur Beitragsbemessungsgrenze 8.850 €/Monat 2027, paritätisch). Säule 2 — betriebliche Altersvorsorge (bAV) über den Arbeitgeber, seit 2002 Anspruch auf Entgeltumwandlung, seit 2019 verpflichtender Arbeitgeberzuschuss von 15 % bei neuen Verträgen. Säule 3 — private Altersvorsorge: ETF-Sparpläne, Rentenversicherungen, Riester (für Angestellte), Rürup (für Selbstständige), Immobilien. Wichtig: Säule 1 reicht für die meisten nicht, Säule 2 nur mit Arbeitgeberzuschuss attraktiv, Säule 3 ist meist die Hauptsäule der Vermögensbildung.'
   - question: 'Was ist der Unterschied zwischen 3 Säulen und 3 Schichten?'
-    answer: '3 Säulen ordnen die Altersvorsorge nach Träger (Staat, Arbeitgeber, privat). 3 Schichten ordnen sie nach steuerlicher Behandlung (BMF-Modell): Schicht 1 — Basisvorsorge mit nachgelagerter Besteuerung (gesetzliche Rente, Rürup-Rente). Beiträge in Einzahlphase steuerlich absetzbar bis 26.528 € pro Jahr 2025, Auszahlung steuerpflichtig. Schicht 2 — Zusatzvorsorge mit staatlicher Förderung (Riester, bAV). Förderung in Einzahlphase, Auszahlung voll steuerpflichtig. Schicht 3 — Kapitalanlage (private Rentenversicherung, ETF, Aktien, Immobilien). Beiträge nicht absetzbar, Auszahlung nur teilweise oder pauschal versteuert (z. B. Halbeinkünfteverfahren bei privater Rentenversicherung nach 12 Jahren). Die Säulen-Logik ist intuitiver, die Schichten-Logik präziser für Steueroptimierung.'
+    answer: '3 Säulen ordnen die Altersvorsorge nach Träger (Staat, Arbeitgeber, privat). 3 Schichten ordnen sie nach steuerlicher Behandlung (BMF-Modell): Schicht 1 — Basisvorsorge mit nachgelagerter Besteuerung (gesetzliche Rente, Rürup-Rente). Beiträge in Einzahlphase steuerlich absetzbar bis 32.308 € pro Jahr 2027, Auszahlung steuerpflichtig. Schicht 2 — Zusatzvorsorge mit staatlicher Förderung (Riester, bAV). Förderung in Einzahlphase, Auszahlung voll steuerpflichtig. Schicht 3 — Kapitalanlage (private Rentenversicherung, ETF, Aktien, Immobilien). Beiträge nicht absetzbar, Auszahlung nur teilweise oder pauschal versteuert (z. B. Halbeinkünfteverfahren bei privater Rentenversicherung nach 12 Jahren). Die Säulen-Logik ist intuitiver, die Schichten-Logik präziser für Steueroptimierung.'
   - question: 'Welche der 3 Säulen ist am wichtigsten?'
-    answer: 'Für die meisten Berufstätigen wird die dritte Säule (private Vorsorge) am Lebensende den größten Teil ausmachen — schlicht, weil die gesetzliche Rente das Rentenniveau aktuell bei rund 48 % des letzten Nettos hält und bis 2040 auf 43-45 % sinkt (Bundes-Rentenversicherungsbericht 2024). Eine durchschnittliche bAV deckt vielleicht weitere 5-10 % ab. Die restlichen 30-40 % zur Aufrechterhaltung des Lebensstandards müssen aus privater Vorsorge kommen. Wer also nur auf Säule 1 + 2 setzt, hat im Alter eine Versorgungslücke von 30-40 % des letzten Nettoeinkommens. Daher sollte private Vorsorge nicht als optional, sondern als Hauptbaustein verstanden werden.'
+    answer: 'Für die meisten Berufstätigen wird die dritte Säule (private Vorsorge) am Lebensende den größten Teil ausmachen — schlicht, weil die gesetzliche Rente das Rentenniveau (Standardrente im Verhältnis zum Durchschnittsentgelt) nur bis 2031 bei 48 % gesichert ist und laut Rentenversicherungsbericht 2026 bis 2040 auf 46,4 % sinkt. Eine durchschnittliche bAV deckt vielleicht weitere 5-10 % ab. Die restlichen 30-40 % zur Aufrechterhaltung des Lebensstandards müssen aus privater Vorsorge kommen. Wer also nur auf Säule 1 + 2 setzt, hat im Alter eine Versorgungslücke von 30-40 % des letzten Nettoeinkommens. Daher sollte private Vorsorge nicht als optional, sondern als Hauptbaustein verstanden werden.'
   - question: 'Warum reicht die gesetzliche Rente (Säule 1) nicht aus?'
-    answer: 'Drei Gründe machen Säule 1 für die meisten unzureichend: 1) Sinkendes Rentenniveau — laut Rentenversicherungsbericht 2024 fällt das Niveau von aktuell 48 % auf 43-45 % bis 2040. 2) Beitragsbemessungsgrenze (BBG) 8.050 €/Monat 2025 — wer mehr verdient, sammelt für das übersteigende Einkommen keine zusätzlichen Rentenpunkte, hat aber einen entsprechend höheren Lebensstandard zu finanzieren. 3) Demografische Entwicklung — immer weniger Beitragszahler tragen immer mehr Rentner. Konkrete Folge: Wer 2.500 € netto verdient, bekommt durchschnittlich 1.200-1.300 € gesetzliche Rente — eine Lücke von rund 1.200-1.300 € monatlich, die Säule 2 + 3 schließen müssen.'
+    answer: 'Drei Gründe machen Säule 1 für die meisten unzureichend: 1) Sinkendes Rentenniveau — bis 2031 sind 48 % gesichert, laut Rentenversicherungsbericht 2026 sinkt es danach auf 46,4 % bis 2040. 2) Beitragsbemessungsgrenze (BBG) 8.850 €/Monat 2027 — wer mehr verdient, sammelt für das übersteigende Einkommen keine zusätzlichen Rentenpunkte, hat aber einen entsprechend höheren Lebensstandard zu finanzieren. 3) Demografische Entwicklung — immer weniger Beitragszahler tragen immer mehr Rentner. Konkrete Folge: Wer 2.500 € netto verdient, bekommt durchschnittlich 1.200-1.300 € gesetzliche Rente — eine Lücke von rund 1.200-1.300 € monatlich, die Säule 2 + 3 schließen müssen.'
   - question: 'Lohnt sich Säule 2 (bAV) immer?'
     answer: 'Nein, nur unter bestimmten Bedingungen. Lohnt sich klar: 1) Wenn Arbeitgeberzuschuss mindestens 15 % über die gesetzliche Pflicht hinausgeht (also über 30 % gesamt). 2) Wenn der Steuersatz aktuell hoch ist (Spitzensteuersatz 42 % oder 45 %) und im Rentenalter niedriger sein wird. 3) Wenn das Produkt selbst (Direktversicherung, Pensionskasse, Pensionsfonds) niedrige Verwaltungskosten hat. Lohnt sich oft nicht: 1) Geringer oder kein Arbeitgeberzuschuss — netto bleibt nach Doppelverbeitragung in der Auszahlphase wenig übrig. 2) Niedriges aktuelles Einkommen mit niedrigem Steuersatz — der Steuervorteil ist klein. 3) Häufige Jobwechsel — bAV-Verträge sind schwer mitzunehmen, beitragsfreie Stellung verschlechtert die Rendite. Bei 50 % aller bAV-Verträge ist der wirtschaftliche Effekt umstritten.'
   - question: 'Wie werden die 3 Schichten der Altersvorsorge besteuert?'
-    answer: 'Schicht 1 (gesetzliche Rente, Rürup): Beiträge in der Ansparphase absetzbar (2025: bis 26.528 €/Jahr für Alleinstehende), Auszahlung nachgelagert steuerpflichtig — der Besteuerungsanteil steigt für Neurentner schrittweise auf 100 % (Jahr 2058). Schicht 2 (Riester, bAV): Förderung in der Ansparphase (Zulagen/Sonderausgabenabzug bzw. steuer- und SV-freie Entgeltumwandlung), Auszahlung voll steuerpflichtig; bei der bAV fallen zusätzlich KV/PV-Beiträge an (mit Freibetrag in der GKV). Schicht 3 (private Rentenversicherung, ETF): Beiträge aus dem Netto, dafür privilegierte Auszahlung — Halbeinkünfteverfahren bei fondsgebundenen Policen (ab Alter 62 und 12 Jahren Laufzeit), Ertragsanteilbesteuerung bei Verrentung, Abgeltungsteuer mit 30 % Teilfreistellung bei Aktien-ETF.'
+    answer: 'Schicht 1 (gesetzliche Rente, Rürup): Beiträge in der Ansparphase absetzbar (2027: bis 32.308 €/Jahr für Alleinstehende), Auszahlung nachgelagert steuerpflichtig — der Besteuerungsanteil steigt für Neurentner schrittweise auf 100 % (Jahr 2058). Schicht 2 (Riester, bAV): Förderung in der Ansparphase (Zulagen/Sonderausgabenabzug bzw. steuer- und SV-freie Entgeltumwandlung), Auszahlung voll steuerpflichtig; bei der bAV fallen zusätzlich KV/PV-Beiträge an (mit Freibetrag in der GKV). Schicht 3 (private Rentenversicherung, ETF): Beiträge aus dem Netto, dafür privilegierte Auszahlung — Halbeinkünfteverfahren bei fondsgebundenen Policen (ab Alter 62 und 12 Jahren Laufzeit), Ertragsanteilbesteuerung bei Verrentung, Abgeltungsteuer mit 30 % Teilfreistellung bei Aktien-ETF.'
   - question: 'Kann ich Riester und betriebliche Altersvorsorge gleichzeitig nutzen?'
     answer: 'Ja — Riester und bAV (z. B. Direktversicherung) sind getrennte Fördertöpfe innerhalb von Schicht 2 und voll kombinierbar. Die Riester-Förderung (Zulagen + Sonderausgabenabzug bis 2.100 €/Jahr) ist unabhängig vom bAV-Rahmen (steuerfreie Entgeltumwandlung bis 8 % der BBG, SV-frei bis 4 %). Wer beide Töpfe nutzt, maximiert die staatliche Förderung — ob das sinnvoll ist, hängt von Arbeitgeberzuschuss, Familienstand und Liquidität ab. Neue Riester-Verträge sind nur bis 31.12.2026 möglich, bestehende laufen mit der bisherigen Förderung weiter.'
   - question: 'Welche Optionen gibt es in Säule 3 (private Altersvorsorge)?'
-    answer: 'Sechs zentrale Bausteine: 1) ETF-Sparplan — historisch 6-8 % Rendite p.a. real, voll vererbbar, flexibel, aber keine Steuerförderung in Einzahlphase. 2) Private Rentenversicherung — lebenslange Rente, Halbeinkünfteverfahren bei Auszahlung nach 12 Jahren, aber höhere Kosten. 3) Riester-Rente (Neuverträge nur bis 31.12.2026) — staatliche Zulagen plus Steuervorteil, attraktiv bei Familien und niedrigeren Einkommen, kritisch bei kinderlosen Gutverdienern. 4) Rürup-Rente — für Selbstständige der einzige steuerlich geförderte Weg, aber nicht vererbbar (außer Hinterbliebenenrente). 5) Immobilien — selbstgenutzt als Schuldenfreiheit im Alter, vermietet als Cashflow-Quelle. 6) Aktien-Direktanlage — höchstes Renditepotenzial, aber Risiko. Die optimale Mischung hängt von Steuerlage, Lebenssituation und Risikobereitschaft ab.'
+    answer: 'Sechs zentrale Bausteine: 1) ETF-Sparplan — historisch 6-8 % Rendite p.a. real, voll vererbbar, flexibel, aber keine Steuerförderung in Einzahlphase. 2) Private Rentenversicherung — lebenslange Rente, Halbeinkünfteverfahren bei Auszahlung nach 12 Jahren, aber höhere Kosten. 3) Riester-Rente (Neuverträge nur bis 31.12.2026) — staatliche Zulagen plus Steuervorteil, attraktiv bei Familien und niedrigeren Einkommen, kritisch bei kinderlosen Gutverdienern. 4) Rürup-Rente — vor allem für Selbstständige der Weg mit hohem Steuerabzug, aber nicht vererbbar (außer Hinterbliebenenrente). 5) Immobilien — selbstgenutzt als Schuldenfreiheit im Alter, vermietet als Cashflow-Quelle. 6) Aktien-Direktanlage — höchstes Renditepotenzial, aber Risiko. Die optimale Mischung hängt von Steuerlage, Lebenssituation und Risikobereitschaft ab.'
 sources:
   - title: 'Fragen und Antworten: Private Altersvorsorge reformiert'
     url: 'https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072'
@@ -61,13 +61,13 @@ Das Säulen-Modell ordnet die Altersvorsorge **nach Träger** — also danach, *
 
 ### Säule 1: Gesetzliche Rente
 
-**Beitrag 2025:** 18,6 % vom Bruttogehalt bis zur Beitragsbemessungsgrenze (8.050 €/Monat). Hälftig zwischen Arbeitnehmer und Arbeitgeber.
+**Beitrag 2027:** 18,6 % vom Bruttogehalt bis zur Beitragsbemessungsgrenze (8.850 €/Monat). Hälftig zwischen Arbeitnehmer und Arbeitgeber.
 
-**Erwartete Rente:** Das **Rentenniveau** liegt aktuell bei rund 48 % des letzten Durchschnittsnettos. Bis 2040 sinkt es laut Rentenversicherungsbericht 2024 auf 43-45 %.
+**Erwartete Rente:** Das **Rentenniveau** (Standardrente im Verhältnis zum Durchschnittsentgelt) ist bis 2031 bei 48 % gesichert. Bis 2040 sinkt es laut Rentenversicherungsbericht 2026 auf 46,4 %.
 
-**Konkret:** Wer heute 2.500 € netto verdient, bekommt im Schnitt rund 1.200-1.300 € gesetzliche Bruttorente. Nach Abzug von KV/PV (rund 11 %) und Steuern bleiben 950-1.050 € Nettorente. [Wie viele Rentenpunkte du dafür brauchst, erklärt dieser Artikel.](/blog/rentenpunkte-gesetzliche-rente-erklaert/)
+**Konkret:** Wer heute 2.500 € netto verdient, bekommt im Schnitt rund 1.200-1.300 € gesetzliche Bruttorente. Nach Abzug von KV/PV (rund 12,4 %) bleiben rund 1.050-1.140 € Nettorente; Steuer fällt in dieser Höhe ohne weitere Einkünfte meist nicht an. [Wie viele Rentenpunkte du dafür brauchst, erklärt dieser Artikel.](/blog/rentenpunkte-gesetzliche-rente-erklaert/)
 
-**Wichtige Einschränkung:** Selbstständige sind grundsätzlich nicht pflichtversichert (Ausnahmen: Künstler, Publizisten, Handwerker, Lehrer, Pflegekräfte). Beamte haben eigene Versorgungswerke.
+**Wichtige Einschränkung:** Selbstständige sind grundsätzlich nicht pflichtversichert (Ausnahmen: Künstler, Publizisten, Handwerker, Lehrer, Pflegekräfte). Beamte haben eine eigene Beamtenversorgung.
 
 ### Säule 2: Betriebliche Altersvorsorge (bAV)
 
@@ -95,7 +95,7 @@ Hier sammeln sich alle Vorsorgeformen, die du selbst organisierst. Sechs zentral
 | **ETF-Sparplan** | Hohe Rendite (~7 % p.a. real), flexibel, voll vererbbar | Keine Steuerförderung Einzahlphase |
 | **Private Rentenversicherung** | Lebenslange Rente, Halbeinkünfte nach 12 Jahren | Höhere Kosten |
 | **Riester-Rente** (Neuverträge nur bis 31.12.2026) | Staatliche Zulagen + Steuervorteil | Bürokratisch, kritisch bei kinderlosen Gutverdienern |
-| **Rürup-Rente** | Steuervorteil bis 26.528 € (2025) | Nicht vererbbar (nur Hinterbliebenenrente) |
+| **Rürup-Rente** | Steuervorteil bis 32.308 € (2027) | Nicht vererbbar (nur Hinterbliebenenrente) |
 | **Immobilie (selbstgenutzt)** | Schuldenfreiheit im Alter | Klumpenrisiko, Standort-abhängig |
 | **Aktien-Direktanlage** | Höchstes Renditepotenzial | Höchstes Risiko |
 
@@ -116,7 +116,7 @@ Beide Modelle existieren parallel und werden oft verwechselt. Sie sind **nicht i
 
 | Schicht | Beispielprodukte | Steuerliche Behandlung |
 |---|---|---|
-| **Schicht 1: Basisvorsorge** | Gesetzliche Rente, Rürup-Rente | Beiträge bis 26.528 €/Jahr (2025) absetzbar, Auszahlung voll steuerpflichtig (nachgelagerte Besteuerung) |
+| **Schicht 1: Basisvorsorge** | Gesetzliche Rente, Rürup-Rente | Beiträge bis 32.308 €/Jahr (2027) absetzbar, Auszahlung voll steuerpflichtig (nachgelagerte Besteuerung) |
 | **Schicht 2: Zusatzvorsorge** | Riester-Rente, bAV | Staatliche Förderung in Einzahlphase, Auszahlung voll steuerpflichtig |
 | **Schicht 3: Kapitalanlage** | Private Rentenversicherung, ETF, Aktien, Immobilien | Beiträge nicht absetzbar, Auszahlung nur teilweise oder pauschal versteuert |
 
@@ -130,7 +130,7 @@ Die Schichten-Logik wird greifbar, wenn man beide Phasen nebeneinanderlegt:
 
 | | Ansparphase | Auszahlphase |
 |---|---|---|
-| **Schicht 1** | Beiträge absetzbar (2025: bis 26.528 €/Jahr Alleinstehende) | nachgelagert voll steuerpflichtig — Besteuerungsanteil steigt für Neurentner bis 2058 auf 100 % |
+| **Schicht 1** | Beiträge absetzbar (2027: bis 32.308 €/Jahr Alleinstehende) | nachgelagert voll steuerpflichtig — Besteuerungsanteil steigt für Neurentner bis 2058 auf 100 % |
 | **Schicht 2** | Riester: Zulagen + Sonderausgabenabzug bis 2.100 €; bAV: Entgeltumwandlung steuerfrei bis 8 % / SV-frei bis 4 % der BBG | voll steuerpflichtig; bAV zusätzlich mit KV/PV-Beiträgen (GKV-Freibetrag) |
 | **Schicht 3** | Beiträge aus versteuertem Netto — keine Förderung | privilegiert: **Halbeinkünfteverfahren** bei [fondsgebundener Rentenversicherung](/blog/fondsgebundene-rentenversicherung-erklaert/) (ab 62 + 12 Jahre Laufzeit), **Ertragsanteil** bei Verrentung, **Abgeltungsteuer** mit 30 % Teilfreistellung bei Aktien-ETF |
 
@@ -150,10 +150,10 @@ Beispielrechnung Akademiker, 67 Jahre alt, Renteneintritt:
 
 | Säule | Monatliche Rente brutto |
 |---|---:|
-| Säule 1 (gesetzliche Rente, 50 RP) | 1.966 € |
+| Säule 1 (gesetzliche Rente, 50 RP) | 2.126 € |
 | Säule 2 (bAV, 25 Jahre Einzahlung) | 250-450 € |
 | Säule 3 (ETF + Rentenversicherung) | 800-1.500 € |
-| **Gesamtrente brutto** | **3.000-3.900 €** |
+| **Gesamtrente brutto** | **3.200-4.100 €** |
 
 **Ohne Säule 3 entsteht eine Versorgungslücke von 25-40 %** im Vergleich zum letzten Nettoeinkommen — gerade bei Akademikern mit überdurchschnittlichem Aktiveinkommen.
 
@@ -167,7 +167,7 @@ Beispielrechnung Akademiker, 67 Jahre alt, Renteneintritt:
 
 2. **Säule 2 nur bei attraktivem Arbeitgeberzuschuss.** Ohne mindestens 15 % Pflichtzuschuss plus idealerweise weiteren Zuschuss-Komponenten ist bAV oft schwächer als ETF-Sparplan. [Wann sich bAV lohnt und wann nicht — Detailrechnung hier.](/blog/bav-lohnt-sich-arbeitgeberzuschuss/)
 
-3. **Säule 3 als Hauptpfeiler verstehen.** ETF-Sparplan, Riester (für bestimmte Profile), Rürup (für Selbstständige), private Rentenversicherung — die optimale Mischung muss zur Steuerlage und Lebenssituation passen.
+3. **Säule 3 als Hauptpfeiler verstehen.** ETF-Sparplan, Altersvorsorgedepot oder bestehender Riester-Vertrag, Rürup (für Selbstständige), private Rentenversicherung — die optimale Mischung muss zur Steuerlage und Lebenssituation passen.
 
 **Wieviel solltest du monatlich für Altersvorsorge sparen?** [Konkrete Rechnung mit Beispielen für verschiedene Einkommensklassen steht hier.](/blog/wie-viel-monatlich-altersvorsorge-sparen/)
 

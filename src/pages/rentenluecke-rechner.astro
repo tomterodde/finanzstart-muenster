@@ -92,7 +92,7 @@ import Header from '../components/Header.astro';
 				<div class="sparrate-box">
 					<p class="sparrate-label">Empfohlene monatliche Sparrate</p>
 					<p class="sparrate-value" id="res-sparrate">–</p>
-					<p class="sparrate-note">Bei 7 % Rendite (ETF-Durchschnitt) bis Renteneintritt mit 67</p>
+					<p class="sparrate-note">Bei 7 % Rendite bis Renteneintritt mit 67, ohne Inflation. Soll die Kaufkraft bei 2 % Inflation erhalten bleiben (real rund 5 %): <strong id="res-sparrate-real">–</strong></p>
 				</div>
 
 				<div class="disclaimer-calc">
@@ -171,6 +171,8 @@ import Header from '../components/Header.astro';
 	const RENTENALTER = 67;
 	const BEITRAGSJAHRE = RENTENALTER - 25;
 	const KV_PV = 0.1235; // KVdR 7,3 % + halber Ø-Zusatzbeitrag 1,45 % + PV 3,6 % (mit Kindern)
+	const RENDITE = 0.07; // Annahme pro Jahr, vor Kosten und Steuern
+	const INFLATION = 0.02; // Zielwert der EZB
 	const PAUSCHALEN = 102 + 36; // Werbungskosten- und Sonderausgaben-Pauschbetrag
 
 	// Besteuerungsanteil nach § 22 EStG in %: +0,5 Punkte pro Jahr, 100 % ab 2058
@@ -219,11 +221,13 @@ import Header from '../components/Header.astro';
 
 		// Monatliche Sparrate berechnen (PMT)
 		const jahreBisRente = Math.max(1, RENTENALTER - alter);
-		const r = 0.07 / 12; // 7% p.a. monatlich
 		const n = jahreBisRente * 12;
-		const sparrate = kapital > 0
-			? Math.round(kapital * r / (Math.pow(1 + r, n) - 1))
-			: 0;
+		const sparrateBei = (rendite: number): number => {
+			const r = rendite / 12;
+			return kapital > 0 ? Math.round(kapital * r / (Math.pow(1 + r, n) - 1)) : 0;
+		};
+		const sparrate = sparrateBei(RENDITE);
+		const sparrateReal = sparrateBei(RENDITE - INFLATION);
 
 		// Ergebnisse eintragen
 		document.getElementById('res-rente')!.textContent = fmt(nettoRente) + ' €/Monat';
@@ -231,6 +235,8 @@ import Header from '../components/Header.astro';
 		document.getElementById('res-luecke')!.textContent = luecke > 0 ? fmt(luecke) + ' €/Monat' : 'Keine Lücke 🎉';
 		document.getElementById('res-kapital')!.textContent = luecke > 0 ? fmt(kapital) + ' €' : '–';
 		document.getElementById('res-sparrate')!.textContent = luecke > 0 ? fmt(sparrate) + ' €/Monat' : '–';
+
+		document.getElementById('res-sparrate-real')!.textContent = luecke > 0 ? fmt(sparrateReal) + ' €/Monat' : '–';
 
 		stepInput.classList.add('hidden');
 		stepResult.classList.remove('hidden');

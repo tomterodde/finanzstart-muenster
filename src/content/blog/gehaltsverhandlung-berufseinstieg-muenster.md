@@ -2,12 +2,13 @@
 title: 'Gehaltsverhandlung beim Berufseinstieg: Was in Münster realistisch ist'
 description: 'Erste Gehaltsverhandlung nach dem Studium: Marktdaten Münster, Verhandlungsspielräume nach Branche und konkrete Argumentation für Berufseinsteiger.'
 pubDate: '2026-04-28'
+updatedDate: '2026-12-31'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 category: 'Karriere & Einkommen'
-tldr: 'Gehaltsverhandlung beim Berufseinstieg ist ein einmaliger Hebel: 5.000 € mehr Einstiegsgehalt bedeuten über 40 Berufsjahre bei 3 % jährlicher Steigerung kumuliert ca. 380.000 € mehr Lifetime-Earnings (vor Steuern). Münster-spezifisch 2025: WWU-BWL-Absolvent Einstieg 48.000–58.000 € (IHK Nord Westfalen, Stepstone Gehaltsreport 2025), WWU-Wirtschaftsinformatiker 52.000–65.000 €, Jurist 1. Examen 50.000–62.000 €, Mediziner Assistenzarzt nach TV-Ärzte 56.244 € (Stand 03/2025). Verhandlungsspielraum typisch 5–10 % über erstem Angebot, bei knappen Spezialisten (IT, Medizin) 10–15 %. Tabuthemen: Mindestgehalt nennen, Gegenangebote erfinden. Pflichtargumente: Studienleistung (Note unter 2,5), Praktika/Werkstudent-Erfahrung in fachverwandter Tätigkeit, Auslandsaufenthalt, Sprachkenntnisse mit Zertifikat. § 87 Abs. 2 BetrVG: Bei Tarifbindung sind Verhandlungen begrenzt — ED-Zulagen, Urlaub, Homeoffice bleiben verhandelbar.'
+tldr: 'Gehaltsverhandlung beim Berufseinstieg ist ein einmaliger Hebel: 5.000 € mehr Einstiegsgehalt bedeuten über 40 Berufsjahre bei 3 % jährlicher Steigerung kumuliert ca. 380.000 € mehr Lifetime-Earnings (vor Steuern). Münster-spezifisch 2025: WWU-BWL-Absolvent Einstieg 48.000–58.000 € (IHK Nord Westfalen, Stepstone Gehaltsreport 2025), WWU-Wirtschaftsinformatiker 52.000–65.000 €, Jurist 1. Examen 50.000–62.000 €, Mediziner Assistenzarzt nach TV-Ärzte/VKA 68.665 € (Tabelle ab Juni 2026). Verhandlungsspielraum typisch 5–10 % über erstem Angebot, bei knappen Spezialisten (IT, Medizin) 10–15 %. Tabuthemen: Mindestgehalt nennen, Gegenangebote erfinden. Pflichtargumente: Studienleistung (Note unter 2,5), Praktika/Werkstudent-Erfahrung in fachverwandter Tätigkeit, Auslandsaufenthalt, Sprachkenntnisse mit Zertifikat. Bei Tarifbindung ist der Tarif die Untergrenze (§ 4 Abs. 3 TVG), der Spielraum beim Grundgehalt ist klein — Zulagen, Urlaub und Homeoffice bleiben verhandelbar.'
 faq:
   - question: 'Was verdient ein WWU-Absolvent in Münster im ersten Job?'
-    answer: 'Aktuelle Marktdaten 2025 (Stepstone Gehaltsreport, Kienbaum, Absolventum WWU-Befragung): BWL/VWL-Master 48.000–58.000 € Bruttojahresgehalt (Median 52.000 €), Wirtschaftsinformatik 52.000–65.000 €, Maschinenbau 54.000–62.000 €, Jura 1. Examen 50.000–62.000 €, Medizin (Assistenzarzt TV-Ärzte/VKA Stufe 1) 5.187 €/Monat = 62.244 € Jahresbrutto. Münster liegt etwa 5–8 % unter Frankfurt/München, aber über dem ländlichen Münsterland. Branchenunterschiede sind größer als regionale: Bank/Versicherung Westfalen-Lippe 50.000–58.000 €, IT/Tech 55.000–68.000 €, Verwaltung/öffentlicher Dienst (TV-L E13 Stufe 1) 4.628 €/Monat = 55.536 €.'
+    answer: 'Aktuelle Marktdaten 2025 (Stepstone Gehaltsreport, Kienbaum, Absolventum WWU-Befragung): BWL/VWL-Master 48.000–58.000 € Bruttojahresgehalt (Median 52.000 €), Wirtschaftsinformatik 52.000–65.000 €, Maschinenbau 54.000–62.000 €, Jura 1. Examen 50.000–62.000 €, Medizin (Assistenzarzt TV-Ärzte/VKA Stufe 1) 5.722 €/Monat = 68.665 € Jahresbrutto. Münster liegt etwa 5–8 % unter Frankfurt/München, aber über dem ländlichen Münsterland. Branchenunterschiede sind größer als regionale: Bank/Versicherung Westfalen-Lippe 50.000–58.000 €, IT/Tech 55.000–68.000 €, Verwaltung/öffentlicher Dienst (TV-L E13 Stufe 1) 4.759 €/Monat = 57.112 €.'
   - question: 'Wie viel Verhandlungsspielraum habe ich beim Erstangebot?'
     answer: 'Typisch 5–10 % nach oben — bei knappen Spezialistenprofilen (IT, Medizin, technische Spezialberufe) 10–15 %. Konkretes Vorgehen: Gegenangebot 8–12 % über dem Erstangebot machen, Begründung mit drei Argumenten (Marktdaten + Qualifikation + Mehrwert für Position). Der Arbeitgeber wird zwischen Erst- und Gegenangebot landen — typisch 4–7 % über dem Erstangebot, das ist die Realverbesserung. Bei Tarifbindung (öffentlicher Dienst, Banken, Pflege) ist das Grundgehalt nicht verhandelbar — aber Eingruppierung (z. B. TV-L E13 statt E12), Erfahrungsstufe, Leistungszulagen, Urlaubstage, Homeoffice-Regelung, Fortbildungsbudget und ÖPNV-/Jobrad-Zuschüsse bleiben offen.'
   - question: 'Welche Argumente bringen wirklich etwas?'
@@ -35,10 +36,10 @@ Die erste Gehaltsverhandlung nach dem Studium ist der wichtigste finanzielle Heb
 | Wirtschaftsinformatik | 52.000–65.000 € |
 | Maschinenbau | 54.000–62.000 € |
 | Jura (1. Examen) | 50.000–62.000 € |
-| Medizin (Assistenzarzt TV-Ärzte) | 62.244 € (Stufe 1) |
-| Lehramt (TV-L E13 Stufe 1) | 55.536 € |
+| Medizin (Assistenzarzt TV-Ärzte) | 68.665 € (Stufe 1) |
+| Lehramt (TV-L E13 Stufe 1) | 57.112 € |
 
-Quellen: Stepstone Gehaltsreport 2025, Kienbaum, TV-L 2025, Absolventum WWU-Befragung.
+Quellen: Stepstone Gehaltsreport 2025, Kienbaum, TV-L und TV-Ärzte 2026, Absolventum WWU-Befragung.
 
 Münster liegt etwa 5–8 % unter Frankfurt/München — die Branchenunterschiede sind aber größer als die regionalen Unterschiede.
 
@@ -94,7 +95,7 @@ Größere Sprünge nur bei Stellenwechsel — intern oder extern typisch 10–20
 5.000 Euro mehr Einstiegsgehalt bedeuten:
 - Über 40 Berufsjahre bei 3 % jährlicher Steigerung
 - Kumuliert ca. **380.000 Euro mehr Lifetime-Earnings** (brutto)
-- Bei 30 % Sparquote ca. **114.000 Euro mehr Vermögensaufbau**
+- Netto rund 230.000 Euro mehr, bei 30 % Sparquote also ca. **69.000 Euro mehr Vermögensaufbau** (ohne Rendite)
 
 Eine Stunde Vorbereitung für die Verhandlung bringt mehr als jeder ETF-Sparplan-Tipp. Wer vor dem ersten Job die Marktdaten nicht recherchiert hat, lässt fünfstellige Beträge auf dem Tisch.
 
